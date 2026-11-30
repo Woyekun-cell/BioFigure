@@ -32,8 +32,16 @@ def _workbuddy():
     return None
 
 
+def _which_cli(command):
+    # Windows can run batch shims through cmd.exe even without shell=True.
+    if os.name != "nt":
+        return shutil.which(command)
+    path = shutil.which(command if command.lower().endswith(".exe") else command + ".exe")
+    return path if path and path.lower().endswith(".exe") else None
+
+
 def _installed(name):
-    command = shutil.which(HOSTS[name]["command"])
+    command = _which_cli(HOSTS[name]["command"])
     bundled = _workbuddy() if name == "codebuddy" and not command else None
     return command or (bundled[0] if bundled else None)
 
@@ -159,7 +167,7 @@ class AgentHost:
         self.name = name
         self.label = HOSTS[name]["label"]
         self.model = model.strip() if model else None
-        self.command = shutil.which(command) if command else _installed(name)
+        self.command = _which_cli(command) if command else _installed(name)
         bundled = _workbuddy() if name == "codebuddy" else None
         self._bundled_script = bundled[1] if bundled and self.command == bundled[0] else None
 

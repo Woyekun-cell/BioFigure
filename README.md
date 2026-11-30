@@ -95,9 +95,17 @@ git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/
 
 The gallery opens in your default browser. To reopen it, double-click `Open BioFigure.command` in the Desktop `BioFigure` folder. The first run creates a Python environment and fetches the example catalog. Images, code and tables are cached as you use them. On macOS or Linux, an existing checkout can also be started with `sh biofigure/bin/gallery-local`. Redrawing a figure also needs its plotting environment.
 
+On Windows, install Git for Windows and Python 3.10+, then run this line in PowerShell to install the local gallery in the Desktop `BioFigure` folder:
+
+```powershell
+$biofigureDir = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure'; git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git $biofigureDir; if ($LASTEXITCODE -eq 0) { git -C $biofigureDir sparse-checkout set biofigure; if ($LASTEXITCODE -eq 0) { & (Join-Path $biofigureDir 'Open BioFigure.cmd') } }
+```
+
+To reopen the gallery, double-click `Open BioFigure.cmd` in the Desktop `BioFigure` folder. It also starts an existing checkout. The first run installs the Python dependencies.
+
 The default URL is `http://127.0.0.1:18807/BioFigure/`. Select references, ask a question, then execute an approved plan to receive a PNG, PDF, editable scripts and a checks file. Continue editing from that result. With multiple references, choose the figure to modify. Missing source code or data prompts for the required materials. Use `gallery-web --offline` for cached materials, or `--site` for an existing local example directory.
 
-Connection settings support Codex, Claude Code, Google Antigravity, Gemini CLI, OpenCode, CodeBuddy CLI, and OpenAI-compatible, Anthropic or Gemini APIs. Local CLIs can use their configured default models. For a personal Google account, use Antigravity (`agy`). If you have a Gemini API key, choose Gemini API and enter the model name. Keys stay in a local profile file with mode `0600`; the browser only receives a saved-key indicator. WorkBuddy desktop installation is checked separately from a working CodeBuddy CLI. API rendering requires macOS `sandbox-exec` or Linux `bwrap` to run scripts; a missing runtime is reported.
+Connection settings support Codex, Claude Code, Google Antigravity, Gemini CLI, OpenCode, CodeBuddy CLI, and OpenAI-compatible, Anthropic or Gemini APIs. Local CLIs can use their configured default models. For a personal Google account, use Antigravity (`agy`). If you have a Gemini API key, choose Gemini API and enter the model name. Keys stay in the user's local profile. The file uses mode `0600` on macOS and Linux, and the browser only receives a saved-key indicator. On Windows, local CLI connections use native `.exe` programs on PATH. WorkBuddy desktop installation is checked separately from a working CodeBuddy CLI. API rendering requires macOS `sandbox-exec` or Linux `bwrap` to run scripts; a missing runtime is reported.
 
 The local gallery checks for new official figures when it starts. Use **Sync official gallery** to check again while it is open. Images and plotting files refresh on demand, and the last downloaded catalog is available without a connection. Use **Import personal image** to add PNG, JPEG or WebP references to your profile. Official updates preserve your personal images, favorites, edits and preferences. Set `BIOFIGURE_PERSONAL_DB` to keep separate catalogues, preferences and output folders for different deployments. The server listens on loopback only. See the [personal gallery guide](biofigure/references/personal-gallery.md).
 

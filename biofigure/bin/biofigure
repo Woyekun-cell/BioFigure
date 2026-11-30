@@ -3,6 +3,7 @@
 import argparse
 import os
 from pathlib import Path
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,7 +32,11 @@ def main():
         print("BioFigure", version)
     elif args.command:
         script = ROOT / "scripts" / COMMANDS[args.command][0]
-        os.execv(sys.executable, [sys.executable, str(script), *sys.argv[2:]])
+        command = [sys.executable, str(script), *sys.argv[2:]]
+        if os.name == "nt":
+            # subprocess quotes each argument for Windows paths with spaces.
+            raise SystemExit(subprocess.call(command))
+        os.execv(sys.executable, command)
     else:
         cli.print_help()
 

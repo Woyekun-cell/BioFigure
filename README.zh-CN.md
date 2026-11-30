@@ -105,9 +105,17 @@ git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/
 
 图库会在默认浏览器打开。以后在桌面的 `BioFigure` 文件夹里双击 `Open BioFigure.command` 即可。首次运行会创建 Python 环境并获取示例目录，图片、代码和数据表按需缓存。macOS 或 Linux 上已下载的仓库也可运行 `sh biofigure/bin/gallery-local`。重绘需要所选图的绘图环境。
 
+Windows 用户安装 Git for Windows 和 Python 3.10+ 后，在 PowerShell 执行这一行。图库装到系统桌面的 `BioFigure` 文件夹：
+
+```powershell
+$biofigureDir = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure'; git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git $biofigureDir; if ($LASTEXITCODE -eq 0) { git -C $biofigureDir sparse-checkout set biofigure; if ($LASTEXITCODE -eq 0) { & (Join-Path $biofigureDir 'Open BioFigure.cmd') } }
+```
+
+以后双击桌面 `BioFigure` 文件夹里的 `Open BioFigure.cmd`。已有克隆可直接双击该文件。首次运行会安装 Python 依赖。
+
 默认地址为 `http://127.0.0.1:18807/BioFigure/`。选择参考图后提问，选定方案并执行，可得到 PNG、PDF、可编辑脚本和检查文件，再基于结果继续修改。多图时指定要修改的主图。缺少原始脚本或数据时会提示补齐。运行 `gallery-web --offline` 可浏览已缓存材料，`--site` 可指定已有的本地示例目录。
 
-连接设置支持 Codex、Claude Code、Google Antigravity、Gemini CLI、OpenCode、CodeBuddy CLI，以及 OpenAI 兼容、Anthropic、Gemini API。本机 CLI 可沿用其默认模型。个人 Google 账号可用 Antigravity（`agy`）。有 Gemini API Key 时也可直接选 Gemini API，填写模型名。API Key 只保存在本机档案，配置文件权限为 `0600`，网页只显示是否已保存。WorkBuddy 桌面安装与 CodeBuddy CLI 可用性分别检测。API 重绘需要 macOS `sandbox-exec` 或 Linux `bwrap` 运行脚本；缺失时显示原因。
+连接设置支持 Codex、Claude Code、Google Antigravity、Gemini CLI、OpenCode、CodeBuddy CLI，以及 OpenAI 兼容、Anthropic、Gemini API。本机 CLI 可沿用其默认模型。个人 Google 账号可用 Antigravity（`agy`）。有 Gemini API Key 时也可直接选 Gemini API，填写模型名。API Key 只保存在本机用户档案，macOS 和 Linux 下配置文件权限为 `0600`，网页只显示是否已保存。Windows 的本机 CLI 使用 PATH 中的原生 `.exe`。WorkBuddy 桌面安装与 CodeBuddy CLI 可用性分别检测。API 重绘需要 macOS `sandbox-exec` 或 Linux `bwrap` 运行脚本；缺失时显示原因。
 
 本机图库启动时会检查官方图库更新。使用中也可点击「同步官方图库」，图片和绘图文件按需获取。离线仍可浏览已下载的目录和图。点击「导入个人图片」可添加 PNG、JPEG 或 WebP。官方图库更新时，个人图片、星标、图卡修改和偏好仍由各自的本机档案保存。不同部署通过 `BIOFIGURE_PERSONAL_DB` 配置各自的图录、偏好和输出目录。运行时只监听本机回环地址。使用方法见[个人图库](biofigure/references/personal-gallery.md)。
 

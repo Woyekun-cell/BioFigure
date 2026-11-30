@@ -3,6 +3,7 @@ import json
 import os
 from email.message import Message
 from pathlib import Path
+import runpy
 import sys
 import tempfile
 import threading
@@ -10,11 +11,37 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
+from PIL import Image
+
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import gallery_web
 
 
 class LocalGalleryWebTests(unittest.TestCase):
+    def test_gallery_cli_reuses_python_and_round_trips_unicode(self):
+        with tempfile.TemporaryDirectory(prefix="BioFigure 中文 ") as tmp:
+            site = Path(tmp)
+            profile = site / "个人图库.sqlite"
+            server = SimpleNamespace(site=site, profile=profile)
+            self.assertEqual(gallery_web.gallery(server, "list"), [])
+            self.assertFalse(profile.exists())
+            image = site / "本机参考 图.png"
+            Image.new("RGB", (20,20), "white").save(image)
+            from gallery_personal import import_personal
+            import_personal(profile, image.name, "image/png", image.read_bytes())
+            self.assertEqual(gallery_web.gallery(server, "list")[0]["title"], "本机参考 图")
+
+    def test_windows_entry_point_passes_spaced_paths_as_single_arguments(self):
+        launch = runpy.run_path(str(gallery_web.CLI))["main"]
+        site = r"C:\Users\测试用户\OneDrive - Lab\Desktop\BioFigure"
+        with patch.object(os, "name", "nt"), patch.object(sys, "argv", ["biofigure", "gallery-web", "--site", site]), \
+                patch.object(gallery_web.subprocess, "call", return_value=17) as call, self.assertRaises(SystemExit) as exit_code:
+            launch()
+        self.assertEqual(exit_code.exception.code, 17)
+        command = call.call_args.args[0]
+        self.assertEqual(command[0], sys.executable)
+        self.assertEqual(command[-2:], ["--site", site])
+
     def handler(self,origin="http://127.0.0.1:18807"):
         handler=object.__new__(gallery_web.GalleryHandler)
         handler.path="/BioFigure/api/star"
@@ -95,7 +122,8 @@ class LocalGalleryWebTests(unittest.TestCase):
                 self.assertTrue(status["available"])
                 self.assertTrue(status["api"]["key_set"])
                 self.assertNotIn("test-private-key",json.dumps(status))
-                self.assertEqual(os.stat(server.host_file).st_mode & 0o777,0o600)
+                if os.name != "nt":
+                    self.assertEqual(os.stat(server.host_file).st_mode & 0o777,0o600)
                 record=json.loads(server.host_file.read_text())
                 self.assertEqual(record["api"]["api_key"],"test-private-key")
                 self.assertEqual(record["api"]["base_url"],"https://models.example/v1")

@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from agent_host import AgentHost, HOSTS, _antigravity_permissions, available_hosts
+from agent_host import AgentHost, HOSTS, _antigravity_permissions, _which_cli, available_hosts
 
 SCHEMA = {
     "type": "object", "properties": {
@@ -32,6 +32,14 @@ class AgentHostTests(unittest.TestCase):
         self.permissions = patch("agent_host._antigravity_permissions", side_effect=lambda: {"ask": [], "deny": []})
         self.permissions.start()
         self.addCleanup(self.permissions.stop)
+
+    def test_windows_agent_lookup_requires_a_native_executable(self):
+        with patch("agent_host.os.name", "nt"), patch("agent_host.shutil.which") as which:
+            which.return_value = r"C:\Program Files\Agent\agent.exe"
+            self.assertEqual(_which_cli("agent"), which.return_value)
+            which.assert_called_once_with("agent.exe")
+            which.return_value = r"C:\Users\Example\npm\agent.cmd"
+            self.assertIsNone(_which_cli("agent"))
 
     def call(self, name, envelope=None, mode="ask", model=None, success=True):
         host = AgentHost(name, model=model)

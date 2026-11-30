@@ -55,10 +55,10 @@ ACTION_SCHEMA = {
 
 
 def gallery(server, *args):
-    env = dict(os.environ, BIOFIGURE_GALLERY_DIR=str(server.site))
+    env = dict(os.environ, BIOFIGURE_GALLERY_DIR=str(server.site), PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
     if profile := getattr(server, "profile", None):
         env["BIOFIGURE_PERSONAL_DB"] = str(profile)
-    result = subprocess.run([str(CLI), "gallery", *args], env=env, text=True,
+    result = subprocess.run([sys.executable, str(CLI), "gallery", *args], env=env, encoding="utf-8",
                             capture_output=True, timeout=30, stdin=subprocess.DEVNULL)
     if result.returncode:
         raise ValueError(result.stderr.strip() or "BioFigure gallery command failed")
@@ -284,15 +284,16 @@ def api_settings(body,previous):
 
 def write_host_settings(path,value):
     path.parent.mkdir(parents=True,exist_ok=True)
-    with tempfile.NamedTemporaryFile(mode="w",encoding="utf-8",dir=path.parent,prefix=".biofigure-host-",delete=False) as handle:
-        temporary = Path(handle.name)
-        try:
-            os.chmod(temporary,0o600)
-            json.dump(value,handle,ensure_ascii=False)
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w",encoding="utf-8",dir=path.parent,prefix=".biofigure-host-",delete=False) as handle:
+            temporary = Path(handle.name)
+            json.dump(value, handle, ensure_ascii=False)
             handle.flush()
             os.fsync(handle.fileno())
-            temporary.replace(path)
-        finally:
+        temporary.replace(path)
+    finally:
+        if temporary is not None:
             temporary.unlink(missing_ok=True)
 
 
@@ -624,7 +625,7 @@ def main():
         server.curation = profile.with_name(profile.stem + "-gallery.sqlite")
         current_catalog(server)
         server.host_file = profile.with_name(profile.stem+"-host.json")
-        saved = json.loads(server.host_file.read_text()) if server.host_file.is_file() else {}
+        saved = json.loads(server.host_file.read_text(encoding="utf-8")) if server.host_file.is_file() else {}
         name = args.host or saved.get("host","codex")
         model = args.model if args.model is not None else saved.get("model")
         if not model and name == "codex":
