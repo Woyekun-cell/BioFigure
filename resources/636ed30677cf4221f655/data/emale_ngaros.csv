@@ -1,0 +1,4 @@
+"file_id","seq_id","start","end","strand","type","feat_id","introns","parent_ids","source","score","phase","name","geom_id"
+"emales-ngaros","BVI_008A",11043,17065,,"repeat_region","nBVI_008","null","[null]","MFG",,,,
+"emales-ngaros","BVI_069",7894,14280,,"repeat_region","nBVI_069","null","[null]","MFG",,,,
+"emales-ngaros","E4-10_112",2854,9283,,"repeat_region","nE4-10_112","null","[null]","MFG",,,,

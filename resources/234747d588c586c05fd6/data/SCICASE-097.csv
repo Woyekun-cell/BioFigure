@@ -1,0 +1,49 @@
+"condition","treatment","replicate","value"
+"Control","Wild type",1,0.75
+"Control","Wild type",2,0.82
+"Control","Wild type",3,0.9
+"Control","Wild type",4,0.95
+"Control","Wild type",5,1
+"Control","Wild type",6,1.08
+"Control","Wild type",7,1.15
+"Control","Wild type",8,1.31
+"Control","TbCSB betaC1-line1",1,0.45
+"Control","TbCSB betaC1-line1",2,0.52
+"Control","TbCSB betaC1-line1",3,0.57
+"Control","TbCSB betaC1-line1",4,0.6
+"Control","TbCSB betaC1-line1",5,0.62
+"Control","TbCSB betaC1-line1",6,0.67
+"Control","TbCSB betaC1-line1",7,0.73
+"Control","TbCSB betaC1-line1",8,0.72
+"Control","TbCSB betaC1-line3",1,0.6
+"Control","TbCSB betaC1-line3",2,0.67
+"Control","TbCSB betaC1-line3",3,0.72
+"Control","TbCSB betaC1-line3",4,0.75
+"Control","TbCSB betaC1-line3",5,0.77
+"Control","TbCSB betaC1-line3",6,0.82
+"Control","TbCSB betaC1-line3",7,0.86
+"Control","TbCSB betaC1-line3",8,0.89
+"1.0 mM SA","Wild type",1,1500
+"1.0 mM SA","Wild type",2,1750
+"1.0 mM SA","Wild type",3,2000
+"1.0 mM SA","Wild type",4,2200
+"1.0 mM SA","Wild type",5,2400
+"1.0 mM SA","Wild type",6,2500
+"1.0 mM SA","Wild type",7,2750
+"1.0 mM SA","Wild type",8,3000
+"1.0 mM SA","TbCSB betaC1-line1",1,130
+"1.0 mM SA","TbCSB betaC1-line1",2,150
+"1.0 mM SA","TbCSB betaC1-line1",3,160
+"1.0 mM SA","TbCSB betaC1-line1",4,170
+"1.0 mM SA","TbCSB betaC1-line1",5,190
+"1.0 mM SA","TbCSB betaC1-line1",6,200
+"1.0 mM SA","TbCSB betaC1-line1",7,220
+"1.0 mM SA","TbCSB betaC1-line1",8,220
+"1.0 mM SA","TbCSB betaC1-line3",1,120
+"1.0 mM SA","TbCSB betaC1-line3",2,150
+"1.0 mM SA","TbCSB betaC1-line3",3,160
+"1.0 mM SA","TbCSB betaC1-line3",4,180
+"1.0 mM SA","TbCSB betaC1-line3",5,190
+"1.0 mM SA","TbCSB betaC1-line3",6,210
+"1.0 mM SA","TbCSB betaC1-line3",7,220
+"1.0 mM SA","TbCSB betaC1-line3",8,210

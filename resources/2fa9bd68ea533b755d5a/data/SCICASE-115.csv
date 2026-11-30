@@ -1,0 +1,701 @@
+"panel","type","replicate","value"
+"Genome-wide
+(all ages)","Reference",1,0.247324883972295
+"Genome-wide
+(all ages)","Reference",2,0.269630000573846
+"Genome-wide
+(all ages)","Reference",3,0.140371811610098
+"Genome-wide
+(all ages)","Reference",4,0.134156792875386
+"Genome-wide
+(all ages)","Reference",5,0.296500982098169
+"Genome-wide
+(all ages)","Reference",6,0.217840388988965
+"Genome-wide
+(all ages)","Reference",7,0.252943792379054
+"Genome-wide
+(all ages)","Reference",8,0.187186224110688
+"Genome-wide
+(all ages)","Reference",9,0.199286177918235
+"Genome-wide
+(all ages)","Reference",10,0.135252808622734
+"Genome-wide
+(all ages)","Reference",11,0.294540514207556
+"Genome-wide
+(all ages)","Reference",12,0.147393322635071
+"Genome-wide
+(all ages)","Reference",13,0.177119430154702
+"Genome-wide
+(all ages)","Reference",14,0.222725009002018
+"Genome-wide
+(all ages)","Reference",15,0.221170358697479
+"Genome-wide
+(all ages)","Reference",16,0.143731035563407
+"Genome-wide
+(all ages)","Reference",17,0.183628441921208
+"Genome-wide
+(all ages)","Reference",18,0.311075351522505
+"Genome-wide
+(all ages)","Reference",19,0.164338111058279
+"Genome-wide
+(all ages)","Reference",20,0.182934986191748
+"Genome-wide
+(all ages)","Reference",21,0.206934520213217
+"Genome-wide
+(all ages)","Reference",22,0.192005226674455
+"Genome-wide
+(all ages)","Reference",23,0.237204646734462
+"Genome-wide
+(all ages)","Reference",24,0.194601388258519
+"Genome-wide
+(all ages)","Reference",25,0.142306165784195
+"Genome-wide
+(all ages)","Reference",26,0.154006967977744
+"Genome-wide
+(all ages)","Reference",27,0.258398846519892
+"Genome-wide
+(all ages)","Reference",28,0.188889673323226
+"Genome-wide
+(all ages)","Reference",29,0.303448419909603
+"Genome-wide
+(all ages)","Reference",30,0.160487059939436
+"Genome-wide
+(all ages)","Reference",31,0.337722830661637
+"Genome-wide
+(all ages)","Reference",32,0.271434508394519
+"Genome-wide
+(all ages)","Reference",33,0.185062811714905
+"Genome-wide
+(all ages)","Reference",34,0.132648559740578
+"Genome-wide
+(all ages)","Reference",35,0.127839153941066
+"Genome-wide
+(all ages)","Specialized
+for diapause",1,0.14710453965943
+"Genome-wide
+(all ages)","Specialized
+for diapause",2,0.107560947738973
+"Genome-wide
+(all ages)","Specialized
+for diapause",3,0.227816035621659
+"Genome-wide
+(all ages)","Specialized
+for diapause",4,0.199520135528181
+"Genome-wide
+(all ages)","Specialized
+for diapause",5,0.255675142280008
+"Genome-wide
+(all ages)","Specialized
+for diapause",6,0.194862480491678
+"Genome-wide
+(all ages)","Specialized
+for diapause",7,0.123083801706608
+"Genome-wide
+(all ages)","Specialized
+for diapause",8,0.160529638560819
+"Genome-wide
+(all ages)","Specialized
+for diapause",9,0.307733939481569
+"Genome-wide
+(all ages)","Specialized
+for diapause",10,0.185088294582358
+"Genome-wide
+(all ages)","Specialized
+for diapause",11,0.151314150240261
+"Genome-wide
+(all ages)","Specialized
+for diapause",12,0.103404944406311
+"Genome-wide
+(all ages)","Specialized
+for diapause",13,0.182181219896758
+"Genome-wide
+(all ages)","Specialized
+for diapause",14,0.152530911943586
+"Genome-wide
+(all ages)","Specialized
+for diapause",15,0.151232806677064
+"Genome-wide
+(all ages)","Specialized
+for diapause",16,0.202331594809565
+"Genome-wide
+(all ages)","Specialized
+for diapause",17,0.222071257350755
+"Genome-wide
+(all ages)","Specialized
+for diapause",18,0.108617574290882
+"Genome-wide
+(all ages)","Specialized
+for diapause",19,0.141345240968497
+"Genome-wide
+(all ages)","Specialized
+for diapause",20,0.168550906016424
+"Genome-wide
+(all ages)","Specialized
+for diapause",21,0.155300174605818
+"Genome-wide
+(all ages)","Specialized
+for diapause",22,0.204759875985034
+"Genome-wide
+(all ages)","Specialized
+for diapause",23,0.146015029162721
+"Genome-wide
+(all ages)","Specialized
+for diapause",24,0.116954669691433
+"Genome-wide
+(all ages)","Specialized
+for diapause",25,0.173523687606875
+"Genome-wide
+(all ages)","Specialized
+for diapause",26,0.151977753926289
+"Genome-wide
+(all ages)","Specialized
+for diapause",27,0.107147125532297
+"Genome-wide
+(all ages)","Specialized
+for diapause",28,0.137481397745721
+"Genome-wide
+(all ages)","Specialized
+for diapause",29,0.146172879087206
+"Genome-wide
+(all ages)","Specialized
+for diapause",30,0.207094766619274
+"Genome-wide
+(all ages)","Specialized
+for diapause",31,0.142197023969682
+"Genome-wide
+(all ages)","Specialized
+for diapause",32,0.16160011857176
+"Genome-wide
+(all ages)","Specialized
+for diapause",33,0.146383293488356
+"Genome-wide
+(all ages)","Specialized
+for diapause",34,0.139897915712136
+"Genome-wide
+(all ages)","Specialized
+for diapause",35,0.174127986295865
+"Very ancient
+(>473 mya)","Reference",1,0.180443488145751
+"Very ancient
+(>473 mya)","Reference",2,0.14996455301369
+"Very ancient
+(>473 mya)","Reference",3,0.160496373058555
+"Very ancient
+(>473 mya)","Reference",4,0.16207132258348
+"Very ancient
+(>473 mya)","Reference",5,0.171504538912603
+"Very ancient
+(>473 mya)","Reference",6,0.177280229884649
+"Very ancient
+(>473 mya)","Reference",7,0.153308429965273
+"Very ancient
+(>473 mya)","Reference",8,0.208268685068986
+"Very ancient
+(>473 mya)","Reference",9,0.177784818579318
+"Very ancient
+(>473 mya)","Reference",10,0.179193125670305
+"Very ancient
+(>473 mya)","Reference",11,0.248710952903435
+"Very ancient
+(>473 mya)","Reference",12,0.230150060920181
+"Very ancient
+(>473 mya)","Reference",13,0.220661162639107
+"Very ancient
+(>473 mya)","Reference",14,0.131043915146404
+"Very ancient
+(>473 mya)","Reference",15,0.171673558098765
+"Very ancient
+(>473 mya)","Reference",16,0.136585244804707
+"Very ancient
+(>473 mya)","Reference",17,0.191645597433379
+"Very ancient
+(>473 mya)","Reference",18,0.1269760567604
+"Very ancient
+(>473 mya)","Reference",19,0.403866408399541
+"Very ancient
+(>473 mya)","Reference",20,0.197417863546821
+"Very ancient
+(>473 mya)","Reference",21,0.177752196361976
+"Very ancient
+(>473 mya)","Reference",22,0.366949660222424
+"Very ancient
+(>473 mya)","Reference",23,0.109551930394942
+"Very ancient
+(>473 mya)","Reference",24,0.127908705975523
+"Very ancient
+(>473 mya)","Reference",25,0.189198893551733
+"Very ancient
+(>473 mya)","Reference",26,0.212011336283656
+"Very ancient
+(>473 mya)","Reference",27,0.168435244823803
+"Very ancient
+(>473 mya)","Reference",28,0.125293536557819
+"Very ancient
+(>473 mya)","Reference",29,0.176258301382354
+"Very ancient
+(>473 mya)","Reference",30,0.226270794024581
+"Very ancient
+(>473 mya)","Reference",31,0.184878826652647
+"Very ancient
+(>473 mya)","Reference",32,0.118395774400281
+"Very ancient
+(>473 mya)","Reference",33,0.240251853345299
+"Very ancient
+(>473 mya)","Reference",34,0.241618255371699
+"Very ancient
+(>473 mya)","Reference",35,0.208550139417436
+"Very ancient
+(>473 mya)","Specialized
+for diapause",1,0.147299069151569
+"Very ancient
+(>473 mya)","Specialized
+for diapause",2,0.164690179253534
+"Very ancient
+(>473 mya)","Specialized
+for diapause",3,0.0919708057844696
+"Very ancient
+(>473 mya)","Specialized
+for diapause",4,0.130613238906332
+"Very ancient
+(>473 mya)","Specialized
+for diapause",5,0.188574561125397
+"Very ancient
+(>473 mya)","Specialized
+for diapause",6,0.12075013452706
+"Very ancient
+(>473 mya)","Specialized
+for diapause",7,0.1303713366947
+"Very ancient
+(>473 mya)","Specialized
+for diapause",8,0.116224188360293
+"Very ancient
+(>473 mya)","Specialized
+for diapause",9,0.202220665469245
+"Very ancient
+(>473 mya)","Specialized
+for diapause",10,0.0983935453112054
+"Very ancient
+(>473 mya)","Specialized
+for diapause",11,0.143108221450828
+"Very ancient
+(>473 mya)","Specialized
+for diapause",12,0.114505593372438
+"Very ancient
+(>473 mya)","Specialized
+for diapause",13,0.129172099188808
+"Very ancient
+(>473 mya)","Specialized
+for diapause",14,0.148373634036432
+"Very ancient
+(>473 mya)","Specialized
+for diapause",15,0.116542612913287
+"Very ancient
+(>473 mya)","Specialized
+for diapause",16,0.224434084316209
+"Very ancient
+(>473 mya)","Specialized
+for diapause",17,0.142651004893993
+"Very ancient
+(>473 mya)","Specialized
+for diapause",18,0.14877145025273
+"Very ancient
+(>473 mya)","Specialized
+for diapause",19,0.215439513370897
+"Very ancient
+(>473 mya)","Specialized
+for diapause",20,0.156842189815988
+"Very ancient
+(>473 mya)","Specialized
+for diapause",21,0.208761782710428
+"Very ancient
+(>473 mya)","Specialized
+for diapause",22,0.0881780402511728
+"Very ancient
+(>473 mya)","Specialized
+for diapause",23,0.120942762026903
+"Very ancient
+(>473 mya)","Specialized
+for diapause",24,0.201136992452847
+"Very ancient
+(>473 mya)","Specialized
+for diapause",25,0.116471946940821
+"Very ancient
+(>473 mya)","Specialized
+for diapause",26,0.158901549887475
+"Very ancient
+(>473 mya)","Specialized
+for diapause",27,0.157264544325256
+"Very ancient
+(>473 mya)","Specialized
+for diapause",28,0.160694934537687
+"Very ancient
+(>473 mya)","Specialized
+for diapause",29,0.100946523116644
+"Very ancient
+(>473 mya)","Specialized
+for diapause",30,0.10457944023538
+"Very ancient
+(>473 mya)","Specialized
+for diapause",31,0.232332097170774
+"Very ancient
+(>473 mya)","Specialized
+for diapause",32,0.146778110445652
+"Very ancient
+(>473 mya)","Specialized
+for diapause",33,0.164302194434114
+"Very ancient
+(>473 mya)","Specialized
+for diapause",34,0.16637427216672
+"Very ancient
+(>473 mya)","Specialized
+for diapause",35,0.202755504940181
+"Ancient
+(111–473 mya)","Reference",1,0.272916225639526
+"Ancient
+(111–473 mya)","Reference",2,0.247187561053319
+"Ancient
+(111–473 mya)","Reference",3,0.205782820546695
+"Ancient
+(111–473 mya)","Reference",4,0.193911586703995
+"Ancient
+(111–473 mya)","Reference",5,0.175986106735039
+"Ancient
+(111–473 mya)","Reference",6,0.19076829384582
+"Ancient
+(111–473 mya)","Reference",7,0.202004640381055
+"Ancient
+(111–473 mya)","Reference",8,0.219499621934391
+"Ancient
+(111–473 mya)","Reference",9,0.161424680643125
+"Ancient
+(111–473 mya)","Reference",10,0.215808892378539
+"Ancient
+(111–473 mya)","Reference",11,0.2399241696145
+"Ancient
+(111–473 mya)","Reference",12,0.189762993784882
+"Ancient
+(111–473 mya)","Reference",13,0.129912361479571
+"Ancient
+(111–473 mya)","Reference",14,0.213906905184449
+"Ancient
+(111–473 mya)","Reference",15,0.177541194195328
+"Ancient
+(111–473 mya)","Reference",16,0.137199684928493
+"Ancient
+(111–473 mya)","Reference",17,0.270671486929852
+"Ancient
+(111–473 mya)","Reference",18,0.296111764123933
+"Ancient
+(111–473 mya)","Reference",19,0.271084622723887
+"Ancient
+(111–473 mya)","Reference",20,0.147346586383095
+"Ancient
+(111–473 mya)","Reference",21,0.227692730521618
+"Ancient
+(111–473 mya)","Reference",22,0.283926841816958
+"Ancient
+(111–473 mya)","Reference",23,0.165629711849496
+"Ancient
+(111–473 mya)","Reference",24,0.192058010615222
+"Ancient
+(111–473 mya)","Reference",25,0.138829803302346
+"Ancient
+(111–473 mya)","Reference",26,0.144422621638469
+"Ancient
+(111–473 mya)","Reference",27,0.291826899543405
+"Ancient
+(111–473 mya)","Reference",28,0.193567759435334
+"Ancient
+(111–473 mya)","Reference",29,0.271835129970952
+"Ancient
+(111–473 mya)","Reference",30,0.210163834268131
+"Ancient
+(111–473 mya)","Reference",31,0.197142391959616
+"Ancient
+(111–473 mya)","Reference",32,0.23908941085941
+"Ancient
+(111–473 mya)","Reference",33,0.273507321964457
+"Ancient
+(111–473 mya)","Reference",34,0.263397853544244
+"Ancient
+(111–473 mya)","Reference",35,0.205777253962638
+"Ancient
+(111–473 mya)","Specialized
+for diapause",1,0.166842440965834
+"Ancient
+(111–473 mya)","Specialized
+for diapause",2,0.103855975685603
+"Ancient
+(111–473 mya)","Specialized
+for diapause",3,0.22430069658026
+"Ancient
+(111–473 mya)","Specialized
+for diapause",4,0.173852528849848
+"Ancient
+(111–473 mya)","Specialized
+for diapause",5,0.130494522169397
+"Ancient
+(111–473 mya)","Specialized
+for diapause",6,0.180436275280122
+"Ancient
+(111–473 mya)","Specialized
+for diapause",7,0.244077563211979
+"Ancient
+(111–473 mya)","Specialized
+for diapause",8,0.141536718215893
+"Ancient
+(111–473 mya)","Specialized
+for diapause",9,0.129662751475332
+"Ancient
+(111–473 mya)","Specialized
+for diapause",10,0.170719709072678
+"Ancient
+(111–473 mya)","Specialized
+for diapause",11,0.205094976979469
+"Ancient
+(111–473 mya)","Specialized
+for diapause",12,0.129056667157962
+"Ancient
+(111–473 mya)","Specialized
+for diapause",13,0.16692995416197
+"Ancient
+(111–473 mya)","Specialized
+for diapause",14,0.162256411729157
+"Ancient
+(111–473 mya)","Specialized
+for diapause",15,0.142558886315983
+"Ancient
+(111–473 mya)","Specialized
+for diapause",16,0.136152047500987
+"Ancient
+(111–473 mya)","Specialized
+for diapause",17,0.205166557187918
+"Ancient
+(111–473 mya)","Specialized
+for diapause",18,0.19961759397375
+"Ancient
+(111–473 mya)","Specialized
+for diapause",19,0.159024817338215
+"Ancient
+(111–473 mya)","Specialized
+for diapause",20,0.160244370535776
+"Ancient
+(111–473 mya)","Specialized
+for diapause",21,0.207220449787001
+"Ancient
+(111–473 mya)","Specialized
+for diapause",22,0.259432902250605
+"Ancient
+(111–473 mya)","Specialized
+for diapause",23,0.136598218877673
+"Ancient
+(111–473 mya)","Specialized
+for diapause",24,0.149482011317909
+"Ancient
+(111–473 mya)","Specialized
+for diapause",25,0.206036226380364
+"Ancient
+(111–473 mya)","Specialized
+for diapause",26,0.179151911321493
+"Ancient
+(111–473 mya)","Specialized
+for diapause",27,0.161219925244215
+"Ancient
+(111–473 mya)","Specialized
+for diapause",28,0.195405651532509
+"Ancient
+(111–473 mya)","Specialized
+for diapause",29,0.206872269994952
+"Ancient
+(111–473 mya)","Specialized
+for diapause",30,0.125447237988991
+"Ancient
+(111–473 mya)","Specialized
+for diapause",31,0.128740219254466
+"Ancient
+(111–473 mya)","Specialized
+for diapause",32,0.155872041193289
+"Ancient
+(111–473 mya)","Specialized
+for diapause",33,0.126510336994362
+"Ancient
+(111–473 mya)","Specialized
+for diapause",34,0.180538584131593
+"Ancient
+(111–473 mya)","Specialized
+for diapause",35,0.128951595035499
+"Recent/very recent
+(0–111 mya)","Reference",1,0.924478969006567
+"Recent/very recent
+(0–111 mya)","Reference",2,0.682504720680886
+"Recent/very recent
+(0–111 mya)","Reference",3,0.467592217466552
+"Recent/very recent
+(0–111 mya)","Reference",4,0.619960542215267
+"Recent/very recent
+(0–111 mya)","Reference",5,0.882340649855733
+"Recent/very recent
+(0–111 mya)","Reference",6,0.54357689738022
+"Recent/very recent
+(0–111 mya)","Reference",7,0.655898660268547
+"Recent/very recent
+(0–111 mya)","Reference",8,0.752398654770608
+"Recent/very recent
+(0–111 mya)","Reference",9,0.811999797468244
+"Recent/very recent
+(0–111 mya)","Reference",10,0.592937750298508
+"Recent/very recent
+(0–111 mya)","Reference",11,0.402338141107659
+"Recent/very recent
+(0–111 mya)","Reference",12,0.508628741569991
+"Recent/very recent
+(0–111 mya)","Reference",13,0.777912608179353
+"Recent/very recent
+(0–111 mya)","Reference",14,0.395252461280163
+"Recent/very recent
+(0–111 mya)","Reference",15,0.530486171312711
+"Recent/very recent
+(0–111 mya)","Reference",16,0.64950780658284
+"Recent/very recent
+(0–111 mya)","Reference",17,0.732211099302523
+"Recent/very recent
+(0–111 mya)","Reference",18,0.696414343346857
+"Recent/very recent
+(0–111 mya)","Reference",19,0.638157323432193
+"Recent/very recent
+(0–111 mya)","Reference",20,0.438832398628542
+"Recent/very recent
+(0–111 mya)","Reference",21,0.360424975175691
+"Recent/very recent
+(0–111 mya)","Reference",22,0.781275213351034
+"Recent/very recent
+(0–111 mya)","Reference",23,0.815105555065198
+"Recent/very recent
+(0–111 mya)","Reference",24,0.765776179904979
+"Recent/very recent
+(0–111 mya)","Reference",25,0.583154113468859
+"Recent/very recent
+(0–111 mya)","Reference",26,0.693535245837184
+"Recent/very recent
+(0–111 mya)","Reference",27,0.62858621526023
+"Recent/very recent
+(0–111 mya)","Reference",28,0.439417743197576
+"Recent/very recent
+(0–111 mya)","Reference",29,0.561308304404158
+"Recent/very recent
+(0–111 mya)","Reference",30,0.553998341641517
+"Recent/very recent
+(0–111 mya)","Reference",31,0.556987162000367
+"Recent/very recent
+(0–111 mya)","Reference",32,0.67500400592845
+"Recent/very recent
+(0–111 mya)","Reference",33,0.886630798888093
+"Recent/very recent
+(0–111 mya)","Reference",34,0.431266693020291
+"Recent/very recent
+(0–111 mya)","Reference",35,0.489279236885092
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",1,0.589473943288409
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",2,0.440063573491338
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",3,0.683406317384942
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",4,0.681571335024576
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",5,0.284944127336116
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",6,0.352771351310034
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",7,0.411128279911032
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",8,0.609009814834501
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",9,0.401971181406756
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",10,0.569528290483623
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",11,0.515845991794921
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",12,0.572230843021813
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",13,0.407394458606671
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",14,0.383572392941202
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",15,0.399389163593646
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",16,0.399112668537618
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",17,0.53255164235296
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",18,0.473880160628764
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",19,0.38739220979126
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",20,0.662644763532455
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",21,0.532605680967733
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",22,0.477076887651436
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",23,0.613954174109974
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",24,0.55806775647139
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",25,0.576632088717168
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",26,0.580001494414927
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",27,0.596525151648441
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",28,0.518005888384988
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",29,0.851535277486738
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",30,0.63111552612244
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",31,0.504354108439642
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",32,0.571513171233368
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",33,0.436253625179138
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",34,0.673674093039441
+"Recent/very recent
+(0–111 mya)","Specialized
+for diapause",35,0.327485405233984

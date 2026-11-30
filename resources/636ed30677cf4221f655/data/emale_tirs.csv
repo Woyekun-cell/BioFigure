@@ -1,0 +1,13 @@
+"file_id","seq_id","start","end","strand","type","feat_id","introns","parent_ids","source","score","phase","name","width","geom_id"
+"emales-tirs","BVI_008A",1,473,"+","repeat_region","BVI_008A_r01","null","[null]","MFG",,,"BVI_008A_5pTIR","473",
+"emales-tirs","BVI_008A",26348,26820,"-","repeat_region","BVI_008A_r02","null","[null]","MFG",,,"BVI_008A_3pTIR","473",
+"emales-tirs","BVI_069",1,488,"+","repeat_region","BVI_069_r01","null","[null]","MFG",,,"BVI_069_5pTIR","488",
+"emales-tirs","BVI_069",26321,26808,"-","repeat_region","BVI_069_r06","null","[null]","MFG",,,"BVI_069_3pTIR","488",
+"emales-tirs","Cflag_017B",1,1081,"+","repeat_region","Cflag_017B_r01","null","[null]","MFG",,,"Cflag_017B_3pTIR","1081",
+"emales-tirs","Cflag_017B",20231,21311,"-","repeat_region","Cflag_017B_r02","null","[null]","MFG",,,"Cflag_017B_5pTIR","1081",
+"emales-tirs","E4-10_086",1,319,"+","repeat_region","E4-10_086_r01","null","[null]","MFG",,,"E4-10_086_5pTIR","319",
+"emales-tirs","E4-10_086",20324,20642,"-","repeat_region","E4-10_086_r02","null","[null]","MFG",,,"E4-10_086_3pTIR","319",
+"emales-tirs","E4-10_112",1,458,"+","repeat_region","E4-10_112_r01","null","[null]","MFG",,,"E4-10_112_5pTIR","458",
+"emales-tirs","E4-10_112",26399,26856,"-","repeat_region","E4-10_112_r06","null","[null]","MFG",,,"E4-10_112_3pTIR","458",
+"emales-tirs","RCC970_016B",1,454,"+","repeat_region","RCC970_016B_r01","null","[null]","MFG",,,"RCC970_016B_5pTIR","454",
+"emales-tirs","RCC970_016B",19699,20152,"-","repeat_region","RCC970_016B_r02","null","[null]","MFG",,,"RCC970_016B_3pTIR","454",
