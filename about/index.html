@@ -1,0 +1,1255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://woyekun-cell.github.io/BioFigure/about/">
+  <meta name="theme-color" content="#0b1024">
+  <meta name="description" content="BioFigure is an open-source skill for designing, reviewing and reproducing biological research figures.">
+  <title>BioFigure · Reproducible figures for biological research</title>
+  <style>
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("assets/space-grotesk.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --night: #0b1024;
+  --panel: #111a38;
+  --ice: #d1e2ff;
+  --blue: #a2bcff;
+  --paper: #f5f7fb;
+  --ink: #17223a;
+  --muted: #40506e;
+  --line: #d8e0ed;
+  --ease: cubic-bezier(.22,.7,.23,1);
+  --font: "Space Grotesk", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: #fff; font: 17px/1.6 var(--font); }
+html { scroll-behavior: smooth; }
+a { color: inherit; text-decoration: none; }
+button { color: inherit; font: inherit; cursor: pointer; }
+img { display: block; max-width: 100%; height: auto; }
+p,h1,h2,h3 { margin: 0; }
+:focus-visible { outline: 3px solid #527ce1; outline-offset: 4px; }
+.wrap { width: min(1220px, calc(100% - clamp(36px,10vw,160px))); margin-inline: auto; }
+.skip { position: fixed; z-index: 5; top: -100px; left: 12px; background: white; padding: 10px; }
+.skip:focus { top: 12px; }
+
+.mast {
+  background: var(--night);
+  color: #edf3ff;
+  border-bottom: 1px solid #263150;
+  position: relative;
+  z-index: 2;
+}
+.nav { min-height: 69px; display: grid; grid-template-columns: 1fr auto 1fr; gap: 26px; align-items: center; }
+.brand { display: inline-flex; width: fit-content; gap: 9px; align-items: center; font-weight: 700; font-size: 24px; letter-spacing: -.065em; }
+.mark { display: inline-grid; grid-template: repeat(2, 6px) / repeat(2,6px); gap: 3px; transform: rotate(-12deg); }
+.mark i { border-radius: 1px; background: #7da9fa; }
+.mark i:nth-child(2) { background: #dae8ff; }
+.mark i:nth-child(3) { background: #5f78c4; }
+.nav nav, .nav-actions { display: flex; gap: 25px; align-items: center; }
+.nav-actions { justify-self: end; gap: 15px; }
+.nav a:not(.brand), .nav-actions button { display: inline-flex; min-height: 44px; align-items: center; gap: 5px; font-size: 16px; }
+.nav-actions button { border: 1px solid #526085; border-radius: 6px; min-width: 48px; justify-content: center; padding-inline: 9px; background: #141e39; }
+.nav a:not(.brand):hover, .footer a:not(.brand):hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.observatory {
+  background: #0b1024;
+  color: #fff;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 760px;
+  padding: clamp(65px,8.4vw,130px) 20px 190px;
+  text-align: center;
+}
+.atmosphere {
+  position: absolute;
+  z-index: -3;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 58% 67% at 50% 23%,#263b73a3 0,transparent 86%),
+    radial-gradient(ellipse 47% 45% at 78% 88%,#24296395 0,transparent 87%),
+    linear-gradient(180deg,#0b1024 0%,#101a37 71%,#17274f 100%);
+}
+#stars {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.orbit {
+  position: absolute;
+  z-index: -2;
+  border: 1px solid #809ad835;
+  border-radius: 50%;
+  width: min(1250px, 96vw);
+  height: 47%;
+  left: 50%;
+  top: 28%;
+  transform: translateX(-50%) rotate(-10deg);
+  pointer-events: none;
+}
+.orbit-two { width: min(1430px,110vw); height: 67%; transform: translateX(-50%) rotate(9deg); top: 14%; opacity: .64; }
+.hero-content { position: relative; z-index: 1; max-width: 655px; margin-inline: auto; }
+.hero-content h1 {
+  font-size: clamp(86px,11.6vw,167px);
+  font-weight: 700;
+  letter-spacing: -.065em;
+  line-height: 1.03;
+  color: #eef4ff;
+}
+.hero-line { margin-top: 25px; font-size: clamp(35px,4.5vw,62px); letter-spacing: -.05em; font-weight: 600; line-height: 1.08; text-wrap: balance; }
+:lang(zh-CN) .hero-line { font-size: clamp(35px,4.4vw,61px); line-height: 1.15; text-wrap: balance; }
+.hero-description { max-width: 505px; margin: 20px auto 0; color: #c6d5ef; font-size: clamp(16px,1.38vw,20px); line-height: 1.58; text-wrap: balance; }
+.hero-actions { display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 27px; }
+.pill {
+  display: inline-flex;
+  min-height: 48px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 17px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font-size: 16px;
+  font-weight: 700;
+  transition: transform .14s, background .18s;
+}
+.pill.primary { color: #131f41; background: #c8dbff; }
+.pill.primary:hover { background: #ecf3ff; }
+.pill.secondary { color: #edf3ff; background: #192446; border-color: #4c5e8a; }
+.pill.secondary:hover { background: #253759; }
+.pill:active, .motion-toggle:active { transform: translateY(2px); }
+.constellation { position: absolute; inset: 0; pointer-events: none; }
+.orbit-card {
+  position: absolute;
+  display: block;
+  width: clamp(155px,18vw,255px);
+  padding: 6px;
+  border: 1px solid #718bc1;
+  color: #eef3ff;
+  background: #182748;
+  border-radius: 12px;
+  text-align: left;
+  transform: translate(var(--shift-x,0),var(--shift-y,0)) rotate(var(--angle));
+  transition: transform 340ms var(--ease), box-shadow 260ms, opacity 200ms;
+  pointer-events: auto;
+  box-shadow: 0 18px 38px #060d1c95;
+}
+.orbit-card.heatmap { left: max(3%, calc((100% - 1340px) / 2)); top: 19%; --angle: -8deg; }
+.orbit-card.synteny { right: max(3%, calc((100% - 1340px) / 2)); top: 15%; --angle: 8deg; width: clamp(152px,16vw,235px); }
+.orbit-card.hic { right: max(9%, calc((100% - 1160px) / 2)); bottom: 9%; --angle: -6deg; width: clamp(158px,17vw,245px); }
+.orbit-card img { width: 100%; aspect-ratio: 1.65; object-fit: contain; background: #fff; border-radius: 6px; }
+.orbit-card>span { min-height: 34px; padding: 5px 2px 1px; display: flex; align-items: center; justify-content: space-between; gap: 5px; font-size: 15px; font-weight: 650; }
+.orbit-card:hover, .orbit-card:focus-visible { z-index: 2; transform: translateY(-8px) rotate(0); box-shadow: 0 0 35px #81adfa66; }
+.motion-toggle {
+  position: absolute;
+  right: max(18px, 5%);
+  bottom: 18px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #dde9ff;
+  border: 1px solid #516792;
+  background: #192542;
+}
+.motion-toggle[hidden] { display: none; }
+
+.process { background: var(--paper); padding-block: clamp(52px,7vw,100px); border-bottom: 1px solid var(--line); }
+.process-intro, .examples-head { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,.75fr); align-items: end; gap: 20px clamp(25px,6vw,75px); }
+h2 { font-size: clamp(34px,4.7vw,68px); line-height: 1.04; letter-spacing: -.05em; font-weight: 650; }
+:lang(zh-CN) h2 { line-height: 1.2; letter-spacing: -.055em; }
+.process-intro p { color: var(--muted); font-size: 19px; line-height: 1.59; max-width: 38ch; }
+.steps { margin: 42px 0 18px; border-top: 1px solid #b9c8dd; }
+.steps details { border-bottom: 1px solid #b9c8dd; }
+.steps summary {
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 24px;
+  align-items: center;
+  gap: 17px;
+  min-height: 67px;
+  font-size: clamp(20px,2.45vw,32px);
+  line-height: 1.15;
+  font-weight: 650;
+  letter-spacing: -.035em;
+  list-style: none;
+}
+.steps summary::-webkit-details-marker { display: none; }
+.steps summary b { width: 16px; height: 16px; position: relative; }
+.steps summary b::before,.steps summary b::after { content: ""; position: absolute; background: #3d5b8c; left: 0; top: 7px; width: 16px; height: 2px; }
+.steps summary b::after { transform: rotate(90deg); transition: transform 180ms var(--ease); }
+.steps details[open] summary b::after { transform: rotate(0); }
+.step-body { color: var(--muted); margin: 0 32px 23px 0; max-width: 70ch; }
+.steps details[open] .step-body { animation: show .2s var(--ease) both; }
+@keyframes show { from { opacity: .5; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
+.plain { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: underline; text-underline-offset: 5px; }
+
+.examples { padding-block: clamp(55px,7vw,105px); }
+.examples-head .plain { justify-self: end; }
+.plates { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(16px,3vw,38px); margin-top: 32px; }
+.plate { min-width: 0; }
+.plate-art { display: grid; place-items: center; background: #f1f4fa; border: 1px solid #dce3ef; border-radius: 7px; padding: 11px; transition: box-shadow .25s, transform .25s var(--ease); }
+.plate-art img { background: white; width: 100%; aspect-ratio: 1.6; object-fit: contain; border-radius: 3px; }
+.plate-art:hover,.plate-art:focus-visible { transform: translateY(-4px); box-shadow: 0 7px 18px #4b659432; }
+.plate-caption { display: flex; justify-content: space-between; gap: 8px; margin-top: 13px; align-items: start; }
+.plate-caption h3 { font-size: clamp(17px,1.55vw,22px); font-weight: 650; line-height: 1.35; }
+.plate-caption a { flex: 0 0 44px; display: grid; place-items: center; min-height: 44px; border-radius: 5px; border: 1px solid var(--line); }
+.plate-caption a:hover { background: var(--paper); }
+
+.footer { min-height: 82px; display: flex; align-items: center; gap: 24px; }
+.footer .brand { margin-right: auto; }
+
+#figure-dialog { border: 1px solid #b4c2da; border-radius: 11px; padding: 14px 16px 18px; max-width: min(94vw, 960px); max-height: 93vh; color: var(--ink); background: #fff; overflow: auto; }
+#figure-dialog::backdrop { background: #070f26c9; }
+.dialog-top { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-bottom: 10px; }
+.dialog-top h2 { font-size: clamp(21px,3vw,34px); }
+.dialog-top button { border: 1px solid #bdc7d9; border-radius: 6px; background: var(--paper); width: 44px; height: 44px; flex: 0 0 44px; font-size: 26px; line-height: 1; }
+#figure-image { width: 100%; min-height: 130px; max-height: 62vh; object-fit: contain; }
+#figure-about { margin-top: 8px; color: var(--muted); }
+.figure-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 6px; }
+.figure-links a { display: flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
+
+@media(max-width:1190px) {
+  .orbit-card.heatmap { top: 20%; left: 3%; }
+  .orbit-card.synteny { top: 15%; right: 3%; }
+  .orbit-card.hic { right: 6%; bottom: 8%; }
+}
+@media(max-width:1080px) {
+  .observatory { min-height: 0; padding: 76px 20px 64px; }
+  .hero-content h1 { font-size: clamp(70px,14.1vw,130px); }
+  .constellation { position: relative; inset: auto; z-index: 1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; max-width: 690px; margin: 45px auto 0; }
+  .constellation .orbit-card { position: relative; inset: auto; width: auto; --angle: 0deg; }
+  .orbit { top: 38%; }
+  .orbit-two { top: 20%; }
+  .motion-toggle { right: 17px; bottom: 10px; }
+}
+@media(max-width:700px) {
+  .nav { grid-template-columns: 1fr auto; gap: 10px; min-height: 61px; }
+  .nav nav { display: none; }
+  .nav-actions { gap: 10px; }
+  .process-intro,.examples-head { grid-template-columns: 1fr; }
+  .examples-head .plain { justify-self: start; }
+  .process-intro p { font-size: 17px; }
+  .plates { grid-template-columns: 1fr; gap: 26px; margin-top: 18px; }
+  .plate-art img { max-height: 245px; }
+  .steps { margin-top: 26px; }
+  .steps summary { grid-template-columns: minmax(0,1fr) 19px; gap: 10px; min-height: 62px; }
+  .step-body { margin-right: 15px; }
+}
+@media(max-width:460px) {
+  .observatory { padding: 55px 16px 66px; }
+  .hero-line { font-size: clamp(30px,8vw,37px); margin-top: 19px; }
+  .hero-description { margin-top: 14px; }
+  .hero-actions { gap: 7px; margin-top: 19px; }
+  .hero-actions .pill { padding-inline: 9px; font-size: 15px; }
+  .constellation { gap: 6px; margin-top: 30px; }
+  .orbit-card { padding: 4px; border-radius: 7px; }
+  .orbit-card>span { font-size: 14px; min-height: 44px; line-height: 1.1; overflow-wrap: anywhere; }
+  .orbit-card>span b { display: none; }
+  .footer { gap: 15px; font-size: 15px; }
+  .footer .brand { font-size: 21px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+  .orbit-card,.plate-art,.pill,.steps summary b::after { transition: none; }
+  .steps details[open] .step-body { animation: none; }
+}
+
+.local {
+  background: #eaf0ff;
+  padding-block: clamp(42px,6vw,82px);
+  border-block: 1px solid #dce5f8;
+}
+.feature-lead {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 23px clamp(21px,4.5vw,55px);
+  margin-top: 33px;
+}
+.features article { border-top: 2px solid #a9bce5; padding-top: 13px; }
+.features h3 { font-size: clamp(23px,2.3vw,29px); line-height: 1.22; letter-spacing: -.04em; }
+.features p { margin-top: 10px; color: var(--muted); font-size: 18px; }
+
+.setup {
+  background: #0e172e;
+  color: #f2f6ff;
+  padding-block: clamp(45px,6vw,85px);
+}
+.setup-wrap { max-width: 1020px; }
+.setup h2 { margin-bottom: 27px; }
+.setup-tabs {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 6px;
+  max-width: 650px;
+}
+.setup-tabs button {
+  position: relative;
+  min-height: 48px;
+  padding: 8px;
+  border: 1px solid #475a84;
+  border-radius: 6px;
+  color: #dde7ff;
+  background: #162342;
+  font-size: 18px;
+  font-weight: 650;
+  transition: background-color .18s, color .18s;
+}
+.setup-tabs button:hover { background: #213356; }
+.setup-tabs button[aria-selected="true"] { background: #c8dbff; border-color: #c8dbff; color: #152b53; }
+.setup-tabs button[aria-selected="true"]::after {
+  position: absolute;
+  inset: auto 30% 3px;
+  height: 2px;
+  background: currentColor;
+  content: "";
+  border-radius: 2px;
+}
+.setup :focus-visible { outline-color: #a9c8ff; }
+.setup-panel {
+  margin-top: 25px;
+  padding: clamp(14px,3vw,34px);
+  border: 1px solid #3d527c;
+  border-radius: 9px;
+  background: #121f3b;
+}
+.setup-panel:not([hidden]) { animation: show .18s var(--ease) both; }
+.setup-panel h3 { font-size: clamp(23px,3vw,34px); line-height: 1.24; letter-spacing: -.04em; }
+.setup-panel>p,.setup-details>p { margin: 10px 0 18px; color: #d4e0f8; font-size: 17px; max-width: 68ch; overflow-wrap: anywhere; }
+.snippet { background: #0a1226; border-radius: 6px; border: 1px solid #35486d; margin: 10px 0 17px; }
+.snippet-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px;
+  border-bottom: 1px solid #344468;
+}
+.snippet h4 { margin: 0; font-size: 16px; font-weight: 650; }
+.snippet-head button {
+  flex: 0 0 auto;
+  min-height: 44px;
+  min-width: 50px;
+  border: 1px solid #536899;
+  border-radius: 5px;
+  padding: 5px 11px;
+  color: #e7efff;
+  background: #1e3156;
+  font-size: 16px;
+  transition: transform .12s, background-color .18s;
+}
+.snippet-head button:hover { background: #28416d; }
+.snippet-head button:active { transform: translateY(1px); }
+.snippet pre {
+  margin: 0;
+  overflow: auto;
+  padding: 13px;
+  color: #d5e5ff;
+  font: 15px/1.55 ui-monospace, SFMono-Regular, Consolas, monospace;
+  scrollbar-color: #697daa #0a1226;
+}
+.snippet code { font: inherit; }
+.copy-status { padding: 0 13px; margin: 0 0 9px; font-size: 16px; color: #cbeca9; }
+.copy-status:empty { margin: 0; }
+.setup-details { border-top: 1px solid #4b6189; }
+.setup-details summary { font-size: 18px; min-height: 48px; padding-block: 9px; cursor: pointer; }
+.setup-details + .setup-details { margin-top: 5px; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width:700px) {
+  .features { grid-template-columns: 1fr; margin-top: 22px; }
+}
+@media (max-width:490px) {
+  .setup-tabs { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .features p, .setup-panel>p, .setup-details>p { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .setup-panel:not([hidden]) { animation: none; }
+  .setup-tabs button,.snippet-head button { transition: none; }
+}
+
+.nav .nav-actions a.mobile-install { display: none; }
+.snippet pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width:700px) {
+  .nav .nav-actions a.mobile-install { display: inline-flex; }
+  .nav .nav-actions a.repo { display: none; }
+}
+
+:root { --accent-ink: #264aaf; --focus-blue: #a7c7ff; }
+html { scroll-padding-top: 86px; }
+.mast { position: sticky; top: 0; z-index: 2; }
+.reading-progress { height: 2px; opacity: .95; position: absolute; inset: auto 0 -2px; transform-origin: left; transform: scaleX(var(--reading,0)); background: #8db2ff; pointer-events: none; }
+.nav nav a[aria-current="location"] { color: #b7d3ff; text-decoration: underline; text-underline-offset: 7px; }
+.observatory { min-height: 720px; padding-bottom: 112px; }
+.hero-line strong { font-weight: 650; color: #acc8ff; }
+:lang(zh-CN) .hero-line { line-height: 1.21; }
+h2,h3 { text-wrap: balance; }
+.section-heading { display: grid; grid-template-columns: minmax(0,1.24fr) minmax(0,.76fr); gap: 14px 50px; align-items: end; }
+.section-heading>p,.route-grid p { color: var(--muted); font-size: 18px; max-width: 42ch; }
+.routes,.questions { padding-block: clamp(44px,6.3vw,88px); }
+.route-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; margin-top: 27px; }
+.route-grid article { min-width: 0; padding: 14px clamp(13px,1.8vw,23px) 15px; border: 1px solid var(--line); background: #f6f8fe; border-radius: 9px; }
+.route-grid img { margin-bottom: 16px; width: 100%; aspect-ratio: 1.94; object-fit: contain; padding: 4px; background: #fff; border-radius: 4px; }
+.route-grid h3 { font-size: clamp(23px,2.7vw,35px); line-height: 1.12; font-weight: 650; letter-spacing: -.055em; }
+.route-grid p { margin-top: 9px; }
+.route-grid a,.question-links a { color: var(--accent-ink); }
+.live-demo { padding-block: clamp(46px,6.4vw,93px); color: #f0f5ff; background: #101a36; }
+.live-demo .section-heading h2 { color: #eaf2ff; }
+.live-demo .section-heading p { color: #c5d5f3; }
+.demo-stage { min-width: 0; padding: clamp(10px,2.7vw,28px); margin-top: 24px; border-radius: 13px; border: 1px solid #506694; background: linear-gradient(150deg, #1c2c50, #152446 50%); }
+.workspace-visual::before { content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; background: radial-gradient(280px 190px at var(--surface-x, 50%) var(--surface-y,0), #86adee4a, transparent 87%); transition: opacity .24s var(--ease); }
+.workspace-visual.spotlit::before { opacity: 1; }
+.demo-tabs { grid-template-columns: repeat(3,minmax(0,1fr)); max-width: 670px; margin-bottom: 15px; }
+.demo-tabs button { font-size: clamp(15px,1.55vw,18px); }
+.demo-tabs button[aria-selected="true"] { background: #24395e; border-color: #7898ca; color: #edf4ff; }
+.demo-tabs button[aria-selected="true"]::after { background: #aecaff; }
+.trace { margin: 0; }
+.trace img { width: 100%; max-height: min(60vh,550px); object-fit: contain; border-radius: 6px; background: #fff; }
+.trace figcaption { margin-top: 11px; color: #dae7ff; font-size: 17px; }
+.trace-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.trace-pair figure { margin: 0; min-width: 0; }
+.demo-files { border-top: 1px solid #526b9b; margin-top: 14px; }
+.demo-files summary { min-height: 44px; padding-block: 9px; font-weight: 650; cursor: pointer; color: #c4daff; }
+.demo-files>div,.question-links { display: flex; flex-wrap: wrap; gap: 9px 22px; }
+.demo-files a { min-height: 44px; display: inline-flex; align-items: center; color: #c5dcff; text-decoration: underline; text-underline-offset: 4px; }
+.workspace-visual {
+  display: grid; position: relative; isolation: isolate; grid-template-columns: minmax(0,.76fr) minmax(0,1.24fr); align-items: center;
+  gap: 20px 38px; padding: clamp(14px,3.2vw,39px); margin-top: 27px; border: 1px solid #b9cbed; border-radius: 11px; background: #f4f8ff;
+}
+.workspace-visual img { width: 100%; border-radius: 6px; border: 1px solid #c8d5ef; }
+.questions .steps { margin-top: 24px; }
+.questions { background: #fff; }
+.section-enter { animation: section-up .36s var(--ease) both; }
+@keyframes section-up { from { opacity: .72; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (max-width:960px) {
+  .nav { grid-template-columns: 1fr auto; gap: 10px; }
+  .nav nav { display: none; }
+  .nav .nav-actions a.mobile-install { display: inline-flex; }
+  .nav .nav-actions a.repo { display: none; }
+}
+@media (max-width:1080px) {
+  .observatory { min-height: 0; padding-bottom: 64px; }
+}
+@media (max-width:720px) {
+  .section-heading,.route-grid,.workspace-visual { grid-template-columns: 1fr; }
+  .route-grid { gap: 12px; }
+  .route-grid img { max-height: 210px; }
+  .trace-pair { grid-template-columns: 1fr; }
+  .trace figcaption { margin-top: 8px; }
+}
+@media (max-width:460px) {
+  .section-heading>p,.route-grid p { font-size: 17px; }
+  .demo-tabs { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; }
+  .demo-tabs button { min-height: 52px; padding-inline: 4px; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .workspace-visual::before { transition: none; }
+  .section-enter { animation: none; }
+}
+
+#workflow { padding-block: clamp(34px,4.1vw,58px); }
+.flow-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 18px; }
+.flow-heading h2,.feature-lead h2 { font-size: clamp(30px,4.2vw,56px); }
+.flow-heading a,.feature-lead a { color: var(--accent-ink); }
+.cp-flow {
+  margin-top: 18px; padding: clamp(11px,2vw,23px);
+  background: #fff; border: 1px solid #c6d4e9; border-radius: 10px;
+}
+.cp-tabs { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: clamp(7px,1.5vw,21px); }
+.cp-tab {
+  position: relative; display: grid; align-content: center; gap: 5px; min-height: 82px;
+  padding: 8px 6px; text-align: center; background: #f1f5fc; color: var(--ink);
+  border: 1px solid #c3d2e9; border-radius: 7px; transition: background-color .16s, border-color .16s;
+}
+.cp-tab:not(:last-child)::after {
+  position: absolute; top: 50%; left: 100%; transform: translateY(-50%); pointer-events: none;
+  display: grid; place-items: center; width: clamp(7px,1.5vw,21px); color: #496aa9;
+  content: "›"; font-size: 23px; font-weight: 650;
+}
+.cp-tab strong { color: var(--accent-ink); font-size: clamp(22px,3vw,34px); line-height: 1.04; letter-spacing: -.045em; }
+.cp-tab span { font-size: clamp(15px,1.72vw,21px); line-height: 1.16; font-weight: 700; }
+.cp-tab:hover { border-color: #708fc7; }
+.cp-tab[aria-selected="true"] { background: #e1ebff; border-color: #6487c5; box-shadow: inset 0 -3px #4063ae; }
+.cp-loop {
+  width: 40%; height: 16px; margin-left: 50%; position: relative;
+  border: 1px dashed #947157; border-top: 0; border-radius: 0 0 4px 4px;
+  color: #854a23; transition: border-color .16s, border-width .16s;
+}
+.cp-loop>span { position: absolute; top: -11px; left: -6px; font-size: 18px; font-weight: 700; transform: rotate(90deg); }
+.cp-rework { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 8px; margin: 5px 0 12px; color: #75401e; font-size: clamp(16px,1.4vw,19px); }
+.cp-rework strong { color: #773d16; }
+.cp-flow[data-route="revise"] .cp-loop { border: 2px solid #b56729; border-top: 0; }
+.cp-flow[data-route="revise"] #cp-tab-2 { background: #fff3de; border-color: #b67b43; box-shadow: inset 0 -3px #a7622c; }
+.cp-flow[data-route="deliver"] #cp-tab-4 { background: #e6f2eb; border-color: #5b986b; box-shadow: inset 0 -3px #34784c; }
+.cp-bottom { display: flex; align-items: center; justify-content: space-between; gap: 9px 18px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 10px; }
+.cp-explanations { flex: 1 1 30ch; min-width: 0; }
+.cp-detail { font-size: 18px; color: var(--muted); }
+.cp-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.cp-actions button {
+  min-height: 44px; border-radius: 6px; border: 1px solid #b6c9e6;
+  padding-inline: 10px; background: #edf4ff; color: #193c79; font-size: 16px; font-weight: 650;
+  transition: transform .14s, background-color .16s;
+}
+.cp-actions button:hover { background: #dfeaff; }
+.cp-actions button:active { transform: translateY(1px); }
+
+#local { padding-block: clamp(33px,4.4vw,62px); }
+.workspace-visual { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); align-items: start; margin-top: 16px; padding: clamp(12px,2.2vw,28px); gap: 15px 30px; }
+.workspace-visual .features { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 0; }
+.workspace-visual .features article { border: 0; padding: 0 0 7px; }
+.workspace-visual .features article + article { border-top: 1px solid #cbd8ef; padding-top: 9px; }
+.workspace-visual .features h3 { margin: 0; font-size: clamp(20px,2vw,26px); }
+.workspace-visual .features p { margin: 3px 0 0; font-size: 17px; }
+.reference-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.reference-card {
+  display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 8px;
+  min-height: 44px; min-width: 0; padding: 7px; border: 1px solid #baccee; border-radius: 7px;
+  background: #fff; color: var(--accent-ink); font-size: 18px; font-weight: 650; transition: transform .19s var(--ease), border-color .19s;
+}
+.reference-card img { grid-column: 1/-1; width: 100%; aspect-ratio: 1.4; object-fit: contain; background: #fff; border: 0; border-radius: 4px; }
+.reference-card:hover,.reference-card:focus-visible { transform: translateY(-3px); border-color: #668ac9; }
+@media (prefers-reduced-motion:no-preference) {
+  .trace:not([hidden]),.cp-detail:not([hidden]) { animation: steady-in 160ms var(--ease) both; }
+  @keyframes steady-in { from { transform: translateY(4px); } to { transform: translateY(0); } }
+}
+@media (max-width:700px) {
+  .workspace-visual { grid-template-columns: 1fr; }
+  .reference-card { font-size: 16px; }
+  .cp-explanations { flex-basis: 100%; }
+  .cp-detail { font-size: 17px; }
+}
+@media (max-width:490px) {
+  .cp-tab { min-height: 69px; padding-inline: 1px; }
+  .cp-tab strong { font-size: 19px; }
+  .cp-tab span { font-size: 14px; overflow-wrap: anywhere; }
+  .cp-tab:not(:last-child)::after { font-size: 15px; }
+  .cp-loop { height: 12px; }
+  .cp-rework { justify-content: flex-start; margin-bottom: 8px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .cp-tab,.cp-loop,.cp-actions button,.reference-card { transition: none; }
+  .reference-card:hover,.reference-card:focus-visible,.cp-actions button:active { transform: none; }
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-zh="跳到正文">Skip to content</a>
+<header class="mast">
+  <div class="wrap nav">
+    <a class="brand" href="#main"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BioFigure</a>
+    <nav aria-label="Main navigation" data-label-zh="主导航">
+      <a href="#workflow" data-zh="出图流程">Workflow</a>
+      <a href="#demo" data-zh="互动示例">Try it</a>
+      <a href="#examples" data-zh="科研图例">Figures</a>
+      <a href="#local" data-zh="反馈学习">Learning</a>
+      <a href="#setup" data-zh="安装">Install</a>
+    </nav>
+    <div class="nav-actions"><a class="mobile-install" href="#setup" data-zh="安装">Install</a><a class="repo" href="https://github.com/Woyekun-cell/BioFigure">GitHub <span aria-hidden="true">↗</span></a><button type="button" id="language" aria-label="切换到中文" lang="zh-CN">中文</button></div>
+  </div>
+  <div class="reading-progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+  <section class="observatory" aria-labelledby="hero-title">
+    <div class="atmosphere" aria-hidden="true"></div>
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+    <div class="hero-content">
+      <h1 id="hero-title">BioFigure</h1>
+      <p class="hero-line"><strong data-zh="可复画的科研图">Reproducible figures</strong><br><span data-zh="从你的研究问题出发。">for biological research.</span></p>
+      <p class="hero-description" data-zh="给 BioFigure 一张数据表和一个研究问题。让你的 Agent 帮你选图、审图，留下可编辑的代码和绘图数据。">Start with a question and a data table. Leave with a reviewed figure, editable code, and the data used to draw it.</p>
+      <div class="hero-actions">
+        <a class="pill primary" href="#workflow" data-zh="看出图流程 ↓">See the workflow ↓</a>
+        <a class="pill secondary" href="https://woyekun-cell.github.io/BioFigure/" data-zh="打开图廊 ↗">Open the gallery ↗</a>
+      </div>
+    </div>
+    <div class="constellation">
+      <a class="orbit-card heatmap" href="https://woyekun-cell.github.io/BioFigure/?figure=2f5e88faafd10e05a255" data-figure="heatmap" aria-label="Inspect Semicircular multitrack heatmap" data-label-zh="查看半环多轨热图">
+        <img src="assets/heatmap.webp" width="3242" height="2090" alt=""><span><span data-zh="多轨热图">Heatmap</span><b aria-hidden="true">↗</b></span>
+      </a>
+      <a class="orbit-card synteny" href="https://woyekun-cell.github.io/BioFigure/?figure=cfee44dad91e33156eb1" data-figure="synteny" aria-label="Inspect Multi-track synteny with a detailed view" data-label-zh="查看多轨共线性与局部放大">
+        <img src="assets/synteny.webp" width="2881" height="2299" alt=""><span><span data-zh="基因组共线性">Genomic synteny</span><b aria-hidden="true">↗</b></span>
+      </a>
+      <a class="orbit-card hic" href="https://woyekun-cell.github.io/BioFigure/?figure=5733d1858b9d509cb309" data-figure="hic" aria-label="Inspect Hi-C contact map and multi-omics tracks" data-label-zh="查看Hi-C 接触图与多组学轨道">
+        <img src="assets/hic.webp" width="2881" height="1763" alt=""><span><span data-zh="Hi-C 与多组学">Hi-C & multi-omics</span><b aria-hidden="true">↗</b></span>
+      </a>
+    </div>
+    <button type="button" id="motion-toggle" class="motion-toggle" aria-label="Pause animation" title="Pause animation"><span aria-hidden="true">Ⅱ</span></button>
+  </section>
+
+    <section class="routes wrap" id="routes" aria-labelledby="routes-title">
+    <header class="section-heading">
+      <h2 id="routes-title" data-zh="你手头有什么？">Start with what you have.</h2>
+      <p data-zh="BioFigure 是给编程 Agent 用的开源科研绘图 Skill。可以从数据、参考构图或论文面板开始。">BioFigure is an open-source figure design skill for coding agents. Start from data, a reference layout, or a specific paper panel.</p>
+    </header>
+    <div class="route-grid">
+      <article><img src="assets/heatmap.webp" width="3242" height="2090" loading="lazy" alt=""><h3 data-zh="从自己的数据出发">Draw from your data</h3><p data-zh="提供数据表和研究问题。先核对实验单位、比较方向和配对关系，再选择图型和统计表达。">Bring a table and a research question. Check the experimental unit, comparison direction and pairing before choosing the plot.</p><a class="plain" href="#workflow" data-zh="看出图流程 ↓">See the workflow ↓</a></article>
+      <article><img src="assets/synteny.webp" width="2881" height="2299" loading="lazy" alt=""><h3 data-zh="借鉴一张好图">Adapt a reference</h3><p data-zh="只借符合新数据的设计。可以把第一张的面板结构和第二张的数据图层组合起来。">Borrow what fits the new data. Combine the panel layout from one reference with a point layer from another.</p><a class="plain" href="#local" data-zh="看多图参考 ↓">See reference selection ↓</a></article>
+      <article><img src="assets/hic.webp" width="2881" height="1763" loading="lazy" alt=""><h3 data-zh="复画指定论文面板">Reproduce a paper panel</h3><p data-zh="指定图号和面板。核对原图、可取得的源代码和数据，再确定能复画到什么程度。">Name the figure and panel. Check what the available image, code and data support before making a reproduction claim.</p><a class="plain" href="#examples" data-zh="看图例来源 ↓">Explore case sources ↓</a></article>
+    </div>
+  </section>
+
+
+  <section class="process" id="workflow" aria-labelledby="workflow-title">
+    <div class="wrap">
+      <header class="flow-heading">
+        <h2 id="workflow-title" data-zh="BioFigure 出图流程">The BioFigure workflow</h2>
+        <a class="plain" href="https://github.com/Woyekun-cell/BioFigure/blob/main/docs/assets/biofigure-workflow-main-v2.png" data-zh="看 GitHub 原流程图 ↗">Original diagram on GitHub ↗</a>
+      </header>
+      <div class="cp-flow">
+        <div class="cp-tabs" role="tablist" aria-label="Workflow checkpoints" data-label-zh="出图流程检查点">
+          <button class="cp-tab" id="cp-tab-0" type="button" role="tab" aria-controls="cp-panel-0" aria-selected="true" tabindex="0"><strong>CP0</strong><span data-zh="定意图">Intent</span></button>
+          <button class="cp-tab" id="cp-tab-1" type="button" role="tab" aria-controls="cp-panel-1" aria-selected="false" tabindex="-1"><strong>CP1</strong><span data-zh="核数据">Data</span></button>
+          <button class="cp-tab" id="cp-tab-2" type="button" role="tab" aria-controls="cp-panel-2" aria-selected="false" tabindex="-1"><strong>CP2</strong><span data-zh="定设计">Design</span></button>
+          <button class="cp-tab" id="cp-tab-3" type="button" role="tab" aria-controls="cp-panel-3" aria-selected="false" tabindex="-1"><strong>CP3</strong><span data-zh="审成图">Inspect</span></button>
+          <button class="cp-tab" id="cp-tab-4" type="button" role="tab" aria-controls="cp-panel-4" aria-selected="false" tabindex="-1"><strong>CP4</strong><span data-zh="质控交付">Deliver</span></button>
+        </div>
+        <div class="cp-loop" aria-hidden="true"><span>‹</span></div>
+        <p class="cp-rework"><span aria-hidden="true">↶</span> <strong data-zh="审图或质控未过">Review needs changes</strong><span data-zh="回到设计，重画再审。"> Revise, render again, then review.</span></p>
+        <div class="cp-bottom">
+          <div class="cp-explanations">
+            <article class="cp-detail" id="cp-panel-0" role="tabpanel" aria-labelledby="cp-tab-0" tabindex="0"><p data-zh="明确研究问题和证据边界。">Define the research question and what the evidence supports.</p></article>
+            <article class="cp-detail" id="cp-panel-1" role="tabpanel" aria-labelledby="cp-tab-1" tabindex="0" hidden><p data-zh="核对样本、实验单位、配对和统计。">Check samples, experimental units, pairing and statistics.</p></article>
+            <article class="cp-detail" id="cp-panel-2" role="tabpanel" aria-labelledby="cp-tab-2" tabindex="0" hidden><p data-zh="定图型和布局，校验后授权出图。">Lock the plot, layout and renderer. Authorize and render.</p></article>
+            <article class="cp-detail" id="cp-panel-3" role="tabpanel" aria-labelledby="cp-tab-3" tabindex="0" hidden><p data-zh="按最终尺寸检查文字、对齐和裁切。">Open the current export at final size. Check legibility, alignment and clipping.</p></article>
+            <article class="cp-detail" id="cp-panel-4" role="tabpanel" aria-labelledby="cp-tab-4" tabindex="0" hidden><p data-zh="通过科学与视觉质控后，交付成图、代码和数据。">Pass scientific and visual review, then deliver the figure, code and data.</p></article>
+          </div>
+          <div class="cp-actions" role="group" aria-label="Explore review outcomes" data-label-zh="演示审图结果">
+            <button type="button" data-cp-route="revise" data-cp-step="2" data-zh="演示返工">Try revision</button>
+            <button type="button" data-cp-route="inspect" data-cp-step="3" data-zh="重新审图" hidden>Review again</button>
+            <button type="button" data-cp-route="deliver" data-cp-step="4" data-zh="通过后交付">Pass to delivery</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <section class="live-demo" id="demo" aria-labelledby="demo-title">
+    <div class="wrap">
+      <header class="section-heading">
+        <h2 id="demo-title" data-zh="同一组观测，该不该连线？">Same observations. Different design.</h2>
+        <p data-zh="切换取样设计。这个教学例子用同样的 86 条模拟观测，展示配对关系怎样改变个体连线。">Switch sampling designs in this teaching example. Both views use the same 86 simulated observations. Pairing changes which points are connected.</p>
+      </header>
+      <div class="demo-stage">
+        <div class="setup-tabs demo-tabs" role="tablist" aria-label="Sampling design" data-label-zh="取样设计">
+          <button id="demo-tab-repeat" type="button" role="tab" aria-selected="true" aria-controls="demo-repeat" data-zh="重复测量">Repeated measures</button>
+          <button id="demo-tab-independent" type="button" role="tab" aria-selected="false" aria-controls="demo-independent" tabindex="-1" data-zh="独立取样">Independent sampling</button>
+          <button id="demo-tab-both" type="button" role="tab" aria-selected="false" aria-controls="demo-both" tabindex="-1" data-zh="并排比较">Side by side</button>
+        </div>
+        <figure role="tabpanel" class="trace" id="demo-repeat" aria-labelledby="demo-tab-repeat">
+          <img src="assets/repeated.png" width="1247" height="826" fetchpriority="low" alt="Time-course result with observations connected by subject" data-alt-zh="重复测量图，同一受试者的相邻观测有连线">
+          <figcaption data-zh="只连接同一实验单位的相邻观测，缺测处保留断点。">Lines connect adjacent visits from the same experimental unit. Missing visits leave breaks.</figcaption>
+        </figure>
+        <figure role="tabpanel" class="trace" id="demo-independent" aria-labelledby="demo-tab-independent" hidden>
+          <img src="assets/independent.png" width="1247" height="826" fetchpriority="low" alt="Time-course result with independent observations and no subject-level lines" data-alt-zh="独立取样图，没有个体连线">
+          <figcaption data-zh="各时间点独立取样。保留原始点与组趋势，取消个体连线。">Each time point has independent samples. Raw observations and group trends stay visible without subject-level lines.</figcaption>
+        </figure>
+        <div role="tabpanel" class="trace trace-pair" id="demo-both" aria-labelledby="demo-tab-both" hidden>
+          <figure><img src="assets/repeated.png" width="1247" height="826" fetchpriority="low" alt="Repeated measurements" data-alt-zh="重复测量图"><figcaption data-zh="重复测量">Repeated measures</figcaption></figure>
+          <figure><img src="assets/independent.png" width="1247" height="826" fetchpriority="low" alt="Independent samples" data-alt-zh="独立取样图"><figcaption data-zh="独立取样">Independent sampling</figcaption></figure>
+        </div>
+        <details class="demo-files">
+          <summary data-zh="打开示例的 R 脚本、CSV 和 PDF">Open the example files</summary>
+          <div>
+            <a href="assets/render.R" download data-zh="R 脚本">R script</a>
+            <a href="assets/repeated.csv" download data-zh="重复测量 CSV">Repeated CSV</a>
+            <a href="assets/independent.csv" download data-zh="独立取样 CSV">Independent CSV</a>
+            <a href="assets/repeated-design.json" download data-zh="重复测量设计 JSON">Repeated design JSON</a>
+            <a href="assets/independent-design.json" download data-zh="独立取样设计 JSON">Independent design JSON</a>
+            <a href="assets/repeated.pdf" target="_blank" rel="noopener" data-zh="重复测量 PDF ↗">Repeated PDF ↗</a>
+            <a href="assets/independent.pdf" target="_blank" rel="noopener" data-zh="独立取样 PDF ↗">Independent PDF ↗</a>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+
+<section class="examples wrap" id="examples">
+    <header class="examples-head"><h2 data-zh="打开一张图，找到它的代码和数据。">Open a figure.<br>See what made it.</h2><a class="plain" href="https://woyekun-cell.github.io/BioFigure/" data-zh="浏览完整图廊 ↗">Browse the full gallery ↗</a></header>
+    <div class="plates">
+      <article class="plate">
+        <a href="https://woyekun-cell.github.io/BioFigure/?figure=2f5e88faafd10e05a255" data-figure="heatmap" class="plate-art" aria-label="Inspect Semicircular multitrack heatmap" data-label-zh="查看半环多轨热图">
+          <img src="assets/heatmap.webp" loading="lazy" width="3242" height="2090" alt="">
+        </a>
+        <div class="plate-caption"><h3 data-zh="半环多轨热图">Semicircular multitrack heatmap</h3><a href="https://woyekun-cell.github.io/BioFigure/?figure=2f5e88faafd10e05a255" data-figure="heatmap" aria-label="Open Semicircular multitrack heatmap" data-label-zh="打开半环多轨热图">↗</a></div>
+      </article>
+      <article class="plate">
+        <a href="https://woyekun-cell.github.io/BioFigure/?figure=cfee44dad91e33156eb1" data-figure="synteny" class="plate-art" aria-label="Inspect Multi-track synteny with a detailed view" data-label-zh="查看多轨共线性与局部放大">
+          <img src="assets/synteny.webp" loading="lazy" width="2881" height="2299" alt="">
+        </a>
+        <div class="plate-caption"><h3 data-zh="多轨共线性与局部放大">Multi-track synteny with a detailed view</h3><a href="https://woyekun-cell.github.io/BioFigure/?figure=cfee44dad91e33156eb1" data-figure="synteny" aria-label="Open Multi-track synteny with a detailed view" data-label-zh="打开多轨共线性与局部放大">↗</a></div>
+      </article>
+      <article class="plate">
+        <a href="https://woyekun-cell.github.io/BioFigure/?figure=5733d1858b9d509cb309" data-figure="hic" class="plate-art" aria-label="Inspect Hi-C contact map and multi-omics tracks" data-label-zh="查看Hi-C 接触图与多组学轨道">
+          <img src="assets/hic.webp" loading="lazy" width="2881" height="1763" alt="">
+        </a>
+        <div class="plate-caption"><h3 data-zh="Hi-C 接触图与多组学轨道">Hi-C contact map and multi-omics tracks</h3><a href="https://woyekun-cell.github.io/BioFigure/?figure=5733d1858b9d509cb309" data-figure="hic" aria-label="Open Hi-C contact map and multi-omics tracks" data-label-zh="打开Hi-C 接触图与多组学轨道">↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="local" id="local" aria-labelledby="local-title">
+    <div class="wrap">
+      <div class="feature-lead">
+        <h2 id="local-title" data-zh="参考、反馈与复用">References, feedback and reuse.</h2>
+        <a class="plain" href="#setup" data-zh="安装本地图廊 ↓">Set up the local gallery ↓</a>
+      </div>
+      <div class="workspace-visual">
+        <div class="features">
+          <article><h3 data-zh="组合参考">Combine references</h3><p data-zh="选几张图，告诉 Agent 想借哪种布局或图层。">Pick figures and tell your agent which layouts or layers to borrow.</p></article>
+          <article><h3 data-zh="反馈学习">Learn from feedback</h3><p data-zh="对同类图反复确认的点、网格和图例偏好，可供下次复用。">Repeated choices about points, grids and legends carry over within a plot family.</p></article>
+          <article><h3 data-zh="个人图库">Keep a private gallery</h3><p data-zh="在本机导入、收藏和继续改图。多个 Agent 可共用个人档案。">Import, save and revise figures locally. Your agents can share the same local profile.</p></article>
+        </div>
+        <div class="reference-pair" role="group" aria-label="Example reference figures" data-label-zh="参考图示例">
+          <a class="reference-card" data-figure="synteny" href="https://woyekun-cell.github.io/BioFigure/?figure=cfee44dad91e33156eb1" aria-label="View the layout example" data-label-zh="查看布局示例">
+            <img src="assets/synteny.webp" width="2881" height="2299" alt="" loading="lazy">
+            <strong data-zh="借鉴布局">Borrow a layout</strong><span aria-hidden="true">↗</span>
+          </a>
+          <a class="reference-card" data-figure="heatmap" href="https://woyekun-cell.github.io/BioFigure/?figure=2f5e88faafd10e05a255" aria-label="View the plot-layer example" data-label-zh="查看图层示例">
+            <img src="assets/heatmap.webp" width="3242" height="2090" alt="" loading="lazy">
+            <strong data-zh="借鉴图层">Borrow a layer</strong><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="setup" id="setup" aria-labelledby="setup-title">
+    <div class="wrap setup-wrap">
+      <h2 id="setup-title" data-zh="安装 BioFigure">Set up BioFigure.</h2>
+      <div class="setup-tabs" role="tablist" aria-label="Installation options" data-label-zh="安装方式">
+        <button id="setup-tab-mac" role="tab" type="button" aria-controls="setup-panel-mac" aria-selected="true" tabindex="0" data-zh="macOS">macOS</button>
+        <button id="setup-tab-win" role="tab" type="button" aria-controls="setup-panel-win" aria-selected="false" tabindex="-1" data-zh="Windows">Windows</button>
+        <button id="setup-tab-cli" role="tab" type="button" aria-controls="setup-panel-cli" aria-selected="false" tabindex="-1" data-zh="命令行">CLI</button>
+        <button id="setup-tab-skill" role="tab" type="button" aria-controls="setup-panel-skill" aria-selected="false" tabindex="-1" data-zh="Agent Skill">Agent Skill</button>
+      </div>
+      <div id="setup-panel-mac" class="setup-panel" role="tabpanel" aria-labelledby="setup-tab-mac">
+        <h3 data-zh="在 Mac 上打开本地图廊">Open the gallery on your Mac</h3>
+        <p data-zh="先安装 Git 和 Python 3.10+，再把下面的命令贴到终端。之后从桌面的 BioFigure 文件夹双击启动。">Install Git and Python 3.10+ and paste this into Terminal. Reopen from the BioFigure folder on your desktop.</p>
+        <div class="snippet">
+          <div class="snippet-head"><h4 data-zh="终端">Terminal</h4><button type="button" data-copy="mac-command" data-zh="复制命令">Copy</button></div>
+          <pre tabindex="0" aria-labelledby="mac-command-label"><code id="mac-command">git clone --depth 1 --filter=blob:none --sparse \
+  https://github.com/Woyekun-cell/BioFigure.git "$HOME/Desktop/BioFigure" &amp;&amp;
+git -C "$HOME/Desktop/BioFigure" sparse-checkout set biofigure &amp;&amp;
+"$HOME/Desktop/BioFigure/Open BioFigure.command"</code></pre>
+          <span class="sr-only" id="mac-command-label" data-zh="终端命令">Terminal commands</span>
+          <p class="copy-status" role="status"></p>
+        </div>
+      </div>
+      <div id="setup-panel-win" class="setup-panel" role="tabpanel" aria-labelledby="setup-tab-win" hidden>
+        <h3 data-zh="在 Windows 上打开本地图廊">Open the gallery on Windows</h3>
+        <p data-zh="先安装 Git for Windows 和 Python 3.10+，再用 PowerShell 执行。之后双击桌面 BioFigure 文件夹里的 Open BioFigure.cmd。">Install Git for Windows and Python 3.10+, then use PowerShell. Reopen by double-clicking Open BioFigure.cmd in the BioFigure folder on your desktop.</p>
+        <div class="snippet">
+          <div class="snippet-head"><h4 data-zh="PowerShell">PowerShell</h4><button type="button" data-copy="win-command" data-zh="复制命令">Copy</button></div>
+          <pre tabindex="0" aria-labelledby="win-command-label"><code id="win-command">$biofigureDir = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure'
+git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git $biofigureDir
+if ($LASTEXITCODE -eq 0) {
+    git -C $biofigureDir sparse-checkout set biofigure
+    if ($LASTEXITCODE -eq 0) {
+        &amp; (Join-Path $biofigureDir 'Open BioFigure.cmd')
+    }
+}</code></pre>
+          <span class="sr-only" id="win-command-label" data-zh="PowerShell命令">PowerShell commands</span>
+          <p class="copy-status" role="status"></p>
+        </div>
+      </div>
+      <div id="setup-panel-cli" class="setup-panel" role="tabpanel" aria-labelledby="setup-tab-cli" hidden>
+        <h3 data-zh="从终端使用 BioFigure">Use BioFigure from the terminal</h3>
+        <p data-zh="在仓库根目录运行。第一条验证命令，后两条查看时序图偏好和反馈队列。">Run from the repository root. Check the CLI, look up time-series preferences, or inspect the feedback queue.</p>
+        <div class="snippet">
+          <div class="snippet-head"><h4 data-zh="macOS／Linux">macOS / Linux</h4><button type="button" data-copy="cli-shell" data-zh="复制命令">Copy</button></div>
+          <pre tabindex="0" aria-labelledby="cli-shell-label"><code id="cli-shell">./biofigure/bin/biofigure --help
+./biofigure/bin/biofigure gallery get --family time-series
+./biofigure/bin/biofigure feedback list</code></pre>
+          <span class="sr-only" id="cli-shell-label" data-zh="macOS／Linux命令">macOS / Linux commands</span>
+          <p class="copy-status" role="status"></p>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head"><h4 data-zh="Windows PowerShell">Windows PowerShell</h4><button type="button" data-copy="cli-windows" data-zh="复制命令">Copy</button></div>
+          <pre tabindex="0" aria-labelledby="cli-windows-label"><code id="cli-windows">python .\biofigure\bin\biofigure --help</code></pre>
+          <span class="sr-only" id="cli-windows-label" data-zh="Windows PowerShell命令">Windows PowerShell commands</span>
+          <p class="copy-status" role="status"></p>
+        </div>
+        <details class="setup-details"><summary data-zh="把 biofigure 加到 PATH">Add biofigure to PATH</summary>
+          <p data-zh="在 macOS 或 Linux 的仓库根目录执行。整个 biofigure 文件夹要保存在原位置。">Run from the repository root on macOS or Linux. Keep the full biofigure folder in place.</p>
+          <div class="snippet">
+          <div class="snippet-head"><h4 data-zh="终端">Terminal</h4><button type="button" data-copy="cli-path" data-zh="复制命令">Copy</button></div>
+          <pre tabindex="0" aria-labelledby="cli-path-label"><code id="cli-path">mkdir -p "$HOME/.local/bin"
+ln -s "$PWD/biofigure/bin/biofigure" "$HOME/.local/bin/biofigure"
+export PATH="$HOME/.local/bin:$PATH"
+biofigure --version</code></pre>
+          <span class="sr-only" id="cli-path-label" data-zh="终端命令">Terminal commands</span>
+          <p class="copy-status" role="status"></p>
+        </div>
+        </details>
+        <details class="setup-details" id="sqlite"><summary data-zh="SQLite 本地数据库">SQLite local database</summary>
+          <p data-zh="本地图廊使用 Python 自带的 sqlite3，在保存个人图库或偏好时自动建库，无需另装 SQL 服务。CLI 和本地图廊可以共用这份档案。">The local gallery uses Python’s built-in sqlite3 and creates a database when it saves personal gallery data or preferences. The CLI can use the same profile.</p>
+          <div class="snippet">
+          <div class="snippet-head"><h4 data-zh="检查 Python 的 SQLite">Check SQLite in Python</h4><button type="button" data-copy="sqlite-check" data-zh="复制命令">Copy</button></div>
+          <pre tabindex="0" aria-labelledby="sqlite-check-label"><code id="sqlite-check">python3 -c "import sqlite3; print(sqlite3.sqlite_version)"</code></pre>
+          <span class="sr-only" id="sqlite-check-label" data-zh="检查 Python 的 SQLite命令">Check SQLite in Python commands</span>
+          <p class="copy-status" role="status"></p>
+        </div>
+          <p data-zh="Windows 把 python3 换成 python。默认档案为 ~/.local/share/biofigure/personal.sqlite，也可通过 BIOFIGURE_PERSONAL_DB 指定。">On Windows, use python in place of python3. The default profile is ~/.local/share/biofigure/personal.sqlite. Set BIOFIGURE_PERSONAL_DB to use another path.</p>
+        </details>
+      </div>
+      <div id="setup-panel-skill" class="setup-panel" role="tabpanel" aria-labelledby="setup-tab-skill" hidden>
+        <h3 data-zh="让你的 Agent 调用 BioFigure">Give your agent the BioFigure Skill</h3>
+        <p data-zh="在 GitHub 下载完整仓库后，从仓库根目录运行。Codex 和 OpenCode 读取 .agents/skills，Claude Code 用 .claude/skills。">Get the repository from GitHub and run from its root. Codex and OpenCode use .agents/skills. For Claude Code, use .claude/skills.</p>
+        <div class="snippet">
+          <div class="snippet-head"><h4 data-zh="macOS／Linux">macOS / Linux</h4><button type="button" data-copy="skill-shell" data-zh="复制命令">Copy</button></div>
+          <pre tabindex="0" aria-labelledby="skill-shell-label"><code id="skill-shell">mkdir -p "$HOME/.agents/skills"
+skill="$HOME/.agents/skills/biofigure"
+if [ ! -e "$skill" ] &amp;&amp; [ ! -L "$skill" ]; then
+  ln -s "$PWD/biofigure" "$skill"
+fi</code></pre>
+          <span class="sr-only" id="skill-shell-label" data-zh="macOS／Linux命令">macOS / Linux commands</span>
+          <p class="copy-status" role="status"></p>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head"><h4 data-zh="Windows PowerShell">Windows PowerShell</h4><button type="button" data-copy="skill-windows" data-zh="复制命令">Copy</button></div>
+          <pre tabindex="0" aria-labelledby="skill-windows-label"><code id="skill-windows">$skillsDir = Join-Path $HOME '.agents\skills'
+New-Item -ItemType Directory -Force $skillsDir | Out-Null
+if (-not (Test-Path (Join-Path $skillsDir 'biofigure'))) {
+    Copy-Item -Recurse .\biofigure (Join-Path $skillsDir 'biofigure')
+}</code></pre>
+          <span class="sr-only" id="skill-windows-label" data-zh="Windows PowerShell命令">Windows PowerShell commands</span>
+          <p class="copy-status" role="status"></p>
+        </div>
+        <a class="plain" href="https://github.com/Woyekun-cell/BioFigure#installation-and-use" data-href-zh="https://github.com/Woyekun-cell/BioFigure/blob/main/README.zh-CN.md#安装与使用" data-zh="查看绘图依赖和完整安装说明 ↗">Plotting dependencies and full setup guide ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="questions wrap" id="questions" aria-labelledby="questions-title">
+    <header class="section-heading"><h2 id="questions-title" data-zh="开始前常问的问题。">Before you start.</h2><p data-zh="关于运行环境、复画证据和个人数据。">What to know about runtime, reproduction evidence and your local profile.</p></header>
+    <div class="steps">
+      <details><summary><span data-zh="R 和 Python 怎么选？">When should I use R or Python?</span><b aria-hidden="true"></b></summary><div class="step-body"><p data-zh="图型与包适合时优先用 R。已有 Python 工作流、明确指定或 R 无合适实现时可用 Python。所需依赖由所选图型决定。">R is the default where its plotting packages fit. Use Python for an existing Python workflow, an explicit request, or a case without a suitable R implementation. Dependencies follow the selected plot.</p></div></details>
+      <details><summary><span data-zh="图库里的图能直接用新数据复画吗？">Can I use a gallery figure with new data?</span><b aria-hidden="true"></b></summary><div class="step-body"><p data-zh="先核对案例有无脚本、绘图数据和说明，再检查新数据的结构、统计和图层。旧案例的通过范围只覆盖当时的输入及成图。">Check the case’s available script, data and source notes. Then verify the structure, statistics and layers again for the new input. Prior checks apply to the original run.</p></div></details>
+      <details><summary><span data-zh="个人收藏和偏好保存在哪里？">Where do my preferences and favorites live?</span><b aria-hidden="true"></b></summary><div class="step-body"><p data-zh="本地图廊的收藏和偏好保存在自己的 SQLite 档案。公开图廊可浏览案例与可公开获取的复画资源。">Favorites and preferences stay in your local SQLite profile. The public gallery gives you examples and the materials available for them.</p></div></details>
+    </div>
+    <div class="question-links">
+      <a class="plain" href="https://github.com/Woyekun-cell/BioFigure/blob/main/docs/HANDBOOK.en.md" data-href-zh="https://github.com/Woyekun-cell/BioFigure/blob/main/docs/HANDBOOK.zh-CN.md" data-zh="使用手册 ↗">Handbook ↗</a>
+      <a class="plain" href="https://github.com/Woyekun-cell/BioFigure/releases" data-zh="版本记录 ↗">Releases ↗</a>
+      <a class="plain" href="https://github.com/Woyekun-cell/BioFigure/discussions" data-zh="社区讨论 ↗">Discussions ↗</a>
+    </div>
+  </section>
+
+
+</main>
+<footer class="wrap footer">
+  <a class="brand" href="#main"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BioFigure</a>
+  <a href="#setup" data-zh="安装">Install</a>
+  <a href="https://woyekun-cell.github.io/BioFigure/" data-zh="图廊 ↗">Gallery ↗</a>
+  <a href="https://github.com/Woyekun-cell/BioFigure">GitHub ↗</a>
+</footer>
+
+<dialog id="figure-dialog" aria-labelledby="figure-title">
+  <div class="dialog-top"><h2 id="figure-title"></h2><button type="button" id="figure-close" aria-label="Close figure" data-label-zh="关闭图例" autofocus>×</button></div>
+  <img id="figure-image" alt="">
+  <p id="figure-about"></p>
+  <div class="figure-links"><a id="figure-code" data-zh="R 脚本 ↗">R script ↗</a><a id="figure-data" data-zh="示例数据 ↗">Example data ↗</a><a id="figure-source" data-zh="图廊完整案例 ↗">Full gallery entry ↗</a></div>
+</dialog>
+<script>
+"use strict";
+
+const siteRoot = "https://woyekun-cell.github.io/BioFigure/";
+const figures = {
+  "heatmap": {
+    "key": "heatmap",
+    "name": "Semicircular multitrack heatmap",
+    "zh": "半环多轨热图",
+    "id": "2f5e88faafd10e05a255",
+    "code": "render.R",
+    "data": "input.csv",
+    "w": 740,
+    "h": 477,
+    "tag": "Heatmap",
+    "tagZh": "多轨热图",
+    "about": "Sample annotations, plasma-cell change and response scores share the same order across tracks.",
+    "aboutZh": "样本注释、浆细胞变化和应答评分沿用同一排列顺序。"
+  },
+  "synteny": {
+    "key": "synteny",
+    "name": "Multi-track synteny with a detailed view",
+    "zh": "多轨共线性与局部放大",
+    "id": "cfee44dad91e33156eb1",
+    "code": "draw_panels.R",
+    "data": "rice_centromere_20261026_features.csv",
+    "w": 677,
+    "h": 540,
+    "tag": "Genomic synteny",
+    "tagZh": "基因组共线性",
+    "about": "Annotation tracks align with linked genomic regions and a local detail view.",
+    "aboutZh": "基因组注释轨道、共线性连接和局部放大视图沿坐标对齐。"
+  },
+  "hic": {
+    "key": "hic",
+    "name": "Hi-C contact map and multi-omics tracks",
+    "zh": "Hi-C 接触图与多组学轨道",
+    "id": "5733d1858b9d509cb309",
+    "code": "render.R",
+    "data": "GM12878_HiC_10kb.csv",
+    "w": 740,
+    "h": 453,
+    "tag": "Hi-C & multi-omics",
+    "tagZh": "Hi-C 与多组学",
+    "about": "Shared coordinates align the contact map, signal tracks and gene annotations.",
+    "aboutZh": "接触矩阵、信号轨道和基因注释使用共享坐标。"
+  }
+};
+const language = document.getElementById("language");
+const dialog = document.getElementById("figure-dialog");
+const sample = document.getElementById("figure-image");
+let currentFigure;
+let opener;
+
+const translations = [
+  ["data-zh", null],
+  ["data-label-zh", "aria-label"],
+  ["data-alt-zh", "alt"],
+  ["data-href-zh", "href"]
+].flatMap(([source,attribute]) => [...document.querySelectorAll("[" + source + "]")].map(element => ({
+  element,
+  attribute,
+  en: attribute ? element.getAttribute(attribute) : element.innerHTML,
+  zh: element.getAttribute(source)
+})));
+
+const hero = document.querySelector(".observatory");
+const canvas = document.getElementById("stars");
+const context = canvas.getContext("2d");
+const toggle = document.getElementById("motion-toggle");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+const hoverMotion = matchMedia("(hover: hover) and (pointer: fine)");
+let chinese = false;
+let paused = false;
+let onScreen = false;
+let request = 0;
+let width = 0;
+let height = 0;
+let pointer;
+let position = {x: 0, y: 0, strength: 0};
+let start;
+const particles = Array.from({length: 118}, () => ({
+  u: Math.random(), v: Math.random(),
+  phase: Math.random() * Math.PI * 2,
+  radius: .45 + Math.random() * 1.25
+}));
+const cards = [...document.querySelectorAll(".orbit-card")];
+
+function updateDialog() {
+  if (!currentFigure) return;
+  const title = chinese ? currentFigure.zh : currentFigure.name;
+  document.getElementById("figure-title").textContent = title;
+  if (sample.getAttribute("src") !== "assets/" + currentFigure.key + ".webp") {
+    sample.src = "assets/" + currentFigure.key + ".webp";
+  }
+  sample.alt = title;
+  document.getElementById("figure-about").textContent = chinese ? currentFigure.aboutZh : currentFigure.about;
+  const resources = siteRoot + "resources/" + currentFigure.id + "/";
+  document.getElementById("figure-code").href = resources + "code/" + currentFigure.code;
+  document.getElementById("figure-data").href = resources + "data/" + currentFigure.data;
+  document.getElementById("figure-source").href = siteRoot + "?figure=" + currentFigure.id;
+}
+
+function setLanguage(zh) {
+  chinese = zh;
+  document.documentElement.lang = chinese ? "zh-CN" : "en";
+  document.title = chinese ? "BioFigure · 可复画的生物科研图" : "BioFigure · Reproducible figures for biological research";
+  language.textContent = chinese ? "EN" : "中文";
+  language.lang = chinese ? "en" : "zh-CN";
+  language.setAttribute("aria-label", chinese ? "Switch to English" : "切换到中文");
+  for (const item of translations) {
+    if (item.attribute) item.element.setAttribute(item.attribute, zh ? item.zh : item.en);
+    else if (zh) item.element.textContent = item.zh;
+    else item.element.innerHTML = item.en;
+  }
+  updateDialog();
+  updateMotionControl();
+}
+
+function updateMotionControl() {
+  toggle.hidden = !context || reduce.matches;
+  const action = paused ? (chinese ? "播放动效" : "Play animation") : (chinese ? "暂停动效" : "Pause animation");
+  toggle.setAttribute("aria-label", action);
+  toggle.title = action;
+  toggle.firstElementChild.textContent = paused ? "▶" : "Ⅱ";
+}
+
+function resize() {
+  if (!context) return;
+  const bounds = hero.getBoundingClientRect();
+  const scale = Math.min(devicePixelRatio || 1, 2);
+  width = bounds.width;
+  height = bounds.height;
+  canvas.width = Math.round(width * scale);
+  canvas.height = Math.round(height * scale);
+  context.setTransform(scale, 0, 0, scale, 0, 0);
+  if (position.strength === 0) position = {x: width / 2, y: height * .35, strength: 0};
+  paint(0, false);
+}
+
+function paint(time, animate) {
+  context.clearRect(0, 0, width, height);
+  const target = animate ? pointer : undefined;
+  const desired = target ? 1 : 0;
+  if (target) {
+    position.x += (target.x - position.x) * .13;
+    position.y += (target.y - position.y) * .13;
+  }
+  position.strength += (desired - position.strength) * .10;
+  if (animate && position.strength > .025) {
+    const light = context.createRadialGradient(position.x, position.y, 0, position.x, position.y, 235);
+    light.addColorStop(0, "rgba(119,163,255," + (position.strength * .23) + ")");
+    light.addColorStop(1, "rgba(119,163,255,0)");
+    context.fillStyle = light;
+    context.fillRect(0, 0, width, height);
+  }
+  for (const dot of particles) {
+    const twinkle = animate ? Math.sin(time * .0012 + dot.phase) * .18 : 0;
+    let x = dot.u * width;
+    let y = dot.v * height;
+    const dx = x - position.x;
+    const dy = y - position.y;
+    const distance = Math.hypot(dx, dy);
+    if (animate && distance < 120 && distance > 1) {
+      const force = (120 - distance) * .14 * position.strength / distance;
+      x += dx * force;
+      y += dy * force;
+    }
+    context.beginPath();
+    context.fillStyle = "rgba(206,226,255," + (.45 + twinkle) + ")";
+    context.arc(x,y,dot.radius,0,Math.PI*2);
+    context.fill();
+  }
+}
+
+function frame(time) {
+  start ??= time;
+  paint(time - start, true);
+  request = requestAnimationFrame(frame);
+}
+
+function syncMotion() {
+  updateMotionControl();
+  if (!context) return;
+  const active = !reduce.matches && !paused && onScreen && !document.hidden && !dialog.open;
+  if (active) {
+    if (!request) request = requestAnimationFrame(frame);
+  } else {
+    cancelAnimationFrame(request);
+    request = 0;
+    start = undefined;
+    paint(0,false);
+    cards.forEach(card => {
+      card.style.removeProperty("--shift-x");
+      card.style.removeProperty("--shift-y");
+    });
+  }
+}
+
+const params = new URLSearchParams(location.search);
+setLanguage(params.get("lang") === "zh");
+language.addEventListener("click", () => {
+  setLanguage(!chinese);
+  const url = new URL(location.href);
+  if (chinese) url.searchParams.set("lang","zh");
+  else url.searchParams.delete("lang");
+  if (location.protocol !== "file:") history.replaceState(null,"", url);
+});
+
+for (const link of document.querySelectorAll("[data-figure]")) {
+  link.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !dialog.showModal) return;
+    event.preventDefault();
+    opener = link;
+    currentFigure = figures[link.dataset.figure];
+    updateDialog();
+    dialog.showModal();
+    syncMotion();
+  });
+}
+document.getElementById("figure-close").addEventListener("click", () => dialog.close());
+dialog.addEventListener("close", () => {
+  opener?.focus({preventScroll: true});
+  syncMotion();
+});
+
+for (const list of document.querySelectorAll("[role=tablist]")) {
+  const tabs = [...list.querySelectorAll("[role=tab]")];
+  function selectTab(selected) {
+    for (const tab of tabs) {
+      const active = tab === selected;
+      tab.setAttribute("aria-selected", String(active));
+      tab.tabIndex = active ? 0 : -1;
+      document.getElementById(tab.getAttribute("aria-controls")).hidden = !active;
+    }
+  }
+  tabs.forEach((tab,index) => {
+    tab.addEventListener("click", () => selectTab(tab));
+    tab.addEventListener("keydown",event => {
+      const last = tabs.length - 1;
+      const mapping = new Map([
+        ["ArrowLeft",(index + last) % tabs.length],
+        ["ArrowRight",(index + 1) % tabs.length],
+        ["Home",0],
+        ["End",last],
+      ]);
+      const next = tabs[mapping.get(event.key)];
+      if (!next) return;
+      event.preventDefault();
+      selectTab(next);
+      next.focus({preventScroll: true});
+    });
+  });
+}
+
+const cpFlow = document.querySelector(".cp-flow");
+const reviewAgain = cpFlow.querySelector('[data-cp-route="inspect"]');
+const tryRevision = cpFlow.querySelector('[data-cp-route="revise"]');
+cpFlow.querySelectorAll("[data-cp-step]").forEach(button => {
+  button.addEventListener("click", () => {
+    const step = document.getElementById("cp-tab-" + button.dataset.cpStep);
+    step.click();
+    cpFlow.dataset.route = button.dataset.cpRoute;
+    const revising = button.dataset.cpRoute === "revise";
+    reviewAgain.hidden = !revising;
+    tryRevision.hidden = revising;
+    step.focus({preventScroll: true});
+  });
+});
+
+
+const chapterNav = [...document.querySelectorAll(".nav nav a[href^='#']")].map(link => ({
+  link,
+  section: document.getElementById(link.hash.slice(1)),
+}));
+const readingBar = document.querySelector(".reading-progress");
+let scrolling = 0;
+function updateReading() {
+  scrolling = 0;
+  const distance = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+  readingBar.style.setProperty("--reading", Math.min(1, Math.max(0,scrollY / distance)));
+  let active;
+  for (const item of chapterNav) {
+    if (item.section.getBoundingClientRect().top < 130) active = item.link;
+  }
+  for (const {link} of chapterNav) {
+    if (link === active) link.setAttribute("aria-current","location");
+    else link.removeAttribute("aria-current");
+  }
+}
+function scheduleReading() {
+  if (!scrolling) scrolling = requestAnimationFrame(updateReading);
+}
+window.addEventListener("scroll", scheduleReading, {passive:true});
+new ResizeObserver(scheduleReading).observe(document.body);
+scheduleReading();
+
+const reveal = new IntersectionObserver(entries => {
+  if (reduce.matches) return;
+  for (const entry of entries) {
+    if (!entry.isIntersecting) continue;
+    entry.target.classList.add("section-enter");
+    reveal.unobserve(entry.target);
+  }
+}, {threshold:.22});
+document.querySelectorAll(".route-grid,.workspace-visual,.plates,.setup-wrap").forEach(node => reveal.observe(node));
+
+for (const surface of document.querySelectorAll(".workspace-visual")) {
+  surface.addEventListener("pointermove", event => {
+    if (!hoverMotion.matches || reduce.matches || event.pointerType === "touch") return;
+    const rect = surface.getBoundingClientRect();
+    surface.style.setProperty("--surface-x", `${event.clientX - rect.left}px`);
+    surface.style.setProperty("--surface-y", `${event.clientY - rect.top}px`);
+    surface.classList.add("spotlit");
+  }, {passive:true});
+  surface.addEventListener("pointerleave", () => surface.classList.remove("spotlit"));
+}
+
+
+const copyTimers = new WeakMap();
+for (const button of document.querySelectorAll("[data-copy]")) {
+  button.addEventListener("click", async () => {
+    const code = document.getElementById(button.dataset.copy);
+    const feedback = button.closest(".snippet").querySelector(".copy-status");
+    clearTimeout(copyTimers.get(button));
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      feedback.textContent = chinese ? "已复制" : "Copied";
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      feedback.textContent = chinese ? "命令已选中，可手动复制" : "Command selected. Copy it manually.";
+    }
+    copyTimers.set(button, setTimeout(() => { feedback.textContent = ""; }, 3000));
+  });
+}
+
+toggle.addEventListener("click", () => {
+  paused = !paused;
+  syncMotion();
+});
+hero.addEventListener("pointermove", event => {
+  if (!request || !hoverMotion.matches || event.pointerType === "touch") return;
+  const bounds = hero.getBoundingClientRect();
+  pointer = {x: event.clientX - bounds.left, y: event.clientY - bounds.top};
+  const x = (pointer.x / width - .5) * 16;
+  const y = (pointer.y / height - .5) * 10;
+  cards.forEach((card, index) => {
+    card.style.setProperty("--shift-x", `${x * (index%2 ? -1 : 1)}px`);
+    card.style.setProperty("--shift-y", `${y * (index%2 ? -1 : 1)}px`);
+  });
+}, {passive:true});
+hero.addEventListener("pointerleave", () => {
+  pointer = undefined;
+  cards.forEach(card => {
+    card.style.removeProperty("--shift-x");
+    card.style.removeProperty("--shift-y");
+  });
+});
+
+if (context) {
+  new ResizeObserver(resize).observe(hero);
+  new IntersectionObserver(([entry]) => {
+    onScreen = entry.isIntersecting;
+    syncMotion();
+  }).observe(hero);
+  reduce.addEventListener("change",syncMotion);
+  document.addEventListener("visibilitychange",syncMotion);
+}
+
+
+</script>
+</body>
+</html>
