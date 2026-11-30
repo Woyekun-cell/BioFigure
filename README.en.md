@@ -87,13 +87,13 @@ python3 -m pip install -r biofigure/requirements-python.txt
 
 The public gallery is for browsing figures and source materials. Select references, save personal favorites, and ask or revise figures in the local gallery. Your favorites and preferences are stored in your own profile.
 
-Install and start the gallery from a terminal on macOS or Linux with Git and Python 3.10+:
+On macOS, run this line with Git and Python 3.10+ to install BioFigure on your Desktop and open the gallery:
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git && git -C BioFigure sparse-checkout set biofigure && sh BioFigure/biofigure/bin/gallery-local
+git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git "$HOME/Desktop/BioFigure" && git -C "$HOME/Desktop/BioFigure" sparse-checkout set biofigure && "$HOME/Desktop/BioFigure/Open BioFigure.command"
 ```
 
-Open the local address printed in the terminal. The first run creates a Python environment and fetches the example catalog. Images, code and tables are cached as you use them. To start an existing copy, run `sh biofigure/bin/gallery-local` from the repository root. Redrawing a figure also needs its plotting environment.
+The gallery opens in your default browser. To reopen it, double-click `Open BioFigure.command` in the Desktop `BioFigure` folder. The first run creates a Python environment and fetches the example catalog. Images, code and tables are cached as you use them. On macOS or Linux, an existing checkout can also be started with `sh biofigure/bin/gallery-local`. Redrawing a figure also needs its plotting environment.
 
 The default URL is `http://127.0.0.1:18807/BioFigure/`. Select references, ask a question, then execute an approved plan to receive a PNG, PDF, editable scripts and a checks file. Continue editing from that result. With multiple references, choose the figure to modify. Missing source code or data prompts for the required materials. Use `gallery-web --offline` for cached materials, or `--site` for an existing local example directory.
 

@@ -97,13 +97,13 @@ python3 biofigure/scripts/run_public_example.py synteny --output-dir work/biofig
 
 公开图库用于浏览图和来源资料。本机图库可选图、收藏、提问和重绘，收藏与偏好保存在各自的个人档案。
 
-macOS 或 Linux 需要 Git 和 Python 3.10 或更新版本。用一条命令安装并启动本机图库：
+macOS 需要 Git 和 Python 3.10 或更新版本。用一条命令安装到桌面并打开本机图库：
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git && git -C BioFigure sparse-checkout set biofigure && sh BioFigure/biofigure/bin/gallery-local
+git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git "$HOME/Desktop/BioFigure" && git -C "$HOME/Desktop/BioFigure" sparse-checkout set biofigure && "$HOME/Desktop/BioFigure/Open BioFigure.command"
 ```
 
-打开终端显示的本机网址。首次运行会创建 Python 环境并获取示例目录，图片、代码和数据表按需缓存。已下载仓库可在仓库根运行 `sh biofigure/bin/gallery-local` 再次启动。重绘需要所选图的绘图环境。
+图库会在默认浏览器打开。以后在桌面的 `BioFigure` 文件夹里双击 `Open BioFigure.command` 即可。首次运行会创建 Python 环境并获取示例目录，图片、代码和数据表按需缓存。macOS 或 Linux 上已下载的仓库也可运行 `sh biofigure/bin/gallery-local`。重绘需要所选图的绘图环境。
 
 默认地址为 `http://127.0.0.1:18807/BioFigure/`。选择参考图后提问，选定方案并执行，可得到 PNG、PDF、可编辑脚本和检查文件，再基于结果继续修改。多图时指定要修改的主图。缺少原始脚本或数据时会提示补齐。运行 `gallery-web --offline` 可浏览已缓存材料，`--site` 可指定已有的本地示例目录。
 

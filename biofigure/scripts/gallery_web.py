@@ -3,6 +3,7 @@ import argparse
 from contextlib import closing
 import functools
 from http import HTTPStatus
+from http.client import HTTPConnection, HTTPException
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 import mimetypes
@@ -14,6 +15,7 @@ import subprocess
 import tempfile
 import threading
 from urllib.parse import unquote, urlsplit
+import webbrowser
 
 from personal_style import default_path
 from gallery_render import RenderJobs
@@ -476,12 +478,20 @@ def main():
     parser.add_argument("--cache",type=Path,help="Example cache for this personal profile")
     parser.add_argument("--outputs",type=Path,help="Directory for this personal profile's rendered figures")
     parser.add_argument("--port", type=int, default=18807)
+    parser.add_argument("--open", action="store_true", help="Open the local gallery in the default browser")
     parser.add_argument("--host",choices=[*HOSTS,"api"],default=os.environ.get("BIOFIGURE_AGENT_HOST"))
     parser.add_argument("--model",default=os.environ.get("BIOFIGURE_AGENT_MODEL"),
                         help="Optional model override; otherwise use the selected CLI's configuration")
     args = parser.parse_args()
     if args.online and (args.site or args.offline):
         parser.error("Use --online separately from --site and --offline")
+    custom_launch = any((args.site, args.online, args.offline, args.cache, args.outputs,
+                         args.host, args.model, os.environ.get("BIOFIGURE_PERSONAL_DB")))
+    if args.open and args.port == 18807 and not custom_launch and gallery_running(args.port):
+        url = f"http://127.0.0.1:{args.port}{PREFIX}"
+        print(f"BioFigure Gallery {url}", flush=True)
+        webbrowser.open(url)
+        return
     profile = default_path().resolve()
     cache = (args.cache or profile.parent/"gallery"/profile.stem).expanduser().resolve()
     online = None
@@ -518,8 +528,24 @@ def main():
             server.renderer.agent = current_agent(server)
         server.ask_lock = threading.Lock()
         server.allowed_hosts = {f"127.0.0.1:{server.server_port}", f"localhost:{server.server_port}"}
-        print(f"BioFigure Gallery http://127.0.0.1:{server.server_port}{PREFIX}", flush=True)
+        url = f"http://127.0.0.1:{server.server_port}{PREFIX}"
+        print(f"BioFigure Gallery {url}", flush=True)
+        if args.open:
+            threading.Thread(target=webbrowser.open, args=(url,), daemon=True).start()
         server.serve_forever()
+
+
+def gallery_running(port):
+    with closing(HTTPConnection("127.0.0.1", port, timeout=2)) as connection:
+        try:
+            connection.request("GET", API + "status")
+            response = connection.getresponse()
+            if response.status != 200:
+                return False
+            status = json.loads(response.read(65536))
+            return isinstance(status, dict) and {"available", "hosts", "selected_host", "stars"} <= status.keys()
+        except (OSError, HTTPException, ValueError):
+            return False
 
 
 if __name__ == "__main__":
