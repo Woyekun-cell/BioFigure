@@ -59,6 +59,7 @@ const copy = {
 };
 
 Object.assign(copy.en, {
+  importPersonal:"Import personal image", syncOfficial:"Sync official gallery", importingPersonal:"Importing personal image…", syncingOfficial:"Syncing official gallery…", importImageHint:"Choose a PNG, JPEG or WebP image up to 20 MiB.", invalidPersonalImage:"Choose a PNG, JPEG or WebP image up to 20 MiB.", importedPersonal:"Personal image imported.", syncedOfficial:n=>"Official gallery synced · "+n+" figures", officialCurrent:n=>"Official gallery is up to date · "+n+" figures", catalogBusy:"Finish the current task before importing or syncing.", noEditableTarget:"Personal images can guide the design. Choose a gallery example with plotting materials as the revision target.",
   apiOpenAI:"OpenAI-compatible", apiAnthropic:"Claude (Anthropic)", apiGemini:"Gemini", apiProtocol:"API protocol", apiBaseUrl:"Base URL (required)", apiClearKey:"Clear saved API Key", apiKeySaved:"API Key saved. Leave the password blank to keep it.", apiKeyMissing:"No API Key saved for this connection.", apiKeyChanged:"Changing the protocol or Base URL requires a new API Key.", apiKeyPlaceholder:"Enter an API Key", apiKeyKeep:"Saved · leave blank to keep", apiModelPlaceholder:"Enter the API model name", apiNeedsSetup:"Set a model and API Key", apiModelMissing:"Model not set", apiReadyHint:"Use a model that supports images and tool calls for questions and redraws.",
   agentSettings:"Connection settings", agentHost:"Agent connection", agentModel:"Model (optional)", apiModelLabel:"API model (required)", modelPlaceholder:"Use the selected CLI configuration", defaultModel:"CLI default model", saveAgent:"Save connection settings", savingAgent:"Saving…", savedAgent:"Connection settings saved for this profile.", hostNotInstalled:"Not installed", installHost:"Install and sign in to the selected CLI to use it.", hostInstalled:"Installed CLI. The selected host runs questions and figure revisions.", hostBusy:"Finish the current question or render before changing the connection.",
   manage:"Manage figures", manageLocal:"Changes apply to your local gallery profile.", managePreview:"View figure", manageSearch:"Search cards", manageShow:"Show", manageVisible:"In gallery", manageRemoved:"Removed", manageSelected:n=>n+" selected", manageRemove:"Remove selected", manageRestore:"Restore selected", manageClose:"Close figure manager", manageEdit:"Edit", manageSave:"Save", manageBack:"Back", manageReset:"Reset details", manageTitleEn:"English title", manageTitleZh:"Chinese title", manageIntroEn:"English description", manageIntroZh:"Chinese description", manageHidden:n=>n+" removed. Restore them from Removed.", manageRestored:n=>n+" restored.", manageSaved:"Changes saved.", manageResetDone:"Original details restored.",
@@ -75,6 +76,7 @@ Object.assign(copy.en, {
   missingTarget:"Choose a figure to modify.", connectionError:"The local CLI connection is unavailable.", starError:"The star could not be saved.", askClose:"Close question", removeRef:"Remove reference"
 });
 Object.assign(copy.zh, {
+  importPersonal:"导入个人图片", syncOfficial:"同步官方图库", importingPersonal:"正在导入个人图片…", syncingOfficial:"正在同步官方图库…", importImageHint:"选择 PNG、JPEG 或 WebP 图片，最大 20 MiB。", invalidPersonalImage:"请选择 PNG、JPEG 或 WebP 图片，最大 20 MiB。", importedPersonal:"个人图片已导入。", syncedOfficial:n=>"官方图库已同步，共 "+n+" 张", officialCurrent:n=>"官方图库已是最新，共 "+n+" 张", catalogBusy:"当前任务完成后可导入或同步。", noEditableTarget:"个人图片可作设计参考；请选择有绘图材料的图例作为修改目标。",
   apiOpenAI:"OpenAI兼容", apiAnthropic:"Claude (Anthropic)", apiGemini:"Gemini", apiProtocol:"API 协议", apiBaseUrl:"API 地址（Base URL，必填）", apiClearKey:"清除已保存的 API Key", apiKeySaved:"API Key 已保存，密码框留空可保留。", apiKeyMissing:"该连接尚未保存 API Key。", apiKeyChanged:"切换协议或 API 地址后，需要重新填写 API Key。", apiKeyPlaceholder:"输入 API Key", apiKeyKeep:"已保存，留空保留", apiModelPlaceholder:"填写 API 模型名称", apiNeedsSetup:"请配置模型与 API Key", apiModelMissing:"尚未配置模型", apiReadyHint:"模型需支持图像和工具调用，用于提问和重绘。",
   agentSettings:"服务设置", agentHost:"服务", agentModel:"模型（选填）", apiModelLabel:"API 模型（必填）", modelPlaceholder:"沿用所选 CLI 配置", defaultModel:"CLI 默认模型", saveAgent:"保存服务设置", savingAgent:"正在保存…", savedAgent:"已保存到当前个人档案。", hostNotInstalled:"未安装", installHost:"安装并登录所选 CLI 后即可使用。", hostInstalled:"已找到该 CLI，提问和重绘由它执行。", hostBusy:"当前提问或重绘完成后可切换服务。",
   manage:"管理图卡", manageLocal:"更改保存在本机个人图库档案中。", managePreview:"查看原图", manageSearch:"搜索图卡", manageShow:"显示", manageVisible:"图库中", manageRemoved:"已移除", manageSelected:n=>"已选 "+n+" 张", manageRemove:"移除所选", manageRestore:"恢复所选", manageClose:"关闭图卡管理", manageEdit:"编辑", manageSave:"保存", manageBack:"返回", manageReset:"恢复原信息", manageTitleEn:"英文图名", manageTitleZh:"中文图名", manageIntroEn:"英文说明", manageIntroZh:"中文说明", manageHidden:n=>"已移除 "+n+" 张，可在「已移除」中恢复。", manageRestored:n=>"已恢复 "+n+" 张。", manageSaved:"已保存。", manageResetDone:"已恢复原始信息。",
@@ -110,7 +112,8 @@ const browserStarsKey="biofigure-atlas-stars";
 const renderSessionKey="biofigure-render-session";
 let stars=new Set(), starredOnly=false, libraryConnected=false, hostAvailable=false, checkingHost=localAtlas;
 let askRefs=[], asking=false, rendering=false, lastRenderJob=null, renderRequest=null, renderPoll=0;
-let hostStatus=null, hostSaving=false;
+let hostStatus=null, hostSaving=false, catalogAction=null, catalogNavigating=false;
+const galleryViewKey="biofigure-atlas-view";
 try { stars=new Set(JSON.parse(localStorage.getItem(browserStarsKey)||"[]")); } catch {}
 
 let lang="en", atlas, categories, featured=[], plates=[], current=0, currentFigure, category="all", limit=pageSize;
@@ -148,6 +151,7 @@ function setLanguage() {
   updateComparison();
   updateAgent();
   updateStars();
+  updateCatalogActions();
   $("detail-prev").setAttribute("aria-label",text().prev);
   $("detail-next").setAttribute("aria-label",text().next);
   sky?.translate(lang,text());
@@ -447,7 +451,7 @@ function fillDetail(row) {
     download.removeAttribute("download");
     download.target="_blank";download.rel="noopener noreferrer";
   }else{
-    download.download=row.id+(row.pdf?".pdf":".webp");
+    download.download=row.personal?(row.filename||row.id):(row.id+(row.pdf?".pdf":".webp"));
     download.removeAttribute("target");download.removeAttribute("rel");
   }
   $("detail-code").closest("section").hidden=Boolean(ref);
@@ -675,6 +679,7 @@ try {
   const directFigure=byId.get(params.get("figure"));
   if(categories.has(requestedType))category=requestedType;
   else if(directFigure)category=directFigure.category;
+  restoreGalleryView();
   setLanguage();
   if(directFigure){
     const selection=filteredRows.includes(directFigure)?filteredRows:[directFigure];
@@ -778,9 +783,10 @@ function renderAskRefs() {
 }
 function updateRenderControls() {
   updateHostSettings();
+  updateCatalogActions();
   for(const button of document.querySelectorAll(".execute-render"))
-    button.disabled=rendering||hostSaving||!hostAvailable||Boolean(button.dataset.started)||!button.dataset.hasTarget;
-  $("render-again").disabled=rendering||hostSaving||!hostAvailable||!lastRenderJob;
+    button.disabled=rendering||hostSaving||Boolean(catalogAction)||!hostAvailable||Boolean(button.dataset.started)||!button.dataset.hasTarget;
+  $("render-again").disabled=rendering||hostSaving||Boolean(catalogAction)||!hostAvailable||!lastRenderJob;
 }
 function updateAgent() {
   $("ask-close").setAttribute("aria-label",text().askClose);
@@ -796,7 +802,7 @@ function updateAgent() {
   $("agent-status").textContent=connection;
   updateHostSettings();
   $("agent-connect").hidden=hostAvailable;
-  $("ask-send").disabled=!hostAvailable||asking||hostSaving;
+  $("ask-send").disabled=!hostAvailable||asking||hostSaving||Boolean(catalogAction);
   $("ask-send").textContent=text()[asking?"thinking":"sendQuestion"];
   renderAskRefs();
   updateRenderControls();
@@ -859,12 +865,13 @@ function showProposedActions(result) {
       if(!instruction)return block;
       const targetLabel=node("label","",text().targetLabel);
       const target=node("select");
-      for(const id of ids)target.append(new Option(rows.get(id).chart[lang],id));
-      if(ids.includes(action.id))target.value=action.id;
+      const targetIds=ids.filter(id=>!rows.get(id).personal);
+      for(const id of targetIds)target.append(new Option(rows.get(id).chart[lang],id));
+      if(targetIds.includes(action.id))target.value=action.id;
       targetLabel.append(target);
       const button=node("button","primary action execute-render",text().execute);
       button.type="button";
-      if(ids.length)button.dataset.hasTarget="true";
+      if(targetIds.length)button.dataset.hasTarget="true";
       button.addEventListener("click",async()=>{
         const request={ids,instruction,target_id:target.value};
         if(!request.target_id){showGalleryError(text().missingTarget);return;}
@@ -872,6 +879,7 @@ function showProposedActions(result) {
         catch(error){showGalleryError(error.message);}
       });
       block.append(node("p","",instruction),targetLabel,button);
+      if(!targetIds.length)block.append(node("p","ask-hint",text().noEditableTarget));
     } else if(["star","unstar","add_reference","remove_reference"].includes(action.kind)&&ids.includes(action.id)) {
       const captions={star:"starAction",unstar:"unstarAction",add_reference:"saveReference",remove_reference:"removeReference"};
       const button=node("button","secondary action",text()[captions[action.kind]]+" · "+rows.get(action.id).chart[lang]);
@@ -896,7 +904,7 @@ function showProposedActions(result) {
 }
 $("ask-form").addEventListener("submit",async event=>{
   event.preventDefault();
-  if(!hostAvailable||asking||hostSaving)return;
+  if(!hostAvailable||asking||hostSaving||catalogAction)return;
   asking=true;updateAgent();showGalleryError();
   try {
     const result=await api("ask",{question:$("ask-question").value,ids:currentAskIds()});
@@ -929,7 +937,7 @@ function displayRender(job) {
   $("render-instruction").value="";
 }
 async function beginRender(request,button) {
-  if(rendering||hostSaving)return;
+  if(rendering||hostSaving||catalogAction)return;
   rendering=true;renderRequest=request;
   updateHostSettings();
   $("render-panel").hidden=false;
@@ -1101,8 +1109,9 @@ function returnToManager() {
   if(manager.open)$("manage-search").focus({preventScroll:true});
 }
 async function saveCuration(operation, message, done) {
-  if(managing||!localAtlas)return;
+  if(managing||!localAtlas||catalogAction)return;
   managing=true;
+  updateCatalogActions();
   refreshManageSelection();
   $("manage-save").disabled=$("manage-reset").disabled=true;
   showError($("manage-error"));
@@ -1117,6 +1126,7 @@ async function saveCuration(operation, message, done) {
     showError($("manage-error"),error.message);
   } finally {
     managing=false;
+    updateCatalogActions();
     $("manage-save").disabled=$("manage-reset").disabled=false;
     refreshManageSelection();
   }
@@ -1218,7 +1228,7 @@ function updateHostSettings() {
     const host=hostStatus?.hosts?.find(item=>item.id===option.value);
     if(host)option.textContent=host.label+(host.installed?"":" · "+text().hostNotInstalled);
   }
-  const busy=asking||rendering||Boolean(renderPoll)||hostSaving;
+  const busy=asking||rendering||Boolean(renderPoll)||hostSaving||Boolean(catalogAction);
   $("agent-host").disabled=$("agent-model").disabled=busy||!libraryConnected;
   $("agent-save").disabled=busy||!libraryConnected||!hostStatus?.hosts?.length;
   $("agent-save").textContent=text()[hostSaving?"savingAgent":"saveAgent"];
@@ -1260,7 +1270,7 @@ $("agent-api-clear").addEventListener("change",()=>{
 $("agent-model").addEventListener("input",settingsChanged);
 $("agent-settings-form").addEventListener("submit",async event=>{
   event.preventDefault();
-  if(!localAtlas||!libraryConnected||asking||rendering||renderPoll||hostSaving)return;
+  if(!localAtlas||!libraryConnected||asking||rendering||renderPoll||hostSaving||catalogAction)return;
   const host=$("agent-host").value;
   if(!hostStatus?.hosts?.some(item=>item.id===host))return;
   const model=$("agent-model").value.trim();
@@ -1284,4 +1294,89 @@ $("agent-settings-form").addEventListener("submit",async event=>{
     $("agent-api-key").value="";
     hostSaving=false;updateAgent();
   }
+});
+
+
+function catalogBusy() {
+  return asking||rendering||Boolean(renderPoll)||hostSaving||managing;
+}
+function updateCatalogActions() {
+  for(const id of ["personal-import","catalog-sync"]){
+    $(id).hidden=!localAtlas||!libraryConnected;
+    $(id).disabled=Boolean(catalogAction)||catalogBusy();
+    $(id).title=catalogBusy()?text().catalogBusy:id==="personal-import"?text().importImageHint:"";
+  }
+  $("personal-import").textContent=text()[catalogAction==="import"?"importingPersonal":"importPersonal"];
+  $("catalog-sync").textContent=text()[catalogAction==="sync"?"syncingOfficial":"syncOfficial"];
+}
+function saveGalleryView(message) {
+  const state={search:search.value,category,files:$("resource-filter").value,large:largeLayout,
+    stars:starredOnly,selected:[...selectedFigures.keys()],message};
+  try {sessionStorage.setItem(galleryViewKey,JSON.stringify(state));} catch {}
+}
+function restoreGalleryView() {
+  if(!localAtlas)return;
+  let state;
+  try {
+    state=JSON.parse(sessionStorage.getItem(galleryViewKey)||"null");
+    sessionStorage.removeItem(galleryViewKey);
+  } catch {return;}
+  if(!state||typeof state!=="object")return;
+  if(typeof state.search==="string")search.value=state.search.slice(0,1000);
+  if(categories.has(state.category)||state.category==="all")category=state.category;
+  if(["all","code","data","both"].includes(state.files))$("resource-filter").value=state.files;
+  starredOnly=state.stars===true;
+  if(Array.isArray(state.selected)){
+    selectedFigures.clear();
+    for(const id of state.selected)if(typeof id==="string"&&figureById.has(id))selectedFigures.set(id,figureById.get(id));
+  }
+  if(state.large===true){
+    largeLayout=true;grid.classList.add("large-grid");
+    $("layout-grid").setAttribute("aria-pressed","false");$("layout-large").setAttribute("aria-pressed","true");
+  }
+  if(typeof state.message==="string")showError($("catalog-action-status"),state.message);
+}
+$("personal-import").addEventListener("click",()=>{
+  if(!localAtlas||!libraryConnected||catalogBusy()||catalogAction)return;
+  $("personal-file").click();
+});
+$("personal-file").addEventListener("change",async()=>{
+  const file=$("personal-file").files?.[0];
+  $("personal-file").value="";
+  if(!file||!localAtlas||!libraryConnected||catalogBusy()||catalogAction)return;
+  showError($("catalog-action-error"));showError($("catalog-action-status"));
+  const types={png:"image/png",jpg:"image/jpeg",jpeg:"image/jpeg",webp:"image/webp"};
+  const extension=file.name.split(".").at(-1)?.toLowerCase();
+  const mime=file.type||types[extension];
+  if(!["image/png","image/jpeg","image/webp"].includes(mime)||file.size<1||file.size>20*1024*1024){
+    showError($("catalog-action-error"),text().invalidPersonalImage);return;
+  }
+  catalogAction="import";updateAgent();
+  showError($("catalog-action-status"),text().importingPersonal);
+  try {
+    const response=await fetch("./api/import",{method:"POST",headers:{"Content-Type":mime,"X-BioFigure-Filename":encodeURIComponent(file.name)},body:file});
+    let result;
+    try {result=await response.json();} catch {throw new Error(text().connectionError);}
+    if(!response.ok)throw new Error(result.error||response.statusText);
+    if(typeof result.id!=="string"||!result.id||result.id.length>256)throw new Error(text().connectionError);
+    saveGalleryView(text().importedPersonal);
+    const destination=new URL(location.href);destination.searchParams.set("figure",result.id);destination.hash="catalog";
+    catalogNavigating=true;location.assign(destination.href);
+  } catch(error) {
+    catalogNavigating=false;showError($("catalog-action-status"));showError($("catalog-action-error"),error.message);
+  } finally {if(!catalogNavigating){catalogAction=null;updateAgent();}}
+});
+$("catalog-sync").addEventListener("click",async()=>{
+  if(!localAtlas||!libraryConnected||catalogBusy()||catalogAction)return;
+  catalogAction="sync";updateAgent();
+  showError($("catalog-action-error"));showError($("catalog-action-status"),text().syncingOfficial);
+  try {
+    const result=await api("sync",{});
+    if(typeof result.changed!=="boolean"||!Number.isInteger(result.figures)||result.figures<0)throw new Error(text().connectionError);
+    const message=text()[result.changed?"syncedOfficial":"officialCurrent"](result.figures);
+    if(result.changed){saveGalleryView(message);catalogNavigating=true;location.reload();}
+    else showError($("catalog-action-status"),message);
+  } catch(error) {
+    catalogNavigating=false;showError($("catalog-action-status"));showError($("catalog-action-error"),error.message);
+  } finally {if(!catalogNavigating){catalogAction=null;updateAgent();}}
 });

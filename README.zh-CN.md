@@ -109,7 +109,7 @@ git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/
 
 连接设置支持 Codex、Claude Code、Google Antigravity、Gemini CLI、OpenCode、CodeBuddy CLI，以及 OpenAI 兼容、Anthropic、Gemini API。本机 CLI 可沿用其默认模型。个人 Google 账号可用 Antigravity（`agy`）。有 Gemini API Key 时也可直接选 Gemini API，填写模型名。API Key 只保存在本机档案，配置文件权限为 `0600`，网页只显示是否已保存。WorkBuddy 桌面安装与 CodeBuddy CLI 可用性分别检测。API 重绘需要 macOS `sandbox-exec` 或 Linux `bwrap` 运行脚本；缺失时显示原因。
 
-每个档案保留自己的本地示例快照，再次启动继续使用该快照。`--refresh-examples` 才显式更新它。不同部署通过 `BIOFIGURE_PERSONAL_DB` 配置各自的图录、偏好和输出目录。运行时只监听本机回环地址。使用方法见[个人图库](biofigure/references/personal-gallery.md)。
+本机图库启动时会检查官方图库更新。使用中也可点击「同步官方图库」，图片和绘图文件按需获取。离线仍可浏览已下载的目录和图。点击「导入个人图片」可添加 PNG、JPEG 或 WebP。官方图库更新时，个人图片、星标、图卡修改和偏好仍由各自的本机档案保存。不同部署通过 `BIOFIGURE_PERSONAL_DB` 配置各自的图录、偏好和输出目录。运行时只监听本机回环地址。使用方法见[个人图库](biofigure/references/personal-gallery.md)。
 
 ### 用喜欢的图做参考
 

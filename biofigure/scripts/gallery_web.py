@@ -12,6 +12,7 @@ from pathlib import Path
 import shutil
 import sqlite3
 import subprocess
+import sys
 import tempfile
 import threading
 from urllib.parse import unquote, urlsplit
@@ -26,6 +27,7 @@ PREFIX = "/BioFigure/"
 WEB = CLI.parents[1] / "web"
 API = PREFIX + "api/"
 MAX_ATTACHED_PREVIEWS = 12
+MAX_IMPORT_BYTES = 20 * 1024 * 1024
 ACTION_KINDS = ["add_reference", "remove_reference", "star", "unstar", "revision"]
 API_DEFAULTS = {"openai":"https://api.openai.com/v1", "anthropic":"https://api.anthropic.com/v1",
                 "gemini":"https://generativelanguage.googleapis.com/v1beta"}
@@ -54,6 +56,8 @@ ACTION_SCHEMA = {
 
 def gallery(server, *args):
     env = dict(os.environ, BIOFIGURE_GALLERY_DIR=str(server.site))
+    if profile := getattr(server, "profile", None):
+        env["BIOFIGURE_PERSONAL_DB"] = str(profile)
     result = subprocess.run([str(CLI), "gallery", *args], env=env, text=True,
                             capture_output=True, timeout=30, stdin=subprocess.DEVNULL)
     if result.returncode:
@@ -65,6 +69,41 @@ def public_ids(server, ids):
     if not isinstance(ids, list) or any(not isinstance(key, str) or key not in server.rows for key in ids):
         raise ValueError("Choose references from the current atlas")
     return list(dict.fromkeys(ids))
+
+
+def current_catalog(server):
+    catalog = json.loads((server.site / "gallery.json").read_text(encoding="utf-8"))
+    profile = getattr(server, "profile", None)
+    if profile is None:
+        return catalog
+    from gallery_personal import personal_rows
+    if any(row["id"].startswith("image-") for row in catalog["figures"]):
+        raise ValueError("The official gallery uses a reserved personal figure ID")
+    catalog["figures"] += personal_rows(profile)
+    catalog.setdefault("categories", []).append({"id":"personal", "label":{"en":"Personal figures", "zh":"个人图片"}})
+    server.rows = {row["id"]: row for row in catalog["figures"]}
+    return catalog
+
+
+def materialize(server, ids):
+    if server.online:
+        server.online.ensure_figures([key for key in ids if not server.rows[key].get("personal")])
+
+
+def sync_gallery(server, *, timeout=30):
+    if not server.online:
+        raise ValueError("Official gallery sync is unavailable in offline or custom-site mode")
+    if not server.host_lock.acquire(blocking=False):
+        raise HostBusy("The gallery is busy. Wait for the current operation to finish.")
+    try:
+        if server.ask_lock.locked() or server.renderer.lock.locked():
+            raise HostBusy("Wait for the current question or drawing to finish before syncing.")
+        previous = server.online.revision
+        server.online.prepare(only_if_changed=True, timeout=timeout)
+        current_catalog(server)
+        return {"changed": previous != server.online.revision, "figures": len(server.online.rows)}
+    finally:
+        server.host_lock.release()
 
 
 def curation_state(db):
@@ -125,13 +164,11 @@ def question(server, body):
     prompt = body.get("question")
     if not isinstance(prompt, str) or not prompt.strip() or len(prompt) > 4000:
         raise ValueError("Enter a question of up to 4,000 characters")
-    ids = public_ids(server, body.get("ids", []))
-    if server.online:
-        server.online.ensure_figures(ids)
-    curated = read_curation(server.curation)
-    if set(ids).intersection(curated["hidden"]):
-        raise ValueError("Some selected figures were removed. Choose references again.")
     with server.host_lock:
+        ids = public_ids(server, body.get("ids", []))
+        curated = read_curation(server.curation)
+        if set(ids).intersection(curated["hidden"]):
+            raise ValueError("Some selected figures were removed. Choose references again.")
         if not server.host_cli:
             raise RuntimeError("Configure an installed Agent CLI or an API connection first.")
         if not server.ask_lock.acquire(blocking=False):
@@ -142,12 +179,17 @@ def question(server, body):
             server.ask_lock.release()
             raise
     try:
+        materialize(server, ids)
         families = {server.rows[key]["category"] for key in ids}
         family = next(iter(families)) if len(families) == 1 else "gallery"
         context = gallery(server, "brief", "--family", family, "--", prompt, *ids)
         context["starred"] = []  # The browser supplies only the reference IDs the visitor chooses.
         previews = []
         for key in ids[:MAX_ATTACHED_PREVIEWS]:
+            if server.rows[key].get("personal"):
+                from gallery_personal import safe_personal_image
+                previews.append((key, safe_personal_image(server.profile, key)))
+                continue
             relative = Path(server.rows[key]["thumbnail"])
             if relative.is_absolute() or ".." in relative.parts:
                 continue
@@ -178,11 +220,13 @@ def question(server, body):
             "For ordinary questions return actions [].\n"
         )
         with tempfile.TemporaryDirectory(prefix="biofigure-question-") as tmp:
+            from gallery_personal import personal_preview
             folder = Path(tmp)
             materials = [server.renderer._source_path(item["url"]) for key in ids
                          for kind in ("code","data") for item in server.rows[key].get("resources",{}).get(kind,[])]
             result = host.run(instructions + json.dumps(context,ensure_ascii=False), ACTION_SCHEMA,
-                              folder, images=[image for _,image in previews], mode="ask",
+                              folder, images=[personal_preview(image, folder) if server.rows[key].get("personal") else image
+                                              for key,image in previews], mode="ask",
                               answer_path=folder/"answer.json", timeout=160, read_dirs=[path for path in materials if path])
         actions = [action for action in result["actions"]
                    if action["kind"] == "revision" or action["id"] in ids]
@@ -299,6 +343,8 @@ class GalleryHandler(SimpleHTTPRequestHandler):
     def end_headers(self):
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("X-Frame-Options", "DENY")
+        if urlsplit(self.path).path.removeprefix(PREFIX).lstrip("/").startswith(("assets/", "resources/")):
+            self.send_header("Cache-Control", "no-cache")
         super().end_headers()
 
     def send_json(self, result, status=HTTPStatus.OK):
@@ -330,7 +376,19 @@ class GalleryHandler(SimpleHTTPRequestHandler):
             return False
         data = (WEB/name).read_bytes()
         if name == "index.html":
-            catalog = json.loads((self.server.site/"gallery.json").read_text())
+            lock = getattr(self.server, "host_lock", None)
+            if lock is None:
+                catalog = current_catalog(self.server)
+            else:
+                with lock:
+                    catalog = current_catalog(self.server)
+            online = getattr(self.server, "online", None)
+            if online and online.revision:
+                stamp = f"?revision={online.revision[:16]}"
+                catalog["figures"] = [dict(row, **{
+                    field: row[field] + stamp for field in ("image", "thumbnail", "pdf")
+                    if row.get(field) and not urlsplit(row[field]).scheme and not row.get("personal")
+                }) for row in catalog["figures"]]
             token = b"__BIOFIGURE_CATALOG__"
             if data.count(token) != 1:
                 raise RuntimeError("The local gallery template is invalid")
@@ -345,8 +403,29 @@ class GalleryHandler(SimpleHTTPRequestHandler):
         return True
 
     def do_HEAD(self):
-        if not self.reject_hidden_or_foreign() and not self.send_local_ui(urlsplit(self.path).path,head=True):
+        if self.reject_hidden_or_foreign():
+            return
+        path = urlsplit(self.path).path
+        if path.startswith(API + "personal/"):
+            self.send_personal_image(path.removeprefix(API + "personal/"), head=True)
+        elif not self.send_local_ui(path,head=True):
             super().do_HEAD()
+
+    def send_personal_image(self, key, *, head=False):
+        from gallery_personal import safe_personal_image
+        try:
+            file = safe_personal_image(self.server.profile, key)
+            with file.open("rb") as handle:
+                self.send_response(HTTPStatus.OK)
+                self.send_header("Content-Type", mimetypes.guess_type(file.name)[0] or "application/octet-stream")
+                self.send_header("Content-Length", str(file.stat().st_size))
+                self.send_header("Cache-Control", "private, no-store")
+                self.send_header("Cross-Origin-Resource-Policy", "same-origin")
+                self.end_headers()
+                if not head:
+                    shutil.copyfileobj(handle, self.wfile)
+        except (FileNotFoundError, ValueError):
+            self.send_error(HTTPStatus.NOT_FOUND)
 
     def do_GET(self):
         if self.reject_hidden_or_foreign():
@@ -366,6 +445,8 @@ class GalleryHandler(SimpleHTTPRequestHandler):
                 self.send_json({**host_status(self.server),"stars":self.starred()})
             except (ValueError, OSError, subprocess.TimeoutExpired) as error:
                 self.send_json({"error": str(error)}, HTTPStatus.SERVICE_UNAVAILABLE)
+        elif path.startswith(API + "personal/"):
+            self.send_personal_image(path.removeprefix(API + "personal/"))
         elif path.startswith(API + "render/"):
             tail = path.removeprefix(API + "render/").split("/",2)
             try:
@@ -390,7 +471,7 @@ class GalleryHandler(SimpleHTTPRequestHandler):
             if self.server.online:
                 try:
                     relative = path.removeprefix(PREFIX) if path.startswith(PREFIX) else path.lstrip("/")
-                    self.server.online.ensure(relative or "index.html")
+                    self.server.online.ensure(relative or "index.html", allow_stale=True)
                 except (ValueError, FileNotFoundError):
                     self.send_error(HTTPStatus.NOT_FOUND)
                     return
@@ -409,24 +490,44 @@ class GalleryHandler(SimpleHTTPRequestHandler):
         path = urlsplit(self.path).path
         try:
             length = int(self.headers.get("Content-Length", "0"))
+            if path == API + "import":
+                if not 0 < length <= MAX_IMPORT_BYTES:
+                    raise ValueError("Choose an image up to 20 MiB")
+                from gallery_personal import import_personal
+                uploaded = self.rfile.read(length)
+                if len(uploaded) != length:
+                    raise ValueError("The image upload did not finish")
+                filename = unquote(self.headers.get("X-BioFigure-Filename", "Figure"))
+                with self.server.host_lock:
+                    result = import_personal(self.server.profile, filename, self.headers.get_content_type(), uploaded)
+                    current_catalog(self.server)
+                self.send_json(result)
+                return
             if not 0 < length <= 64_000 or self.headers.get_content_type() != "application/json":
                 raise ValueError("Expected a JSON request")
             body = json.loads(self.rfile.read(length))
             if not isinstance(body, dict):
                 raise ValueError("Expected a JSON object")
-            if path == API + "host":
+            if path == API + "sync":
+                result = sync_gallery(self.server)
+            elif path == API + "host":
                 result = change_host(self.server,body)
                 result["stars"] = self.starred()
             elif path == API + "render":
-                ids = public_ids(self.server,body.get("ids",[]))
-                if not ids:
-                    raise ValueError("Select a figure to redraw")
-                if set(ids).intersection(read_curation(self.server.curation)["hidden"]):
-                    raise ValueError("A selected figure has been removed")
-                if self.server.online:
-                    self.server.online.ensure_figures(ids)
                 with self.server.host_lock:
-                    result = self.server.renderer.start({**body,"ids":ids},self.server.rows)
+                    ids = public_ids(self.server,body.get("ids",[]))
+                    if not ids:
+                        raise ValueError("Select a figure to redraw")
+                    if set(ids).intersection(read_curation(self.server.curation)["hidden"]):
+                        raise ValueError("A selected figure has been removed")
+                    target = body.get("target_id") or (ids[0] if len(ids) == 1 else None)
+                    if target in ids and self.server.rows[target].get("personal"):
+                        raise ValueError("Personal images can be used as references. Choose a figure with plotting code and data to redraw.")
+                    materialize(self.server, ids)
+                    from gallery_personal import safe_personal_image
+                    rows = {key: ({**self.server.rows[key], "_private_image": safe_personal_image(self.server.profile, key)}
+                                  if self.server.rows[key].get("personal") else self.server.rows[key]) for key in ids}
+                    result = self.server.renderer.start({**body,"ids":ids},rows)
             elif path == API + "curation":
                 result = update_curation(self.server, body)
             elif path == API + "ask":
@@ -436,7 +537,7 @@ class GalleryHandler(SimpleHTTPRequestHandler):
                 enabled = body.get("starred")
                 if type(enabled) is not bool:
                     raise ValueError("Expected a star state")
-                if self.server.online:
+                if self.server.online and not self.server.rows[key].get("personal"):
                     self.server.online.ensure(self.server.rows[key]["image"])
                 gallery(self.server, "star" if enabled else "unstar", key)
                 result = {"stars": self.starred()}
@@ -487,7 +588,7 @@ def main():
         parser.error("Use --online separately from --site and --offline")
     custom_launch = any((args.site, args.online, args.offline, args.cache, args.outputs,
                          args.host, args.model, os.environ.get("BIOFIGURE_PERSONAL_DB")))
-    if args.open and args.port == 18807 and not custom_launch and gallery_running(args.port):
+    if args.open and args.port == 18807 and not custom_launch and gallery_running(args.port, sync=True):
         url = f"http://127.0.0.1:{args.port}{PREFIX}"
         print(f"BioFigure Gallery {url}", flush=True)
         webbrowser.open(url)
@@ -502,16 +603,26 @@ def main():
     elif args.online or args.site is None:
         from gallery_cache import OnlineGallery
         online = OnlineGallery(cache)
-        site = (online.prepare() if args.online or not (cache/"gallery.json").is_file() else online.load()).resolve()
+        if args.online or not (cache/"gallery.json").is_file():
+            site = online.prepare()
+        else:
+            try:
+                site = online.load()
+            except (OSError, ValueError):
+                site = online.prepare()
+            else:
+                try:
+                    online.prepare(only_if_changed=True, timeout=5)
+                except (OSError, ValueError, RuntimeError, HTTPException) as error:
+                    print(f"Official gallery sync unavailable. Using the local snapshot: {error}", file=sys.stderr)
     else:
         site = args.site.resolve()
-    rows = json.loads((site / "gallery.json").read_text())["figures"]
     with ThreadingHTTPServer(("127.0.0.1", args.port), functools.partial(GalleryHandler, directory=site)) as server:
         server.site = site
         server.profile = profile
         server.online = online
         server.curation = profile.with_name(profile.stem + "-gallery.sqlite")
-        server.rows = {row["id"]: row for row in rows}
+        current_catalog(server)
         server.host_file = profile.with_name(profile.stem+"-host.json")
         saved = json.loads(server.host_file.read_text()) if server.host_file.is_file() else {}
         name = args.host or saved.get("host","codex")
@@ -535,7 +646,7 @@ def main():
         server.serve_forever()
 
 
-def gallery_running(port):
+def gallery_running(port, *, sync=False):
     with closing(HTTPConnection("127.0.0.1", port, timeout=2)) as connection:
         try:
             connection.request("GET", API + "status")
@@ -543,9 +654,17 @@ def gallery_running(port):
             if response.status != 200:
                 return False
             status = json.loads(response.read(65536))
-            return isinstance(status, dict) and {"available", "hosts", "selected_host", "stars"} <= status.keys()
+            running = isinstance(status, dict) and {"available", "hosts", "selected_host", "stars"} <= status.keys()
         except (OSError, HTTPException, ValueError):
             return False
+        if running and sync:
+            try:
+                connection.request("POST", API + "sync", body=b"{}", headers={
+                    "Origin": f"http://127.0.0.1:{port}", "Content-Type": "application/json"})
+                connection.getresponse().read()
+            except (OSError, HTTPException):
+                pass  # The running gallery can still open while checking for updates.
+        return running
 
 
 if __name__ == "__main__":

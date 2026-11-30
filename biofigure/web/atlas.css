@@ -439,3 +439,8 @@ dialog[open] { animation: inspect-in .36s var(--ease) both; }
 @media(max-width:600px){.api-settings{grid-template-columns:minmax(0,1fr)}}
 
 @media(pointer:coarse){#agent-settings-form :is(input:not([type=checkbox]),select,button),.api-clear-key{min-height:48px}}
+
+.catalog-action-message {margin:0 0 12px;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+#catalog-action-error {color:#9b2638}
+#personal-import:disabled,#catalog-sync:disabled {opacity:.55;cursor:default}
+@media(max-width:600px){#personal-import,#catalog-sync{min-height:44px}}

@@ -130,8 +130,13 @@
         </div>
         <button class="secondary action" id="filter-stars" hidden type="button" aria-pressed="false"><span data-copy="starredOnly">Starred</span> <span id="star-count">0</span></button>
         <button class="secondary action" id="manage-open" type="button" data-copy="manage" hidden>Manage figures</button>
+        <button class="secondary action" id="personal-import" type="button" data-copy="importPersonal" hidden>Import personal image</button>
+        <input id="personal-file" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+        <button class="secondary action" id="catalog-sync" type="button" data-copy="syncOfficial" hidden>Sync official gallery</button>
         <button class="primary action" id="ask-open" hidden type="button" data-copy="askTitle">Ask BioFigure</button>
       </div>
+      <p id="catalog-action-status" class="catalog-action-message" role="status" hidden></p>
+      <p id="catalog-action-error" class="catalog-action-message" role="alert" hidden></p>
       <div class="compare-dock" id="compare-dock" hidden>
         <p id="compare-status" role="status"></p>
         <button class="secondary action" id="compare-ask" hidden type="button" data-copy="askSelected">Ask with selection</button>

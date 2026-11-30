@@ -99,7 +99,7 @@ The default URL is `http://127.0.0.1:18807/BioFigure/`. Select references, ask a
 
 Connection settings support Codex, Claude Code, Google Antigravity, Gemini CLI, OpenCode, CodeBuddy CLI, and OpenAI-compatible, Anthropic or Gemini APIs. Local CLIs can use their configured default models. For a personal Google account, use Antigravity (`agy`). If you have a Gemini API key, choose Gemini API and enter the model name. Keys stay in a local profile file with mode `0600`; the browser only receives a saved-key indicator. WorkBuddy desktop installation is checked separately from a working CodeBuddy CLI. API rendering requires macOS `sandbox-exec` or Linux `bwrap` to run scripts; a missing runtime is reported.
 
-Each profile keeps its own local example snapshot. Later starts use that snapshot. Use `--refresh-examples` to update it explicitly. Set `BIOFIGURE_PERSONAL_DB` to keep separate catalogues, preferences and output folders for different deployments. The server listens on loopback only. See the [personal gallery guide](biofigure/references/personal-gallery.md).
+The local gallery checks for new official figures when it starts. Use **Sync official gallery** to check again while it is open. Images and plotting files refresh on demand, and the last downloaded catalog is available without a connection. Use **Import personal image** to add PNG, JPEG or WebP references to your profile. Official updates preserve your personal images, favorites, edits and preferences. Set `BIOFIGURE_PERSONAL_DB` to keep separate catalogues, preferences and output folders for different deployments. The server listens on loopback only. See the [personal gallery guide](biofigure/references/personal-gallery.md).
 
 ### Draw from your own references
 

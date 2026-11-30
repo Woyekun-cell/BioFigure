@@ -46,6 +46,7 @@ class OnlineGalleryTests(unittest.TestCase):
         self.calls = []
         self.without_length = set()
         self.redirects = {}
+        self.validators = {}
         self.update_metadata()
         mocked = patch.object(gallery_cache, "urlopen", side_effect=self.open)
         mocked.start()
@@ -67,8 +68,10 @@ class OnlineGalleryTests(unittest.TestCase):
         self.calls.append(relative)
         if relative not in self.payloads:
             raise HTTPError(url, 404, "Not Found", {}, None)
-        return Response(self.payloads[relative], self.redirects.get(relative, url),
-                        content_length=relative not in self.without_length)
+        response = Response(self.payloads[relative], self.redirects.get(relative, url),
+                            content_length=relative not in self.without_length)
+        response.headers.update(self.validators.get(relative, {}))
+        return response
 
     def test_prepare_only_fetches_ui_then_selected_files_are_lazy_and_reused(self):
         self.assertEqual(self.gallery.prepare(), (self.root / "cache").resolve())
@@ -127,6 +130,46 @@ class OnlineGalleryTests(unittest.TestCase):
         for name, content in previous.items():
             self.assertEqual((self.gallery.cache / name).read_bytes(), content)
         self.assertEqual(list(self.gallery.cache.glob(".refresh-*")), [])
+
+    def test_validator_change_reloads_same_path_image_lazily_and_skips_matching_hashes(self):
+        self.gallery.prepare()
+        picture = self.gallery.ensure("assets/a.webp")
+        code = self.gallery.ensure("resources/a/code/draw.py")
+        prior = self.gallery.revision
+        self.payloads["assets/a.webp"] = b"updated image at the same URL"
+        self.validators["gallery.json"] = {"Last-Modified": "Wed, 01 Jan 2027 00:00:00 GMT"}
+        self.calls.clear()
+        self.gallery.prepare(only_if_changed=True)
+        self.assertNotEqual(self.gallery.revision, prior)
+        self.assertNotIn("assets/a.webp", self.calls)
+        self.assertEqual(picture.read_bytes(), b"original")
+        self.assertEqual(self.gallery.ensure("assets/a.webp").read_bytes(), self.payloads["assets/a.webp"])
+        self.gallery.ensure("resources/a/code/draw.py")
+        self.assertNotIn("resources/a/code/draw.py", self.calls)
+        self.assertEqual(code.read_bytes(), self.payloads["resources/a/code/draw.py"])
+        self.calls.clear()
+        self.gallery.prepare(only_if_changed=True)
+        self.assertEqual(self.calls, ["gallery.json", "index.html"])
+
+    def test_interrupted_publication_restores_the_prior_snapshot(self):
+        self.gallery.prepare()
+        prior = self.gallery.revision
+        self.catalog["figures"][0]["title"] = "New revision"
+        self.update_metadata()
+        replace = Path.replace
+
+        for failure in (OSError, KeyboardInterrupt):
+            def interrupt(path, destination):
+                if path.name == "index.html" and path.parent.name.startswith(".refresh-"):
+                    raise failure("interrupted publication")
+                return replace(path, destination)
+
+            with patch.object(Path, "replace", interrupt), self.assertRaises(failure):
+                self.gallery.prepare(only_if_changed=True)
+            restored = gallery_cache.OnlineGallery(self.gallery.cache)
+            restored.load()
+            self.assertEqual(restored.revision, prior)
+            self.assertNotIn("title", restored.rows["a"])
 
     def test_optional_ui_404_is_reported_but_referenced_ui_is_required(self):
         del self.payloads["sky.js"]

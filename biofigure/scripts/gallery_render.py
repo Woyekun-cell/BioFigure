@@ -116,8 +116,9 @@ class RenderJobs:
                     path = self._source_path(item["url"])
                     if path:
                         resources[kind].append({"name": item["name"], "path": str(path), "sha256": _digest(path)})
-            image = self._source_path(row["image"])
-            preview = self._source_path(row["thumbnail"])
+            private_image = row.get("_private_image")
+            image = private_image or self._source_path(row["image"])
+            preview = private_image or self._source_path(row["thumbnail"])
             context.append({"id": ident, "chart": row["chart"], "intro": row.get("intro", {}),
                             "simulated": bool(row.get("simulated")), "data_in_code": bool(row.get("data_in_code")),
                             "image": str(image), "image_sha256": _digest(image), "preview": str(preview),
@@ -217,7 +218,9 @@ class RenderJobs:
                 "The result is a preview awaiting the user's review, never an automatic replacement of the original. "
                 "The user's approved instruction follows:\n" + state["instruction"]
             )
-            previews = [row["preview"] for row in context[:12] if "preview" in row]
+            from gallery_personal import personal_preview
+            previews = [str(personal_preview(Path(row["preview"]), folder)) if row["id"].startswith("image-") else row["preview"]
+                        for row in context[:12] if "preview" in row]
             response = host.run(instruction, SCHEMA, folder, images=previews,
                                 mode="render", answer_path=answer, timeout=600,
                                 read_dirs=[Path(item["path"]) for row in context if "resources" in row

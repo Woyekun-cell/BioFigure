@@ -2,9 +2,11 @@
 import hashlib
 from html.parser import HTMLParser
 import json
+import os
 from pathlib import Path
 import re
 import tempfile
+import threading
 from urllib.error import HTTPError
 from urllib.parse import quote, unquote, urlsplit
 from urllib.request import Request, urlopen
@@ -75,6 +77,9 @@ class OnlineGallery:
         self.rows = {}
         self.warnings = []
         self._hashes = {}
+        self._lock = threading.RLock()
+        self.revision = None
+        self._revision_time = 0
 
     def _local(self, relative):
         target = (self.cache / relative).resolve()
@@ -82,13 +87,13 @@ class OnlineGallery:
             raise ValueError("The gallery path escapes its cache")
         return target
 
-    def _download(self, relative, destination, expected=None):
+    def _download(self, relative, destination, expected=None, timeout=30):
         url = self.base + quote(relative, safe="/")
         destination.parent.mkdir(parents=True, exist_ok=True)
         temporary = None
         try:
             request = Request(url, headers={"User-Agent": "BioFigure gallery cache", "Cache-Control": "no-cache"})
-            with urlopen(request, timeout=30) as response:
+            with urlopen(request, timeout=timeout) as response:
                 final, base = urlsplit(response.geturl()), urlsplit(self.base)
                 if ((final.scheme, final.netloc) != (base.scheme, base.netloc)
                         or not unquote(final.path).startswith(unquote(base.path))):
@@ -112,7 +117,9 @@ class OnlineGallery:
                     raise ValueError("The public gallery download is incomplete")
                 if expected and digest.hexdigest() != expected:
                     raise ValueError("The public gallery file does not match its published SHA-256")
+                validators = (response.headers.get("ETag"), response.headers.get("Last-Modified"))
             temporary.replace(destination)
+            return validators
         finally:
             if temporary is not None:
                 temporary.unlink(missing_ok=True)
@@ -143,7 +150,8 @@ class OnlineGallery:
         if not index.embedded or json.loads("".join(index.embedded)) != catalog:
             raise ValueError("The published gallery index and gallery.json differ. Retry after deployment completes.")
         rows = catalog.get("figures")
-        if not isinstance(rows, list) or any(not isinstance(row, dict) or not isinstance(row.get("id"), str) for row in rows):
+        if not isinstance(rows, list) or any(not isinstance(row, dict) or not isinstance(row.get("id"), str)
+                                             or row["id"].startswith("image-") for row in rows):
             raise ValueError("The published gallery contains invalid figure records")
         by_id = {row["id"]: row for row in rows}
         if len(by_id) != len(rows):
@@ -171,19 +179,33 @@ class OnlineGallery:
                 raise FileNotFoundError(f"The local gallery is missing a required UI file: {name}")
         self.rows, self.allowed, self._hashes = rows, allowed, hashes
         self.warnings = []
+        revision_file = self._local(".revision")
+        if revision_file.is_file():
+            self.revision = revision_file.read_text(encoding="ascii")
+            self._revision_time = revision_file.stat().st_mtime_ns
         return self.cache
 
-    def prepare(self) -> Path:
+    def prepare(self, *, only_if_changed=False, timeout=30) -> Path:
+        with self._lock:
+            return self._prepare(only_if_changed, timeout)
+
+    def _prepare(self, only_if_changed, timeout):
         self.cache.mkdir(parents=True, exist_ok=True)
         warnings = []
         with tempfile.TemporaryDirectory(prefix=".refresh-", dir=self.cache) as staging:
             stage = Path(staging)
+            fingerprint = hashlib.sha256()
             for name in ("gallery.json", "index.html"):
-                self._download(name, stage / name)
+                validators = self._download(name, stage / name, timeout=timeout)
+                fingerprint.update((stage / name).read_bytes())
+                fingerprint.update(json.dumps(validators).encode())
+            revision = fingerprint.hexdigest()
             by_id, allowed, hashes, references = self._catalog(stage)
+            if only_if_changed and revision == self.revision:
+                return self.cache
             for name in UI_FILES:
                 try:
-                    self._download(name, stage / name)
+                    self._download(name, stage / name, timeout=timeout)
                 except HTTPError as error:
                     error.close()
                     if error.code != 404 or name in references:
@@ -191,27 +213,68 @@ class OnlineGallery:
                     warnings.append(f"Published gallery file returned HTTP 404 and is not referenced by index.html: {name}")
                     continue
                 allowed.add(name)
-            for relative in allowed.intersection({"gallery.json", "index.html", *UI_FILES}):
-                target = self._local(relative)
-                target.parent.mkdir(parents=True, exist_ok=True)
-                (stage / relative).replace(target)
+            changed = revision != self.revision
+            updates = sorted(allowed.intersection({"gallery.json", "index.html", *UI_FILES}))
+            if changed:
+                (stage / ".revision").write_text(revision, encoding="ascii")
+                updates.append(".revision")
+            self._publish(stage, updates)
+            if changed:
+                self.revision = revision
+                self._revision_time = self._local(".revision").stat().st_mtime_ns
             self.rows, self.allowed, self._hashes = by_id, allowed, hashes
             self.warnings = warnings
         return self.cache
 
-    def ensure(self, path) -> Path:
+    def _publish(self, stage, updates):
+        backups = {}
+        for index, relative in enumerate(updates):
+            target = self._local(relative)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if target.is_file():
+                backup = stage / f".previous-{index}"
+                os.link(target, backup)
+                backups[relative] = backup
+        installed = []
+        try:
+            for relative in updates:
+                (stage / relative).replace(self._local(relative))
+                installed.append(relative)
+        except (OSError, KeyboardInterrupt):
+            for relative in reversed(installed):
+                if relative in backups:
+                    backups[relative].replace(self._local(relative))
+                else:
+                    self._local(relative).unlink(missing_ok=True)
+            raise
+
+    def ensure(self, path, *, allow_stale=False) -> Path:
+        with self._lock:
+            return self._ensure(path, allow_stale)
+
+    def _ensure(self, path, allow_stale):
         relative = _relative(path)
         if relative not in self.allowed:
             raise FileNotFoundError("The file is not in the current public gallery")
         target = self._local(relative)
         expected = self._hashes.get(relative)
         if target.is_file():
-            if not expected:
+            if not expected and (relative in ("gallery.json", "index.html", *UI_FILES)
+                                 or target.stat().st_mtime_ns >= self._revision_time):
                 return target
-            with target.open("rb") as source:
-                if hashlib.file_digest(source, "sha256").hexdigest() == expected:
-                    return target
-        self._download(relative, target, expected)
+            if expected:
+                with target.open("rb") as source:
+                    digest = hashlib.sha256()
+                    while chunk := source.read(1024 * 1024):
+                        digest.update(chunk)
+                    if digest.hexdigest() == expected:
+                        return target
+        try:
+            self._download(relative, target, expected)
+        except OSError:
+            if allow_stale and target.is_file() and not expected:
+                return target
+            raise
         return target
 
     def ensure_figures(self, ids):
