@@ -11,7 +11,7 @@
 [![Python compatible](https://img.shields.io/badge/Python-compatible-7D719B)](biofigure/renderer-registry.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-C97864)](LICENSE)
 
-[快速开始](#快速开始) · [开发版个人助手](#开发版里的个人绘图助手) · [中文手册](docs/HANDBOOK.zh-CN.md) · [设计来源](docs/DESIGN-SOURCES.md) · [在线图廊](https://woyekun-cell.github.io/BioFigure/) · [精选图廊](docs/GALLERY.md) · [版本下载](https://github.com/Woyekun-cell/BioFigure/releases) · [社区](https://github.com/Woyekun-cell/BioFigure/discussions)
+[快速开始](#快速开始) · [开发版个人助手](#开发版里的个人绘图助手) · [中文手册](docs/HANDBOOK.zh-CN.md) · [设计来源](docs/DESIGN-SOURCES.md) · [在线图廊](https://woyekun-cell.github.io/BioFigure/) · [安装本机图库](#安装本机图库) · [精选图廊](docs/GALLERY.md) · [版本下载](https://github.com/Woyekun-cell/BioFigure/releases) · [社区](https://github.com/Woyekun-cell/BioFigure/discussions)
 
 </div>
 
@@ -35,7 +35,27 @@
 
 ## 精选作品
 
-在线图谱支持按图型或绘图包检索、查看原尺寸图，也可以把两张图并排比较。打开图卡可查看该例公开的代码、绘图数据和来源。
+[**打开在线 BioFigure 图库**](https://woyekun-cell.github.io/BioFigure/)
+
+在线图库支持按图型或绘图包检索。打开图卡可查看原尺寸图和公开的代码、绘图数据及来源。
+
+### 安装本机图库
+
+本机图库可以并排比较图、收藏、导入自己的图片，也可以用 Ask BioFigure 提问。
+
+**macOS** 安装 Git 和 Python 3.10+ 后，把下面一行粘贴到「终端」。
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git "$HOME/Desktop/BioFigure" && git -C "$HOME/Desktop/BioFigure" sparse-checkout set biofigure && "$HOME/Desktop/BioFigure/Open BioFigure.command"
+```
+
+**Windows** 安装 Git for Windows 和 Python 3.10+ 后，把下面一行粘贴到 PowerShell。
+
+```powershell
+$biofigureDir = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure'; git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git $biofigureDir; if ($LASTEXITCODE -eq 0) { git -C $biofigureDir sparse-checkout set biofigure; if ($LASTEXITCODE -eq 0) { & (Join-Path $biofigureDir 'Open BioFigure.cmd') } }
+```
+
+命令会下载到桌面的 `BioFigure` 文件夹，并在默认浏览器打开图库。以后打开时，Mac 双击 `Open BioFigure.command`，Windows 双击 `Open BioFigure.cmd`。本机地址为 `http://127.0.0.1:18807/BioFigure/`。
 
 ### 多轨共线性与局部放大
 
@@ -95,23 +115,7 @@ python3 biofigure/scripts/run_public_example.py synteny --output-dir work/biofig
 
 ## 开发版里的个人绘图助手
 
-公开图库用于浏览图和来源资料。本机图库可选图、收藏、提问和重绘，收藏与偏好保存在各自的个人档案。
-
-macOS 需要 Git 和 Python 3.10 或更新版本。用一条命令安装到桌面并打开本机图库：
-
-```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git "$HOME/Desktop/BioFigure" && git -C "$HOME/Desktop/BioFigure" sparse-checkout set biofigure && "$HOME/Desktop/BioFigure/Open BioFigure.command"
-```
-
-图库会在默认浏览器打开。以后在桌面的 `BioFigure` 文件夹里双击 `Open BioFigure.command` 即可。首次运行会创建 Python 环境并获取示例目录，图片、代码和数据表按需缓存。macOS 或 Linux 上已下载的仓库也可运行 `sh biofigure/bin/gallery-local`。重绘需要所选图的绘图环境。
-
-Windows 用户安装 Git for Windows 和 Python 3.10+ 后，在 PowerShell 执行这一行。图库装到系统桌面的 `BioFigure` 文件夹：
-
-```powershell
-$biofigureDir = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure'; git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git $biofigureDir; if ($LASTEXITCODE -eq 0) { git -C $biofigureDir sparse-checkout set biofigure; if ($LASTEXITCODE -eq 0) { & (Join-Path $biofigureDir 'Open BioFigure.cmd') } }
-```
-
-以后双击桌面 `BioFigure` 文件夹里的 `Open BioFigure.cmd`。已有克隆可直接双击该文件。首次运行会安装 Python 依赖。
+按[本机图库安装步骤](#安装本机图库)启动。macOS 或 Linux 上已有仓库也可运行 `sh biofigure/bin/gallery-local`。重绘需要目标图的绘图环境。
 
 默认地址为 `http://127.0.0.1:18807/BioFigure/`。选择参考图后提问，选定方案并执行，可得到 PNG、PDF、可编辑脚本和检查文件，再基于结果继续修改。多图时指定要修改的主图。缺少原始脚本或数据时会提示补齐。运行 `gallery-web --offline` 可浏览已缓存材料，`--site` 可指定已有的本地示例目录。
 

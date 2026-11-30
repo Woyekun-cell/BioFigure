@@ -11,7 +11,7 @@
 [![Python compatible](https://img.shields.io/badge/Python-compatible-7D719B)](biofigure/renderer-registry.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-C97864)](LICENSE)
 
-[Quick start](#quick-start) · [Personal drawing tools](#personal-drawing-tools-in-development) · [English handbook](docs/HANDBOOK.en.md) · [Design sources](docs/DESIGN-SOURCES.md) · [Online gallery](https://woyekun-cell.github.io/BioFigure/) · [Gallery](docs/GALLERY.md) · [Releases](https://github.com/Woyekun-cell/BioFigure/releases) · [Community](https://github.com/Woyekun-cell/BioFigure/discussions)
+[Quick start](#quick-start) · [Personal drawing tools](#personal-drawing-tools-in-development) · [English handbook](docs/HANDBOOK.en.md) · [Design sources](docs/DESIGN-SOURCES.md) · [Online gallery](https://woyekun-cell.github.io/BioFigure/) · [Local gallery setup](#install-the-local-gallery) · [Gallery](docs/GALLERY.md) · [Releases](https://github.com/Woyekun-cell/BioFigure/releases) · [Community](https://github.com/Woyekun-cell/BioFigure/discussions)
 
 </div>
 
@@ -33,9 +33,27 @@ Statistical paths and source modes are chosen independently. Gallery admission s
 
 ## Explore the gallery
 
-[**Open the interactive BioFigure gallery →**](https://woyekun-cell.github.io/BioFigure/)
+[**Open the online BioFigure gallery →**](https://woyekun-cell.github.io/BioFigure/)
 
-Search by plot type or plotting package, inspect a figure at its original size, or put two figures side by side. Each entry links to the code, data and source notes available for that figure.
+Search by plot type or plotting package and inspect figures at their original size. Each entry links to the code, data and source notes available for that figure.
+
+### Install the local gallery
+
+The local gallery lets you compare figures, save favorites, import your own images, and use Ask BioFigure.
+
+**macOS.** Install Git and Python 3.10+, then paste this line into Terminal.
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git "$HOME/Desktop/BioFigure" && git -C "$HOME/Desktop/BioFigure" sparse-checkout set biofigure && "$HOME/Desktop/BioFigure/Open BioFigure.command"
+```
+
+**Windows.** Install Git for Windows and Python 3.10+, then paste this line into PowerShell.
+
+```powershell
+$biofigureDir = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure'; git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git $biofigureDir; if ($LASTEXITCODE -eq 0) { git -C $biofigureDir sparse-checkout set biofigure; if ($LASTEXITCODE -eq 0) { & (Join-Path $biofigureDir 'Open BioFigure.cmd') } }
+```
+
+The command downloads BioFigure to your Desktop and opens the gallery in your default browser. To reopen it, double-click `Open BioFigure.command` on Mac or `Open BioFigure.cmd` on Windows in the Desktop `BioFigure` folder. The gallery runs at `http://127.0.0.1:18807/BioFigure/`.
 
 ### Multitrack synteny with a detailed view
 
@@ -85,23 +103,7 @@ python3 -m pip install -r biofigure/requirements-python.txt
 
 ## Personal drawing tools in development
 
-The public gallery is for browsing figures and source materials. Select references, save personal favorites, and ask or revise figures in the local gallery. Your favorites and preferences are stored in your own profile.
-
-On macOS, run this line with Git and Python 3.10+ to install BioFigure on your Desktop and open the gallery:
-
-```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git "$HOME/Desktop/BioFigure" && git -C "$HOME/Desktop/BioFigure" sparse-checkout set biofigure && "$HOME/Desktop/BioFigure/Open BioFigure.command"
-```
-
-The gallery opens in your default browser. To reopen it, double-click `Open BioFigure.command` in the Desktop `BioFigure` folder. The first run creates a Python environment and fetches the example catalog. Images, code and tables are cached as you use them. On macOS or Linux, an existing checkout can also be started with `sh biofigure/bin/gallery-local`. Redrawing a figure also needs its plotting environment.
-
-On Windows, install Git for Windows and Python 3.10+, then run this line in PowerShell to install the local gallery in the Desktop `BioFigure` folder:
-
-```powershell
-$biofigureDir = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure'; git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git $biofigureDir; if ($LASTEXITCODE -eq 0) { git -C $biofigureDir sparse-checkout set biofigure; if ($LASTEXITCODE -eq 0) { & (Join-Path $biofigureDir 'Open BioFigure.cmd') } }
-```
-
-To reopen the gallery, double-click `Open BioFigure.cmd` in the Desktop `BioFigure` folder. It also starts an existing checkout. The first run installs the Python dependencies.
+Follow the [local gallery setup](#install-the-local-gallery). An existing checkout on macOS or Linux can also start with `sh biofigure/bin/gallery-local`. Redrawing a figure requires its plotting environment.
 
 The default URL is `http://127.0.0.1:18807/BioFigure/`. Select references, ask a question, then execute an approved plan to receive a PNG, PDF, editable scripts and a checks file. Continue editing from that result. With multiple references, choose the figure to modify. Missing source code or data prompts for the required materials. Use `gallery-web --offline` for cached materials, or `--site` for an existing local example directory.
 
