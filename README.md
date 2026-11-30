@@ -103,31 +103,56 @@ python3 -m pip install -r biofigure/requirements-python.txt
 
 ## Personal drawing tools in development
 
-Follow the [local gallery setup](#install-the-local-gallery). An existing checkout on macOS or Linux can also start with `sh biofigure/bin/gallery-local`. Redrawing a figure requires its plotting environment.
+Start with a figure you like. BioFigure uses it as a reference and gives you the PNG, PDF, and scripts to keep editing.
 
-The default URL is `http://127.0.0.1:18807/BioFigure/`. Select references, ask a question, then execute an approved plan to receive a PNG, PDF, editable scripts and a checks file. Continue editing from that result. With multiple references, choose the figure to modify. Missing source code or data prompts for the required materials. Use `gallery-web --offline` for cached materials, or `--site` for an existing local example directory.
+1. **Open the gallery.** Follow the [local gallery setup](#install-the-local-gallery). The default address is `http://127.0.0.1:18807/BioFigure/`.
+2. **Connect a model.** Choose a configured local CLI or enter your API key and model name in connection settings.
+3. **Describe the change you want.** Try “Use the panels from the first figure and overlay individual points like the second.” If you select several figures, say which one to edit. Review the plan before running it. The checks file accompanies the output.
 
-Connection settings support Codex, Claude Code, Google Antigravity, Gemini CLI, OpenCode, CodeBuddy CLI, and OpenAI-compatible, Anthropic or Gemini APIs. Local CLIs can use their configured default models. For a personal Google account, use Antigravity (`agy`). If you have a Gemini API key, choose Gemini API and enter the model name. Keys stay in the user's local profile. The file uses mode `0600` on macOS and Linux, and the browser only receives a saved-key indicator. On Windows, local CLI connections use native `.exe` programs on PATH. WorkBuddy desktop installation is checked separately from a working CodeBuddy CLI. API rendering requires macOS `sandbox-exec` or Linux `bwrap` to run scripts; a missing runtime is reported.
+| Connection | Options |
+| --- | --- |
+| Local CLI | Codex, Claude Code, Antigravity, Gemini CLI, OpenCode, CodeBuddy CLI |
+| API | OpenAI-compatible endpoints, Anthropic, Gemini |
 
-The local gallery checks for new official figures when it starts. Use **Sync official gallery** to check again while it is open. Images and plotting files refresh on demand, and the last downloaded catalog is available without a connection. Use **Import personal image** to add PNG, JPEG or WebP references to your profile. Official updates preserve your personal images, favorites, edits and preferences. Set `BIOFIGURE_PERSONAL_DB` to keep separate catalogues, preferences and output folders for different deployments. The server listens on loopback only. See the [personal gallery guide](biofigure/references/personal-gallery.md).
+<details>
+<summary>Startup commands, API keys, and platform requirements</summary>
+
+- **Local startup.** On macOS or Linux, run `sh biofigure/bin/gallery-local` from an existing checkout. Use `gallery-web --offline` for cached material or `--site` for an existing local example directory.
+- **CLI.** Use the configured default model. Personal Google accounts can use Antigravity (`agy`). On Windows, local connections use native `.exe` programs on PATH. The app checks WorkBuddy desktop and CodeBuddy CLI separately.
+- **API.** If you have a Gemini API key, choose Gemini API and enter the model name. Keys stay in the local profile. On macOS and Linux the file uses mode `0600`. The browser shows whether a key is saved. API rendering requires `sandbox-exec` on macOS or `bwrap` on Linux and reports a missing runtime.
+- **Redrawing.** Use the figure’s plotting environment. If source code or data is missing, the assistant asks you for it.
+
+</details>
+
+| Personal workflow | What you can do |
+| --- | --- |
+| Use your own references and preferences | Star figures and mark the details you like. BioFigure remembers how you use points, grids, and legends for each type of plot. |
+| Reuse a technique on new data | On hosts with background tasks, a feedback agent can inspect the design and try it on fresh data. |
+| Continue with another agent | Share the gallery index and preferences across hosts on the same machine. |
+| Edit in the browser | Adjust canvas size and margins. Recolor and relabel editable SVG elements, or swap data and tune tracks in the semicircular heatmap editor. Save the heatmap project to continue later. |
+
+<details>
+<summary>Personal gallery, preference learning, and shared use</summary>
 
 ### Draw from your own references
 
-Pick as many references as you like and describe the part you want to borrow. For example, “Use the panels from the first figure and overlay the individual points the way the second one does.” With no references selected, the assistant searches by research question and opens the figures and scripts it needs. You can import your own images, star a reference and tag what you like about it. Finished plots stay in the project directory unless you ask to save one to your personal gallery.
-
-For each plot family, BioFigure remembers how prominently you like the raw points to show, whether you use a grid, and where you put the legend. It looks at the last five distinct tasks with evidence for that setting. Three explicit requests for the same choice, or four tasks supporting it, make it the default for the next figure in that family, without a confirmation prompt. Revisions to one figure count once. Templates, journal rules and inherited defaults are excluded. You can set fonts, dimensions and group colors for a particular project. If the data call for a different design, the assistant explains why.
+- Select as many references as needed. With none selected, the assistant searches by research question and opens relevant figures and scripts. Import PNG, JPEG, or WebP files, star a reference, or tag a detail you like. Finished figures stay in the project directory until you ask to save one to your personal gallery.
+- The local gallery checks for updates at startup. Use **Sync official gallery** to check again. Images and plotting files load on demand. Downloaded material remains available offline. Official updates preserve local images, favorites, edits, and preferences.
+- Each preference uses the last five distinct tasks with relevant evidence. Three explicit requests for a setting or four tasks supporting it make it the default for the next figure of that type. Revisions count once. Templates, journal requirements, and inherited defaults are excluded. Projects can set their own fonts, dimensions, and group colors. The assistant explains when the data call for a different design.
 
 ### Reuse a technique on a new dataset
 
-Hosts that support background tasks can ask a feedback agent to review new references and corrections. It reads the figure and any available plotting code, identifies the fields each layer needs, then tries the technique on fresh data. A workflow that holds up on independent tasks can be reviewed for inclusion as a reusable Skill.
+The feedback agent reads the source figure and available code, identifies the fields for each layer, and tries the design on new data. Workflows validated on independent tasks can be reviewed for inclusion as reusable Skills.
 
-In a simulated time course, the agent borrowed layers from a longitudinal plot and a distribution plot. The new dataset had 86 observations from 18 individuals. Connecting only consecutive visits for the same individual produced 64 line segments, with breaks at missed visits. When the same 86 values were assigned to independent samples at each visit, the plot had zero individual segments. Group means and interquartile ranges stayed the same.
+In a simulated time course, 86 observations from 18 individuals produced 64 line segments between consecutive visits, with breaks at missed visits. Reassigning the same values to independent samples at each time point reduced the individual segments to zero and preserved the group means and interquartile ranges.
 
 ### Use the same gallery across agents
 
-The repository includes a small CLI. On one machine, different hosts can share a SQLite index of personal references and preferences. Codex has been tested for Skill discovery, and OpenCode has called the CLI through its shell. Claude Code setup is documented and awaits a live test. You can use the CLI to look up a preference, combine references or preview a time course. Adding it to your PATH is optional.
+Codex has been tested for Skill discovery. OpenCode has called the CLI through its shell. Claude Code setup is documented and awaits a live test. Add the CLI to PATH to look up preferences, combine references, or preview a time course. Hosts on one machine share a SQLite index. Use `BIOFIGURE_PERSONAL_DB` to separate catalogs, preferences, and output directories across deployments. The server listens on loopback.
 
-The browser editor lets you adjust the canvas and margins, and change colors or text in SVGs with editable elements. The semicircular heatmap has a dedicated editor where you can load your own data, adjust tracks, and save a project to revisit later.
+</details>
+
+[Personal gallery guide](biofigure/references/personal-gallery.md)
 
 ## Gallery by plot type
 
