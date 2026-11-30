@@ -4,7 +4,6 @@ from __future__ import annotations
 import argparse
 from contextlib import contextmanager
 from datetime import datetime, timezone
-import fcntl
 import hashlib
 import json
 import os
@@ -12,6 +11,11 @@ from pathlib import Path
 import re
 import tempfile
 import uuid
+
+try:
+    import fcntl
+except ImportError:
+    fcntl = None
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_STORE = ROOT / 'atlas' / 'feedback-learning'
@@ -43,7 +47,9 @@ def _id(value):
 
 
 def _store(store):
-    return Path(store) if store is not None else DEFAULT_STORE
+    if store is None:
+        store = os.environ.get('BIOFIGURE_FEEDBACK_STORE') or DEFAULT_STORE
+    return Path(store).expanduser()
 
 
 def _read(path):
@@ -68,12 +74,22 @@ def _write(path, value, *, exclusive=False):
 @contextmanager
 def _lock(store):
     store.mkdir(parents=True, exist_ok=True)
-    with (store / '.lock').open('a') as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    with (store / '.lock').open('a+b') as lock:
+        if fcntl is None:
+            import msvcrt
+
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK, 1)
+        else:
+            fcntl.flock(lock, fcntl.LOCK_EX)
         try:
             yield
         finally:
-            fcntl.flock(lock, fcntl.LOCK_UN)
+            if fcntl is None:
+                lock.seek(0)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
+            else:
+                fcntl.flock(lock, fcntl.LOCK_UN)
 
 
 def _validate_packet(packet, *, verify_evidence=True):

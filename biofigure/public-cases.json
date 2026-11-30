@@ -36,7 +36,7 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "f0ac0f1d03ea0805788c9927e57813fd6d49f0b5c44b7831fdcf1857361eb2b7",
+      "sha256": "b2dac2da4454e899ce024fbe7655e7a14e96b0ed9ff50b3d1d3826a26863f34e",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -1632,7 +1632,7 @@
     },
     {
       "path": "references/personal-style.md",
-      "sha256": "75c9fdc1de9fe989ace2cdc9f61fc6ad1c7fc44b697a7379fb2065515b602ecb",
+      "sha256": "65855d8fbc6cf1148d44c880fd9f3c40ae1089e143fff945e8ddf345d9a48297",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2255,7 +2255,7 @@
     },
     {
       "path": "scripts/prepare_figure.py",
-      "sha256": "91aa346f10178d2852d52c077f1938dcfac76ce7ba12c1e332eab4b08f30b1b7",
+      "sha256": "1c645484cff1c8489e707b8be155ea02c788824ae0817a92ad3ae2c2c2a53551",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2518,6 +2518,118 @@
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned official Python renderer or optional runtime dependency declaration; no external figure or research data bundled."
+    },
+    {
+      "path": "agents/feedback-learning.md",
+      "sha256": "83c40d5dc99f9d9b10c6b56a6232c95dde1e622364a4b1bbc16ac81c866278ec",
+      "role": "config",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "bin/biofigure",
+      "sha256": "a939c73a06995eafa984dd8a22a6e5852b1ddd03e4eefd3ea68e3daa059f561e",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "bin/gallery-local",
+      "sha256": "3182deeb61e4c04c683798fb37f3a45eb2b4dd21c801f69abb36f63e60b338ae",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "references/personal-gallery.md",
+      "sha256": "f5034205b4351d8ecc70c2ecf017d2efb1fa77f8c6f85281dc330660f515e934",
+      "role": "config",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "scripts/feedback_learning.py",
+      "sha256": "9048674e955d5b2cc492cab8c730521260f6d3108e0ea20bf2896d008877179f",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "scripts/personal_style.py",
+      "sha256": "41965b817b99f67009bca3728e706c61efd654e285c8cc8041c4fd83b50cebd3",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "scripts/personal_references.py",
+      "sha256": "45a6bf8fffdd9bac965dfddacefb84fbd513c194d990df184910aceb4db80a26",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "scripts/gallery_cache.py",
+      "sha256": "259a427cb1257c02c5a6b3bd022813e6477a82d9dff1e2247a589a9cd5ffd96a",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "scripts/gallery_web.py",
+      "sha256": "f4e7c89785b36486e7d1c7838069f2d1b3997dee170ba6205fb471039e0556b5",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "scripts/gallery_personal.py",
+      "sha256": "37d79721dfece36f5f54a8b1a59b9c76edc81f437083ddd0976aff2cd44b005d",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "scripts/gallery_render.py",
+      "sha256": "afc89471f6ffbafebc86f023fe17d4f22ac5684853e4247cf95b80a2ba53f978",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "scripts/agent_host.py",
+      "sha256": "4c7dfc7c7a27a21c205fcbdf2d38c0bcd10c681fd219e7a31edc3b8c2ebbe477",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "scripts/agent_api.py",
+      "sha256": "596eebcca63a93af5472ee139b5fa206d574ddc44bdae9ad4baa68e5c536883d",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "web/index.html",
+      "sha256": "f75b5daaa27952ca77c5ad1bcc55c2a86395cf968f5ac0cbf26e142336657d6d",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "web/atlas.js",
+      "sha256": "a0ba2c956e56b067b495c5f16bd743a4e505dd1078b5b525a959adfcdc568ed9",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
+    },
+    {
+      "path": "web/atlas.css",
+      "sha256": "f7b4c17721f3a4b79c18bf85d54e4c16d166f6bb3e47cdf2f7bb5d94cffa10de",
+      "role": "runtime",
+      "license": "MIT",
+      "origin": "BioFigure-owned local gallery and feedback runtime"
     }
   ],
   "distribution_exclusions": [

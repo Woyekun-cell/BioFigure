@@ -87,19 +87,19 @@ def featured_section(figures, destinations, english=False):
     return '\n'.join(lines) + '\n'
 
 
-def replace_showcase(text, section, english=False):
-    featured = '## Featured figures' if english else '## 精选作品'
-    gallery = '## Gallery by plot type' if english else '## 分类图廊'
+def replace_showcase(text, section, english=False, featured_fallback=''):
+    featured = ('## Featured figures', '## Explore the gallery') if english else ('## 精选作品',)
+    galleries = ('## Gallery by plot type',) if english else ('## 在线图廊分类', '## 分类图廊')
     areas = '## Research areas and plot types' if english else '## 适用领域与图型'
-    methods = '## Methods and quality checks' if english else '## 绘图方法'
-    if featured in text:
-        start, end = text.index(featured), text.index(areas)
-        text = text[:start] + text[end:]
-    if gallery in text:
-        start, end = text.index(gallery), text.index(methods)
-        text = text[:start] + text[end:]
+    for heading in galleries:
+        if heading + '\n' in text:
+            start = text.index(heading + '\n')
+            next_section = text.find('\n## ', start)
+            end = next_section + 1 if next_section != -1 else len(text)
+            return text[:start] + section + text[end:]
     location = text.index(areas)
-    return text[:location] + section + text[location:]
+    fallback = '' if any(heading + '\n' in text for heading in featured) else featured_fallback
+    return text[:location] + fallback + section + text[location:]
 
 def page_name(slug, number):
     return f'{slug}.md' if number == 1 else f'{slug}-{number}.md'
@@ -125,7 +125,8 @@ def generate():
                 assert (ROOT / row[key]).is_file(), row[key]
         for data_file in row.get('plot_data', []):
             assert (ROOT / data_file).is_file(), data_file
-    asset_paths = {str(p.relative_to(ROOT)) for p in (ROOT / 'docs/assets').rglob('*.png')}
+    gallery_dirs = {(ROOT / image).parent for image in images}
+    asset_paths = {path.relative_to(ROOT).as_posix() for folder in gallery_dirs for path in folder.glob('*.png')}
     assert images == asset_paths, f'Unlisted/missing images: {images ^ asset_paths}'
     files = {}
     total = len(figures)
@@ -191,7 +192,7 @@ def generate():
         index.append(f'| [{cat["title"]} / {cat["english"]}](gallery/{cat["slug"]}.md) | {count} |')
     index.append('\n[来源与权利](../NOTICE.md) · [复现与脚本存档](../biofigure/examples/archive-gallery/README.md) · [成图检查流程](../biofigure/references/benchmark-protocol.md)\n')
     files['docs/GALLERY.md'] = '\n'.join(index)
-    readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+    readme = (ROOT / 'README.zh-CN.md').read_text(encoding='utf-8')
     section = ['## 分类图廊\n',
                f'现有成图中精选 {heading}。同一细分图型只展示一张代表图，去除重复配色、数据集及历史版本；点击分类查看。\n',
                '从图形结构和科研用途出发挑选案例，附上代码、数据与参考来源，方便继续修改和复用。\n',
@@ -199,8 +200,8 @@ def generate():
     for cat, count, _ in nav_rows:
         section.append(f'| [{cat["title"]}](docs/gallery/{cat["slug"]}.md) | {count} |')
     section.append('\n[完整分类目录](docs/GALLERY.md) · [逐图清单与文件哈希](docs/gallery/catalog.csv)。复合图只归入一个主要类别，同类变体不重复展示。\n\n')
-    showcase = featured_section(figures, destinations) + '\n'.join(section)
-    files['README.md'] = replace_showcase(readme, showcase)
+    files['README.zh-CN.md'] = replace_showcase(readme, '\n'.join(section),
+                                                featured_fallback=featured_section(figures, destinations))
     english = (ROOT / 'README.en.md').read_text(encoding='utf-8')
     section_en = ['## Gallery by plot type\n',
                   f'The gallery selects **{total} figures in {len(categories)} categories**. Each visual subtype appears once; color-only, dataset-only and historical variants are omitted.\n',
@@ -209,8 +210,9 @@ def generate():
     for cat, count, _ in nav_rows:
         section_en.append(f'| [{cat["english"]}](docs/gallery/{cat["slug"]}.md) | {count} |')
     section_en.append('\nSee the [complete gallery index](docs/GALLERY.md) and [per-figure inventory](docs/gallery/catalog.csv). Composite figures appear in one primary category.\n\n')
-    showcase_en = featured_section(figures, destinations, english=True) + '\n'.join(section_en)
-    files['README.en.md'] = replace_showcase(english, showcase_en, english=True)
+    files['README.en.md'] = replace_showcase(english, '\n'.join(section_en), english=True,
+                                            featured_fallback=featured_section(figures, destinations, english=True))
+    files['README.md'] = files['README.en.md']
     fields = ['id', 'category', 'subtype', 'title', 'image', 'pdf', 'sha256', 'data_origin', 'historical', 'validation', 'note', 'origin_paths', 'scripts', 'plot_data', 'provenance']
     out = io.StringIO(newline='')
     writer = csv.DictWriter(out, fieldnames=fields, lineterminator="\n")

@@ -1,9 +1,11 @@
 import concurrent.futures
 import hashlib
 import json
+import os
 from pathlib import Path
 import sys
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
@@ -88,6 +90,29 @@ class FeedbackLearning(unittest.TestCase):
     def test_store_isolation(self):
         self.publish()
         self.assertEqual(m.retrieve(dict(case_id='CASE1'), Path(self.temp.name) / 'other'), [])
+
+    def test_store_environment_override_respects_explicit_store(self):
+        other = self.store / 'other'
+        with patch.dict(os.environ, {'BIOFIGURE_FEEDBACK_STORE': str(self.store)}):
+            self.publish()
+            self.assertEqual(len(m.retrieve(dict(case_id='CASE1'))), 1)
+            self.assertEqual(m.retrieve(dict(case_id='CASE1'), other), [])
+        self.assertEqual(m._store(None), Path(os.environ.get('BIOFIGURE_FEEDBACK_STORE')
+                                           or m.DEFAULT_STORE).expanduser())
+
+    def test_windows_lock_uses_same_first_byte_and_releases_on_error(self):
+        operations = []
+
+        def locking(fd, mode, nbytes):
+            operations.append((mode, os.lseek(fd, 0, os.SEEK_CUR), nbytes))
+
+        windows = SimpleNamespace(locking=locking, LK_LOCK=1, LK_UNLCK=0)
+        with patch.object(m, 'fcntl', None), patch.dict(sys.modules, {'msvcrt': windows}):
+            with self.assertRaisesRegex(RuntimeError, 'abort'):
+                with m._lock(self.store):
+                    self.assertEqual(operations, [(1, 0, 1)])
+                    raise RuntimeError('abort')
+        self.assertEqual(operations, [(1, 0, 1), (0, 0, 1)])
 
     def test_concurrent_enqueue_no_lost_records(self):
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:

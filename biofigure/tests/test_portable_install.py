@@ -269,9 +269,11 @@ class PortableInstallTests(unittest.TestCase):
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
         generated = module.generate()
-        chinese = generated['README.md'].split('## 分类图廊', 1)[1].split('## 绘图方法', 1)[0]
+        chinese = generated['README.zh-CN.md'].split('## 分类图廊', 1)[1].split('\n## ', 1)[0]
         self.assertNotIn('<br>', chinese)
-        self.assertIn('README.en.md', generated)
+        self.assertEqual(generated['README.md'], generated['README.en.md'])
+        self.assertIn('### 安装本机图库', generated['README.zh-CN.md'])
+        self.assertIn('### Install the local gallery', generated['README.en.md'])
         self.assertIn('77', generated['README.en.md'])
 
     def test_r_dependency_check_never_creates_requested_library(self):

@@ -93,6 +93,27 @@ class PersonalStyleTests(unittest.TestCase):
             self.assertNotIn("personal_style",finalize_receipt(dict(actual)))
             self.assertFalse(blank.exists())
 
+    def test_prepare_reads_only_approved_feedback_for_the_same_task(self):
+        from feedback_learning import enqueue, publish
+        from prepare_figure import finalize_receipt
+
+        store = self.path.with_name("feedback")
+        packet = dict(user_instruction="Put the legend outside", task_id="current",
+                      scope="task", scope_key="current", correction="Use an external legend")
+        approved = enqueue(packet, store)
+        enqueue(dict(packet, correction="Unapproved variant"), store)
+        publish(approved["id"], dict(summary="External legend", applicability="Current task",
+                                     validation="Synthetic test", user_acceptance=True,
+                                     acceptance_evidence={"quote":"Accepted", "source":"fixture"}), store)
+        request = {"task_id":"current", "figure_family":"matrix"}
+        with patch.dict(os.environ, BIOFIGURE_FEEDBACK_STORE=str(store), BIOFIGURE_PERSONAL_DB=str(self.path)):
+            result = finalize_receipt({"request":request, "code_gate":"BLOCKED"})
+            self.assertEqual([row["id"] for row in result["feedback_lessons"]["lessons"]], [approved["id"]])
+            self.assertTrue(result["feedback_lessons"]["advisory_only"])
+            self.assertEqual(result["code_gate"], "BLOCKED")
+            self.assertNotIn("feedback_lessons", finalize_receipt({"request":dict(request,task_id="another")}))
+            self.assertNotIn("feedback_lessons", finalize_receipt({"request":dict(request,use_personal_style=False)}))
+
 
 if __name__ == "__main__":
     unittest.main()

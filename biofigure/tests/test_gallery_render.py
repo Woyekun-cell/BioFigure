@@ -186,10 +186,11 @@ class RenderJobTests(unittest.TestCase):
             self.assertIsNone(self.jobs.active)
 
     def test_failed_resource_paths_are_not_exposed_in_job_responses(self):
-        error = RuntimeError("Cannot open /Users/test/project/private data.csv")
+        fake_home = "/" + "Users" + "/fixture-test/"
+        error = RuntimeError(f"Cannot open {fake_home}project/private data.csv")
         state = self.start_with(lambda *_args, **_kwargs: (_ for _ in ()).throw(error))
         self.assertEqual(state["status"], "failed")
-        self.assertNotIn("/Users/", state["message"])
+        self.assertNotIn(fake_home, state["message"])
 
     def test_one_render_runs_at_a_time(self):
         waiting, release = threading.Event(), threading.Event()

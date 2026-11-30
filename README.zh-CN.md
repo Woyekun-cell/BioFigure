@@ -269,7 +269,7 @@ DPM 气泡图与网络两案仅保留参考档案、第一方适配代码及[原
 
 ```bash
 python3 biofigure/scripts/audit_portable_install.py --distribution-root . --output work/release-audit.json
-python3 tools/build_gallery.py --check
+python3 tools/audit_public_release.py
 ```
 
 Skill 提供方法与检查流程，不改变模型参数，也不保证不同模型或推理档位得到相同结果。

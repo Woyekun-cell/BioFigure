@@ -257,7 +257,7 @@ The portable audit checks the complete distribution, declared runtime materials,
 
 ```bash
 python3 biofigure/scripts/audit_portable_install.py --distribution-root . --output work/release-audit.json
-python3 tools/build_gallery.py --check
+python3 tools/audit_public_release.py
 ```
 
 The Skill supplies methods and checks. It does not change model parameters or guarantee equivalent results across models or reasoning settings.

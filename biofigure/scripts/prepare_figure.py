@@ -9,6 +9,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import sqlite3
 import sys
 import uuid
 from pathlib import Path
@@ -45,6 +46,32 @@ DOMAIN_ALIASES = {
 
 
 def finalize_receipt(result: dict) -> dict:
+    result.pop('feedback_lessons', None)
+    result.pop('personal_style', None)
+    request = result.get('request') or {}
+    if (request and request.get('use_personal_style') is not False
+            and request.get('reference_mode') != 'reproduction'
+            and result.get('route', {}).get('reference_resolution') != 'specified-source'):
+        from feedback_learning import retrieve as retrieve_feedback
+        from personal_style import snapshot
+
+        # These are read-only suggestions. The science and rendering gates are unchanged.
+        context = dict(request)
+        selected = result.get('selected_reference_candidates', {}).get('planner_selected')
+        if selected:
+            context['selected_method_case_id'] = selected
+        try:
+            lessons = retrieve_feedback(context)
+            if lessons:
+                result['feedback_lessons'] = {'status': 'READ', 'advisory_only': True, 'lessons': lessons}
+        except (OSError, ValueError) as error:
+            result['feedback_lessons'] = {'status': 'UNAVAILABLE', 'advisory_only': True, 'lessons': [], 'reason': str(error)}
+        try:
+            taste = snapshot(request.get('figure_family'))
+            if taste['defaults'] or taste['starred']:
+                result['personal_style'] = dict(advisory_only=True, **taste)
+        except (OSError, sqlite3.Error) as error:
+            result['personal_style'] = {'status': 'UNAVAILABLE', 'advisory_only': True, 'reason': str(error)}
     result.pop('preparation_id', None)
     result.pop('planning_id', None)
     result.pop('invocation_id', None)

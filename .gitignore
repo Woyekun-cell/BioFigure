@@ -12,6 +12,7 @@ reproductions/
 docs/assets/gallery/sessionInfo-*.txt
 work/
 /biofigure/benchmark/evidence/
+/biofigure/atlas/feedback-learning/
 # Local reference archives and audit snapshots retain source/licensing evidence.
 /biofigure/library/
 /biofigure/benchmark/library/

@@ -47,3 +47,7 @@ python3 <Skill根>/scripts/prepare_figure.py request.yaml --output preparation-r
 - [文字](references/enforced-execution.md)：caption/footer/脚注、方法/阈值段落、AI备注移图外；标题授权/白名单不豁免。核到底边，缺`footer_absent`实际观察不交付。
 
 交付保留输入、plot data、脚本/配置、PDF、环境/QC；分别报告科学、执行、视觉、来源与用户验收。旧PASS不迁移；源码学习、固定复跑、原图复现和新输入迁移分别记录，不升级档案资格。
+
+## 个人图库与反馈
+
+[图库](references/personal-gallery.md)与[学习](agents/feedback-learning.md)。反馈仅作建议。
