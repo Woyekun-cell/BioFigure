@@ -140,6 +140,11 @@ function setLanguage() {
   renderSkillUpdate();
   document.documentElement.lang=lang==="en"?"en":"zh-CN";
   document.title="BioFigure · "+text().title;
+  const shortcut=$("editable-abstracts");
+  if(shortcut){
+    shortcut.textContent=lang==="zh"?"打开可编辑图形摘要 →":"Open editable graphical abstracts →";
+    shortcut.search="?lang="+lang;
+  }
   document.querySelectorAll("[data-copy]").forEach(el=>{el.textContent=text()[el.dataset.copy];});
   $("language").textContent=lang==="en"?"中文":"English";
   $("language").lang=lang==="en"?"zh-CN":"en";
@@ -405,6 +410,46 @@ function publisherLink(url,label) {
   link.href=url;link.target="_blank";link.rel="noopener noreferrer";
   return link;
 }
+function appendEditableLinks(source,row,vector) {
+  const base=(row.personal ? new URL("./",document.baseURI) : new URL("https://woyekun-cell.github.io/BioFigure/"));
+  const studio=new URL("figures/graphical-abstracts/",base);
+  const resolve=value=>{
+    if(typeof value!=="string"||!value.trim())return null;
+    try{
+      const url=new URL(value,base);
+      return ["https:","http:"].includes(url.protocol) ? url : null;
+    }catch{return null;}
+  };
+  const svg=resolve(vector.svg);
+  if(!svg)return;
+  const inGallery=url=>url.origin===base.origin && url.pathname.startsWith(base.pathname);
+  const explicit=resolve(vector.viewer)||resolve(vector.review);
+  const oldStudio=new URL("review/graphical-abstracts/",base);
+  const shared=!explicit || [studio.pathname,oldStudio.pathname].includes(explicit.pathname)&&explicit.origin===studio.origin;
+  let preview=explicit||svg;
+  if(!row.personal&&shared&&inGallery(svg)){
+    studio.searchParams.set("view","figure");
+    studio.searchParams.set("lang",lang);
+    studio.hash=/^ga-\d+$/i.test(row.id)?row.id.toUpperCase():row.id;
+    preview=studio;
+  }
+  const zh=lang==="zh";
+  const links=node("p");
+  links.append(publisherLink(preview.href,zh?"打开可编辑图":"Open editable figure"));
+  function addFile(url,ext,label){
+    if(!url)return;
+    const a=node("a","",label);
+    a.href=url.href;a.download=row.id+"."+ext;
+    links.append(" · ",a);
+  }
+  const mixed=vector.kind==="mixed";
+  addFile(svg,"svg",mixed?(zh?"下载含原始观测图层的 SVG":"Download editable SVG with original image fields"):(zh?"下载可编辑 SVG":"Download editable SVG"));
+  addFile(resolve(vector.pptx),"pptx",zh?"下载可编辑 PPTX":"Download editable PPTX");
+  addFile(resolve(vector.drawio),"drawio",zh?"下载 draw.io 源文件":"Download draw.io source");
+  const attribution=resolve(vector.attribution);
+  if(attribution)links.append(" · ",publisherLink(attribution.href,zh?"署名与改编说明":"Attribution and changes"));
+  source.append(links);
+}
 function fillDetail(row) {
   const ref=row.reference;
   const currentImage=$("detail-image");
@@ -460,7 +505,9 @@ function fillDetail(row) {
   $("detail-code").closest("section").hidden=Boolean(ref);
   $("detail-data").closest("section").hidden=Boolean(ref);
   const source=$("detail-source");
-  source.hidden=!ref;
+  const vector=row.editable;
+  source.replaceChildren();
+  source.hidden=!ref&&!vector?.svg;
   if(ref){
     const credit=node("p","",ref.credit+" · "+ref.journal+" · "+ref.year);
     const sources=node("p");
@@ -470,6 +517,10 @@ function fillDetail(row) {
       sources.append(" · ",publisherLink(ref.license,"CC "+license+" 4.0"));
     }
     source.replaceChildren(node("h3","",text().source),credit,sources);
+  }
+  if(vector?.svg){
+    appendEditableLinks(source,row,vector);
+    source.hidden=!source.childElementCount;
   }
   const data=row.resources.data;
   $("data-title").textContent=data.length&&data.every(item=>item.origin==="synthetic")?

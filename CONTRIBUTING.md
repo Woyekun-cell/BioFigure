@@ -27,3 +27,9 @@ Do not submit patient identifiers, unpublished research data, access tokens, res
 
 维护者会按科学正确性、可复现性、版面质量、来源许可和维护成本评估建议。参考图用于提取视觉原则，提交者仍需提供来源链接并遵守原始许可。<br>
 Maintainers evaluate proposals for scientific correctness, reproducibility, layout quality, source licensing, and maintenance cost. Reference figures may guide visual principles; contributors must still provide source links and respect the original license.
+
+## 可编辑图卡 / Editable gallery figures
+
+在公开图廊的 `gallery.json` 中沿用普通图卡字段，给卡片加上 `editable.svg`，填入相对图廊根目录的矢量文件路径。图廊和共用编辑页都会读取这条记录。若卡片预览和高清原图不同，另填 `editable.original`；有署名文件或原生幻灯片时可填 `editable.attribution` 和 `editable.pptx`。用稳定的卡片 ID 打开详情并点击 **Open editable figure**，检查原图、对象组和下载。后续新增案例沿用这套版式。
+
+For a published gallery card, set `editable.svg` in `gallery.json` to its SVG path relative to the gallery root. **Open editable figure** opens the shared editor for that card. Set `editable.original` when the full-size original differs from the card image. The same record can link credits and a source deck through `editable.attribution` and `editable.pptx`.
