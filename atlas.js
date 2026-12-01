@@ -13,7 +13,7 @@ const copy = {
     catalogHeading:"Explore the atlas", catalogIntro:"Find a chart type, figure name, or plotting package.", inspect:"Inspect figure", reviewFiles:"View code and data",
     guideTitle:"From an example to your own figure.",
     guideIntro:"BioFigure is an open-source skill for designing, drawing and reviewing figures in biological research.",
-    readDocs:"Read the documentation", footerLine:"An open atlas for biological research figures.",
+    installOrUpdate:"Local edition", readDocs:"Read the documentation", footerLine:"An open atlas for biological research figures.",
     guideSteps:[
       ["Find a reference","Start with your data","Choose a chart by the relationship you need to show. Start with matrices, genomic tracks, or groups of samples."],
       ["Inspect the figure","Read the figure at full size","Check the labels, scales, and panel alignment. Open a published example and switch to its original dimensions."],
@@ -41,7 +41,7 @@ const copy = {
     catalogHeading:"探索图库", catalogIntro:"按图型、图名或绘图包检索。", inspect:"查看大图", reviewFiles:"查看代码和数据",
     guideTitle:"从图例到自己的科研图。",
     guideIntro:"BioFigure 是用于生物科研图设计、绘制和审查的开源技能。",
-    readDocs:"阅读文档", footerLine:"开放的生物科研图谱。",
+    installOrUpdate:"本机版", readDocs:"阅读文档", footerLine:"开放的生物科研图谱。",
     guideSteps:[
       ["找图例","从数据关系出发","按需要表达的关系选图。可以先看矩阵、基因组轨道或样本分组。"],
       ["看细节","用原始尺寸查看","核对标注、刻度和面板对齐。打开图例，可以切换到原始尺寸。"],
