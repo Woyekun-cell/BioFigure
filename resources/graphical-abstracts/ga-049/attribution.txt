@@ -6,3 +6,4 @@ Licence of the source and this adaptation: https://creativecommons.org/licenses/
 Changes: Redrawn as named SVG groups and live text using the graphical abstract as a layout reference.
 Vector adaptation: BioFigure.
 Reference copy: https://curis.ku.dk/ws/files/554045681/1-s2.0-S193459092600144X-main.pdf (PDF page 2).
+Editable edition: Biological units are grouped, and labels are real SVG text and native PowerPoint text.

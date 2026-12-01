@@ -5,3 +5,4 @@ Graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC12784972.1/gkaf1
 Licence of the source and this adaptation: https://creativecommons.org/licenses/by/4.0/
 Changes: Publisher vector paths regrouped and labels restored as editable text.
 Vector adaptation: BioFigure.
+Editable edition: Biological units are grouped, and labels are real SVG text and native PowerPoint text.
