@@ -26,6 +26,7 @@ button { cursor: pointer; }
 button:disabled { cursor: default; }
 a { color: inherit; text-underline-offset: .2em; }
 img { display: block; max-width: 100%; }
+img.atlas-preview { background-repeat: no-repeat; background-position: center; background-size: contain; }
 [hidden] { display:none!important; }
 :focus-visible { outline: 2px solid #2767d0; outline-offset: 4px; }
 ::selection { color: var(--ink); background: #c8deff; }
@@ -171,7 +172,7 @@ dialog[open] { animation: inspect-in .36s var(--ease) both; }
 .zoom[aria-pressed="true"] { background: #daeaff; }
 .zoom:disabled { opacity: .5; }
 .detail-figure { display: grid; place-items: center; margin: 0; padding: 12px; }
-.detail-figure img { width: 100%; max-height: calc(100dvh - 115px); object-fit: contain; }
+.detail-figure img { width: 100%; height: auto; max-height: calc(100dvh - 115px); object-fit: contain; }
 .detail-figure.actual-size { display: block; max-height: calc(100dvh - 100px); overflow: auto; overscroll-behavior: contain; }
 .detail-figure.actual-size img { width: auto; max-width: none; max-height: none; }
 .detail-copy { min-width: 0; padding: 47px 17px 18px; border-left: 1px solid var(--line); background: #edf4ff; }
@@ -265,6 +266,18 @@ dialog[open] { animation: inspect-in .36s var(--ease) both; }
 }
 
 .gallery-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
+.file-tools { display: inline-flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
+.file-tools select { min-width: 0; }
+.category-gallery { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 38px; padding: 5px 12px; border: 1px solid #174cae; border-radius: 7px; background: #174cae; color: white; font-size: 14px; font-weight: 650; white-space: nowrap; text-decoration: none; }
+.category-gallery[hidden] { display: none; }
+.category-gallery:hover { background: #123e90; }
+@media (max-width: 600px) {
+  .gallery-tools:has(.category-gallery:not([hidden])) { display: grid; grid-template-columns: minmax(0,1fr) auto; }
+  .gallery-tools:has(.category-gallery:not([hidden])) #category-mobile { max-width: 100%; width: 100%; }
+  .gallery-tools:has(.category-gallery:not([hidden])) .file-tools { grid-column: 1 / -1; grid-row: 2; }
+  .gallery-tools:has(.category-gallery:not([hidden])) .layout-controls { grid-column: 2; grid-row: 1; }
+  .category-gallery { min-height: 42px; }
+}
 .resource-filter, .layout-controls { border: 1px solid #bed0e7; border-radius: 7px; background: #fff; color: #2c476c; }
 .resource-filter { min-height: 38px; padding: 4px 7px; max-width: 100%; font-size: 13px; }
 .layout-controls { display: inline-flex; margin-left: auto; padding: 2px; }
@@ -307,3 +320,10 @@ dialog[open] { animation: inspect-in .36s var(--ease) both; }
 #detail-source p + p { margin-top: 5px; }
 #download[hidden], #detail-zoom[hidden] { display: none; }
 
+
+/* A shared figure link can paint the requested artwork before its metadata arrives. */
+#detail.initial-detail .detail-nav,
+#detail.initial-detail .zoom,
+#detail.initial-detail .detail-copy > :not(h2) {visibility:hidden}
+#detail.initial-detail .detail-figure img {max-width:100%;max-height:100%;object-fit:contain}
+a.card {color:inherit;text-decoration:none}

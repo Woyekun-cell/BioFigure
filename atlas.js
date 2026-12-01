@@ -2,7 +2,7 @@
 const copy = {
   en:{
     editableAbstracts:"Editable gallery",
-    title:"Figure Atlas", skip:"Skip to figures", catalog:"Atlas", allFiles:"Any files", withCode:"With plotting code", withData:"With plot data",
+    title:"Figure Atlas", skip:"Skip to figures", catalog:"Gallery", allFiles:"Any files", withCode:"With plotting code", withData:"With plot data",
     withBoth:"With code and data", galleryLayout:"Gallery layout", fileFilter:"Filter by available files", gridMode:"Grid", largeMode:"Large",
     skyIntro:"A figure atlas for genomics and multi-omics.",
     skyDescription:"Open a figure for available code and data.",
@@ -88,11 +88,64 @@ function icon(name) {
   use.setAttribute("href","#i-"+name);el.append(use);
   return el;
 }
+// Keep the card, its detail view and the featured strip on the same cached preview.
+const fullPreviewIndex = window.biofigureCardPreviewsReady;
+let previewIndexSettled = !fullPreviewIndex;
+if (fullPreviewIndex) {
+  const finish = () => { previewIndexSettled = true; };
+  fullPreviewIndex.then(finish, finish);
+}
+function setPreviewImage(image, row) {
+  const source = row.thumbnail || row.image;
+  if (!source) return;
+  image.dataset.figure = row.id;
+  image.dataset.thumbnail = source;
+  image.decoding = "async";
+  const commit = () => {
+    if (image.dataset.figure !== row.id || image.dataset.thumbnail !== source) return;
+    const record = window.biofigureCardPreviews?.figures?.[row.id];
+    const preview = record?.[0] === source ? record : null;
+    const size = preview ? preview.slice(2,4) : row.size;
+    if (size?.[0] > 0 && size?.[1] > 0) {
+      image.width = size[0];
+      image.height = size[1];
+    }
+    const miniature = preview?.[4] ? "data:image/webp;base64," + preview[4] : "";
+    image.style.backgroundImage = miniature ? 'url("' + miniature + '")' : "";
+    image.classList.toggle("atlas-preview", Boolean(miniature));
+    const url = preview ? "card-previews/" + preview[1] : source;
+    image.onerror = () => {
+      // A new or interrupted preview may be unavailable. Keep the real miniature
+      // visible and avoid silently fetching the full-resolution scientific figure.
+      if (image.getAttribute("src") === url && source !== url &&
+          source !== row.image && source !== row.editable?.original) {
+        image.src = source;
+      } else {
+        image.onerror = null;
+        if (miniature) image.src = miniature;
+      }
+    };
+    if (image.getAttribute("src") !== url) image.src = url;
+  };
+  const known = window.biofigureCardPreviews?.figures?.[row.id];
+  if (known?.[0] === source || previewIndexSettled) {
+    commit();
+    if (!known?.[4] && !previewIndexSettled) {
+      fullPreviewIndex.then(() => {
+        if (image.isConnected && !image.complete && window.biofigureCardPreviews?.figures?.[row.id]?.[4]) commit();
+      });
+    }
+  } else {
+    fullPreviewIndex.then(() => { if (image.isConnected) commit(); },
+                          () => { if (image.isConnected) commit(); });
+  }
+}
 function setLanguage() {
   document.documentElement.lang=lang==="en"?"en":"zh-CN";
   document.title="BioFigure · "+text().title;
-  const abstractsLink=$("editable-abstracts");
-  if(abstractsLink)abstractsLink.search="?view=gallery&lang="+lang;
+  for(const link of [$("editable-abstracts"),$("category-gallery")]){
+    if(link)link.search="?view=gallery&lang="+lang;
+  }
   document.querySelectorAll("[data-copy]").forEach(el=>{el.textContent=text()[el.dataset.copy];});
   $("language").textContent=lang==="en"?"中文":"English";
   $("language").lang=lang==="en"?"zh-CN":"en";
@@ -114,7 +167,7 @@ function setLanguage() {
     button.type="button";button.dataset.index=i;
     button.setAttribute("aria-label",row.chart[lang]);
     button.title=row.chart[lang];
-    const image=node("img");image.alt="";image.loading="lazy";image.decoding="async";image.src=row.thumbnail;
+    const image=node("img");image.alt="";image.loading="lazy";setPreviewImage(image,row);
     const caption=node("span","thumb-caption");
     caption.append(node("strong","",row.chart[lang]),node("span","",label(row.category)));
     button.append(image,caption);
@@ -125,7 +178,7 @@ function setLanguage() {
   updatePlayback();
   $("plates").replaceChildren(...plates.map(row=>card(row,plates)));
   categoryNav();render();showGuide(guideStep,false);
-  if(detail.open)fillDetail(currentFigure);
+  if(detail.open && currentFigure)fillDetail(currentFigure);
 }
 function show(index,direction) {
   current=(index+featured.length)%featured.length;
@@ -137,12 +190,14 @@ function show(index,direction) {
   $("featured").setAttribute("aria-label",text().open+" — "+row.chart[lang]);
   for(const button of $("thumbs").children)
     button.setAttribute("aria-current",String(Number(button.dataset.index)===current));
-  if(previous?.getAttribute("src")===row.thumbnail)return;
+  if(previous?.dataset.figure===row.id && previous.dataset.thumbnail===(row.thumbnail||row.image))return;
   animation?.cancel();
   const stage=$("featured");
   stage.querySelector(".stage-outgoing")?.remove();
   const image=node("img");
-  image.id="featured-image";image.alt="";image.fetchPriority=previous?"auto":"high";image.src=row.thumbnail;
+  image.id="featured-image";image.alt="";
+  if(!previous)image.fetchPriority="high";
+  setPreviewImage(image,row);
   if(previous)previous.replaceWith(image);
   else stage.prepend(image);
   showcase.style.setProperty("--position",(current+1)/featured.length);
@@ -246,8 +301,8 @@ function packageTags(packages) {
 function card(row, source, eager=false) {
   const button=node("button","card action");button.type="button";
   const media=node("span","card-media");
-  if(row.thumbnail){
-    const image=node("img");image.alt="";image.loading=eager?"eager":"lazy";image.decoding="async";image.src=row.thumbnail;
+  if(row.thumbnail||row.image){
+    const image=node("img");image.alt="";image.loading=eager?"eager":"lazy";setPreviewImage(image,row);
     media.append(image);
   }else{
     media.append(node("span","publisher-note",row.intro[lang]));
@@ -262,6 +317,7 @@ function card(row, source, eager=false) {
   return entry;
 }
 function render({append=false,motion=false}={}) {
+  $("category-gallery").hidden=category!=="graphical-abstracts";
   const words=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const fileFilter=$("resource-filter").value;
   const rows=filteredRows=atlas.figures.filter(row=>{
@@ -271,7 +327,7 @@ function render({append=false,motion=false}={}) {
     if(!words.length)return true;
     const ref=row.reference;
     const metadata=ref?[ref.doi,ref.credit,String(ref.year),...ref.tags]:[];
-    const terms=[row.title.en,row.title.zh,row.chart.en,row.chart.zh,...row.packages,...metadata,
+    const terms=[row.id,row.title.en,row.title.zh,row.chart.en,row.chart.zh,...row.packages,...metadata,
       ...row.categories.flatMap(id=>Object.values(categories.get(id)))].join(" ").toLowerCase();
     return words.every(word=>terms.includes(word));
   });
@@ -364,26 +420,35 @@ function fillDetail(row) {
   const currentImage=$("detail-image");
   const figure=$("detail-figure");
   const zoom=$("detail-zoom");
-  zoom.hidden=!row.thumbnail;
-  if(!row.thumbnail){
+  const thumbnail=row.thumbnail||row.image;
+  const originalUrl=row.editable?.original||row.image;
+  zoom.hidden=!thumbnail;
+  if(!thumbnail){
     figure.classList.remove("actual-size");
     figure.removeAttribute("tabindex");
     zoom.disabled=true;
     zoom.setAttribute("aria-pressed","false");
-    const original=publisherLink(ref.original,imageLabel);
-    original.className="secondary action";
-    original.append(icon("link"));
-    figure.replaceChildren(original);
-  } else if(currentImage?.dataset.figure===row.id) {
+    figure.replaceChildren();
+    if(ref?.original){
+      const original=publisherLink(ref.original,imageLabel);
+      original.className="secondary action";
+      original.append(icon("link"));
+      figure.append(original);
+    }
+  } else if(currentImage?.dataset.figure===row.id && currentImage.dataset.thumbnail===thumbnail &&
+            currentImage.dataset.originalUrl===(originalUrl||"")) {
     currentImage.alt=row.chart[lang];
   } else {
     const preview=node("img");
-    preview.id="detail-image";preview.dataset.figure=row.id;
-    preview.alt=row.chart[lang];preview.src=row.thumbnail;
+    preview.id="detail-image";preview.alt=row.chart[lang];
+    preview.dataset.originalUrl=originalUrl||"";
+    preview.fetchPriority="high";
+    setPreviewImage(preview,row);
     figure.classList.remove("actual-size");
     figure.removeAttribute("tabindex");
     figure.scrollTo(0,0);
-    zoom.disabled=!(row.editable?.original||row.image);
+    zoom.disabled=!originalUrl;
+    zoom.querySelector("span").textContent=text().zoom;
     zoom.removeAttribute("aria-busy");
     zoom.setAttribute("aria-pressed","false");
     figure.replaceChildren(preview);
@@ -446,7 +511,7 @@ function showDetail(index) {
 function openDetail(row, source) {
   detailRows=source;
   showDetail(detailRows.indexOf(row));
-  detail.showModal();
+  if(!detail.open)detail.showModal();
   detail.scrollTop=0;
   updatePlayback();
 }
@@ -463,7 +528,7 @@ $("category-nav").addEventListener("click",event=>{
   const button=event.target.closest("button[data-category]");if(button)chooseCategory(button.dataset.category);
 });
 $("category-mobile").addEventListener("change",event=>chooseCategory(event.target.value));
-$("resource-filter").addEventListener("change",()=>{limit=pageSize;render({motion:true});});
+$("resource-filter").addEventListener("change",()=>{limit=pageSize;if(atlas)render({motion:true});});
 function setGalleryLayout(large) {
   if(largeLayout===large)return;
   largeLayout=large;
@@ -513,11 +578,15 @@ if (!("closedBy" in HTMLDialogElement.prototype)) {
 }
 $("detail-prev").addEventListener("click",()=>showDetail(detailIndex-1));
 $("detail-next").addEventListener("click",()=>showDetail(detailIndex+1));
+let zoomSequence=0;
+const originalLoads=new WeakMap();
 $("detail-zoom").addEventListener("click",async()=>{
+  const ticket=++zoomSequence;
   const figure=$("detail-figure"), zoom=$("detail-zoom"), preview=$("detail-image");
   if(!preview)return;
   const enlarge=zoom.getAttribute("aria-pressed")!=="true";
   zoom.setAttribute("aria-pressed",String(enlarge));
+  zoom.querySelector("span").textContent=text().zoom;
   if(!enlarge){
     zoom.removeAttribute("aria-busy");
     figure.classList.remove("actual-size");figure.removeAttribute("tabindex");figure.scrollTo(0,0);
@@ -525,20 +594,33 @@ $("detail-zoom").addEventListener("click",async()=>{
   }
   if(!preview.dataset.original){
     zoom.setAttribute("aria-busy","true");
-    const full=new Image();
-    full.src=currentFigure.editable?.original||currentFigure.image;
-    try{await full.decode();}catch{
-      if(preview.isConnected){zoom.removeAttribute("aria-busy");zoom.setAttribute("aria-pressed","false");}
+    let loading=originalLoads.get(preview);
+    if(!loading){
+      const original=new Image();
+      original.src=preview.dataset.originalUrl;
+      loading=original.decode().then(()=>original);
+      originalLoads.set(preview,loading);
+    }
+    let full;
+    try{full=await loading;}catch{
+      originalLoads.delete(preview);
+      if(ticket===zoomSequence && preview.isConnected){
+        zoom.removeAttribute("aria-busy");zoom.setAttribute("aria-pressed","false");
+        zoom.querySelector("span").textContent=lang==="zh"?"重试原图":"Retry original";
+      }
       return;
     }
-    if(!detail.open||!preview.isConnected||zoom.getAttribute("aria-pressed")!=="true")return;
+    if(ticket!==zoomSequence || !detail.open || !preview.isConnected)return;
     full.id=preview.id;full.dataset.figure=preview.dataset.figure;full.dataset.original="true";full.alt=preview.alt;
+    full.dataset.originalUrl=preview.dataset.originalUrl;
+    full.dataset.thumbnail=preview.dataset.thumbnail;
     preview.replaceWith(full);
     zoom.removeAttribute("aria-busy");
   }
   figure.classList.add("actual-size");figure.tabIndex=0;
 });
 detail.addEventListener("keydown",event=>{
+  if(!currentFigure)return;
   if(event.altKey||event.metaKey||event.ctrlKey||$("detail-figure").classList.contains("actual-size")||detailRows.length<2)return;
   const direction=event.key==="ArrowRight"?1:event.key==="ArrowLeft"?-1:0;
   if(direction){event.preventDefault();showDetail(detailIndex+direction);}
@@ -622,6 +704,7 @@ function mountCatalog(data) {
     if(sky)sky.setRows(skyRows);
     else sky=window.createAtlasSky({
       rows:skyRows,
+      setPreviewImage,
       open:row=>openDetail(row,skyRows),
       overlayOpen:()=>detail.open,
       reduced:reduce,
@@ -630,11 +713,16 @@ function mountCatalog(data) {
     showcase.hidden=!featured.length;
     $("editorial").hidden=!plates.length;
     current=featured.length?current%featured.length:0;
+    if(window.biofigureDismissedFigure===pendingFigure)pendingFigure=null;
     const directFigure=byId.get(pendingFigure), requestedType=initialParams.get("type");
     if(initial&&categories.has(requestedType))category=requestedType;
     else if(directFigure)category=directFigure.category;
     else if(!categories.has(category))category="all";
-    if(detail.open) {
+    if(detail.classList.contains("initial-detail")){
+      detail.classList.remove("initial-detail");
+      if(!directFigure && detail.open)detail.close();
+    }
+    if(detail.open && currentFigure) {
       const active=byId.get(currentFigure.id);
       if(active){
         detailRows=detailRows.map(row=>byId.get(row.id)).filter(Boolean);
@@ -660,22 +748,21 @@ function mountCatalog(data) {
 }
 
 async function startPublicAtlas(){
+  // Older exported galleries may still contain their own embedded catalog.
   const snapshot=$("atlas-data")?.textContent.trim();
   if(snapshot){
-    try{mountCatalog(JSON.parse(snapshot));}catch(error){console.warn("Could not open the embedded catalog.",error);}
+    try{mountCatalog(JSON.parse(snapshot));}catch(error){console.warn("Invalid embedded catalog.",error);}
   }
-  if(location.protocol==="http:"||location.protocol==="https:"){
-    try{
-      const response=await fetch("./gallery.json",{cache:"no-cache",signal:AbortSignal.timeout(15000)});
-      if(!response.ok)throw new Error("HTTP "+response.status);
-      const body=(await response.text()).trim();
-      if(!atlas||body!==snapshot){
-        const current=JSON.parse(body);
-        if(!["figures","categories","featured","editorial"].every(key=>Array.isArray(current?.[key])))throw new Error("Invalid gallery catalog");
-        mountCatalog(current);
-      }
-    }catch(error){console.warn("Could not refresh the public catalog.",error);}
+  try{
+    const current=await window.biofigureCatalogReady || (!atlas && await window.biofigureOfflineCatalog?.());
+    if(current && ["figures","categories","featured","editorial"].every(key=>Array.isArray(current[key]))){
+      mountCatalog(current);
+      if(!snapshot)$("atlas-data").textContent=JSON.stringify(current);
+    }
+  }catch(error){console.warn("Could not open the figure catalog.",error);}
+  if(!atlas){
+    if(detail.classList.contains("initial-detail") && detail.open)detail.close();
+    empty.textContent=text().error;empty.hidden=false;
   }
-  if(!atlas){empty.textContent=text().error;empty.hidden=false;}
 }
 startPublicAtlas();

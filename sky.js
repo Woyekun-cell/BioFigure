@@ -1,5 +1,5 @@
 "use strict";
-window.createAtlasSky = function ({rows, open, overlayOpen, reduced}) {
+window.createAtlasSky = function ({rows, open, overlayOpen, reduced, setPreviewImage}) {
   const sky = document.getElementById("sky");
   const canvas = document.getElementById("sky-canvas");
   const context = canvas.getContext("2d");
@@ -35,9 +35,12 @@ window.createAtlasSky = function ({rows, open, overlayOpen, reduced}) {
       const float = element.firstElementChild;
       const face = float.firstElementChild;
       const image = face.querySelector("img");
-      if (image.dataset.thumbnail !== row.thumbnail) {
-        image.dataset.thumbnail = row.thumbnail;
-        image.src = row.thumbnail;
+      if (image.dataset.thumbnail !== (row.thumbnail || row.image)) {
+        if (setPreviewImage) setPreviewImage(image, row);
+        else {
+          image.dataset.thumbnail = row.thumbnail || row.image;
+          image.src = image.dataset.thumbnail;
+        }
       }
       const name = element.querySelector(".sky-model-name");
       return {row, element, float, face, name, lift:0, depth:0, offset:0, velocity:0};
