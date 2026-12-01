@@ -1,6 +1,7 @@
 "use strict";
 const copy = {
   en:{
+    editableAbstracts:"Open editable graphical abstracts →",
     title:"Figure Atlas", skip:"Skip to figures", catalog:"Atlas", allFiles:"Any files", withCode:"With plotting code", withData:"With plot data",
     withBoth:"With code and data", galleryLayout:"Gallery layout", fileFilter:"Filter by available files", gridMode:"Grid", largeMode:"Large",
     skyIntro:"A figure atlas for genomics and multi-omics.",
@@ -29,6 +30,7 @@ const copy = {
     count:n=>n===1?"1 figure":n+" figures", types:n=>n+" chart types", zoom:"Original size"
   },
   zh:{
+    editableAbstracts:"打开可编辑图形摘要 →",
     title:"科研图谱", skip:"跳到图库", catalog:"图库", allFiles:"不限文件", withCode:"有绘图代码", withData:"有绘图数据",
     withBoth:"有代码和数据", galleryLayout:"图库布局", fileFilter:"按可用文件筛选", gridMode:"网格", largeMode:"大图",
     skyIntro:"基因组与多组学图谱。",
@@ -69,6 +71,8 @@ let filteredRows=[], detailRows=[], detailIndex=0;
 let lang="en", atlas, categories, featured=[], plates=[], current=0, currentFigure, category="all", limit=pageSize;
 let play=!reduce.matches, onScreen=false, timer, animation, meterAnimation, startPoint, lastSwipe=-Infinity;
 try { if (localStorage.getItem("biofigure-atlas-lang")==="zh") lang="zh"; } catch {}
+const linkedLanguage=new URLSearchParams(location.search).get("lang");
+if(linkedLanguage==="en"||linkedLanguage==="zh")lang=linkedLanguage;
 let guideStep=0;
 const label=id=>id==="all"?text().all:categories.get(id)[lang];
 function node(tag, name, value) {
@@ -87,6 +91,8 @@ function icon(name) {
 function setLanguage() {
   document.documentElement.lang=lang==="en"?"en":"zh-CN";
   document.title="BioFigure · "+text().title;
+  const abstractsLink=$("editable-abstracts");
+  if(abstractsLink)abstractsLink.search="?lang="+lang;
   document.querySelectorAll("[data-copy]").forEach(el=>{el.textContent=text()[el.dataset.copy];});
   $("language").textContent=lang==="en"?"中文":"English";
   $("language").lang=lang==="en"?"zh-CN":"en";
@@ -380,7 +386,13 @@ function fillDetail(row) {
       const vector=row.editable;
       const zh=lang==="zh";
       const links=node("p");
-      const preview=publisherLink(vector.viewer||vector.review||vector.svg,zh?"打开可编辑图":"Open editable figure");
+      const viewer=vector.viewer||vector.review;
+      const url=new URL(viewer||vector.svg,document.baseURI);
+      if(viewer){
+        url.searchParams.set("view","figure");
+        url.searchParams.set("lang",lang);
+      }
+      const preview=publisherLink(url.href,zh?"打开可编辑图":"Open editable figure");
       const download=node("a","",vector.kind==="mixed"
         ? (zh?"下载含原始观测图层的 SVG":"Download editable SVG with original image fields")
         : (zh?"下载可编辑 SVG":"Download editable SVG"));
@@ -430,6 +442,11 @@ function openDetail(row, source) {
 }
 $("language").addEventListener("click",()=>{
   lang=lang==="en"?"zh":"en";try{localStorage.setItem("biofigure-atlas-lang",lang);}catch{}
+  const url=new URL(location.href);
+  if(url.searchParams.has("lang")){
+    url.searchParams.set("lang",lang);
+    history.replaceState(history.state,"",url);
+  }
   setLanguage();
 });
 $("category-nav").addEventListener("click",event=>{
