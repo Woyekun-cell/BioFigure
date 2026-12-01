@@ -1,0 +1,7 @@
+C · p53 reveals principles of chromatin remodeling and enhancer activation
+Martin Fischer, Robert Schwarz, Konstantin Riege, Silke Förste, Katjana Schwab, Elina Wiechens, Alena van Bömmel, Steve Hoffmann (2025). Nucleic Acids Research.
+Article: https://doi.org/10.1093/nar/gkaf465
+Published graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC12143595.1/gkaf465figgra1.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Source vector elements regrouped and labels made independently editable.
+Source PDF: https://pmc-oa-opendata.s3.amazonaws.com/PMC12143595.1/PMC12143595.1.pdf#page=1

@@ -1,0 +1,7 @@
+D · Early microglia progenitors colonize the embryonic CNS via integrin-mediated migration from the pial surface
+Philippe Petry, Alexander Oschwald, Simon Merkt, Thien-Ly Julia Dinh, Geoffroy Andrieux, Cylia Crisand, Hannah Botterer, Elisa Nent, Neil Paterson, Monique Havermans, Roman Sankowski, Oliver Schilling, Melanie Boerries, Lukas Amann, Olaf Groß, Andreas Schlitzer, Marco Prinz, Tim Lämmermann, Katrin Kierdorf (2025). Developmental Cell.
+Article: https://doi.org/10.1016/j.devcel.2025.08.012
+Published graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S1534580725005325-fx1_lrg.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Graphical abstract reconstructed as editable groups and text.
+Source PDF: https://pure.mpg.de/pubman/item/item_3673724_2/component/file_3673860/10.1016_j.devcel.2025.08.012.pdf#page=1

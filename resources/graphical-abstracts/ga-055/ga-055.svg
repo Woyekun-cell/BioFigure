@@ -1,0 +1,196 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 996 996" width="996" height="996" font-family="Arial, Helvetica, sans-serif">
+  <title>Endothelial-zippering proceeds by sensing heartbeat-driven force through cadherin-6 during heart-vessel connection in zebrafish</title>
+  <desc>Object-level vector reconstruction for review. Source: https://doi.org/10.1016/j.devcel.2025.10.011.</desc>
+  <rect x="0" y="0" width="996" height="996" fill="white" stroke-width="1" />
+  <g id="E-title">
+    <text x="498" y="62" font-family="Arial" font-size="47" font-weight="700" text-anchor="middle" fill="#080808" id="E-text-involvement-of-cadherin-6">Involvement of Cadherin-6</text>
+    <text x="498" y="117" font-family="Arial" font-size="47" font-weight="700" text-anchor="middle" fill="#080808" id="E-text-during-ec-zippering">during EC-Zippering</text>
+  </g>
+  <g id="E-endocardial-transformation-heading">
+    <text x="38" y="204" font-family="Arial" font-size="43" font-weight="400" text-anchor="start" fill="#141414" id="E-text-1">1.</text>
+    <text x="86" y="204" font-family="Arial" font-size="43" font-weight="400" text-anchor="start" fill="#f93fee" id="E-text-endocardial-sheet">Endocardial-sheet</text>
+    <text x="446" y="204" font-family="Arial" font-size="43" font-weight="400" text-anchor="start" fill="#141414" id="E-text-transformation">transformation</text>
+  </g>
+  <g id="E-developmental-time-arrow">
+    <path d="M 77,282 L 830.0,282.0" fill="none" stroke="#9b9b9b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M850,282 l-25.0,-14.0 l-0.0,28.0 Z" fill="#9b9b9b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-embryo-stage-1">
+    <g id="E-embryo-outline-1" transform="translate(174 254) scale(1 1)">
+      <path d="M-12,0 C-45,3 -65,14 -70,47 C-77,73 -76,93 -61,107 C-52,115 -42,119 -39,134 C-33,147 -47,156 -67,177 C-89,201 -102,229 -103,255 C-103,289 -85,310 -62,328 C-42,343 -29,354 -25,376 L26,376 C24,352 39,344 57,328 C81,307 98,278 98,245 C99,212 82,184 62,166 C48,153 38,140 44,127 C49,118 71,110 76,94 C81,73 71,61 69,41 C65,18 47,4 28,1 C15,-2 2,-2 -12,0Z" fill="#e8e8e8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-days-post-fertilization-1">
+      <text x="174" y="322" font-family="Arial" font-size="40" font-weight="400" text-anchor="middle" fill="#080808" id="E-text-2-5-dpf">2.5 dpf</text>
+    </g>
+  </g>
+  <g id="E-embryo-stage-2">
+    <g id="E-embryo-outline-2" transform="translate(445 241) scale(0.91 1.03)">
+      <path d="M-12,0 C-45,3 -65,14 -70,47 C-77,73 -76,93 -61,107 C-52,115 -42,119 -39,134 C-33,147 -47,156 -67,177 C-89,201 -102,229 -103,255 C-103,289 -85,310 -62,328 C-42,343 -29,354 -25,376 L26,376 C24,352 39,344 57,328 C81,307 98,278 98,245 C99,212 82,184 62,166 C48,153 38,140 44,127 C49,118 71,110 76,94 C81,73 71,61 69,41 C65,18 47,4 28,1 C15,-2 2,-2 -12,0Z" fill="#e8e8e8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-days-post-fertilization-2">
+      <text x="445" y="322" font-family="Arial" font-size="40" font-weight="400" text-anchor="middle" fill="#080808" id="E-text-3-dpf">3 dpf</text>
+    </g>
+  </g>
+  <g id="E-embryo-stage-3">
+    <g id="E-embryo-outline-3" transform="translate(678 234) scale(0.86 1.05)">
+      <path d="M-12,0 C-45,3 -65,14 -70,47 C-77,73 -76,93 -61,107 C-52,115 -42,119 -39,134 C-33,147 -47,156 -67,177 C-89,201 -102,229 -103,255 C-103,289 -85,310 -62,328 C-42,343 -29,354 -25,376 L26,376 C24,352 39,344 57,328 C81,307 98,278 98,245 C99,212 82,184 62,166 C48,153 38,140 44,127 C49,118 71,110 76,94 C81,73 71,61 69,41 C65,18 47,4 28,1 C15,-2 2,-2 -12,0Z" fill="#e8e8e8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-days-post-fertilization-3">
+      <text x="678" y="322" font-family="Arial" font-size="40" font-weight="400" text-anchor="middle" fill="#080808" id="E-text-3-5-dpf">3.5 dpf</text>
+    </g>
+  </g>
+  <g id="E-heart-25dpf">
+    <path d="M150,367 L179,367 Q187,377 181,388 Q203,382 206,404 Q215,426 199,448 L153,451 Q147,434 152,421 Q133,416 139,393Z" fill="#c7deaf" stroke="#bdbdbd" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-heart-30dpf">
+    <path d="M405,357 Q421,345 433,357 Q436,363 435,367 Q463,352 477,376 Q492,393 483,417 L465,435 L422,422 Q408,412 397,406 Q385,397 390,376Z" fill="#c7deaf" stroke="#bcbcbc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-heart-35dpf">
+    <path d="M640,351 Q649,336 677,343 L679,359 Q708,359 716,381 L718,410 Q718,427 696,438 L657,428 Q659,405 649,401 Q627,394 637,366Z" fill="#c7deaf" stroke="#bcbcbc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-endocardial-sheet-1">
+    <path d="M133,449 Q142,439 156,442 L197,439 Q204,451 218,453 Q235,458 229,475 Q224,483 205,475 Q181,463 164,466 Q152,469 145,474 Q128,480 129,461Z" fill="#fbc0f9" stroke="#f93fee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-endocardial-sheet-2">
+    <path d="M423,411 Q440,421 468,426 Q453,436 462,443 Q481,453 474,477 L471,489 Q471,501 457,496 Q441,491 435,479 Q414,474 412,455 Q407,444 416,436 Q424,429 423,411Z" fill="#fbc0f9" stroke="#f93fee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-endocardial-sheet-3">
+    <path d="M668,400 L713,400 Q710,419 697,426 Q689,432 701,443 Q712,450 699,480 Q691,505 692,536 Q688,496 677,477 Q671,465 651,454 L653,438 Q659,432 659,420Z" fill="#fbc0f9" stroke="#f93fee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-heartbeat-motion-marks">
+    <path d="M120,392 q1,7 6,11 M126,391 q0,6 5,10" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M374,398 q1,7 6,11 M380,397 q0,6 5,10" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M486,368 q1,7 6,11 M492,367 q0,6 5,10" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M622,389 q1,7 6,11 M628,388 q0,6 5,10" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M729,354 q1,7 6,11 M735,353 q0,6 5,10" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-convergence-extension-arrows">
+    <path d="M 368,461 L 387.0,461.0" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M399,461 l-15.0,-7.0 l-0.0,14.0 Z" fill="#080808" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 520,461 L 501.0,461.0" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M489,461 l15.0,7.0 l-0.0,-14.0 Z" fill="#080808" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 447,369 L 447.0,347.0" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M447,335 l-7.0,15.0 l14.0,0.0 Z" fill="#080808" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 447,535 L 447.0,558.0" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M447,570 l7.0,-15.0 l-14.0,0.0 Z" fill="#080808" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="358" y="535" font-family="Arial" font-size="46" font-weight="400" text-anchor="start" fill="#080808" id="E-text-ce">CE</text>
+  </g>
+  <g id="E-heartbeat-inhibition">
+    <text x="717" y="415" font-family="Arial" font-size="48" font-weight="400" text-anchor="start" fill="#080808" id="E-text-hb">HB</text>
+    <path d="M 749,420 L 756,438" fill="none" stroke="#080808" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 749,441 L 763,436" fill="none" stroke="#080808" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-endocardial-sheet-guides">
+    <path d="M196 441 L421 431" fill="none" stroke="#f93fee" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3" />
+    <path d="M468 432 L650 440" fill="none" stroke="#f93fee" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3" />
+    <path d="M700 462 L821 438" fill="none" stroke="#f93fee" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3" />
+    <path d="M153 476 L463 497 L692 535" fill="none" stroke="#f93fee" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3" />
+    <path d="M699 479 L806 614" fill="none" stroke="#f93fee" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3" />
+  </g>
+  <g id="E-heart-and-sheet-labels">
+    <text x="18" y="435" font-family="Arial" font-size="43" font-weight="400" text-anchor="start" fill="#3dd453" id="E-text-heart">Heart</text>
+    <text x="68" y="519" font-family="Arial" font-size="43" font-weight="400" text-anchor="start" fill="#f93fee" id="E-text-endo-sheet">Endo-sheet</text>
+  </g>
+  <g id="E-extended-cell-inset">
+    <rect x="817" y="438" width="148" height="208" fill="#fbd7fa" stroke-width="1" />
+    <g id="E-elongated-cell-boundary-1">
+      <path d="M824 464 Q844 493 860 467 Q869 445 882 451 Q894 458 909 454 Q917 486 908 504 Q904 545 895 584 Q892 617 878 624 Q859 639 853 611 Q855 587 846 564 Q835 550 844 535 Q864 516 858 490 L861 465" fill="none" stroke="#00ac43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-elongated-cell-boundary-2">
+      <path d="M910 475 Q913 506 921 516 Q947 522 957 554" fill="none" stroke="#00ac43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-elongated-cell-boundary-3">
+      <path d="M948 458 Q951 496 947 522 Q931 555 940 583 Q924 587 916 610" fill="none" stroke="#00ac43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-elongated-cell-boundary-4">
+      <path d="M894 587 Q893 605 910 610 Q925 617 935 644" fill="none" stroke="#00ac43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g id="E-stretch-axis">
+    <path d="M 787,526 L 787.0,449.4" fill="none" stroke="#f93fee" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M787,435 l-8.0,18.0 l16.0,0.0 Z" fill="#f93fee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 787,560 L 787.0,626.6" fill="none" stroke="#f93fee" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M787,641 l8.0,-18.0 l-16.0,0.0 Z" fill="#f93fee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="711" y="570" font-family="Arial" font-size="42" font-weight="400" text-anchor="start" fill="#f93fee" id="E-text-stretch">Stretch</text>
+  </g>
+  <g id="E-cadherin-inset-label">
+    <text x="767" y="701" font-family="Arial" font-size="41" font-weight="400" text-anchor="start" fill="#00ac43" id="E-text-cadherin-6">Cadherin-6</text>
+  </g>
+  <g id="E-venous-connection-heading">
+    <text x="38" y="682" font-family="Arial" font-size="42" font-weight="400" text-anchor="start" fill="#141414" id="E-text-2">2.</text>
+    <text x="86" y="682" font-family="Arial" font-size="42" font-weight="400" text-anchor="start" fill="#0071bc" id="E-text-venous-sheet">Venous-sheet</text>
+    <text x="352" y="682" font-family="Arial" font-size="42" font-weight="400" text-anchor="start" fill="#141414" id="E-text-connection">connection</text>
+    <text x="91" y="727" font-family="Arial" font-size="42" font-weight="400" text-anchor="start" fill="#141414" id="E-text-with">with</text>
+    <text x="177" y="727" font-family="Arial" font-size="42" font-weight="400" text-anchor="start" fill="#f93fee" id="E-text-endocardial-sheet-2">Endocardial-sheet</text>
+  </g>
+  <g id="E-symmetric-protrusion">
+    <path d="M83 816 Q113 821 138 818 L148 821 L144 850 Q131 851 126 866 L120 877 L94 877 Q93 870 83 869Z" fill="#aad0e9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M155 766 L178 766 Q183 779 187 789 Q199 808 200 832 L208 841 Q202 855 205 877 L199 877 Q189 850 166 838 L147 833 L142 820 Q154 788 155 766Z" fill="#fbc0f9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 121,829 L 136.6,829.0" fill="none" stroke="#080808" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M143,829 l-8.0,-3.6 l-0.0,7.2 Z" fill="#080808" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 170,829 L 156.4,829.0" fill="none" stroke="#080808" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M150,829 l8.0,3.6 l-0.0,-7.2 Z" fill="#080808" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="160" y="924" font-family="Arial" font-size="38" font-weight="400" text-anchor="middle" fill="#141414" id="E-text-symmetric">Symmetric</text>
+    <text x="160" y="962" font-family="Arial" font-size="38" font-weight="400" text-anchor="middle" fill="#141414" id="E-text-protrusion">protrusion</text>
+  </g>
+  <g id="E-sequence-arrow-one">
+    <path d="M 228,831 L 238.6,831.0" fill="none" stroke="#bdbdbd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M249,831 l-13.0,-5.8500000000000005 l-0.0,11.700000000000001 Z" fill="#bdbdbd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-asymmetric-movement">
+    <path d="M270 807 Q283 822 297 818 Q311 810 320 814 L341 833 L328 848 L318 876 L288 871 Q276 869 276 856 L270 852Z" fill="#aad0e9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M335 772 L350 772 Q357 786 359 805 Q358 816 368 825 L382 846 L382 863 Q361 859 343 847 L325 835 L317 813 Q332 801 335 772Z" fill="#fbc0f9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 321,831 L 335.6,831.0" fill="none" stroke="#080808" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M342,831 l-8.0,-3.6 l-0.0,7.2 Z" fill="#080808" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="378" y="927" font-family="Arial" font-size="38" font-weight="400" text-anchor="middle" fill="#141414" id="E-text-asymmetric">Asymmetric</text>
+    <text x="378" y="965" font-family="Arial" font-size="38" font-weight="400" text-anchor="middle" fill="#141414" id="E-text-movement">movement</text>
+  </g>
+  <g id="E-sequence-arrow-two">
+    <path d="M 397,832 L 407.6,832.0" fill="none" stroke="#bdbdbd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M418,832 l-13.0,-5.8500000000000005 l-0.0,11.700000000000001 Z" fill="#bdbdbd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="E-bidirectional-movement">
+    <path d="M440 766 Q457 797 478 789 L496 782 L493 804 Q504 821 501 856 L503 866 Q515 885 509 899 Q492 884 474 877 L440 856Z" fill="#aad0e9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M441 832 Q470 833 482 849 Q494 862 504 859 L510 879 L506 901 Q485 885 470 876Z" fill="#91c4e3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M499 772 Q511 776 517 768 L522 772 Q518 800 503 812 Q515 828 513 850 Q514 869 532 878 Q554 869 576 872 L586 892 L583 947 L535 947 Q521 944 519 929 Q516 902 503 896 L506 872 Q506 859 497 850 Q500 832 491 816 Q482 797 499 772Z" fill="#fbc0f9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M494 794 Q521 793 522 761" fill="none" stroke="#080808" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M522,756 l-4.5,10.0 l9.0,0.0 Z" fill="#080808" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M508 890 Q533 894 537 917" fill="none" stroke="#080808" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M538,921 l-0.4472135954999583,-10.956733089748969 l-8.049844718999243,4.024922359499621 Z" fill="#080808" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 561,794 L 561.0,761.8" fill="none" stroke="#f93fee" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M561,749 l-7.2,16.0 l14.4,0.0 Z" fill="#f93fee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 561,864 L 561.0,912.2" fill="none" stroke="#f93fee" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M561,925 l7.2,-16.0 l-14.4,0.0 Z" fill="#f93fee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="634" y="823" font-family="Arial" font-size="38" font-weight="400" text-anchor="middle" fill="#141414" id="E-text-bidirectional">Bidirectional</text>
+    <text x="634" y="861" font-family="Arial" font-size="38" font-weight="400" text-anchor="middle" fill="#141414" id="E-text-movement-2">movement</text>
+  </g>
+  <g id="E-adhesion-inset">
+    <rect x="787" y="745" width="91" height="138" fill="#aad0e9" stroke-width="1" />
+    <rect x="877" y="745" width="90" height="138" fill="#fad0f9" stroke-width="1" />
+    <g id="E-adhesive-cell-boundary-1">
+      <path d="M788 850 Q797 839 802 818 Q799 807 796 800 Q794 784 810 779 Q823 776 828 760 Q835 771 840 783 Q849 786 858 785 Q869 787 871 798 Q858 817 853 835 Q839 826 829 824 Q813 821 803 814" fill="none" stroke="#00ac43" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-adhesive-cell-boundary-2">
+      <path d="M791 865 Q799 846 809 835 Q825 839 829 857 Q842 858 851 873 L867 871" fill="none" stroke="#00ac43" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-adhesive-cell-boundary-3">
+      <path d="M818 881 Q833 868 839 850 Q841 837 854 836 L870 834 Q874 857 885 874" fill="none" stroke="#00ac43" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-adhesive-cell-boundary-4">
+      <path d="M864 748 Q855 761 861 779 Q874 794 877 808 Q883 823 877 834 L887 875" fill="none" stroke="#55a28d" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-adhesive-cell-boundary-5">
+      <path d="M871 749 Q879 763 894 769 Q907 778 907 794 L906 837 Q912 856 916 873 Q929 869 940 872 Q950 861 947 848 Q961 846 968 856" fill="none" stroke="#55a28d" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="E-adhesive-cell-boundary-6">
+      <path d="M907 773 Q906 761 916 758 Q930 754 936 776 Q940 792 949 797 Q946 810 942 820 L944 842" fill="none" stroke="#55a28d" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <path d="M 781,901 L 831.4,901.0" fill="none" stroke="#0071bc" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M845,901 l-17.0,-7.65 l-0.0,15.3 Z" fill="#0071bc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 956,898 L 895.6,898.0" fill="none" stroke="#f93fee" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M882,898 l17.0,7.65 l-0.0,-15.3 Z" fill="#f93fee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="796" y="965" font-family="Arial" font-size="41" font-weight="400" text-anchor="start" fill="#0071bc" id="E-text-adh">Adh</text>
+    <text x="868" y="965" font-family="Arial" font-size="41" font-weight="400" text-anchor="start" fill="#f93fee" id="E-text-esive">esive</text>
+  </g>
+</svg>
