@@ -1,0 +1,7 @@
+Multiscale integration of tissue and chromatin context converts cell heterogeneity into stable intestinal patterning
+Cornelia Schwayer, Silvia Barbiero, David B. Brückner, Koen C. Oost, Clara Baader, Nicole A. Repina, Jinse Kim, Oscar E. Diaz, Isa Uccelli, Laura Capolupo, Ludivine Challet Meylan, Veronique Kalck, Franziska Moos, Simon Suppinger, Qiutan Yang, Jakob Schnabl, Umut Kilik, Matthieu Bourdon, J. Gray Camp, Brigitta Stockinger, Alessandra Ferrari, Marc Bühler, Michael B. Stadler, Edouard Hannezo, Prisca Liberali (2026). Cell.
+Article: https://doi.org/10.1016/j.cell.2026.06.009
+Graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC13502998.1/ga1.webp
+Licence of the source and this adaptation: https://creativecommons.org/licenses/by-nc/4.0/
+Changes: Redrawn as named SVG groups and live text using the graphical abstract as a layout reference.
+Vector adaptation: BioFigure.

@@ -1,0 +1,7 @@
+Microtubules coordinate mitochondria transport with myofibril morphogenesis during muscle development
+Jerome Avellaneda, Duarte Candeias, Ana da Rosa Soares, Edgar R. Gomes, Nuno Miguel Luis, Frank Schnorrer (2025). Developmental Cell.
+Article: https://doi.org/10.1016/j.devcel.2025.06.033
+Graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S1534580725004113-fx1_lrg.jpg
+Licence of the source and this adaptation: https://creativecommons.org/licenses/by/4.0/
+Changes: Redrawn as named SVG groups and live text using the graphical abstract as a layout reference.
+Vector adaptation: BioFigure.

@@ -1,0 +1,7 @@
+Maternal TDP43 orchestrates nuclear speckle assembly and zygotic splicing activation during oocyte-to-embryo transition in mice
+Zuo-Qi Deng, Zhi-Yan Jiang, Yu-Ke Wu, Yun-Wen Wu, Hua Zhang, Lu Chen, Zhi-Yi Li, Li-Ling Liu, Heng- Yu Fan (2026). Nucleic Acids Research.
+Article: https://doi.org/10.1093/nar/gkaf1469
+Graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC12784972.1/gkaf1469figgra1.jpg
+Licence of the source and this adaptation: https://creativecommons.org/licenses/by/4.0/
+Changes: Publisher vector paths regrouped and labels restored as editable text.
+Vector adaptation: BioFigure.

@@ -1,0 +1,7 @@
+Histone H3 tail charge patterns govern nucleosome condensate formation and dynamics
+Erin F Hammonds, Anurag Singh, Krishna K Suresh, Sean Yang, Sarah S Meidl Zahorodny, Ritika Gupta, Davit A Potoyan, Priya R Banerjee, Emma A Morrison (2026). Nucleic Acids Research.
+Article: https://doi.org/10.1093/nar/gkag050
+Graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC12884084.1/gkag050figgra1.jpg
+Licence of the source and this adaptation: https://creativecommons.org/licenses/by/4.0/
+Changes: Publisher vector paths regrouped and labels restored as editable text.
+Vector adaptation: BioFigure.

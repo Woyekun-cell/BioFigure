@@ -1,0 +1,8 @@
+TCA cycle rewiring underpins histone acetylation sourcing and cell-fate transitions during exit from naive pluripotency
+Eleni Kafkia, David Pladevall-Morera, Lidia Argemi-Muntadas, Gangqi Wang, Roberta Noberini, Arnau Casòliba-Melich, Sandra Bagés-Arnal, Matthias Anagho-Mattanovich, Rita Silvério-Alves, Johanna Gassler, Tiziana Bonaldi, Ton J. Rabelink, Thomas Moritz, Jan Jakub Żylicz (2026). Cell Stem Cell.
+Article: https://doi.org/10.1016/j.stem.2026.04.004
+Graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC13174499.1/fx1.jpg
+Licence of the source and this adaptation: https://creativecommons.org/licenses/by/4.0/
+Changes: Redrawn as named SVG groups and live text using the graphical abstract as a layout reference.
+Vector adaptation: BioFigure.
+Reference copy: https://curis.ku.dk/ws/files/554045681/1-s2.0-S193459092600144X-main.pdf (PDF page 2).

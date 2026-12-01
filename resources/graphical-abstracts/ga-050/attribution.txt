@@ -1,0 +1,7 @@
+Ectopic head regeneration after nervous system ablation in a sea anemone
+Fatemeh Mazloumi Gavgani, Johanna E.M. Kraus, Layla Al-Shaer, Joshua November, Anna Cosima Seybold, Inés Fournon-Berodia, Benjamin Lerstad, Harald Hausen, Michael J. Layden, Fabian Rentzsch (2025). Current Biology.
+Article: https://doi.org/10.1016/j.cub.2025.10.061
+Graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S0960982225014083-fx1_lrg.jpg
+Licence of the source and this adaptation: https://creativecommons.org/licenses/by/4.0/
+Changes: Redrawn as named SVG groups and live text using the graphical abstract as a layout reference.
+Vector adaptation: BioFigure.

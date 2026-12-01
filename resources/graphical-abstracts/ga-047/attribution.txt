@@ -1,0 +1,7 @@
+Autophagy maintains high endothelial venule identity and function during inflammation
+Kathryn A. Jacobs, Yichao Hua, Apostolos Panagiotis Nikolakopoulos, Swati Gupta, Gerlanda Vella, Ana Filipa Domingues Laranjeiro, Julie Bonnereau, Mélanie Guyot, Maria Livia Sassano, Larissa Mourao, Feyza Cansiz, Gabriele Allies, Nicolas Van Baren, Sophie Lucas, Hiroto Kawashima, Wiebke Sondermann, Florian Rambow, Alpaslan Tasdogan, Colinda Scheele, Patrizia Agostinis, Gabriele Bergers (2026). Immunity.
+Article: https://doi.org/10.1016/j.immuni.2026.06.020
+Graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC13574368.1/ga1.webp
+Licence of the source and this adaptation: https://creativecommons.org/licenses/by-nc/4.0/
+Changes: Redrawn as named SVG groups and live text using the graphical abstract as a layout reference.
+Vector adaptation: BioFigure.

@@ -1,0 +1,1507 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="996" height="996" viewBox="0 0 996 996" version="1.1" id="ga-07" role="img">
+  <title>Autophagy maintains high endothelial venule identity and function during inflammation</title>
+  <metadata id="biofigure-source">{"figure_id": "GA-047", "source": "Autophagy maintains high endothelial venule identity and function during inflammation", "authors": "Kathryn A. Jacobs et al.", "journal": "Immunity", "year": "2026", "doi": "10.1016/j.immuni.2026.06.020", "published_image": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13574368.1/ga1.webp", "license": "https://creativecommons.org/licenses/by-nc/4.0/", "adaptation": "Layout-matched editable reconstruction of the graphical abstract. Geometry, labels and semantic group structure recreated by BioFigure."}</metadata><desc>Editable vector reconstruction of the published graphical abstract. Biological objects and labels are grouped separately.</desc>
+  <g id="paper" inkscape:label="paper">
+    <rect x="0" y="0" width="996" height="996" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+  </g>
+  <metadata>Adapted by BioFigure from Jacobs et al.. Autophagy maintains high endothelial venule identity and function during inflammation. https://doi.org/10.1016/j.immuni.2026.06.020. Source license by-nc. https://creativecommons.org/licenses/by-nc/4.0/. The vector paths and text were rebuilt from the published image.</metadata>
+  <rect x="0" y="0" width="996" height="996" rx="0" fill="#f6fefe" stroke="none" stroke-width="1"/>
+  <g id="condition-headings" inkscape:label="condition headings">
+    <rect x="1" y="2" width="479" height="44" rx="0" fill="#37584a" stroke="#171d19" stroke-width="2.5"/>
+    <rect x="480" y="2" width="511" height="44" rx="0" fill="#37584a" stroke="#171d19" stroke-width="2.5"/>
+    <text x="241" y="36" font-family="Arial, Helvetica, sans-serif" font-size="33" fill="#fff" font-weight="400" text-anchor="middle">Autophagy Loss</text>
+    <text x="735" y="36" font-family="Arial, Helvetica, sans-serif" font-size="33" fill="#fff" font-weight="400" text-anchor="middle">WT</text>
+  </g>
+  <g id="skin-heading" inkscape:label="skin heading">
+    <text x="489" y="84" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#080808" font-weight="400" text-anchor="middle">Skin Inflammation</text>
+  </g>
+  <g id="skin-tissue" inkscape:label="Inflamed skin">
+    <rect x="5" y="158" width="984" height="124" rx="0" fill="#e9dbd4" stroke="none" stroke-width="1"/>
+    <path d="M976,120 977,123.5 982,124 981.5,127 976,128 976,132.5 983.5,131.5 984,128.5 990.5,127.5 990.5,124 982,124Z M990.5,136 977,138 975.5,136 961,136 957,139 945.5,134.5 946,131.5 954.5,129.5 951.5,128 929,128 927.5,132 912,132 912,128.5 922.5,128.5 921.5,127 924.5,124.5 922.5,123 926.5,121.5 913,120 909.5,123 890,124 887.5,128 880,128 881,131.5 894.5,131.5 896,128.5 903.5,129.5 904,131.5 910,132 908.5,136 897.5,139 877,139 867,136 865.5,132 870.5,129 863,128 862.5,126 849,126 847,128 845.5,126 849,123.5 862.5,123.5 862.5,122 849,122 846.5,118 841,121 842,123.5 838.5,125 817,123 815.5,128 785,128 786,130.5 789,130 788,131.5 794,132 792.5,136 785.5,138 782.5,136 753,136 749.5,139 737.5,134.5 737.5,132 740.5,131.5 742.5,128 737.5,126 735.5,128 717.5,126.5 721,123.5 736.5,123.5 734.5,120 721,121 717,119 715.5,123 710.5,125 687,125 686,123 680.5,128 659,127 662,131.5 666,132 666,134.5 657.5,138 654.5,136 625,136 623.5,133 616,134 615.5,138 608,139 597.5,134.5 603.5,129 592,126 590,120 589.5,122 577,122 575.5,124 566,122 559,124 559.5,126 502,128 500,129.5 506,132 504.5,136 497,138 494.5,134 481,134 483,141.5 480.5,143 479.5,137 464,138 461,140 448,137 446.5,134 439,132 436.5,128 420.5,127.5 431.5,126 417,126 417.5,128 413.5,129 408,128 410,131.5 414.5,131.5 415,129.5 416,131.5 430.5,131.5 430.5,136 415,136 406.5,139 385,139 382.5,137 369,138 367.5,135.5 369,131.5 398.5,132.5 401,127.5 407.5,126.5 398.5,123 385,123 382.5,128 354,128 349.5,136 339.5,138 334.5,136 321,136 319.5,141 304,141 302.5,137 289,138 286.5,136 257,136 255.5,139 241,139 237,141 223.5,136.5 225,131.5 232.5,131.5 237,128.5 240,131.5 296.5,130.5 302.5,131.5 304,134.5 320.5,133.5 319.5,131 304,131 302.5,128 281,128 276.5,124.5 278.5,123.5 276.5,122 272,122 272.5,124 239,124 238.5,126 215,128 214,129.5 220,134 219.5,136 209,136 206.5,127 180,128 184,131.5 188.5,129.5 190,134.5 177.5,139 141,138 135,136 133.5,133 141.5,131.5 142,129.5 144,131.5 158.5,131.5 152.5,129 159.5,129 112,126 112,123.5 126.5,123.5 126.5,122 112,122 111.5,119 104,120 104,123.5 109.5,123.5 112,126 107.5,128 95,128 94.5,126 81,126 79.5,128 44,128 37.5,134 33,133 30.5,128 27,128 26,135.5 22,137 19.5,142 16.5,141.5 14.5,135 11.5,134.5 12.5,133 9.5,131 7,133 5,155 5,226.5 7,233 5,278.5 6,281.5 12.5,281.5 14,279.5 17.5,281.5 20,277.5 23.5,277.5 27,282.5 31.5,282.5 32,279.5 35,282.5 39.5,282.5 45,278.5 48,280.5 128.5,280.5 130,278.5 134.5,278.5 139,282.5 142.5,282.5 131.5,271 120,268 115.5,264.5 117,258.5 124.5,257.5 135.5,261.5 159,282.5 163.5,282.5 167.5,261 174.5,245.5 174.5,236 166.5,220.5 166.5,210 170.5,207.5 173,210 173,220.5 179,229.5 183.5,223.5 182.5,217 186.5,215.5 189,219 189,226.5 183,235 182,245.5 190,238.5 202.5,232.5 207,225.5 212,227 211,232.5 205.5,238 193,244 186,251 178,264 174,282.5 180.5,282.5 181,279.5 184,281 183,282.5 193,280.5 219.5,282.5 219,279.5 221.5,279.5 222,282.5 230,280.5 242.5,281.5 245,277.5 251.5,277.5 255,281.5 263.5,280.5 268.5,282.5 257.5,275 247,274 248.5,271 240.5,267.5 238.5,256 247,248.5 248,250.5 249,248.5 256.5,250.5 261,256 260,265.5 262.5,264.5 269.5,268.5 284,282.5 289,278.5 292,280.5 297.5,279.5 299,282.5 301.5,282.5 303.5,269 311.5,250.5 310.5,235 302.5,220.5 303.5,210 307.5,208.5 310,211 310,222.5 316,232.5 321.5,227.5 320.5,219 325.5,217.5 328,220 328,229.5 321,239 320,249.5 329,242.5 343.5,235.5 347,228.5 350.5,227.5 354,231 348.5,240 332,249 324,257 317,268 312,282.5 317,279.5 319,281.5 355.5,279.5 361,282.5 366.5,282.5 368,280.5 369,282.5 374.5,282.5 379,279.5 414.5,280.5 417,282.5 422.5,282.5 423,279.5 425,282.5 449.5,279.5 451,281.5 459.5,280.5 461,282.5 465.5,282.5 463.5,281 466.5,279.5 468,282.5 471.5,282.5 476,278.5 479.5,278.5 480,273.5 482,274 481,280.5 510.5,280.5 512.5,275.5 514,281.5 517.5,280.5 520.5,282.5 517.5,274 506.5,263.5 492.5,243.5 494.5,241 489,242 487.5,239 485,239 485.5,241 481,239 481.5,242 479.5,240.5 479.5,237 475.5,232.5 477,230.5 478.5,231.5 478.5,219 482.5,219.5 490.5,215.5 491,217.5 494.5,216.5 500,221 502,227 501,233.5 497,236.5 500.5,234.5 501,236.5 498,238.5 501.5,236.5 517,257 514,261.5 519,256.5 525,260 525,265.5 522,269 523.5,269.5 536.5,239 539.5,236.5 542.5,240.5 539.5,232 548.5,230.5 543.5,229.5 547.5,220.5 547.5,211 542.5,199.5 542.5,192 546,184.5 550.5,184.5 551,202.5 554,208.5 558.5,206.5 563,211 556,218 554,226.5 570,219.5 574,225.5 563,230 553.5,239 552,235 553,239.5 545,242 550,242.5 540,257 534,282.5 538,279.5 596.5,281.5 606,278.5 609,280.5 711.5,280.5 718.5,278.5 721,280.5 752,281.5 759.5,278.5 764,281.5 814.5,281.5 820.5,278.5 815.5,275.5 814.5,267.5 820,261.5 826.5,262.5 829,271.5 832,273 822,278.5 832,281.5 933.5,281.5 943.5,278.5 942.5,270 949,265.5 956,269 957,278.5 959,280.5 990.5,280.5Z M80,259.5 91.5,258.5 94,262 92,269.5 88.5,272 81,271Z M705,255.5 712.5,255.5 716,261 716,265.5 710.5,272 702.5,267.5 702.5,257Z M641,256.5 649.5,255.5 654,261 654,265.5 649.5,271 638.5,266.5 638.5,259Z M615,255.5 626,257 625.5,271 617,272 609.5,265.5Z M263,249.5 269,254 268,260.5 263.5,264 260.5,252.5Z M967.5,248.5 972,252 974,257.5 970.5,262 961,265 954.5,257 958.5,254.5 960,250.5Z M894,244.5 904.5,248.5 906,251 903,259.5 899.5,262 893,261 888.5,255.5 888.5,250Z M829,246.5 833,244.5 841.5,245.5 844,248 844,255.5 839.5,260 833,261 830.5,257 826.5,255.5Z M750,237.5 756,244 756,250.5 752.5,253 748.5,252.5Z M725.5,245 729,240.5 735.5,239.5 735,237.5 740.5,238.5 740,240.5 742.5,239.5 748,247 747,254.5 744,257.5 749,253.5 756.5,256.5 784,279.5 766,280 756.5,269 746.5,263 740,263 746,266 744.5,268 737,266 733.5,263 738.5,261 727.5,257.5 724.5,251.5Z M432,234.5 439.5,232.5 445,236 443.5,248 431.5,245.5Z M933,229.5 939.5,229.5 944,234 942,240.5 937.5,244 933,243 928.5,236.5 929.5,232Z M378,229.5 383.5,230.5 387,235 387,239.5 384,241 383.5,245 376,244 373.5,239.5 373.5,233Z M665,229.5 671.5,228.5 677,232 678,240.5 673.5,246 666,246 663.5,243.5 661.5,235Z M909,227.5 918,233 918,241.5 913.5,245 907,244 900.5,238.5 904.5,231Z M242,222.5 249.5,223.5 252,228 251,234.5 245.5,240 238.5,233.5 238.5,226Z M117,217.5 122.5,217.5 128,221 127,227.5 122.5,234 116,234 112.5,231.5 111.5,221Z M17,216.5 24.5,217.5 27,222 26,228.5 19.5,232 15,232 10.5,226.5 10.5,222Z M689,215.5 695.5,216.5 700,220 700,227.5 697.5,230 687.5,230.5 686.5,219Z M314,215.5 320,217 321,225.5 318.5,229 315,229 311.5,224.5 311.5,218Z M984.5,215.5 987,220 985,226.5 974,231 971.5,223 969.5,222.5 970.5,219 976,213.5Z M616.5,211.5 620,214 621,219.5 614,224 612.5,214Z M831.5,209.5 833,213.5 828,216 825.5,222 823,221 821.5,224 819,224 823.5,213Z M513,209.5 525,214 525,219.5 521.5,225 510,224 505,230 505,232.5 507.5,233.5 512,226 512,231.5 519,236 518.5,249 509,246 504.5,236 501.5,234.5 502.5,223 499.5,218 507.5,217.5 509.5,212Z M597,208.5 599,209 598,210.5 601.5,210.5 600,208.5 607.5,210.5 607,212.5 609,212 612,218 611,225.5 603.5,232 595,231 588.5,221.5 591.5,213Z M874,207.5 878.5,208.5 885,216 879.5,224 872,222 867.5,217.5 868.5,213Z M843,207.5 845.5,207.5 847,210.5 852.5,210.5 856,214 859,222.5 862,214.5 867,219 869,227.5 865.5,234 861,234 861.5,240 857.5,239.5 858.5,234 856.5,228 854,228 854,235.5 851.5,239 849.5,236 845.5,236.5 848,233.5 849.5,234.5 852.5,229 847.5,217 843.5,214.5 845.5,213 841.5,209.5Z M845.5,217.5 849,224 848,231.5 840.5,237 834,237 827,232 811,242 799,260 795,272 795,279.5 785,280 787.5,261 795.5,242.5 795.5,230 787.5,215.5 788.5,205 792,204 790,213.5 797,219 800,224.5 804.5,219.5 803.5,212 807.5,210.5 810,213 811,219.5 804,231 803,240.5 821,228.5 824.5,232.5 823.5,227 825.5,226.5 831,215.5 839.5,214.5 840.5,216.5 841.5,214.5 843,217.5Z M745,197.5 751,200 751,203.5 746.5,208 740.5,203.5Z M686,195.5 692.5,194.5 697,199 698,203.5 695.5,207 688,208 683.5,203.5 683.5,198Z M586,194.5 594.5,194.5 599,199 598,205.5 592.5,211 584.5,206.5 582.5,198Z M955.5,191.5 958,199.5 950,206 944.5,197 949,191.5Z M909,191.5 915.5,194.5 919,199 916.5,208 909,209 905,207 902.5,202.5 902.5,198 908.5,194.5Z M517.5,194 519,191.5 530.5,191.5 533,196.5 528.5,202 522,203 518.5,200.5Z M779,190.5 788,192 789,200.5 784.5,206 776.5,201.5 776.5,193Z M823,186.5 827.5,187.5 831,192 824.5,202 822,202 816.5,195.5 818.5,189Z M510.5,179.5 517,190.5 511,194 508,200 508,206.5 501,212 500.5,207 498,207 494.5,202.5 493.5,193 499.5,191.5 500,182.5 504,179.5Z M611.5,172 617,169.5 623.5,171.5 624,180.5 613,182Z M747,160.5 752.5,160.5 756,163 757,170.5 754.5,173 748,174 745.5,171.5 744.5,163Z M900,159.5 908.5,159.5 912,166 911,170.5 904.5,175 896.5,169.5 896.5,165Z M601,159.5 607.5,159.5 613,165 612,169.5 606.5,174 601,173 597.5,168.5 597.5,162Z M588.5,159.5 591,162 592,169.5 587.5,175 584,176 580.5,172.5 578.5,165 583,159.5Z M492,159.5 502.5,158.5 505,161 502.5,173 493,171 490.5,168.5Z M773,154.5 778.5,154.5 784,160 778.5,170 773,169 769.5,163.5 769.5,158Z M795,153.5 801.5,154.5 805,160 799.5,170 793,168 787.5,161.5Z M847.5,132 863.5,131.5 864,135.5 849,136Z M55.5,135.5 59,131.5 95.5,131.5 97,133.5 126.5,131.5 128,133 126.5,136 97,136 95.5,139 80,139 78.5,137 59,138Z M736,132 735.5,136 721,136 717.5,139 672.5,135.5 673,131.5 703.5,130.5 704.5,132.5 719.5,129.5 720,131.5Z M592,133 590.5,136 576,136 573.5,138 562,137 557.5,141 546.5,137 529,138 526.5,136 512.5,135.5 513,131.5 552.5,131.5 559.5,128.5 561,131.5 590.5,131.5Z M846,132 844.5,136 833.5,139 817,139 814.5,136 800.5,135.5 801,133.5 814.5,133.5 816,131.5 830.5,132.5 833,127.5Z" fill="#e6d7ce" stroke="#e6d7ce" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd"/>
+    <path d="M5 143 Q28 140 50 146 T98 146 T142 143 T194 146 T245 144 T293 145 T341 143 T391 145 T440 144 T492 146 T543 144 T595 146 T646 144 T701 145 T755 143 T809 144 T865 142 T922 143 T991 146 L991 196 Q967 237 950 188 Q931 151 916 187 Q906 220 889 212 Q889 237 872 188 Q853 151 838 187 Q828 220 811 212 Q811 237 794 188 Q775 151 760 187 Q750 220 733 212 Q733 237 716 188 Q697 151 682 187 Q672 220 655 212 Q655 237 638 188 Q619 151 604 187 Q594 220 577 212 Q577 237 560 188 Q541 151 526 187 Q516 220 499 212 Q499 237 482 188 Q463 151 448 187 Q438 220 421 212 Q421 237 404 188 Q385 151 370 187 Q360 220 343 212 Q343 237 326 188 Q307 151 292 187 Q282 220 265 212 Q265 237 248 188 Q229 151 214 187 Q204 220 187 212 Q187 237 170 188 Q151 151 136 187 Q126 220 109 212 Q109 237 92 188 Q73 151 58 187 Q48 220 31 212 Q31 237 14 188 Q-5 151 -20 187 Q-30 220 -47 212 L5 143 Z" fill="#d4c4b9" stroke="#a89991" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M5 118 Q17 110 34 118 Q56 114 73 113 Q95 113 112 116 Q134 106 151 115 Q173 107 190 118 Q212 113 229 116 Q251 112 268 121 Q290 107 307 116 Q329 106 346 116 Q368 112 385 117 Q407 108 424 119 Q446 108 463 114 Q485 108 502 120 Q524 108 541 115 Q563 106 580 113 Q602 109 619 116 Q641 108 658 115 Q680 110 697 118 Q719 109 736 121 Q758 109 775 115 Q797 109 814 119 Q836 110 853 113 Q875 111 892 119 Q914 108 931 115 Q953 110 970 114 Q992 111 1009 117" fill="none" stroke="#d4c8bf" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M5 121 Q17 110 34 123 Q56 113 73 116 Q95 109 112 118 Q134 116 151 121 Q173 114 190 116 Q212 113 229 123 Q251 112 268 122 Q290 117 307 124 Q329 110 346 119 Q368 117 385 120 Q407 110 424 122 Q446 114 463 117 Q485 114 502 122 Q524 113 541 123 Q563 110 580 119 Q602 113 619 117 Q641 109 658 119 Q680 114 697 123 Q719 112 736 124 Q758 117 775 116 Q797 114 814 119 Q836 115 853 120 Q875 114 892 117 Q914 110 931 124 Q953 117 970 119 Q992 110 1009 120" fill="none" stroke="#e6dcd6" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M5 124 Q17 117 34 121 Q56 118 73 119 Q95 113 112 127 Q134 113 151 124 Q173 112 190 127 Q212 115 229 119 Q251 113 268 125 Q290 118 307 120 Q329 115 346 120 Q368 120 385 125 Q407 112 424 120 Q446 115 463 119 Q485 118 502 119 Q524 115 541 119 Q563 120 580 121 Q602 116 619 125 Q641 114 658 127 Q680 113 697 123 Q719 120 736 121 Q758 113 775 122 Q797 117 814 120 Q836 120 853 120 Q875 112 892 122 Q914 119 931 127 Q953 118 970 124 Q992 119 1009 126" fill="none" stroke="#d4c8bf" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M5 127 Q17 118 34 127 Q56 121 73 124 Q95 118 112 122 Q134 116 151 124 Q173 118 190 130 Q212 118 229 128 Q251 115 268 129 Q290 122 307 129 Q329 121 346 129 Q368 118 385 128 Q407 116 424 129 Q446 118 463 122 Q485 119 502 130 Q524 121 541 129 Q563 121 580 123 Q602 119 619 123 Q641 116 658 128 Q680 121 697 123 Q719 115 736 127 Q758 118 775 123 Q797 122 814 130 Q836 118 853 124 Q875 116 892 130 Q914 115 931 129 Q953 118 970 124 Q992 122 1009 129" fill="none" stroke="#e6dcd6" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M5 130 Q17 125 34 130 Q56 122 73 127 Q95 120 112 125 Q134 123 151 133 Q173 125 190 126 Q212 123 229 133 Q251 118 268 131 Q290 120 307 132 Q329 124 346 127 Q368 120 385 128 Q407 118 424 126 Q446 120 463 133 Q485 119 502 131 Q524 119 541 129 Q563 121 580 128 Q602 124 619 126 Q641 122 658 128 Q680 124 697 129 Q719 123 736 125 Q758 121 775 125 Q797 124 814 125 Q836 124 853 132 Q875 120 892 125 Q914 121 931 131 Q953 119 970 125 Q992 119 1009 128" fill="none" stroke="#d4c8bf" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M5 133 Q17 121 34 134 Q56 128 73 128 Q95 124 112 135 Q134 128 151 132 Q173 123 190 128 Q212 129 229 135 Q251 126 268 129 Q290 124 307 133 Q329 121 346 134 Q368 123 385 133 Q407 127 424 134 Q446 125 463 132 Q485 128 502 130 Q524 125 541 133 Q563 123 580 135 Q602 124 619 135 Q641 127 658 128 Q680 121 697 131 Q719 123 736 131 Q758 125 775 136 Q797 126 814 131 Q836 126 853 136 Q875 128 892 134 Q914 128 931 129 Q953 126 970 136 Q992 123 1009 131" fill="none" stroke="#e6dcd6" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M5 136 Q17 131 34 139 Q56 131 73 138 Q95 132 112 134 Q134 126 151 139 Q173 131 190 133 Q212 125 229 138 Q251 128 268 133 Q290 125 307 139 Q329 124 346 137 Q368 131 385 133 Q407 124 424 139 Q446 125 463 131 Q485 124 502 134 Q524 127 541 131 Q563 131 580 136 Q602 131 619 134 Q641 132 658 134 Q680 128 697 138 Q719 124 736 132 Q758 131 775 135 Q797 130 814 139 Q836 125 853 135 Q875 129 892 134 Q914 132 931 135 Q953 124 970 132 Q992 125 1009 137" fill="none" stroke="#d4c8bf" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="skin-cell-0-0" inkscape:label="Lymphocyte">
+      <ellipse cx="96" cy="272" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="96.4" cy="271.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-1" inkscape:label="Lymphocyte">
+      <ellipse cx="165" cy="270" rx="4" ry="4" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="165.32" cy="269.84" rx="1.8" ry="1.84" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-2" inkscape:label="Lymphocyte">
+      <ellipse cx="415" cy="251" rx="6" ry="6" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="415.48" cy="250.76" rx="2.7" ry="2.7600000000000002" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-3" inkscape:label="Lymphocyte">
+      <ellipse cx="99" cy="237" rx="4" ry="4" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="99.32" cy="236.84" rx="1.8" ry="1.84" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-4" inkscape:label="Lymphocyte">
+      <ellipse cx="234" cy="266" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="234.48" cy="265.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-5" inkscape:label="Lymphocyte">
+      <ellipse cx="26" cy="269" rx="4" ry="4" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="26.32" cy="268.84" rx="1.8" ry="1.84" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-6" inkscape:label="Lymphocyte">
+      <ellipse cx="326" cy="276" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="326.4" cy="275.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-7" inkscape:label="Lymphocyte">
+      <ellipse cx="307" cy="250" rx="5" ry="5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="307.4" cy="249.8" rx="2.25" ry="2.3000000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-8" inkscape:label="Lymphocyte">
+      <ellipse cx="311" cy="267" rx="6" ry="6" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="311.48" cy="266.76" rx="2.7" ry="2.7600000000000002" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-9" inkscape:label="Lymphocyte">
+      <ellipse cx="38" cy="240" rx="4" ry="4" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="38.32" cy="239.84" rx="1.8" ry="1.84" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-0-10" inkscape:label="Lymphocyte">
+      <ellipse cx="272" cy="248" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="272.48" cy="247.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-0" inkscape:label="Lymphocyte">
+      <ellipse cx="814" cy="172" rx="4" ry="4" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="814.32" cy="171.84" rx="1.8" ry="1.84" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-1" inkscape:label="Lymphocyte">
+      <ellipse cx="613" cy="195" rx="5" ry="5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="613.4" cy="194.8" rx="2.25" ry="2.3000000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-2" inkscape:label="Lymphocyte">
+      <ellipse cx="889" cy="193" rx="5" ry="5" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="889.4" cy="192.8" rx="2.25" ry="2.3000000000000003" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-3" inkscape:label="Lymphocyte">
+      <ellipse cx="818" cy="223" rx="6" ry="6" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="818.48" cy="222.76" rx="2.7" ry="2.7600000000000002" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-4" inkscape:label="Lymphocyte">
+      <ellipse cx="958" cy="165" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="958.48" cy="164.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-5" inkscape:label="Lymphocyte">
+      <ellipse cx="906" cy="223" rx="6" ry="6" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="906.48" cy="222.76" rx="2.7" ry="2.7600000000000002" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-6" inkscape:label="Lymphocyte">
+      <ellipse cx="743" cy="228" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="743.4" cy="227.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-7" inkscape:label="Lymphocyte">
+      <ellipse cx="920" cy="222" rx="4" ry="4" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="920.32" cy="221.84" rx="1.8" ry="1.84" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-8" inkscape:label="Lymphocyte">
+      <ellipse cx="726" cy="209" rx="5" ry="5" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="726.4" cy="208.8" rx="2.25" ry="2.3000000000000003" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-9" inkscape:label="Lymphocyte">
+      <ellipse cx="628" cy="168" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="628.4" cy="167.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-10" inkscape:label="Lymphocyte">
+      <ellipse cx="867" cy="253" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="867.48" cy="252.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-11" inkscape:label="Lymphocyte">
+      <ellipse cx="917" cy="256" rx="5" ry="5" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="917.4" cy="255.8" rx="2.25" ry="2.3000000000000003" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-12" inkscape:label="Lymphocyte">
+      <ellipse cx="845" cy="243" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="845.4" cy="242.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-13" inkscape:label="Lymphocyte">
+      <ellipse cx="860" cy="198" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="860.48" cy="197.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-14" inkscape:label="Lymphocyte">
+      <ellipse cx="575" cy="205" rx="4" ry="4" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="575.32" cy="204.84" rx="1.8" ry="1.84" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-15" inkscape:label="Lymphocyte">
+      <ellipse cx="579" cy="178" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="579.4" cy="177.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-16" inkscape:label="Lymphocyte">
+      <ellipse cx="553" cy="257" rx="4" ry="4" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="553.32" cy="256.84" rx="1.8" ry="1.84" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-17" inkscape:label="Lymphocyte">
+      <ellipse cx="925" cy="218" rx="4" ry="4" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="925.32" cy="217.84" rx="1.8" ry="1.84" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-18" inkscape:label="Lymphocyte">
+      <ellipse cx="507" cy="232" rx="4" ry="4" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="507.32" cy="231.84" rx="1.8" ry="1.84" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-19" inkscape:label="Lymphocyte">
+      <ellipse cx="935" cy="266" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="935.48" cy="265.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-20" inkscape:label="Lymphocyte">
+      <ellipse cx="591" cy="239" rx="6" ry="6" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="591.48" cy="238.76" rx="2.7" ry="2.7600000000000002" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-21" inkscape:label="Lymphocyte">
+      <ellipse cx="800" cy="170" rx="6" ry="6" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="800.48" cy="169.76" rx="2.7" ry="2.7600000000000002" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-22" inkscape:label="Lymphocyte">
+      <ellipse cx="847" cy="260" rx="5" ry="5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="847.4" cy="259.8" rx="2.25" ry="2.3000000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-23" inkscape:label="Lymphocyte">
+      <ellipse cx="862" cy="177" rx="5" ry="5" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="862.4" cy="176.8" rx="2.25" ry="2.3000000000000003" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-24" inkscape:label="Lymphocyte">
+      <ellipse cx="884" cy="256" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="884.4" cy="255.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-25" inkscape:label="Lymphocyte">
+      <ellipse cx="943" cy="237" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="943.48" cy="236.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-26" inkscape:label="Lymphocyte">
+      <ellipse cx="647" cy="220" rx="4" ry="4" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="647.32" cy="219.84" rx="1.8" ry="1.84" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-27" inkscape:label="Lymphocyte">
+      <ellipse cx="760" cy="228" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="760.4" cy="227.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-28" inkscape:label="Lymphocyte">
+      <ellipse cx="563" cy="191" rx="4" ry="4" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="563.32" cy="190.84" rx="1.8" ry="1.84" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-29" inkscape:label="Lymphocyte">
+      <ellipse cx="608" cy="163" rx="5" ry="5" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="608.4" cy="162.8" rx="2.25" ry="2.3000000000000003" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-30" inkscape:label="Lymphocyte">
+      <ellipse cx="972" cy="277" rx="6" ry="6" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="972.48" cy="276.76" rx="2.7" ry="2.7600000000000002" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-31" inkscape:label="Lymphocyte">
+      <ellipse cx="873" cy="237" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="873.48" cy="236.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-32" inkscape:label="Lymphocyte">
+      <ellipse cx="709" cy="175" rx="6" ry="6" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="709.48" cy="174.76" rx="2.7" ry="2.7600000000000002" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-33" inkscape:label="Lymphocyte">
+      <ellipse cx="760" cy="161" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="760.4" cy="160.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-34" inkscape:label="Lymphocyte">
+      <ellipse cx="701" cy="262" rx="4" ry="4" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="701.32" cy="261.84" rx="1.8" ry="1.84" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-35" inkscape:label="Lymphocyte">
+      <ellipse cx="681" cy="263" rx="5" ry="5" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="681.4" cy="262.8" rx="2.25" ry="2.3000000000000003" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-36" inkscape:label="Lymphocyte">
+      <ellipse cx="703" cy="273" rx="6" ry="6" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="703.48" cy="272.76" rx="2.7" ry="2.7600000000000002" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-37" inkscape:label="Lymphocyte">
+      <ellipse cx="863" cy="253" rx="5" ry="5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="863.4" cy="252.8" rx="2.25" ry="2.3000000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-38" inkscape:label="Lymphocyte">
+      <ellipse cx="602" cy="247" rx="4" ry="4" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="602.32" cy="246.84" rx="1.8" ry="1.84" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-39" inkscape:label="Lymphocyte">
+      <ellipse cx="590" cy="225" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="590.4" cy="224.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-40" inkscape:label="Lymphocyte">
+      <ellipse cx="556" cy="184" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="556.48" cy="183.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-41" inkscape:label="Lymphocyte">
+      <ellipse cx="591" cy="169" rx="5" ry="5" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="591.4" cy="168.8" rx="2.25" ry="2.3000000000000003" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-42" inkscape:label="Lymphocyte">
+      <ellipse cx="755" cy="163" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="755.4" cy="162.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-43" inkscape:label="Lymphocyte">
+      <ellipse cx="753" cy="179" rx="5" ry="5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="753.4" cy="178.8" rx="2.25" ry="2.3000000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-44" inkscape:label="Lymphocyte">
+      <ellipse cx="527" cy="247" rx="5" ry="5" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="527.4" cy="246.8" rx="2.25" ry="2.3000000000000003" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-45" inkscape:label="Lymphocyte">
+      <ellipse cx="906" cy="254" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="906.4" cy="253.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-46" inkscape:label="Lymphocyte">
+      <ellipse cx="815" cy="259" rx="5" ry="5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="815.4" cy="258.8" rx="2.25" ry="2.3000000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-47" inkscape:label="Lymphocyte">
+      <ellipse cx="576" cy="266" rx="6" ry="6" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="576.48" cy="265.76" rx="2.7" ry="2.7600000000000002" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-48" inkscape:label="Lymphocyte">
+      <ellipse cx="502" cy="244" rx="4" ry="4" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="502.32" cy="243.84" rx="1.8" ry="1.84" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-49" inkscape:label="Lymphocyte">
+      <ellipse cx="809" cy="173" rx="5" ry="5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="809.4" cy="172.8" rx="2.25" ry="2.3000000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-50" inkscape:label="Lymphocyte">
+      <ellipse cx="909" cy="166" rx="4" ry="4" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="909.32" cy="165.84" rx="1.8" ry="1.84" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-51" inkscape:label="Lymphocyte">
+      <ellipse cx="877" cy="174" rx="6" ry="6" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="877.48" cy="173.76" rx="2.7" ry="2.7600000000000002" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-52" inkscape:label="Lymphocyte">
+      <ellipse cx="934" cy="244" rx="6" ry="6" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="934.48" cy="243.76" rx="2.7" ry="2.7600000000000002" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-53" inkscape:label="Lymphocyte">
+      <ellipse cx="606" cy="211" rx="6" ry="6" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="606.48" cy="210.76" rx="2.7" ry="2.7600000000000002" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-54" inkscape:label="Lymphocyte">
+      <ellipse cx="856" cy="216" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="856.4" cy="215.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-55" inkscape:label="Lymphocyte">
+      <ellipse cx="682" cy="159" rx="4" ry="4" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="682.32" cy="158.84" rx="1.8" ry="1.84" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-56" inkscape:label="Lymphocyte">
+      <ellipse cx="535" cy="221" rx="4" ry="4" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="535.32" cy="220.84" rx="1.8" ry="1.84" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-57" inkscape:label="Lymphocyte">
+      <ellipse cx="956" cy="191" rx="6" ry="6" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="956.48" cy="190.76" rx="2.7" ry="2.7600000000000002" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-58" inkscape:label="Lymphocyte">
+      <ellipse cx="687" cy="228" rx="4" ry="4" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="687.32" cy="227.84" rx="1.8" ry="1.84" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-59" inkscape:label="Lymphocyte">
+      <ellipse cx="942" cy="164" rx="5" ry="5" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="942.4" cy="163.8" rx="2.25" ry="2.3000000000000003" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-60" inkscape:label="Lymphocyte">
+      <ellipse cx="808" cy="219" rx="5" ry="5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="808.4" cy="218.8" rx="2.25" ry="2.3000000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-61" inkscape:label="Lymphocyte">
+      <ellipse cx="781" cy="187" rx="4" ry="4" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="781.32" cy="186.84" rx="1.8" ry="1.84" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-62" inkscape:label="Lymphocyte">
+      <ellipse cx="978" cy="195" rx="4" ry="4" fill="#eac9df" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="978.32" cy="194.84" rx="1.8" ry="1.84" fill="#d8a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-63" inkscape:label="Lymphocyte">
+      <ellipse cx="655" cy="274" rx="4" ry="4" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="655.32" cy="273.84" rx="1.8" ry="1.84" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="skin-cell-1-64" inkscape:label="Lymphocyte">
+      <ellipse cx="716" cy="185" rx="4" ry="4" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="716.32" cy="184.84" rx="1.8" ry="1.84" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="draining-lymph-node" inkscape:label="Draining lymph node">
+    <path d="M287 437 C302 379 339 337 391 346 C426 345 442 376 465 378 L464 331 L471 331 L480 384 L486 384 L492 332 L499 332 L495 376 C517 369 537 338 579 347 C617 347 649 370 662 409 L678 410 L677 417 L665 424 C679 471 653 529 615 551 L564 584 L558 601 L547 609 L543 587 Q449 615 362 580 L348 596 L337 596 L343 571 C305 547 281 499 294 451 L279 451 L281 444 L300 438Z" fill="#509683" stroke="#2f776d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M301 437 C322 376 350 351 393 354 C429 353 442 383 463 387 Q474 391 475 378 L478 353 L481 381 Q484 391 493 384 Q539 346 578 356 C610 352 640 380 651 415 L674 414 L674 421 Q648 419 649 435 C662 475 628 531 600 542 Q574 554 550 571 L550 589 L546 576 C487 588 419 583 359 556 Q353 557 349 578 L346 583 L350 563 Q350 549 330 535 C306 513 291 476 306 447 L289 447 L289 443Z" fill="#e0f3ed" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M300 436 q38.5 -3.0 70 -12" fill="none" stroke="#b5ddd1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M302 531 q33.0 -8.5 60 -34" fill="none" stroke="#b5ddd1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M638 389 q-34.1 0.25 -62 1" fill="none" stroke="#b5ddd1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M648 473 q-42.35 -5.75 -77 -23" fill="none" stroke="#b5ddd1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="node-lymphocyte-0-0" inkscape:label="Lymphocyte">
+      <ellipse cx="453" cy="395" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="453.416" cy="394.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-0-1" inkscape:label="Lymphocyte">
+      <ellipse cx="421" cy="439" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="421.416" cy="438.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-0-2" inkscape:label="Lymphocyte">
+      <ellipse cx="364" cy="528" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="364.416" cy="527.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-0-3" inkscape:label="Lymphocyte">
+      <ellipse cx="381" cy="433" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="381.416" cy="432.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-0-5" inkscape:label="Lymphocyte">
+      <ellipse cx="430" cy="451" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="430.416" cy="450.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-0-6" inkscape:label="Lymphocyte">
+      <ellipse cx="440" cy="410" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="440.416" cy="409.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-0-7" inkscape:label="Lymphocyte">
+      <ellipse cx="389" cy="399" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="389.416" cy="398.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-0" inkscape:label="Lymphocyte">
+      <ellipse cx="630" cy="412" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="630.416" cy="411.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-1" inkscape:label="Lymphocyte">
+      <ellipse cx="633" cy="437" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="633.416" cy="436.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-2" inkscape:label="Lymphocyte">
+      <ellipse cx="608" cy="482" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="608.416" cy="481.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-3" inkscape:label="Lymphocyte">
+      <ellipse cx="586" cy="536" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="586.416" cy="535.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-4" inkscape:label="Lymphocyte">
+      <ellipse cx="560" cy="488" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="560.416" cy="487.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-5" inkscape:label="Lymphocyte">
+      <ellipse cx="585" cy="494" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="585.416" cy="493.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-6" inkscape:label="Lymphocyte">
+      <ellipse cx="584" cy="481" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="584.416" cy="480.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-7" inkscape:label="Lymphocyte">
+      <ellipse cx="600" cy="452" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="600.416" cy="451.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-9" inkscape:label="Lymphocyte">
+      <ellipse cx="604" cy="520" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="604.416" cy="519.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-10" inkscape:label="Lymphocyte">
+      <ellipse cx="561" cy="494" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="561.416" cy="493.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-13" inkscape:label="Lymphocyte">
+      <ellipse cx="623" cy="425" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="623.416" cy="424.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-14" inkscape:label="Lymphocyte">
+      <ellipse cx="561" cy="515" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="561.416" cy="514.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-15" inkscape:label="Lymphocyte">
+      <ellipse cx="619" cy="461" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="619.416" cy="460.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-17" inkscape:label="Lymphocyte">
+      <ellipse cx="537" cy="491" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="537.416" cy="490.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-21" inkscape:label="Lymphocyte">
+      <ellipse cx="518" cy="476" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="518.416" cy="475.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-23" inkscape:label="Lymphocyte">
+      <ellipse cx="603" cy="437" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="603.416" cy="436.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-24" inkscape:label="Lymphocyte">
+      <ellipse cx="558" cy="527" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="558.416" cy="526.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-25" inkscape:label="Lymphocyte">
+      <ellipse cx="539" cy="483" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="539.416" cy="482.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-26" inkscape:label="Lymphocyte">
+      <ellipse cx="547" cy="408" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="547.416" cy="407.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-27" inkscape:label="Lymphocyte">
+      <ellipse cx="608" cy="430" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="608.416" cy="429.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-28" inkscape:label="Lymphocyte">
+      <ellipse cx="630" cy="538" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="630.416" cy="537.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-30" inkscape:label="Lymphocyte">
+      <ellipse cx="635" cy="414" rx="5.2" ry="5.2" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="635.416" cy="413.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-31" inkscape:label="Lymphocyte">
+      <ellipse cx="609" cy="507" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="609.416" cy="506.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="node-lymphocyte-1-33" inkscape:label="Lymphocyte">
+      <ellipse cx="618" cy="403" rx="5.2" ry="5.2" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="618.416" cy="402.792" rx="2.3400000000000003" ry="2.3920000000000003" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="dermal-vessels" inkscape:label="Branching blood vessels">
+    <g id="vessel-0" inkscape:label="Blood vessel">
+      <path d="M333 393 C320 385 349 370 324 349 C291 326 317 300 306 275 C298 253 309 239 333 229" fill="none" stroke="#6e272b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="vessel-1" inkscape:label="Blood vessel">
+      <path d="M308 305 Q285 278 256 270" fill="none" stroke="#6e272b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="vessel-2" inkscape:label="Blood vessel">
+      <path d="M306 279 Q315 247 306 231 L306 211" fill="none" stroke="#6e272b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="vessel-3" inkscape:label="Blood vessel">
+      <path d="M536 365 C548 338 502 337 524 303 C536 276 525 249 556 233 Q574 213 594 221" fill="none" stroke="#6e272b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="vessel-4" inkscape:label="Blood vessel">
+      <path d="M529 280 Q504 252 488 229" fill="none" stroke="#6e272b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="vessel-5" inkscape:label="Blood vessel">
+      <path d="M549 235 Q557 211 551 191" fill="none" stroke="#6e272b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="vessel-6" inkscape:label="Blood vessel">
+      <path d="M178 281 Q166 261 117 260 M171 274 Q191 244 202 232 M183 249 Q172 231 170 211" fill="none" stroke="#6e272b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="vessel-7" inkscape:label="Blood vessel">
+      <path d="M776 281 Q763 252 737 249 M777 280 Q784 244 809 228 M792 247 Q797 223 789 213 M806 230 Q817 217 835 217" fill="none" stroke="#6e272b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="node-afferent-0" inkscape:label="node afferent 0">
+      <path d="M332 393 Q358 407 366 421 Q375 440 371 454" fill="none" stroke="#ba5556" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="node-afferent-1" inkscape:label="node afferent 1">
+      <path d="M536 361 C529 383 556 383 562 403 L570 434" fill="none" stroke="#ba5556" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="hev-0" transform="translate(250 261)" inkscape:label="High endothelial venule">
+    <ellipse cx="0" cy="0" rx="15" ry="15" fill="#c3c377" stroke="#987f58" stroke-width="0.8"/>
+    <g id="hev-0-endothelial-0" inkscape:label="Endothelial cell">
+      <ellipse cx="12.45" cy="0.0" rx="2.1" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-1" inkscape:label="Endothelial cell">
+      <ellipse cx="11.217062405385118" cy="5.336769991145965" rx="2.1" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-2" inkscape:label="Endothelial cell">
+      <ellipse cx="7.762448033141233" cy="9.616527234356766" rx="2.1" ry="2.4" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-3" inkscape:label="Endothelial cell">
+      <ellipse cx="2.7703856277561147" cy="11.99161331983643" rx="2.1" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-4" inkscape:label="Endothelial cell">
+      <ellipse cx="-2.7703856277561134" cy="11.99161331983643" rx="2.1" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-5" inkscape:label="Endothelial cell">
+      <ellipse cx="-7.762448033141231" cy="9.616527234356766" rx="2.1" ry="2.4" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-6" inkscape:label="Endothelial cell">
+      <ellipse cx="-11.217062405385116" cy="5.336769991145966" rx="2.1" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-7" inkscape:label="Endothelial cell">
+      <ellipse cx="-12.45" cy="1.5063155629512444e-15" rx="2.1" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-8" inkscape:label="Endothelial cell">
+      <ellipse cx="-11.217062405385118" cy="-5.336769991145963" rx="2.1" ry="2.4" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-9" inkscape:label="Endothelial cell">
+      <ellipse cx="-7.762448033141233" cy="-9.616527234356765" rx="2.1" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-10" inkscape:label="Endothelial cell">
+      <ellipse cx="-2.7703856277561165" cy="-11.99161331983643" rx="2.1" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-11" inkscape:label="Endothelial cell">
+      <ellipse cx="2.770385627756101" cy="-11.991613319836432" rx="2.1" ry="2.4" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-12" inkscape:label="Endothelial cell">
+      <ellipse cx="7.76244803314123" cy="-9.616527234356766" rx="2.1" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-endothelial-13" inkscape:label="Endothelial cell">
+      <ellipse cx="11.217062405385121" cy="-5.336769991145957" rx="2.1" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="10.5" ry="10.35" fill="#bc5a54" stroke="#98715e" stroke-width="0.6"/>
+    <g id="hev-0-circulating-0" inkscape:label="Blood cell">
+      <ellipse cx="7.442936943979845" cy="-0.06091361450464294" rx="1.725" ry="2.0250000000000004" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-circulating-1" inkscape:label="Blood cell">
+      <ellipse cx="1.8934447771303944" cy="1.0478212499738753" rx="1.725" ry="2.0250000000000004" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-circulating-2" inkscape:label="Blood cell">
+      <ellipse cx="0.7906293182200237" cy="-0.7145243374349493" rx="1.725" ry="2.0250000000000004" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-0-circulating-3" inkscape:label="Blood cell">
+      <ellipse cx="3.4332973233411384" cy="4.815170937930346" rx="1.725" ry="2.0250000000000004" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="hev-1" transform="translate(490 229)" inkscape:label="High endothelial venule">
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="#c3c377" stroke="#987f58" stroke-width="0.8"/>
+    <g id="hev-1-endothelial-0" inkscape:label="Endothelial cell">
+      <ellipse cx="11.62" cy="0.0" rx="2" ry="2.24" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-1" inkscape:label="Endothelial cell">
+      <ellipse cx="10.46925824502611" cy="4.980985325069566" rx="2" ry="2.24" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-2" inkscape:label="Endothelial cell">
+      <ellipse cx="7.244951497598484" cy="8.97542541873298" rx="2" ry="2.24" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-3" inkscape:label="Endothelial cell">
+      <ellipse cx="2.5856932525723737" cy="11.192172431847334" rx="2" ry="2.24" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-4" inkscape:label="Endothelial cell">
+      <ellipse cx="-2.5856932525723724" cy="11.192172431847334" rx="2" ry="2.24" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-5" inkscape:label="Endothelial cell">
+      <ellipse cx="-7.244951497598483" cy="8.975425418732982" rx="2" ry="2.24" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-6" inkscape:label="Endothelial cell">
+      <ellipse cx="-10.469258245026108" cy="4.980985325069568" rx="2" ry="2.24" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-7" inkscape:label="Endothelial cell">
+      <ellipse cx="-11.62" cy="1.4058945254211612e-15" rx="2" ry="2.24" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-8" inkscape:label="Endothelial cell">
+      <ellipse cx="-10.46925824502611" cy="-4.9809853250695655" rx="2" ry="2.24" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-9" inkscape:label="Endothelial cell">
+      <ellipse cx="-7.244951497598484" cy="-8.97542541873298" rx="2" ry="2.24" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-10" inkscape:label="Endothelial cell">
+      <ellipse cx="-2.5856932525723755" cy="-11.192172431847334" rx="2" ry="2.24" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-11" inkscape:label="Endothelial cell">
+      <ellipse cx="2.585693252572361" cy="-11.192172431847336" rx="2" ry="2.24" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-12" inkscape:label="Endothelial cell">
+      <ellipse cx="7.244951497598481" cy="-8.975425418732982" rx="2" ry="2.24" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-endothelial-13" inkscape:label="Endothelial cell">
+      <ellipse cx="10.469258245026113" cy="-4.980985325069559" rx="2" ry="2.24" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="9.799999999999999" ry="9.66" fill="#bc5a54" stroke="#98715e" stroke-width="0.6"/>
+    <g id="hev-1-circulating-0" inkscape:label="Blood cell">
+      <ellipse cx="-1.9310012382034065" cy="2.4650396379452966" rx="1.61" ry="1.8900000000000001" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-circulating-1" inkscape:label="Blood cell">
+      <ellipse cx="-6.676508732449807" cy="4.837256776480269" rx="1.61" ry="1.8900000000000001" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-circulating-2" inkscape:label="Blood cell">
+      <ellipse cx="2.2931999102654137" cy="-3.736703013488603" rx="1.61" ry="1.8900000000000001" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-1-circulating-3" inkscape:label="Blood cell">
+      <ellipse cx="0.8785796847404432" cy="-1.4609811475117294" rx="1.61" ry="1.8900000000000001" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="hev-2" transform="translate(598 220)" inkscape:label="High endothelial venule">
+    <ellipse cx="0" cy="0" rx="17" ry="17" fill="#c3c377" stroke="#987f58" stroke-width="0.8"/>
+    <g id="hev-2-endothelial-0" inkscape:label="Endothelial cell">
+      <ellipse cx="14.11" cy="0.0" rx="2.3800000000000003" ry="2.72" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-1" inkscape:label="Endothelial cell">
+      <ellipse cx="12.712670726103134" cy="6.04833932329876" rx="2.3800000000000003" ry="2.72" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-2" inkscape:label="Endothelial cell">
+      <ellipse cx="8.797441104226731" cy="10.898730865604335" rx="2.3800000000000003" ry="2.72" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-3" inkscape:label="Endothelial cell">
+      <ellipse cx="3.139770378123597" cy="13.590495095814621" rx="2.3800000000000003" ry="2.72" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-4" inkscape:label="Endothelial cell">
+      <ellipse cx="-3.139770378123595" cy="13.590495095814621" rx="2.3800000000000003" ry="2.72" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-5" inkscape:label="Endothelial cell">
+      <ellipse cx="-8.79744110422673" cy="10.898730865604337" rx="2.3800000000000003" ry="2.72" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-6" inkscape:label="Endothelial cell">
+      <ellipse cx="-12.712670726103132" cy="6.0483393232987614" rx="2.3800000000000003" ry="2.72" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-7" inkscape:label="Endothelial cell">
+      <ellipse cx="-14.11" cy="1.7071576380114104e-15" rx="2.3800000000000003" ry="2.72" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-8" inkscape:label="Endothelial cell">
+      <ellipse cx="-12.712670726103134" cy="-6.048339323298759" rx="2.3800000000000003" ry="2.72" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-9" inkscape:label="Endothelial cell">
+      <ellipse cx="-8.797441104226731" cy="-10.898730865604334" rx="2.3800000000000003" ry="2.72" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-10" inkscape:label="Endothelial cell">
+      <ellipse cx="-3.1397703781235986" cy="-13.590495095814621" rx="2.3800000000000003" ry="2.72" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-11" inkscape:label="Endothelial cell">
+      <ellipse cx="3.1397703781235813" cy="-13.590495095814624" rx="2.3800000000000003" ry="2.72" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-12" inkscape:label="Endothelial cell">
+      <ellipse cx="8.797441104226728" cy="-10.898730865604337" rx="2.3800000000000003" ry="2.72" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-endothelial-13" inkscape:label="Endothelial cell">
+      <ellipse cx="12.712670726103136" cy="-6.048339323298752" rx="2.3800000000000003" ry="2.72" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="11.899999999999999" ry="11.729999999999999" fill="#bc5a54" stroke="#98715e" stroke-width="0.6"/>
+    <g id="hev-2-circulating-0" inkscape:label="Blood cell">
+      <ellipse cx="2.961871574472294" cy="3.482141997617055" rx="1.955" ry="2.295" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-circulating-1" inkscape:label="Blood cell">
+      <ellipse cx="6.617778072813866" cy="5.607812086305615" rx="1.955" ry="2.295" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-circulating-2" inkscape:label="Blood cell">
+      <ellipse cx="0.8525060511198355" cy="-3.732131015831637" rx="1.955" ry="2.295" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-2-circulating-3" inkscape:label="Blood cell">
+      <ellipse cx="3.859264626927308" cy="-4.474412327605428" rx="1.955" ry="2.295" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="hev-3" transform="translate(737 252)" inkscape:label="High endothelial venule">
+    <ellipse cx="0" cy="0" rx="15" ry="16" fill="#c3c377" stroke="#987f58" stroke-width="0.8"/>
+    <g id="hev-3-endothelial-0" inkscape:label="Endothelial cell">
+      <ellipse cx="12.45" cy="0.0" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-1" inkscape:label="Endothelial cell">
+      <ellipse cx="11.217062405385118" cy="5.692554657222362" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-2" inkscape:label="Endothelial cell">
+      <ellipse cx="7.762448033141233" cy="10.257629049980551" rx="2.1" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-3" inkscape:label="Endothelial cell">
+      <ellipse cx="2.7703856277561147" cy="12.791054207825525" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-4" inkscape:label="Endothelial cell">
+      <ellipse cx="-2.7703856277561134" cy="12.791054207825525" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-5" inkscape:label="Endothelial cell">
+      <ellipse cx="-7.762448033141231" cy="10.257629049980553" rx="2.1" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-6" inkscape:label="Endothelial cell">
+      <ellipse cx="-11.217062405385116" cy="5.692554657222364" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-7" inkscape:label="Endothelial cell">
+      <ellipse cx="-12.45" cy="1.6067366004813274e-15" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-8" inkscape:label="Endothelial cell">
+      <ellipse cx="-11.217062405385118" cy="-5.69255465722236" rx="2.1" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-9" inkscape:label="Endothelial cell">
+      <ellipse cx="-7.762448033141233" cy="-10.25762904998055" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-10" inkscape:label="Endothelial cell">
+      <ellipse cx="-2.7703856277561165" cy="-12.791054207825525" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-11" inkscape:label="Endothelial cell">
+      <ellipse cx="2.770385627756101" cy="-12.791054207825528" rx="2.1" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-12" inkscape:label="Endothelial cell">
+      <ellipse cx="7.76244803314123" cy="-10.257629049980553" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-endothelial-13" inkscape:label="Endothelial cell">
+      <ellipse cx="11.217062405385121" cy="-5.692554657222354" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="10.5" ry="11.04" fill="#bc5a54" stroke="#98715e" stroke-width="0.6"/>
+    <g id="hev-3-circulating-0" inkscape:label="Blood cell">
+      <ellipse cx="-6.067317436029132" cy="5.5271856033084825" rx="1.725" ry="2.16" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-circulating-1" inkscape:label="Blood cell">
+      <ellipse cx="0.15684426748118785" cy="-5.111798084209482" rx="1.725" ry="2.16" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-circulating-2" inkscape:label="Blood cell">
+      <ellipse cx="-1.8773087171006964" cy="3.304507217739583" rx="1.725" ry="2.16" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-3-circulating-3" inkscape:label="Blood cell">
+      <ellipse cx="6.097247761073758" cy="1.255167112182341" rx="1.725" ry="2.16" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="hev-4" transform="translate(835 224)" inkscape:label="High endothelial venule">
+    <ellipse cx="0" cy="0" rx="15" ry="16" fill="#c3c377" stroke="#987f58" stroke-width="0.8"/>
+    <g id="hev-4-endothelial-0" inkscape:label="Endothelial cell">
+      <ellipse cx="12.45" cy="0.0" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-1" inkscape:label="Endothelial cell">
+      <ellipse cx="11.217062405385118" cy="5.692554657222362" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-2" inkscape:label="Endothelial cell">
+      <ellipse cx="7.762448033141233" cy="10.257629049980551" rx="2.1" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-3" inkscape:label="Endothelial cell">
+      <ellipse cx="2.7703856277561147" cy="12.791054207825525" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-4" inkscape:label="Endothelial cell">
+      <ellipse cx="-2.7703856277561134" cy="12.791054207825525" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-5" inkscape:label="Endothelial cell">
+      <ellipse cx="-7.762448033141231" cy="10.257629049980553" rx="2.1" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-6" inkscape:label="Endothelial cell">
+      <ellipse cx="-11.217062405385116" cy="5.692554657222364" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-7" inkscape:label="Endothelial cell">
+      <ellipse cx="-12.45" cy="1.6067366004813274e-15" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-8" inkscape:label="Endothelial cell">
+      <ellipse cx="-11.217062405385118" cy="-5.69255465722236" rx="2.1" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-9" inkscape:label="Endothelial cell">
+      <ellipse cx="-7.762448033141233" cy="-10.25762904998055" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-10" inkscape:label="Endothelial cell">
+      <ellipse cx="-2.7703856277561165" cy="-12.791054207825525" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-11" inkscape:label="Endothelial cell">
+      <ellipse cx="2.770385627756101" cy="-12.791054207825528" rx="2.1" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-12" inkscape:label="Endothelial cell">
+      <ellipse cx="7.76244803314123" cy="-10.257629049980553" rx="2.1" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-endothelial-13" inkscape:label="Endothelial cell">
+      <ellipse cx="11.217062405385121" cy="-5.692554657222354" rx="2.1" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="10.5" ry="11.04" fill="#bc5a54" stroke="#98715e" stroke-width="0.6"/>
+    <g id="hev-4-circulating-0" inkscape:label="Blood cell">
+      <ellipse cx="3.4708359122707897" cy="-0.7144582894497038" rx="1.725" ry="2.16" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-circulating-1" inkscape:label="Blood cell">
+      <ellipse cx="4.203344440425672" cy="-2.55643146645317" rx="1.725" ry="2.16" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-circulating-2" inkscape:label="Blood cell">
+      <ellipse cx="0.39689026514713177" cy="-4.951725434455058" rx="1.725" ry="2.16" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-4-circulating-3" inkscape:label="Blood cell">
+      <ellipse cx="5.31915544762713" cy="-2.508991701082153" rx="1.725" ry="2.16" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="hev-5" transform="translate(382 460)" inkscape:label="High endothelial venule">
+    <ellipse cx="0" cy="0" rx="26" ry="16" fill="#c3c377" stroke="#987f58" stroke-width="0.8"/>
+    <g id="hev-5-endothelial-0" inkscape:label="Endothelial cell">
+      <ellipse cx="21.58" cy="0.0" rx="3.6400000000000006" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-1" inkscape:label="Endothelial cell">
+      <ellipse cx="19.442908169334203" cy="5.692554657222362" rx="3.6400000000000006" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-2" inkscape:label="Endothelial cell">
+      <ellipse cx="13.45490992411147" cy="10.257629049980551" rx="3.6400000000000006" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-3" inkscape:label="Endothelial cell">
+      <ellipse cx="4.802001754777265" cy="12.791054207825525" rx="3.6400000000000006" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-4" inkscape:label="Endothelial cell">
+      <ellipse cx="-4.802001754777263" cy="12.791054207825525" rx="3.6400000000000006" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-5" inkscape:label="Endothelial cell">
+      <ellipse cx="-13.454909924111467" cy="10.257629049980553" rx="3.6400000000000006" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-6" inkscape:label="Endothelial cell">
+      <ellipse cx="-19.442908169334203" cy="5.692554657222364" rx="3.6400000000000006" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-7" inkscape:label="Endothelial cell">
+      <ellipse cx="-21.58" cy="1.6067366004813274e-15" rx="3.6400000000000006" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-8" inkscape:label="Endothelial cell">
+      <ellipse cx="-19.442908169334203" cy="-5.69255465722236" rx="3.6400000000000006" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-9" inkscape:label="Endothelial cell">
+      <ellipse cx="-13.45490992411147" cy="-10.25762904998055" rx="3.6400000000000006" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-10" inkscape:label="Endothelial cell">
+      <ellipse cx="-4.802001754777268" cy="-12.791054207825525" rx="3.6400000000000006" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-11" inkscape:label="Endothelial cell">
+      <ellipse cx="4.802001754777241" cy="-12.791054207825528" rx="3.6400000000000006" ry="2.56" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-12" inkscape:label="Endothelial cell">
+      <ellipse cx="13.454909924111465" cy="-10.257629049980553" rx="3.6400000000000006" ry="2.56" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-endothelial-13" inkscape:label="Endothelial cell">
+      <ellipse cx="19.44290816933421" cy="-5.692554657222354" rx="3.6400000000000006" ry="2.56" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="18.2" ry="11.04" fill="#bc5a54" stroke="#98715e" stroke-width="0.6"/>
+    <g id="hev-5-circulating-0" inkscape:label="Blood cell">
+      <ellipse cx="9.547984333287975" cy="0.11426349859817364" rx="2.99" ry="2.16" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-circulating-1" inkscape:label="Blood cell">
+      <ellipse cx="8.951620236969266" cy="0.22442108844552688" rx="2.99" ry="2.16" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-circulating-2" inkscape:label="Blood cell">
+      <ellipse cx="4.296456550765868" cy="-5.253226521922841" rx="2.99" ry="2.16" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-circulating-3" inkscape:label="Blood cell">
+      <ellipse cx="3.5728120666363736" cy="3.419445354485304" rx="2.99" ry="2.16" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-circulating-4" inkscape:label="Blood cell">
+      <ellipse cx="-1.4728747126168713" cy="4.650272061422398" rx="2.99" ry="2.16" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-circulating-5" inkscape:label="Blood cell">
+      <ellipse cx="12.479059970692756" cy="4.58438600139042" rx="2.99" ry="2.16" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-circulating-6" inkscape:label="Blood cell">
+      <ellipse cx="-0.9577236707045067" cy="2.359879458990643" rx="2.99" ry="2.16" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-circulating-7" inkscape:label="Blood cell">
+      <ellipse cx="5.093396561912446" cy="3.665520593576349" rx="2.99" ry="2.16" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-5-circulating-8" inkscape:label="Blood cell">
+      <ellipse cx="10.475490730745406" cy="-0.059491640616170294" rx="2.99" ry="2.16" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="hev-6" transform="translate(430 515)" inkscape:label="High endothelial venule">
+    <ellipse cx="0" cy="0" rx="23" ry="15" fill="#c3c377" stroke="#987f58" stroke-width="0.8"/>
+    <g id="hev-6-endothelial-0" inkscape:label="Endothelial cell">
+      <ellipse cx="19.09" cy="0.0" rx="3.22" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-1" inkscape:label="Endothelial cell">
+      <ellipse cx="17.19949568825718" cy="5.336769991145965" rx="3.22" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-2" inkscape:label="Endothelial cell">
+      <ellipse cx="11.902420317483225" cy="9.616527234356766" rx="3.22" ry="2.4" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-3" inkscape:label="Endothelial cell">
+      <ellipse cx="4.247924629226043" cy="11.99161331983643" rx="3.22" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-4" inkscape:label="Endothelial cell">
+      <ellipse cx="-4.24792462922604" cy="11.99161331983643" rx="3.22" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-5" inkscape:label="Endothelial cell">
+      <ellipse cx="-11.902420317483221" cy="9.616527234356766" rx="3.22" ry="2.4" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-6" inkscape:label="Endothelial cell">
+      <ellipse cx="-17.19949568825718" cy="5.336769991145966" rx="3.22" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-7" inkscape:label="Endothelial cell">
+      <ellipse cx="-19.09" cy="1.5063155629512444e-15" rx="3.22" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-8" inkscape:label="Endothelial cell">
+      <ellipse cx="-17.19949568825718" cy="-5.336769991145963" rx="3.22" ry="2.4" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-9" inkscape:label="Endothelial cell">
+      <ellipse cx="-11.902420317483225" cy="-9.616527234356765" rx="3.22" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-10" inkscape:label="Endothelial cell">
+      <ellipse cx="-4.247924629226046" cy="-11.99161331983643" rx="3.22" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-11" inkscape:label="Endothelial cell">
+      <ellipse cx="4.247924629226022" cy="-11.991613319836432" rx="3.22" ry="2.4" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-12" inkscape:label="Endothelial cell">
+      <ellipse cx="11.90242031748322" cy="-9.616527234356766" rx="3.22" ry="2.4" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-endothelial-13" inkscape:label="Endothelial cell">
+      <ellipse cx="17.199495688257187" cy="-5.336769991145957" rx="3.22" ry="2.4" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="16.099999999999998" ry="10.35" fill="#bc5a54" stroke="#98715e" stroke-width="0.6"/>
+    <g id="hev-6-circulating-0" inkscape:label="Blood cell">
+      <ellipse cx="-9.07633426399375" cy="2.6259339655176754" rx="2.645" ry="2.0250000000000004" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-circulating-1" inkscape:label="Blood cell">
+      <ellipse cx="-10.748673934413596" cy="1.1156571142795402" rx="2.645" ry="2.0250000000000004" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-circulating-2" inkscape:label="Blood cell">
+      <ellipse cx="8.416188912165541" cy="2.8949290540418167" rx="2.645" ry="2.0250000000000004" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-circulating-3" inkscape:label="Blood cell">
+      <ellipse cx="1.3573422274450753" cy="5.97114945158405" rx="2.645" ry="2.0250000000000004" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-circulating-4" inkscape:label="Blood cell">
+      <ellipse cx="3.1196642065236" cy="-2.212145717278874" rx="2.645" ry="2.0250000000000004" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-circulating-5" inkscape:label="Blood cell">
+      <ellipse cx="7.677193398499856" cy="0.2636578595835646" rx="2.645" ry="2.0250000000000004" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-circulating-6" inkscape:label="Blood cell">
+      <ellipse cx="9.501083995627518" cy="3.7057126698698655" rx="2.645" ry="2.0250000000000004" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-circulating-7" inkscape:label="Blood cell">
+      <ellipse cx="-11.403901081090629" cy="4.370353946656624" rx="2.645" ry="2.0250000000000004" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-6-circulating-8" inkscape:label="Blood cell">
+      <ellipse cx="1.7391819156782873" cy="-5.456203231411456" rx="2.645" ry="2.0250000000000004" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="hev-7" transform="translate(570 436)" inkscape:label="High endothelial venule">
+    <ellipse cx="0" cy="0" rx="28" ry="29" fill="#c3c377" stroke="#987f58" stroke-width="0.8"/>
+    <g id="hev-7-endothelial-0" inkscape:label="Endothelial cell">
+      <ellipse cx="23.24" cy="0.0" rx="3.9200000000000004" ry="4.64" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-1" inkscape:label="Endothelial cell">
+      <ellipse cx="20.93851649005222" cy="10.31775531621553" rx="3.9200000000000004" ry="4.64" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-2" inkscape:label="Endothelial cell">
+      <ellipse cx="14.489902995196967" cy="18.59195265308975" rx="3.9200000000000004" ry="4.64" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-3" inkscape:label="Endothelial cell">
+      <ellipse cx="5.171386505144747" cy="23.183785751683764" rx="3.9200000000000004" ry="4.64" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-4" inkscape:label="Endothelial cell">
+      <ellipse cx="-5.171386505144745" cy="23.183785751683764" rx="3.9200000000000004" ry="4.64" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-5" inkscape:label="Endothelial cell">
+      <ellipse cx="-14.489902995196966" cy="18.59195265308975" rx="3.9200000000000004" ry="4.64" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-6" inkscape:label="Endothelial cell">
+      <ellipse cx="-20.938516490052216" cy="10.317755316215534" rx="3.9200000000000004" ry="4.64" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-7" inkscape:label="Endothelial cell">
+      <ellipse cx="-23.24" cy="2.9122100883724056e-15" rx="3.9200000000000004" ry="4.64" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-8" inkscape:label="Endothelial cell">
+      <ellipse cx="-20.93851649005222" cy="-10.317755316215528" rx="3.9200000000000004" ry="4.64" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-9" inkscape:label="Endothelial cell">
+      <ellipse cx="-14.489902995196967" cy="-18.591952653089745" rx="3.9200000000000004" ry="4.64" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-10" inkscape:label="Endothelial cell">
+      <ellipse cx="-5.171386505144751" cy="-23.183785751683764" rx="3.9200000000000004" ry="4.64" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-11" inkscape:label="Endothelial cell">
+      <ellipse cx="5.171386505144722" cy="-23.183785751683768" rx="3.9200000000000004" ry="4.64" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-12" inkscape:label="Endothelial cell">
+      <ellipse cx="14.489902995196962" cy="-18.59195265308975" rx="3.9200000000000004" ry="4.64" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-endothelial-13" inkscape:label="Endothelial cell">
+      <ellipse cx="20.938516490052226" cy="-10.317755316215516" rx="3.9200000000000004" ry="4.64" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="19.599999999999998" ry="20.009999999999998" fill="#bc5a54" stroke="#98715e" stroke-width="0.6"/>
+    <g id="hev-7-circulating-0" inkscape:label="Blood cell">
+      <ellipse cx="7.985365786934965" cy="9.502109639283209" rx="3.22" ry="3.915" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-circulating-1" inkscape:label="Blood cell">
+      <ellipse cx="2.530218838346615" cy="-1.6800498079092492" rx="3.22" ry="3.915" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-circulating-2" inkscape:label="Blood cell">
+      <ellipse cx="-0.7874946304850585" cy="4.641861829056634" rx="3.22" ry="3.915" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-circulating-3" inkscape:label="Blood cell">
+      <ellipse cx="8.137291426199939" cy="-5.10619628791963" rx="3.22" ry="3.915" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-circulating-4" inkscape:label="Blood cell">
+      <ellipse cx="-0.964976292445547" cy="0.24449008608723588" rx="3.22" ry="3.915" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-circulating-5" inkscape:label="Blood cell">
+      <ellipse cx="11.855014249805778" cy="3.9002367997840217" rx="3.22" ry="3.915" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-circulating-6" inkscape:label="Blood cell">
+      <ellipse cx="-2.944518484225389" cy="-0.6833944836771906" rx="3.22" ry="3.915" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-circulating-7" inkscape:label="Blood cell">
+      <ellipse cx="2.137175349358122" cy="4.867729469817114" rx="3.22" ry="3.915" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-7-circulating-8" inkscape:label="Blood cell">
+      <ellipse cx="-10.696403344993318" cy="12.062893581466376" rx="3.22" ry="3.915" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="hev-8" transform="translate(526 520)" inkscape:label="High endothelial venule">
+    <ellipse cx="0" cy="0" rx="24" ry="27" fill="#c3c377" stroke="#987f58" stroke-width="0.8"/>
+    <g id="hev-8-endothelial-0" inkscape:label="Endothelial cell">
+      <ellipse cx="19.919999999999998" cy="0.0" rx="3.3600000000000003" ry="4.32" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-1" inkscape:label="Endothelial cell">
+      <ellipse cx="17.947299848616186" cy="9.606185984062735" rx="3.3600000000000003" ry="4.32" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-2" inkscape:label="Endothelial cell">
+      <ellipse cx="12.419916853025972" cy="17.309749021842176" rx="3.3600000000000003" ry="4.32" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-3" inkscape:label="Endothelial cell">
+      <ellipse cx="4.432617004409783" cy="21.584903975705572" rx="3.3600000000000003" ry="4.32" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-4" inkscape:label="Endothelial cell">
+      <ellipse cx="-4.4326170044097815" cy="21.584903975705572" rx="3.3600000000000003" ry="4.32" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-5" inkscape:label="Endothelial cell">
+      <ellipse cx="-12.41991685302597" cy="17.30974902184218" rx="3.3600000000000003" ry="4.32" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-6" inkscape:label="Endothelial cell">
+      <ellipse cx="-17.947299848616186" cy="9.606185984062739" rx="3.3600000000000003" ry="4.32" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-7" inkscape:label="Endothelial cell">
+      <ellipse cx="-19.919999999999998" cy="2.7113680133122397e-15" rx="3.3600000000000003" ry="4.32" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-8" inkscape:label="Endothelial cell">
+      <ellipse cx="-17.947299848616186" cy="-9.606185984062733" rx="3.3600000000000003" ry="4.32" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-9" inkscape:label="Endothelial cell">
+      <ellipse cx="-12.419916853025972" cy="-17.309749021842176" rx="3.3600000000000003" ry="4.32" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-10" inkscape:label="Endothelial cell">
+      <ellipse cx="-4.432617004409786" cy="-21.584903975705572" rx="3.3600000000000003" ry="4.32" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-11" inkscape:label="Endothelial cell">
+      <ellipse cx="4.432617004409761" cy="-21.584903975705576" rx="3.3600000000000003" ry="4.32" fill="#c9b78e" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-12" inkscape:label="Endothelial cell">
+      <ellipse cx="12.419916853025967" cy="-17.30974902184218" rx="3.3600000000000003" ry="4.32" fill="#b9cf8c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-endothelial-13" inkscape:label="Endothelial cell">
+      <ellipse cx="17.947299848616193" cy="-9.606185984062723" rx="3.3600000000000003" ry="4.32" fill="#d4ab79" stroke="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="16.799999999999997" ry="18.63" fill="#bc5a54" stroke="#98715e" stroke-width="0.6"/>
+    <g id="hev-8-circulating-0" inkscape:label="Blood cell">
+      <ellipse cx="-1.0440661859773286" cy="1.721399435852197" rx="2.7600000000000002" ry="3.6450000000000005" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-circulating-1" inkscape:label="Blood cell">
+      <ellipse cx="9.315488464619072" cy="-6.143079921877786" rx="2.7600000000000002" ry="3.6450000000000005" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-circulating-2" inkscape:label="Blood cell">
+      <ellipse cx="-6.754267319926342" cy="0.8503377585058214" rx="2.7600000000000002" ry="3.6450000000000005" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-circulating-3" inkscape:label="Blood cell">
+      <ellipse cx="-9.188206268485295" cy="-0.8621487993974686" rx="2.7600000000000002" ry="3.6450000000000005" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-circulating-4" inkscape:label="Blood cell">
+      <ellipse cx="1.3835300725322028" cy="-7.62434351127974" rx="2.7600000000000002" ry="3.6450000000000005" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-circulating-5" inkscape:label="Blood cell">
+      <ellipse cx="-6.083931151024022" cy="0.5985996696246634" rx="2.7600000000000002" ry="3.6450000000000005" fill="#4974a6" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-circulating-6" inkscape:label="Blood cell">
+      <ellipse cx="-1.5939419756799413" cy="5.136022496383131" rx="2.7600000000000002" ry="3.6450000000000005" fill="#91a45c" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-circulating-7" inkscape:label="Blood cell">
+      <ellipse cx="11.412341657427895" cy="-2.899444805689667" rx="2.7600000000000002" ry="3.6450000000000005" fill="#c4b987" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="hev-8-circulating-8" inkscape:label="Blood cell">
+      <ellipse cx="-1.3674236348239006" cy="-0.6730403532081546" rx="2.7600000000000002" ry="3.6450000000000005" fill="#4a99a9" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="vessel-associated-lymphocyte-0" inkscape:label="Lymphocyte">
+    <ellipse cx="304" cy="324" rx="6.5" ry="6.5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+    <ellipse cx="304.52" cy="323.74" rx="2.9250000000000003" ry="2.99" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="vessel-associated-lymphocyte-1" inkscape:label="Lymphocyte">
+    <ellipse cx="333" cy="379" rx="6.5" ry="6.5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+    <ellipse cx="333.52" cy="378.74" rx="2.9250000000000003" ry="2.99" fill="#7ab29b" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="vessel-associated-lymphocyte-2" inkscape:label="Lymphocyte">
+    <ellipse cx="525" cy="279" rx="6.5" ry="6.5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+    <ellipse cx="525.52" cy="278.74" rx="2.9250000000000003" ry="2.99" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="vessel-associated-lymphocyte-3" inkscape:label="Lymphocyte">
+    <ellipse cx="536" cy="307" rx="6.5" ry="6.5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+    <ellipse cx="536.52" cy="306.74" rx="2.9250000000000003" ry="2.99" fill="#7ab29b" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="vessel-associated-lymphocyte-4" inkscape:label="Lymphocyte">
+    <ellipse cx="524" cy="361" rx="6.5" ry="6.5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+    <ellipse cx="524.52" cy="360.74" rx="2.9250000000000003" ry="2.99" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="vessel-associated-lymphocyte-5" inkscape:label="Lymphocyte">
+    <ellipse cx="543" cy="394" rx="6.5" ry="6.5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+    <ellipse cx="543.52" cy="393.74" rx="2.9250000000000003" ry="2.99" fill="#7ab29b" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="vessel-associated-lymphocyte-6" inkscape:label="Lymphocyte">
+    <ellipse cx="582" cy="398" rx="6.5" ry="6.5" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+    <ellipse cx="582.52" cy="397.74" rx="2.9250000000000003" ry="2.99" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="vessel-associated-lymphocyte-7" inkscape:label="Lymphocyte">
+    <ellipse cx="561" cy="251" rx="6.5" ry="6.5" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+    <ellipse cx="561.52" cy="250.74" rx="2.9250000000000003" ry="2.99" fill="#7ab29b" stroke="none" stroke-width="1"/>
+  </g>
+  <text x="385" y="495" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#080808" font-weight="400" text-anchor="start">HEV</text>
+  <text x="556" y="493" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#080808" font-weight="400" text-anchor="start">HEV</text>
+  <path d="M480 108 L480 971" fill="none" stroke="#272b2b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 7"/>
+  <g id="loss-summary" transform="translate(53 316)" inkscape:label="Pathway overview">
+    <rect x="0" y="0" width="206" height="241" rx="0" fill="#f1f9f6" stroke="#111" stroke-width="1.8"/>
+    <text x="21" y="17" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#080808" font-weight="400" text-anchor="start">Autophagy</text>
+    <text x="121" y="17" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#080808" font-weight="400" text-anchor="start">UPR/</text>
+    <text x="121" y="33" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#080808" font-weight="400" text-anchor="start">ERAD</text>
+    <g id="loss-summary-autophagy" transform="translate(52 60) scale(0.94)" inkscape:label="Autophagic vesicle">
+      <path d="M-37 -11 C-44 3 -30 18 -14 13 C-3 10 0 6 10 12 C22 23 41 20 40 6 C40 -5 32 -14 19 -9 C5 -3 2 -7 -8 -13 C-20 -21 -32 -21 -37 -11Z" fill="#f1c6bb" stroke="#b86673" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-33 -10 C-40 3 -25 14 -13 9 C-1 3 4 4 12 10 C22 17 36 17 36 6 C36 -4 29 -9 19 -5 C3 1 0 -4 -10 -10 Q-26 -22 -33 -10Z" fill="#fff9ef" stroke="#bd8b94" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-24" cy="-8" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="-22" cy="3" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="-13" cy="-1" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="-30" cy="-3" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="25" cy="4" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="21" cy="10" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="30" cy="8" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="13" cy="4" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="loss-summary-er" inkscape:label="Endoplasmic reticulum">
+      <path d="M106 62 Q126 52 149 59 L170 63" fill="none" stroke="#b2bcc2" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M106 67 Q126 57 149 64 L170 68" fill="none" stroke="#b2bcc2" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M106 72 Q126 62 149 69 L170 73" fill="none" stroke="#b2bcc2" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M111 46 l-2 4 h3 l-3 4" fill="none" stroke="#d47a86" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M133 46 l-2 4 h3 l-3 4" fill="none" stroke="#d47a86" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M156 46 l-2 4 h3 l-3 4" fill="none" stroke="#d47a86" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-summary-er-arrow" inkscape:label="loss summary er arrow">
+      <path d="M192 27 L192 47" fill="none" stroke="#953d42" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M192 57 l5 -12 h-10Z" fill="#953d42" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="64" y="100" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#080808" font-weight="400" text-anchor="start">PNAd</text>
+    <text x="112" y="100" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#080808" font-weight="400" text-anchor="start">LTBR</text>
+    <g id="loss-summary-pnad" transform="translate(78 123) scale(1)" inkscape:label="PNAd glycan">
+      <path d="M0 10 L0 2 M0 1 L-7 -6 L-11 -13 M0 1 L7 -6 L12 -13 M-7 -6 L-2 -14 M7 -6 L5 -15" fill="none" stroke="#a8b9b6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-11" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="-2" cy="-14" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+      <ellipse cx="5" cy="-15" rx="2.2" ry="2.4" fill="#dec89b" stroke="none" stroke-width="1"/>
+      <ellipse cx="12" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="0" cy="2" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="loss-summary-ltbr" transform="translate(132 128) scale(0.93)" inkscape:label="LTBR receptor">
+      <path d="M-2 18 L-2 -1 L-8 -14 M-2 -1 L-2 -10" fill="none" stroke="#815286" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M2 18 L2 -1 L8 -14 M2 -1 L2 -10" fill="none" stroke="#815286" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-summary-pnad-arrow" inkscape:label="loss summary pnad arrow">
+      <path d="M104 122 L104 142" fill="none" stroke="#953d42" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M104 152 l5 -12 h-10Z" fill="#953d42" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-summary-ltbr-arrow" inkscape:label="loss summary ltbr arrow">
+      <path d="M162 122 L162 142" fill="none" stroke="#953d42" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M162 152 l5 -12 h-10Z" fill="#953d42" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-summary-cells-0" inkscape:label="Lymphocyte">
+      <ellipse cx="85" cy="172" rx="12" ry="12" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="85.96" cy="171.52" rx="5.4" ry="5.5200000000000005" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="loss-summary-cells-1" inkscape:label="Lymphocyte">
+      <ellipse cx="103" cy="170" rx="12" ry="12" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="103.96" cy="169.52" rx="5.4" ry="5.5200000000000005" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="loss-summary-cells-2" inkscape:label="Lymphocyte">
+      <ellipse cx="124" cy="183" rx="12" ry="12" fill="#c5c5e5" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="124.96" cy="182.52" rx="5.4" ry="5.5200000000000005" fill="#a4a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="loss-summary-cells-3" inkscape:label="Lymphocyte">
+      <ellipse cx="103" cy="194" rx="12" ry="12" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="103.96" cy="193.52" rx="5.4" ry="5.5200000000000005" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="loss-summary-cell-arrow" inkscape:label="loss summary cell arrow">
+      <path d="M162 191 L162 211" fill="none" stroke="#953d42" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M162 221 l5 -12 h-10Z" fill="#953d42" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="77" y="231" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#080808" font-weight="400" text-anchor="start">Lymphocytes</text>
+  </g>
+  <g id="wt-summary" transform="translate(736 316)" inkscape:label="Pathway overview">
+    <rect x="0" y="0" width="206" height="241" rx="0" fill="#f1f9f6" stroke="#111" stroke-width="1.8"/>
+    <text x="21" y="17" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#080808" font-weight="400" text-anchor="start">Autophagy</text>
+    <text x="121" y="17" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#080808" font-weight="400" text-anchor="start">UPR/</text>
+    <text x="121" y="33" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#080808" font-weight="400" text-anchor="start">ERAD</text>
+    <g id="wt-summary-autophagy" transform="translate(52 60) scale(0.94)" inkscape:label="Autophagic vesicle">
+      <path d="M-37 -11 C-44 3 -30 18 -14 13 C-3 10 0 6 10 12 C22 23 41 20 40 6 C40 -5 32 -14 19 -9 C5 -3 2 -7 -8 -13 C-20 -21 -32 -21 -37 -11Z" fill="#f1c6bb" stroke="#b86673" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-33 -10 C-40 3 -25 14 -13 9 C-1 3 4 4 12 10 C22 17 36 17 36 6 C36 -4 29 -9 19 -5 C3 1 0 -4 -10 -10 Q-26 -22 -33 -10Z" fill="#fff9ef" stroke="#bd8b94" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-24" cy="-8" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="-22" cy="3" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="-13" cy="-1" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="-30" cy="-3" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="25" cy="4" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="21" cy="10" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="30" cy="8" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="13" cy="4" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="wt-summary-er" inkscape:label="Endoplasmic reticulum">
+      <path d="M106 62 Q126 52 149 59 L170 63" fill="none" stroke="#b2bcc2" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M106 67 Q126 57 149 64 L170 68" fill="none" stroke="#b2bcc2" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M106 72 Q126 62 149 69 L170 73" fill="none" stroke="#b2bcc2" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M111 46 l-2 4 h3 l-3 4" fill="none" stroke="#d47a86" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M133 46 l-2 4 h3 l-3 4" fill="none" stroke="#d47a86" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M156 46 l-2 4 h3 l-3 4" fill="none" stroke="#d47a86" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="wt-summary-er-arrow" inkscape:label="wt summary er arrow">
+      <path d="M192 49 L192 29" fill="none" stroke="#435d2d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M192 19 l5 12 h-10Z" fill="#435d2d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="64" y="100" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#080808" font-weight="400" text-anchor="start">PNAd</text>
+    <text x="112" y="100" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#080808" font-weight="400" text-anchor="start">LTBR</text>
+    <g id="wt-summary-pnad" transform="translate(78 123) scale(1)" inkscape:label="PNAd glycan">
+      <path d="M0 10 L0 2 M0 1 L-7 -6 L-11 -13 M0 1 L7 -6 L12 -13 M-7 -6 L-2 -14 M7 -6 L5 -15" fill="none" stroke="#a8b9b6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-11" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="-2" cy="-14" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+      <ellipse cx="5" cy="-15" rx="2.2" ry="2.4" fill="#dec89b" stroke="none" stroke-width="1"/>
+      <ellipse cx="12" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="0" cy="2" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="wt-summary-ltbr" transform="translate(132 128) scale(0.93)" inkscape:label="LTBR receptor">
+      <path d="M-2 18 L-2 -1 L-8 -14 M-2 -1 L-2 -10" fill="none" stroke="#815286" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M2 18 L2 -1 L8 -14 M2 -1 L2 -10" fill="none" stroke="#815286" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="wt-summary-pnad-arrow" inkscape:label="wt summary pnad arrow">
+      <path d="M104 144 L104 124" fill="none" stroke="#435d2d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M104 114 l5 12 h-10Z" fill="#435d2d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="wt-summary-ltbr-arrow" inkscape:label="wt summary ltbr arrow">
+      <path d="M162 144 L162 124" fill="none" stroke="#435d2d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M162 114 l5 12 h-10Z" fill="#435d2d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="wt-summary-cells-0" inkscape:label="Lymphocyte">
+      <ellipse cx="85" cy="172" rx="12" ry="12" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="85.96" cy="171.52" rx="5.4" ry="5.5200000000000005" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="wt-summary-cells-1" inkscape:label="Lymphocyte">
+      <ellipse cx="103" cy="170" rx="12" ry="12" fill="#c2e0e7" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="103.96" cy="169.52" rx="5.4" ry="5.5200000000000005" fill="#a7ccdf" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="wt-summary-cells-2" inkscape:label="Lymphocyte">
+      <ellipse cx="124" cy="183" rx="12" ry="12" fill="#c5c5e5" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="124.96" cy="182.52" rx="5.4" ry="5.5200000000000005" fill="#a4a6cd" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="wt-summary-cells-3" inkscape:label="Lymphocyte">
+      <ellipse cx="103" cy="194" rx="12" ry="12" fill="#acd6bd" stroke="#fff" stroke-width="0.5"/>
+      <ellipse cx="103.96" cy="193.52" rx="5.4" ry="5.5200000000000005" fill="#7ab29b" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="wt-summary-cell-arrow" inkscape:label="wt summary cell arrow">
+      <path d="M162 213 L162 193" fill="none" stroke="#435d2d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M162 183 l5 12 h-10Z" fill="#435d2d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="77" y="231" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#080808" font-weight="400" text-anchor="start">Lymphocytes</text>
+  </g>
+  <g id="loss-cell" transform="translate(153 587)" inkscape:label="Endothelial cell mechanism">
+    <rect x="0" y="0" width="250" height="383" rx="0" fill="#f0f8f6" stroke="#111" stroke-width="1.8"/>
+    <g id="loss-cell-membrane" inkscape:label="Endothelial membrane">
+      <path d="M1 33 C101 35 188 86 249 124" fill="none" stroke="#afb8c7" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M1 33 C101 35 188 86 249 124" fill="none" stroke="#7a8394" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 2"/>
+      <path d="M1 46 C101 48 188 99 249 137" fill="none" stroke="#afb8c7" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M1 46 C101 48 188 99 249 137" fill="none" stroke="#7a8394" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 2"/>
+    </g>
+    <g id="loss-cell-ltbr" transform="translate(89 39) scale(1.15)" inkscape:label="LTBR receptor">
+      <path d="M-2 18 L-2 -1 L-8 -14 M-2 -1 L-2 -10" fill="none" stroke="#815286" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M2 18 L2 -1 L8 -14 M2 -1 L2 -10" fill="none" stroke="#815286" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-5" cy="-19" rx="3.1" ry="3.1" fill="#4c9a74" stroke="#47838b" stroke-width="0.55"/>
+      <ellipse cx="-1" cy="-19" rx="3.1" ry="3.1" fill="#4c9a74" stroke="#47838b" stroke-width="0.55"/>
+      <ellipse cx="13" cy="-16" rx="3.1" ry="3.1" fill="#3298b4" stroke="#47838b" stroke-width="0.55"/>
+      <ellipse cx="17" cy="-16" rx="3.1" ry="3.1" fill="#3298b4" stroke="#47838b" stroke-width="0.55"/>
+    </g>
+    <text x="182" y="48" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">PNAd</text>
+    <g id="loss-cell-pnad-0" transform="translate(188 92) scale(0.95)" inkscape:label="PNAd glycan">
+      <path d="M0 10 L0 2 M0 1 L-7 -6 L-11 -13 M0 1 L7 -6 L12 -13 M-7 -6 L-2 -14 M7 -6 L5 -15" fill="none" stroke="#a8b9b6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-11" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="-2" cy="-14" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+      <ellipse cx="5" cy="-15" rx="2.2" ry="2.4" fill="#dec89b" stroke="none" stroke-width="1"/>
+      <ellipse cx="12" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="0" cy="2" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="30" y="70" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">LTBR</text>
+    <text x="30" y="90" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#080808" font-weight="400" text-anchor="start">Signaling</text>
+    <g id="loss-cell-signal" inkscape:label="loss cell signal">
+      <path d="M22 67 L22 87" fill="none" stroke="#953d42" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M22 97 l5 -12 h-10Z" fill="#953d42" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-cell-traf3-0" inkscape:label="TRAF3">
+      <rect x="6" y="96" width="44" height="16" rx="8" fill="#efeaf5" stroke="#715c78" stroke-width="1"/>
+      <text x="10" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#080808" font-weight="400" text-anchor="start">TRAF3</text>
+    </g>
+    <g id="loss-cell-traf3-1" inkscape:label="TRAF3">
+      <rect x="56" y="96" width="44" height="16" rx="8" fill="#efeaf5" stroke="#715c78" stroke-width="1"/>
+      <text x="60" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#080808" font-weight="400" text-anchor="start">TRAF3</text>
+    </g>
+    <g id="loss-cell-traf3-2" inkscape:label="TRAF3">
+      <rect x="22" y="118" width="44" height="16" rx="8" fill="#efeaf5" stroke="#715c78" stroke-width="1"/>
+      <text x="26" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#080808" font-weight="400" text-anchor="start">TRAF3</text>
+    </g>
+    <g id="loss-cell-golgi" inkscape:label="Golgi apparatus">
+      <path d="M96 125 C85 105 105 97 113 110 C122 125 99 131 104 136 C110 156 110 142 119 140 C134 135 138 153 127 155 C115 153 114 158 123 171 C133 184 135 174 135 164 C135 151 158 145 162 163 C166 177 147 174 148 183 C149 191 183 203 173 188 C167 173 182 166 189 177 C196 189 177 189 185 199 C198 218 198 200 205 200 C226 194 220 219 213 220 C179 225 149 211 122 191 C100 173 85 140 96 125Z" fill="#fbfcf8" stroke="#bb9eae" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="120" cy="91" rx="9" ry="9" fill="#fbfcf8" stroke="#baa4b0" stroke-width="2"/>
+      <ellipse cx="156" cy="143" rx="10" ry="10" fill="#fbfcf8" stroke="#baa4b0" stroke-width="2"/>
+      <ellipse cx="234" cy="191" rx="13" ry="13" fill="#fbfcf8" stroke="#baa4b0" stroke-width="2"/>
+    </g>
+    <text x="160" y="161" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">Golgi</text>
+    <g id="loss-cell-nucleus" inkscape:label="Nucleus">
+      <path d="M1 232 C65 229 119 268 122 382 L1 382Z" fill="#e9eaf0" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M1 232 C65 229 119 268 122 382" fill="none" stroke="#c6cbd5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="18 4"/>
+    </g>
+    <g id="loss-cell-er" inkscape:label="Endoplasmic reticulum">
+      <path d="M68 212 Q151 230 167 341 Q169 353 174 346" fill="none" stroke="#bec6c9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M73 217 Q156 235 173 346 Q175 357 180 350" fill="none" stroke="#bec6c9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M78 222 Q161 240 179 351 Q181 361 186 354" fill="none" stroke="#bec6c9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="68" y="220" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">ER</text>
+    <g id="loss-cell-UPR" inkscape:label="UPR">
+      <path d="M132.0,251.0 126.0,253.3 130.3,257.1 123.5,257.6 125.6,262.3 119.0,260.8 118.4,265.8 113.2,262.6 110.0,267.0 106.8,262.6 101.6,265.8 101.0,260.8 94.4,262.3 96.5,257.6 89.7,257.1 94.0,253.3 88.0,251.0 94.0,248.7 89.7,244.9 96.5,244.4 94.4,239.7 101.0,241.2 101.6,236.2 106.8,239.4 110.0,235.0 113.2,239.4 118.4,236.2 119.0,241.2 125.6,239.7 123.5,244.4 130.3,244.9 126.0,248.7Z" fill="#f3deed" stroke="#a380a5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="110" y="255" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#080808" font-weight="400" text-anchor="middle">UPR</text>
+    </g>
+    <g id="loss-cell-ERAD" inkscape:label="ERAD">
+      <path d="M173.0,308.0 167.0,310.3 171.3,314.1 164.5,314.6 166.6,319.3 160.0,317.8 159.4,322.8 154.2,319.6 151.0,324.0 147.8,319.6 142.6,322.8 142.0,317.8 135.4,319.3 137.5,314.6 130.7,314.1 135.0,310.3 129.0,308.0 135.0,305.7 130.7,301.9 137.5,301.4 135.4,296.7 142.0,298.2 142.6,293.2 147.8,296.4 151.0,292.0 154.2,296.4 159.4,293.2 160.0,298.2 166.6,296.7 164.5,301.4 171.3,301.9 167.0,305.7Z" fill="#f3deed" stroke="#a380a5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="151" y="312" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#080808" font-weight="400" text-anchor="middle">ERAD</text>
+    </g>
+    <g id="loss-cell-upr-down" inkscape:label="loss cell upr down">
+      <path d="M90 233 L90 253" fill="none" stroke="#953d42" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M90 263 l5 -12 h-10Z" fill="#953d42" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-cell-erad-down" inkscape:label="loss cell erad down">
+      <path d="M128 290 L128 310" fill="none" stroke="#953d42" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M128 320 l5 -12 h-10Z" fill="#953d42" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-cell-enzyme-shuttling" inkscape:label="Enzyme shuttling">
+      <path d="M145 229 q8 -8 13 0 l-7 3 l7 4 q-12 10 -15 1Z" fill="#628db5" stroke="#497fa1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="181" y="248" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">PNAd</text>
+    <text x="181" y="267" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">enzyme</text>
+    <text x="181" y="286" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">shuttling</text>
+    <g id="loss-cell-recycling-arrow" inkscape:label="loss cell recycling arrow">
+      <path d="M143 128 L151 99" fill="none" stroke="#242626" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M151 99 L147.38004151301234 104.22550481317222 L151.42881050947787 105.34240660530065Z" fill="#242626" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-cell-traf3-arrow" inkscape:label="loss cell traf3 arrow">
+      <path d="M52 135 L24 224" fill="none" stroke="#242626" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M24 224 L27.80383448725534 218.90678459187453 L23.797428932631373 217.64634239491417Z" fill="#242626" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-cell-golgi-traffic-arrow" inkscape:label="loss cell golgi traffic arrow">
+      <path d="M143 241 L166 220" fill="none" stroke="#242626" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M166 220 L160.15312137198646 222.49479664687894 L162.98505270087605 225.59643572137705Z" fill="#242626" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-cell-pnad-expression-arrow" inkscape:label="loss cell pnad expression arrow">
+      <path d="M118 268 L91 276" fill="none" stroke="#242626" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M91 276 L97.34937416860221 276.3089460585394 L96.15620318389843 272.28199398516415Z" fill="#242626" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="2" y="296" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">PNAd</text>
+    <text x="2" y="316" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">producing</text>
+    <text x="2" y="336" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">enzymes</text>
+    <g id="loss-cell-pnad-enzymes" inkscape:label="loss cell pnad enzymes">
+      <path d="M83 314 L83 334" fill="none" stroke="#953d42" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M83 344 l5 -12 h-10Z" fill="#953d42" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="loss-cell-dna" inkscape:label="DNA and regulatory factors">
+      <path d="M17 355 q4 -5 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="#637484" stroke-width="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M17 358 q4 -5 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="#637484" stroke-width="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="35" y="352" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#a53234" font-weight="bold" text-anchor="start">×</text>
+    </g>
+  </g>
+  <g id="wt-cell" transform="translate(555 587)" inkscape:label="Endothelial cell mechanism">
+    <rect x="0" y="0" width="250" height="383" rx="0" fill="#f0f8f6" stroke="#111" stroke-width="1.8"/>
+    <g id="wt-cell-membrane" inkscape:label="Endothelial membrane">
+      <path d="M1 33 C101 35 188 86 249 124" fill="none" stroke="#afb8c7" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M1 33 C101 35 188 86 249 124" fill="none" stroke="#7a8394" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 2"/>
+      <path d="M1 46 C101 48 188 99 249 137" fill="none" stroke="#afb8c7" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M1 46 C101 48 188 99 249 137" fill="none" stroke="#7a8394" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 2"/>
+    </g>
+    <g id="wt-cell-ltbr" transform="translate(89 39) scale(1.15)" inkscape:label="LTBR receptor">
+      <path d="M-2 18 L-2 -1 L-8 -14 M-2 -1 L-2 -10" fill="none" stroke="#815286" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M2 18 L2 -1 L8 -14 M2 -1 L2 -10" fill="none" stroke="#815286" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-5" cy="-19" rx="3.1" ry="3.1" fill="#4c9a74" stroke="#47838b" stroke-width="0.55"/>
+      <ellipse cx="-1" cy="-19" rx="3.1" ry="3.1" fill="#4c9a74" stroke="#47838b" stroke-width="0.55"/>
+      <ellipse cx="13" cy="-16" rx="3.1" ry="3.1" fill="#3298b4" stroke="#47838b" stroke-width="0.55"/>
+      <ellipse cx="17" cy="-16" rx="3.1" ry="3.1" fill="#3298b4" stroke="#47838b" stroke-width="0.55"/>
+    </g>
+    <text x="182" y="48" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">PNAd</text>
+    <g id="wt-cell-pnad-0" transform="translate(188 92) scale(0.95)" inkscape:label="PNAd glycan">
+      <path d="M0 10 L0 2 M0 1 L-7 -6 L-11 -13 M0 1 L7 -6 L12 -13 M-7 -6 L-2 -14 M7 -6 L5 -15" fill="none" stroke="#a8b9b6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-11" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="-2" cy="-14" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+      <ellipse cx="5" cy="-15" rx="2.2" ry="2.4" fill="#dec89b" stroke="none" stroke-width="1"/>
+      <ellipse cx="12" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="0" cy="2" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="wt-cell-pnad-1" transform="translate(162 80) scale(0.95)" inkscape:label="PNAd glycan">
+      <path d="M0 10 L0 2 M0 1 L-7 -6 L-11 -13 M0 1 L7 -6 L12 -13 M-7 -6 L-2 -14 M7 -6 L5 -15" fill="none" stroke="#a8b9b6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-11" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="-2" cy="-14" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+      <ellipse cx="5" cy="-15" rx="2.2" ry="2.4" fill="#dec89b" stroke="none" stroke-width="1"/>
+      <ellipse cx="12" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="0" cy="2" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="wt-cell-pnad-2" transform="translate(219 103) scale(0.95)" inkscape:label="PNAd glycan">
+      <path d="M0 10 L0 2 M0 1 L-7 -6 L-11 -13 M0 1 L7 -6 L12 -13 M-7 -6 L-2 -14 M7 -6 L5 -15" fill="none" stroke="#a8b9b6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-11" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="-2" cy="-14" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+      <ellipse cx="5" cy="-15" rx="2.2" ry="2.4" fill="#dec89b" stroke="none" stroke-width="1"/>
+      <ellipse cx="12" cy="-13" rx="2.2" ry="2.4" fill="#a6cad9" stroke="none" stroke-width="1"/>
+      <ellipse cx="0" cy="2" rx="2.2" ry="2.4" fill="#c4d7ae" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="30" y="70" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">LTBR</text>
+    <text x="30" y="90" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#080808" font-weight="400" text-anchor="start">Signaling</text>
+    <g id="wt-cell-signal" inkscape:label="wt cell signal">
+      <path d="M22 89 L22 69" fill="none" stroke="#435d2d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M22 59 l5 12 h-10Z" fill="#435d2d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="wt-cell-traf3-clearance" transform="translate(40 122) scale(0.85)" inkscape:label="Autophagic vesicle">
+      <path d="M-37 -11 C-44 3 -30 18 -14 13 C-3 10 0 6 10 12 C22 23 41 20 40 6 C40 -5 32 -14 19 -9 C5 -3 2 -7 -8 -13 C-20 -21 -32 -21 -37 -11Z" fill="#f1c6bb" stroke="#b86673" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-33 -10 C-40 3 -25 14 -13 9 C-1 3 4 4 12 10 C22 17 36 17 36 6 C36 -4 29 -9 19 -5 C3 1 0 -4 -10 -10 Q-26 -22 -33 -10Z" fill="#fff9ef" stroke="#bd8b94" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="-24" cy="-8" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="-22" cy="3" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="-13" cy="-1" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="-30" cy="-3" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="25" cy="4" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="21" cy="10" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="30" cy="8" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+      <ellipse cx="13" cy="4" rx="1.6" ry="1.65" fill="#bd7784" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="wt-cell-traf3-0" inkscape:label="TRAF3">
+      <rect x="6" y="96" width="44" height="16" rx="8" fill="#efeaf5" stroke="#715c78" stroke-width="1"/>
+      <text x="10" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#080808" font-weight="400" text-anchor="start">TRAF3</text>
+    </g>
+    <g id="wt-cell-golgi" inkscape:label="Golgi apparatus">
+      <path d="M96 125 C85 105 105 97 113 110 C122 125 99 131 104 136 C110 156 110 142 119 140 C134 135 138 153 127 155 C115 153 114 158 123 171 C133 184 135 174 135 164 C135 151 158 145 162 163 C166 177 147 174 148 183 C149 191 183 203 173 188 C167 173 182 166 189 177 C196 189 177 189 185 199 C198 218 198 200 205 200 C226 194 220 219 213 220 C179 225 149 211 122 191 C100 173 85 140 96 125Z" fill="#fbfcf8" stroke="#bb9eae" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="120" cy="91" rx="9" ry="9" fill="#fbfcf8" stroke="#baa4b0" stroke-width="2"/>
+      <ellipse cx="156" cy="143" rx="10" ry="10" fill="#fbfcf8" stroke="#baa4b0" stroke-width="2"/>
+      <ellipse cx="234" cy="191" rx="13" ry="13" fill="#fbfcf8" stroke="#baa4b0" stroke-width="2"/>
+    </g>
+    <text x="160" y="161" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">Golgi</text>
+    <g id="wt-cell-nucleus" inkscape:label="Nucleus">
+      <path d="M1 232 C65 229 119 268 122 382 L1 382Z" fill="#e9eaf0" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M1 232 C65 229 119 268 122 382" fill="none" stroke="#c6cbd5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="18 4"/>
+    </g>
+    <g id="wt-cell-er" inkscape:label="Endoplasmic reticulum">
+      <path d="M68 212 Q151 230 167 341 Q169 353 174 346" fill="none" stroke="#bec6c9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M73 217 Q156 235 173 346 Q175 357 180 350" fill="none" stroke="#bec6c9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M78 222 Q161 240 179 351 Q181 361 186 354" fill="none" stroke="#bec6c9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="68" y="220" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">ER</text>
+    <g id="wt-cell-UPR" inkscape:label="UPR">
+      <path d="M132.0,251.0 126.0,253.3 130.3,257.1 123.5,257.6 125.6,262.3 119.0,260.8 118.4,265.8 113.2,262.6 110.0,267.0 106.8,262.6 101.6,265.8 101.0,260.8 94.4,262.3 96.5,257.6 89.7,257.1 94.0,253.3 88.0,251.0 94.0,248.7 89.7,244.9 96.5,244.4 94.4,239.7 101.0,241.2 101.6,236.2 106.8,239.4 110.0,235.0 113.2,239.4 118.4,236.2 119.0,241.2 125.6,239.7 123.5,244.4 130.3,244.9 126.0,248.7Z" fill="#f3deed" stroke="#a380a5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="110" y="255" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#080808" font-weight="400" text-anchor="middle">UPR</text>
+    </g>
+    <g id="wt-cell-ERAD" inkscape:label="ERAD">
+      <path d="M173.0,308.0 167.0,310.3 171.3,314.1 164.5,314.6 166.6,319.3 160.0,317.8 159.4,322.8 154.2,319.6 151.0,324.0 147.8,319.6 142.6,322.8 142.0,317.8 135.4,319.3 137.5,314.6 130.7,314.1 135.0,310.3 129.0,308.0 135.0,305.7 130.7,301.9 137.5,301.4 135.4,296.7 142.0,298.2 142.6,293.2 147.8,296.4 151.0,292.0 154.2,296.4 159.4,293.2 160.0,298.2 166.6,296.7 164.5,301.4 171.3,301.9 167.0,305.7Z" fill="#f3deed" stroke="#a380a5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="151" y="312" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#080808" font-weight="400" text-anchor="middle">ERAD</text>
+    </g>
+    <g id="wt-cell-enzyme-shuttling" inkscape:label="Enzyme shuttling">
+      <path d="M145 229 q8 -8 13 0 l-7 3 l7 4 q-12 10 -15 1Z" fill="#628db5" stroke="#497fa1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="181" y="248" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">PNAd</text>
+    <text x="181" y="267" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">enzyme</text>
+    <text x="181" y="286" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">shuttling</text>
+    <g id="wt-cell-recycling-arrow" inkscape:label="wt cell recycling arrow">
+      <path d="M143 128 L151 99" fill="none" stroke="#242626" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M151 99 L147.38004151301234 104.22550481317222 L151.42881050947787 105.34240660530065Z" fill="#242626" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="wt-cell-traf3-arrow" inkscape:label="wt cell traf3 arrow">
+      <path d="M52 135 L24 224" fill="none" stroke="#242626" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M24 224 L27.80383448725534 218.90678459187453 L23.797428932631373 217.64634239491417Z" fill="#242626" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="wt-cell-golgi-traffic-arrow" inkscape:label="wt cell golgi traffic arrow">
+      <path d="M143 241 L166 220" fill="none" stroke="#242626" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M166 220 L160.15312137198646 222.49479664687894 L162.98505270087605 225.59643572137705Z" fill="#242626" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="wt-cell-pnad-expression-arrow" inkscape:label="wt cell pnad expression arrow">
+      <path d="M118 268 L91 276" fill="none" stroke="#242626" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M91 276 L97.34937416860221 276.3089460585394 L96.15620318389843 272.28199398516415Z" fill="#242626" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="2" y="296" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">PNAd</text>
+    <text x="2" y="316" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">producing</text>
+    <text x="2" y="336" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#080808" font-weight="400" text-anchor="start">enzymes</text>
+    <g id="wt-cell-pnad-enzymes" inkscape:label="wt cell pnad enzymes">
+      <path d="M83 336 L83 316" fill="none" stroke="#435d2d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M83 306 l5 12 h-10Z" fill="#435d2d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="wt-cell-dna" inkscape:label="DNA and regulatory factors">
+      <path d="M17 355 q4 -5 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="#637484" stroke-width="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M17 358 q4 -5 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="#637484" stroke-width="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+      <g id="wt-cell-tf-0" inkscape:label="Xbp1">
+        <rect x="3" y="334" width="32" height="15" rx="3" fill="#e4ebdb" stroke="#9eb695" stroke-width="0.8"/>
+        <text x="6" y="346" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#080808" font-weight="400" text-anchor="start">Xbp1</text>
+      </g>
+      <g id="wt-cell-tf-1" inkscape:label="RelB">
+        <rect x="4" y="350" width="33" height="15" rx="3" fill="#e4ebdb" stroke="#9eb695" stroke-width="0.8"/>
+        <text x="7" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#080808" font-weight="400" text-anchor="start">RelB</text>
+      </g>
+      <g id="wt-cell-tf-2" inkscape:label="NF-κB2">
+        <rect x="36" y="359" width="47" height="15" rx="3" fill="#e4ebdb" stroke="#9eb695" stroke-width="0.8"/>
+        <text x="39" y="371" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#080808" font-weight="400" text-anchor="start">NF-κB2</text>
+      </g>
+    </g>
+  </g>
+</svg>

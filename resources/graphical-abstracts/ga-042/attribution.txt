@@ -1,0 +1,7 @@
+Dendritic cell redundancy enables priming of anti-tumor CD4+ T cells in pancreatic cancer
+Courtney T.S. Kureshi, Michael J. Walsh, Rakeeb Kureshi, Victoire Cardot-Ruffino, Dennis A. Agardy, Lestat R. Ali, James M. Dougan, Li Qiang, Jiao Shen, Chong Zuo, Patrick J. Lenehan, S. Jennifer Wang, Eugena Chang, Joshua Remland, Lauren Brais, Thomas E. Clancy, James M. Cleary, Jason L. Hornick, Brandon M. Huffman, Joseph D. Mancias, George Molina, Mark Fairweather, Jonathan A. Nowak, Kimberly J. Perez, Douglas A. Rubinson, Sarah Slater, Ritchell van Dams, Jiping Wang, Brian M. Wolpin, Lei Zhao, Katharine Barrientos, Ruslan Novosiadly, Miranda Broz, Harshabad Singh, Michael Dougan, Stephanie K. Dougan (2026). Cancer Cell.
+Article: https://doi.org/10.1016/j.ccell.2026.04.005
+Graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC13430408.1/nihms-2192170-f0001.jpg
+Licence of the source and this adaptation: https://creativecommons.org/licenses/by/4.0/
+Changes: Redrawn as named SVG groups and live text using the graphical abstract as a layout reference.
+Vector adaptation: BioFigure.

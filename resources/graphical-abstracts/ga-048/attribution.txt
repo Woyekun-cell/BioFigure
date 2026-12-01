@@ -1,0 +1,7 @@
+Nuclear lamina phase separation orchestrates stress-induced transcriptional responses in plants
+Yu Tang, Xiao Liu, Yiling Fang, Enrico Calvanese, Yeram Hong, Yangnan Gu (2025). Developmental Cell.
+Article: https://doi.org/10.1016/j.devcel.2025.07.008
+Graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S1534580725004460-fx1_lrg.jpg
+Licence of the source and this adaptation: https://creativecommons.org/licenses/by/4.0/
+Changes: Redrawn as named SVG groups and live text using the graphical abstract as a layout reference.
+Vector adaptation: BioFigure.
