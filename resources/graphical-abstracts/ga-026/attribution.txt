@@ -1,0 +1,7 @@
+GA-026 · Pairing sympathetic ganglia with the heart / 交感神经与心脏的双尺度配对
+Original graphical abstract: Yantong Liu, Jinkui Zhu, Xiaoxiang Lu, Xuran Zhuang, Jianfeng Wei, Linlin Jiang, Wei Zhou, Wei Pang, Yao Yin, Ziling Chen, Yajing Cao, Qinzhi Zhang, Sisi Chen, Siyuan Chu, Xinrui Zhang, Yangfei Xiang, Cell Stem Cell (2026).
+Article: https://doi.org/10.1016/j.stem.2025.11.003
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S1934590925004102-fx1_lrg.jpg
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。

@@ -1,0 +1,317 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 996 996" width="996" height="996" version="1.1">
+  <title>Sympathetic innervation of the heart in vivo and sympathetic–heart connection in vitro</title>
+  <desc>Editable reconstruction of Liu et al., Cell Stem Cell (2026), doi:10.1016/j.stem.2025.11.003. Adapted under CC BY 4.0. The neural-function profile is a schematic representation of the original graphical abstract.</desc>
+  <defs>
+    <linearGradient id="page-wash" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a9edfb"/>
+      <stop offset="15%" stop-color="#fff"/>
+      <stop offset="67%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="#f0f6ea"/>
+    </linearGradient>
+    <linearGradient id="ganglion-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#50ccf2"/>
+      <stop offset="50%" stop-color="#24b9e9"/>
+      <stop offset="100%" stop-color="#69d4f4"/>
+    </linearGradient>
+    <linearGradient id="heart-myocardium" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f4bfc4"/>
+      <stop offset="50%" stop-color="#f7d3d1"/>
+      <stop offset="100%" stop-color="#efacb4"/>
+    </linearGradient>
+    <linearGradient id="atrium-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#efa6b0"/>
+      <stop offset="65%" stop-color="#e990a0"/>
+      <stop offset="100%" stop-color="#ba6979"/>
+    </linearGradient>
+    <linearGradient id="pink-culture" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8d4c7"/>
+      <stop offset="100%" stop-color="#f8bcaa"/>
+    </linearGradient>
+    <linearGradient id="blue-culture" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8adbf1"/>
+      <stop offset="100%" stop-color="#71d1eb"/>
+    </linearGradient>
+    <linearGradient id="arrow-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b7bec8"/>
+      <stop offset="100%" stop-color="#d3d7da"/>
+    </linearGradient>
+  </defs>
+  <g id="page-background" inkscape:label="page background">
+    <rect x="0" y="0" width="996" height="996" fill="url(#page-wash)"/>
+  </g>
+  <g id="in-vivo-region" inkscape:label="in vivo region">
+    <g id="in-vivo-heading" inkscape:label="in vivo heading">
+      <text x="575" y="59" font-family="Arial, Helvetica, sans-serif" font-size="36" text-anchor="middle" fill="#111" font-weight="bold"><tspan>Sympathetic innervation of the heart </tspan><tspan font-style="italic" dx="8">in vivo</tspan></text>
+    </g>
+    <g id="hpsc-input-label" inkscape:label="hpsc input label">
+      <text x="157" y="158" font-family="Arial, Helvetica, sans-serif" font-size="35" text-anchor="middle" fill="#161616" font-weight="normal">hPSCs</text>
+    </g>
+    <g id="left-in-vitro-label" inkscape:label="left in vitro label">
+      <text x="296" y="158" font-family="Arial, Helvetica, sans-serif" font-size="35" text-anchor="middle" fill="#161616" font-weight="normal" font-style="italic">In vitro</text>
+    </g>
+    <g id="pluripotent-cells-left" transform="translate(125 196)" inkscape:label="pluripotent cells left">
+      <g id="pluripotent-cells-left-cell-1" inkscape:label="pluripotent cells left cell 1">
+        <ellipse cx="0" cy="0" rx="11" ry="6" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(4 0 0)"/>
+        <ellipse cx="0.3" cy="0" rx="4.62" ry="2.64" fill="#414449" transform="rotate(4 0 0)"/>
+      </g>
+      <g id="pluripotent-cells-left-cell-2" inkscape:label="pluripotent cells left cell 2">
+        <ellipse cx="30" cy="-4" rx="11" ry="6.8" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(-20 30 -4)"/>
+        <ellipse cx="30.3" cy="-4" rx="4.62" ry="2.992" fill="#414449" transform="rotate(-20 30 -4)"/>
+      </g>
+      <g id="pluripotent-cells-left-cell-3" inkscape:label="pluripotent cells left cell 3">
+        <ellipse cx="57" cy="0" rx="11" ry="6.1" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(4 57 0)"/>
+        <ellipse cx="57.3" cy="0" rx="4.62" ry="2.684" fill="#414449" transform="rotate(4 57 0)"/>
+      </g>
+      <g id="pluripotent-cells-left-cell-4" inkscape:label="pluripotent cells left cell 4">
+        <ellipse cx="5" cy="18" rx="13" ry="7.3" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(4 5 18)"/>
+        <ellipse cx="5.3" cy="18" rx="5.46" ry="3.212" fill="#414449" transform="rotate(4 5 18)"/>
+      </g>
+      <g id="pluripotent-cells-left-cell-5" inkscape:label="pluripotent cells left cell 5">
+        <ellipse cx="41" cy="17" rx="13.2" ry="7.6" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(-9 41 17)"/>
+        <ellipse cx="41.3" cy="17" rx="5.544" ry="3.344" fill="#414449" transform="rotate(-9 41 17)"/>
+      </g>
+      <g id="pluripotent-cells-left-cell-6" inkscape:label="pluripotent cells left cell 6">
+        <ellipse cx="27" cy="37" rx="11.3" ry="6.3" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(1 27 37)"/>
+        <ellipse cx="27.3" cy="37" rx="4.746" ry="2.772" fill="#414449" transform="rotate(1 27 37)"/>
+      </g>
+    </g>
+    <g id="upper-left-guide" inkscape:label="upper left guide">
+      <path d="M371,202 L272,184 V169 L236,203 L272,238 V221 Z" fill="url(#arrow-fade)"/>
+    </g>
+    <g id="pluripotent-to-ganglion" transform="translate(150 255)" inkscape:label="pluripotent to ganglion">
+      <path d="M-4,0 H4 V17 H13 L0,43 L-13,17 H-4 Z" fill="#777b7e"/>
+    </g>
+    <g id="sympathetic-ganglion" inkscape:label="sympathetic ganglion">
+      <path d="M603,94 Q601,86 615,87 Q627,87 627,96 Q628,129 640,149 Q656,165 648,193 Q635,225 631,260 L605,250 Q602,226 590,204 Q575,177 590,150 Q606,120 603,94 Z" fill="url(#ganglion-blue)" stroke="#47bee4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="615" cy="93" rx="10.5" ry="4.4" fill="#76d6ee"/>
+      <path d="M605,163 Q594,187 601,205 Q599,182 608,168 Z" fill="#5acdec"/>
+      <path d="M611,156 Q610,174 612,183" fill="none" stroke="#83daf0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="ganglion-label" inkscape:label="ganglion label">
+      <text x="479" y="195" font-family="Arial, Helvetica, sans-serif" font-size="35" text-anchor="middle" fill="#23b0df" font-weight="normal">Sympathetic</text>
+      <text x="478" y="228" font-family="Arial, Helvetica, sans-serif" font-size="35" text-anchor="middle" fill="#23b0df" font-weight="normal">ganglion</text>
+    </g>
+    <g id="anatomical-heart" inkscape:label="anatomical heart">
+      <g id="pulmonary-vein-1" inkscape:label="pulmonary vein 1">
+        <path d="M776,139 Q753,135 744,140 L735,140 Q728,140 728,149 Q727,155 733,157 L769,165 Z" fill="#e4b1b4" stroke="#bba2a0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="pulmonary-vein-2" inkscape:label="pulmonary vein 2">
+        <path d="M773,166 L734,161 Q724,158 722,166 Q720,171 730,174 L768,180 Z" fill="#e4b1b4" stroke="#bba2a0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="pulmonary-vein-3" inkscape:label="pulmonary vein 3">
+        <path d="M768,181 L728,185 Q718,186 721,195 Q721,199 729,197 L769,189 Z" fill="#e4b1b4" stroke="#bba2a0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="pulmonary-vein-4" inkscape:label="pulmonary vein 4">
+        <path d="M852,172 L884,169 Q891,168 892,175 Q893,179 886,182 L855,190 Z" fill="#e4b1b4" stroke="#bba2a0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="pulmonary-vein-5" inkscape:label="pulmonary vein 5">
+        <path d="M858,189 L887,184 Q894,182 895,190 Q897,196 890,199 L857,202 Z" fill="#e4b1b4" stroke="#bba2a0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="inferior-vena-cava" inkscape:label="inferior vena cava">
+        <path d="M743,297 Q746,315 744,343 Q743,349 755,349 Q771,349 772,342 L772,316 L764,298 Z" fill="#f8ded5" stroke="#bdaaa3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="left-ventricle" inkscape:label="left ventricle">
+        <path d="M745,202 Q754,176 786,174 Q818,151 849,174 Q874,184 886,207 Q907,240 911,289 Q916,326 899,343 Q883,362 851,354 Q809,349 770,326 Q737,310 731,283 Q724,242 745,202 Z" fill="url(#heart-myocardium)" stroke="#c8999d" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aortic-arch" inkscape:label="aortic arch">
+        <path d="M754,207 Q764,173 776,143 Q790,125 781,103 L775,87 Q775,82 785,81 Q787,81 789,89 L798,118 Q802,122 803,113 L810,86 Q813,78 821,82 Q824,83 822,88 L816,110 Q815,114 817,116 L827,88 Q830,82 835,85 Q838,87 836,92 L830,111 Q825,124 833,130 Q844,136 850,157 L834,176 Q821,173 814,160 Q804,153 800,165 L790,213 Z" fill="#e7b3b7" stroke="#bda1a3" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aortic-arch-shadows" inkscape:label="aortic arch shadows">
+        <path d="M776,162 Q789,167 795,161 Q805,152 808,143 Q808,153 814,154 Q821,152 825,143 Q823,156 832,158 Q844,162 845,154 L849,160 Q842,173 832,172 Q820,169 815,161 Q807,155 802,163 L789,188 Z" fill="#d4949e"/>
+      </g>
+      <g id="superior-vena-cava" inkscape:label="superior vena cava">
+        <path d="M754,121 Q754,115 762,117 Q770,116 770,124 L771,178 Q770,189 774,199 L747,209 Q754,168 754,121 Z" fill="#fae1d9" stroke="#bba9a7" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="right-atrium" inkscape:label="right atrium">
+        <path d="M745,198 Q760,189 778,195 Q803,198 805,211 Q801,223 793,228 Q779,237 774,247 Q764,255 766,268 Q762,289 752,300 Q744,307 738,300 Q724,281 723,254 Q721,224 745,198 Z" fill="url(#atrium-red)" stroke="#bd7a83" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="right-atrial-appendage" inkscape:label="right atrial appendage">
+        <path d="M724,248 Q728,272 736,261 Q741,272 746,255 Q751,249 752,260 Q759,253 761,243 Q771,233 778,233 Q767,246 766,263 Q763,279 753,299 Q749,307 739,300 Q726,280 724,261 Z" fill="#bd6a79"/>
+      </g>
+      <g id="pulmonary-artery" inkscape:label="pulmonary artery">
+        <path d="M780,268 C815,250 824,227 824,208 Q818,170 806,160 Q816,151 829,164 Q857,146 886,139 Q893,138 894,145 Q894,149 875,154 L890,157 Q897,158 894,166 Q893,170 887,168 Q864,162 850,172 Q838,181 835,203 Q832,245 810,256 Z" fill="#f7dcd3" stroke="#c0aaa3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="left-atrium" inkscape:label="left atrium">
+        <path d="M837,190 Q847,176 865,182 Q884,189 887,210 Q889,223 878,220 Q860,215 846,220 Q834,225 834,215 Q834,200 837,190 Z" fill="url(#atrium-red)" stroke="#c18b91" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="left-atrial-appendage" inkscape:label="left atrial appendage">
+        <path d="M835,203 Q838,216 842,209 Q846,216 853,208 Q861,214 864,206 Q873,217 882,211 L886,216 Q888,223 880,221 Q865,218 847,220 Q833,225 834,215 Z" fill="#c67a87"/>
+      </g>
+      <path d="M900,275 Q904,285 902,303" fill="none" stroke="#f8cbcd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="sympathetic-nerve-branches" inkscape:label="sympathetic nerve branches">
+        <path d="M770,126 C778,145 783,165 784,183 C786,205 779,223 770,238 M782,187 Q777,208 752,222 M782,165 C790,190 805,199 811,219 Q817,237 812,253 Q808,270 804,287 M812,240 Q799,256 772,269 M802,161 Q817,170 824,192 Q829,208 831,232 C833,247 847,270 830,290 M833,239 Q838,247 851,249 Q867,252 880,268 M852,250 Q860,257 861,273 Q862,277 859,282 M866,256 Q879,261 883,279" fill="none" stroke="#21b7e9" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="ganglion-to-heart-nerve" inkscape:label="ganglion to heart nerve">
+      <path d="M643,165 Q655,151 667,140 Q681,124 703,127 L754,128 M770,128 L778,129" fill="none" stroke="#21b7e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="vitro-ganglion-program" inkscape:label="vitro ganglion program">
+    <g id="ganglion-panel-border" inkscape:label="ganglion panel border">
+      <rect x="26" y="315" width="685" height="435" fill="none" stroke="#9dc986" stroke-width="1.8"/>
+    </g>
+    <g id="human-ganglion-organoid" transform="translate(98 359) scale(1.0100 1.0000)" inkscape:label="human ganglion organoid">
+      <path d="M5,52 Q1,34 12,19 Q21,7 34,6 Q44,-1 56,4 Q69,0 78,8 Q92,13 93,25 Q104,38 97,56 Q95,68 84,74 Q78,82 64,80 Q53,85 39,79 Q20,82 12,72 Q4,68 5,52 Z" fill="url(#blue-culture)" stroke="#56b1cc" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M21,35 Q19,48 23,52" fill="none" stroke="#68c3dc" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M46,12 Q40,14 38,22" fill="none" stroke="#68c3dc" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M75,19 Q80,26 77,30" fill="none" stroke="#68c3dc" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M82,57 Q87,60 79,68" fill="none" stroke="#68c3dc" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M53,75 Q58,74 61,69" fill="none" stroke="#68c3dc" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M28,35 Q23,43 28,48 Q25,39 30,36 Z" fill="#a5e1ed"/>
+      <path d="M44,25 Q42,32 45,36" fill="none" stroke="#a5e1ed" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="ganglion-organoid-heading" inkscape:label="ganglion organoid heading">
+      <text x="379" y="370" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" fill="#26afdc" font-weight="normal">hSGO:</text>
+      <text x="379" y="404" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" fill="#26afdc" font-weight="normal">human sympathetic</text>
+      <text x="379" y="438" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" fill="#26afdc" font-weight="normal">ganglion organoids</text>
+    </g>
+    <g id="autonomic-specification-label" inkscape:label="autonomic specification label">
+      <text x="143" y="513" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#131313" font-weight="normal" font-style="italic">Autonomic</text>
+      <text x="143" y="542" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#131313" font-weight="normal" font-style="italic">specification</text>
+    </g>
+    <g id="sympathetic-neuron-label" inkscape:label="sympathetic neuron label">
+      <text x="334" y="513" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#131313" font-weight="normal" font-style="italic">Sympathetic</text>
+      <text x="334" y="542" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#131313" font-weight="normal" font-style="italic">neuron</text>
+    </g>
+    <g id="satellite-glia-label" inkscape:label="satellite glia label">
+      <text x="491" y="513" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#131313" font-weight="normal" font-style="italic">Satellite</text>
+      <text x="491" y="542" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#131313" font-weight="normal" font-style="italic">glia</text>
+    </g>
+    <g id="neural-function-label" inkscape:label="neural function label">
+      <text x="615" y="513" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#131313" font-weight="normal" font-style="italic">Neural</text>
+      <text x="615" y="542" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#131313" font-weight="normal" font-style="italic">function</text>
+    </g>
+    <g id="autonomic-specification-readout" inkscape:label="autonomic specification readout">
+      <path d="M47,644 Q71,645 86,640 Q120,623 145,626 Q176,628 197,611 L208,615 Q191,633 170,636 Q151,641 156,657 Q158,665 165,672 L152,674 Q139,667 127,669 Q108,669 84,657 Q73,654 47,655 Z" fill="#bfaea3"/>
+      <g id="autonomic-fate-1" inkscape:label="autonomic fate 1">
+        <path d="M192,616 L220,583 L214,582 L235,571 L226,597 L223,590 L204,621 Z" fill="#aa70e4"/>
+      </g>
+      <g id="autonomic-fate-2" inkscape:label="autonomic fate 2">
+        <path d="M199,616 L229,644 L231,638 L243,663 L220,650 L227,650 L194,628 Z" fill="#e5c377"/>
+      </g>
+      <g id="autonomic-fate-3" inkscape:label="autonomic fate 3">
+        <path d="M149,657 L196,703 L199,698 L208,723 L185,710 L191,708 L145,669 Z" fill="#a5dc83"/>
+      </g>
+    </g>
+    <g id="sympathetic-neuron-readout" inkscape:label="sympathetic neuron readout">
+      <path d="M334,630 C325,601 341,597 338,573 L337,553 M336,661 Q333,677 320,684 Q308,694 301,709 Q298,719 300,723 M318,686 Q331,694 330,711 M309,696 Q321,703 320,717 M308,702 L312,708 M340,664 Q348,681 360,678 Q367,679 374,666 M350,678 Q357,691 352,703 Q335,721 341,731 M355,691 Q363,710 384,711 M353,699 Q359,716 373,724 M362,715 Q362,720 366,723" fill="none" stroke="#76b95f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M335,627 Q327,631 323,641 Q318,654 326,663 Q332,666 337,673 Q339,663 345,657 Q352,647 346,638 Q341,631 335,627 Z" fill="#afd699" stroke="#7bbb73" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="335" cy="648" rx="4.4" ry="7.6" fill="#bedeb2" transform="rotate(21 335 648)"/>
+    </g>
+    <g id="satellite-glial-cell" inkscape:label="satellite glial cell">
+      <path d="M449,622 Q463,641 476,639 Q490,637 497,646 Q502,652 495,666 Q491,673 503,692 Q494,687 487,673 Q484,672 481,678 Q480,670 476,668 Q479,664 470,662 Q475,659 468,655 Q472,652 466,647 Q456,641 449,622 Z" fill="#cab1eb"/>
+      <ellipse cx="489" cy="649" rx="2.8" ry="4.3" fill="#c5a0dd" stroke="#b88ed5" stroke-width="0.65" transform="rotate(-33 489 649)"/>
+    </g>
+    <g id="neural-function-waveform" inkscape:label="neural function waveform">
+      <path d="M541.00,690.00 L545.00,687.00 L549.00,681.00 L554.00,678.00 L555.00,695.00 L557.00,692.00 L558.00,680.00 L559.00,694.00 L561.00,691.00 L562.00,665.00 L564.00,623.00 L566.00,608.00 L568.00,609.00 L569.62,612.57 L571.25,614.15 L572.88,614.38 L574.50,614.99 L576.12,615.44 L577.75,619.17 L579.38,619.80 L581.00,622.14 L582.62,622.01 L584.25,624.67 L585.88,624.09 L587.50,627.18 L589.12,628.07 L590.75,628.06 L592.38,629.62 L594.00,631.21 L595.62,630.51 L597.25,632.84 L598.88,634.75 L600.50,633.80 L602.12,636.70 L603.75,637.22 L605.38,638.71 L607.00,637.78 L608.62,637.79 L610.25,641.20 L611.88,642.06 L613.50,641.59 L615.12,641.13 L616.75,642.29 L618.38,644.63 L620.00,644.15 L621.62,647.26 L623.25,646.68 L624.88,645.98 L626.50,648.31 L628.12,647.92 L629.75,650.64 L631.38,651.20 L633.00,650.41 L634.62,651.49 L636.25,652.28 L637.88,653.26 L639.50,654.45 L641.12,651.60 L642.75,653.35 L644.38,654.75 L646.00,654.20 L647.62,655.74 L649.25,654.45 L650.88,657.78 L652.50,656.99 L654.12,655.99 L655.75,658.41 L657.38,657.60 L659.00,657.62 L660.62,659.08 L662.25,658.26 L663.88,658.93 L665.50,661.69 L667.12,661.48 L668.75,659.39 L670.38,662.52 L672.00,660.15 L673.62,661.65 L675.25,664.05 L676.88,663.37 L678.50,662.58 L680.12,663.16 L681.75,663.52 L683.38,662.89 L685.00,666.34 L686.62,663.24 L688.25,664.86 L689.88,666.31 L691.50,665.33 L693.12,667.71 L694.75,665.33 L696.38,668.23" fill="none" stroke="#d864ba" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="vitro-cardiac-program" inkscape:label="vitro cardiac program">
+    <g id="right-in-vitro-label" inkscape:label="right in vitro label">
+      <text x="811" y="451" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" fill="#141414" font-weight="normal" font-style="italic">In vitro</text>
+    </g>
+    <g id="heart-to-in-vitro-guide" inkscape:label="heart to in vitro guide">
+      <path d="M887,367 L923,443 L941,439 L916,476 L874,454 L891,451 Z" fill="url(#arrow-fade)"/>
+    </g>
+    <g id="right-hpsc-label" inkscape:label="right hpsc label">
+      <text x="808" y="546" font-family="Arial, Helvetica, sans-serif" font-size="35" text-anchor="middle" fill="#171717" font-weight="normal">hPSCs</text>
+    </g>
+    <g id="pluripotent-cells-right" transform="translate(892 522)" inkscape:label="pluripotent cells right">
+      <g id="pluripotent-cells-right-cell-1" inkscape:label="pluripotent cells right cell 1">
+        <ellipse cx="0" cy="0" rx="11" ry="6" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(4 0 0)"/>
+        <ellipse cx="0.3" cy="0" rx="4.62" ry="2.64" fill="#414449" transform="rotate(4 0 0)"/>
+      </g>
+      <g id="pluripotent-cells-right-cell-2" inkscape:label="pluripotent cells right cell 2">
+        <ellipse cx="30" cy="-4" rx="11" ry="6.8" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(-20 30 -4)"/>
+        <ellipse cx="30.3" cy="-4" rx="4.62" ry="2.992" fill="#414449" transform="rotate(-20 30 -4)"/>
+      </g>
+      <g id="pluripotent-cells-right-cell-3" inkscape:label="pluripotent cells right cell 3">
+        <ellipse cx="57" cy="0" rx="11" ry="6.1" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(4 57 0)"/>
+        <ellipse cx="57.3" cy="0" rx="4.62" ry="2.684" fill="#414449" transform="rotate(4 57 0)"/>
+      </g>
+      <g id="pluripotent-cells-right-cell-4" inkscape:label="pluripotent cells right cell 4">
+        <ellipse cx="5" cy="18" rx="13" ry="7.3" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(4 5 18)"/>
+        <ellipse cx="5.3" cy="18" rx="5.46" ry="3.212" fill="#414449" transform="rotate(4 5 18)"/>
+      </g>
+      <g id="pluripotent-cells-right-cell-5" inkscape:label="pluripotent cells right cell 5">
+        <ellipse cx="41" cy="17" rx="13.2" ry="7.6" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(-9 41 17)"/>
+        <ellipse cx="41.3" cy="17" rx="5.544" ry="3.344" fill="#414449" transform="rotate(-9 41 17)"/>
+      </g>
+      <g id="pluripotent-cells-right-cell-6" inkscape:label="pluripotent cells right cell 6">
+        <ellipse cx="27" cy="37" rx="11.3" ry="6.3" fill="#d9dbdd" stroke="#9a9fa1" stroke-width="1" transform="rotate(1 27 37)"/>
+        <ellipse cx="27.3" cy="37" rx="4.746" ry="2.772" fill="#414449" transform="rotate(1 27 37)"/>
+      </g>
+    </g>
+    <g id="pluripotent-to-cardiac-culture" transform="translate(922 594)" inkscape:label="pluripotent to cardiac culture">
+      <path d="M-4,0 H4 V17 H13 L0,43 L-13,17 H-4 Z" fill="#777b7e"/>
+    </g>
+    <g id="cardiac-organoid-heading" inkscape:label="cardiac organoid heading">
+      <text x="796" y="646" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" fill="#ec9e90" font-weight="normal">Human</text>
+      <text x="796" y="680" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" fill="#ec9e90" font-weight="normal">heart-</text>
+      <text x="796" y="714" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" fill="#ec9e90" font-weight="normal">forming</text>
+      <text x="796" y="748" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" fill="#ec9e90" font-weight="normal">organoids</text>
+    </g>
+    <g id="human-heart-forming-organoid" transform="translate(874 674) scale(0.9600 0.9882)" inkscape:label="human heart forming organoid">
+      <path d="M5,52 Q1,34 12,19 Q21,7 34,6 Q44,-1 56,4 Q69,0 78,8 Q92,13 93,25 Q104,38 97,56 Q95,68 84,74 Q78,82 64,80 Q53,85 39,79 Q20,82 12,72 Q4,68 5,52 Z" fill="url(#pink-culture)" stroke="#d3988d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M21,35 Q19,48 23,52" fill="none" stroke="#e3a396" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M46,12 Q40,14 38,22" fill="none" stroke="#e3a396" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M75,19 Q80,26 77,30" fill="none" stroke="#e3a396" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M82,57 Q87,60 79,68" fill="none" stroke="#e3a396" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M53,75 Q58,74 61,69" fill="none" stroke="#e3a396" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M28,35 Q23,43 28,48 Q25,39 30,36 Z" fill="#f9dccc"/>
+      <path d="M44,25 Q42,32 45,36" fill="none" stroke="#f9dccc" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="vitro-neurocardiac-pair" inkscape:label="vitro neurocardiac pair">
+    <g id="ganglion-to-combined-organoids" inkscape:label="ganglion to combined organoids">
+      <path d="M359,793 Q395,838 465,830 L459,805 L513,845 L478,892 L473,868 Q402,864 359,793 Z" fill="url(#arrow-fade)"/>
+    </g>
+    <g id="heart-to-combined-organoids" inkscape:label="heart to combined organoids">
+      <path d="M903,782 Q901,837 831,856 L834,879 L788,837 L821,798 L824,825 Q877,822 903,782 Z" fill="url(#arrow-fade)"/>
+    </g>
+    <g id="combined-heart-organoid" transform="translate(640 793) scale(1.1400 1.2588)" inkscape:label="combined heart organoid">
+      <path d="M5,52 Q1,34 12,19 Q21,7 34,6 Q44,-1 56,4 Q69,0 78,8 Q92,13 93,25 Q104,38 97,56 Q95,68 84,74 Q78,82 64,80 Q53,85 39,79 Q20,82 12,72 Q4,68 5,52 Z" fill="url(#pink-culture)" stroke="#d3988d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M21,35 Q19,48 23,52" fill="none" stroke="#e3a396" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M46,12 Q40,14 38,22" fill="none" stroke="#e3a396" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M75,19 Q80,26 77,30" fill="none" stroke="#e3a396" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M82,57 Q87,60 79,68" fill="none" stroke="#e3a396" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M53,75 Q58,74 61,69" fill="none" stroke="#e3a396" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M28,35 Q23,43 28,48 Q25,39 30,36 Z" fill="#f9dccc"/>
+      <path d="M44,25 Q42,32 45,36" fill="none" stroke="#f9dccc" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="combined-ganglion-organoid" transform="translate(540 797) scale(1.2300 1.1647)" inkscape:label="combined ganglion organoid">
+      <path d="M5,52 Q1,34 12,19 Q21,7 34,6 Q44,-1 56,4 Q69,0 78,8 Q92,13 93,25 Q104,38 97,56 Q95,68 84,74 Q78,82 64,80 Q53,85 39,79 Q20,82 12,72 Q4,68 5,52 Z" fill="url(#blue-culture)" stroke="#56b1cc" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M21,35 Q19,48 23,52" fill="none" stroke="#68c3dc" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M46,12 Q40,14 38,22" fill="none" stroke="#68c3dc" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M75,19 Q80,26 77,30" fill="none" stroke="#68c3dc" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M82,57 Q87,60 79,68" fill="none" stroke="#68c3dc" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M53,75 Q58,74 61,69" fill="none" stroke="#68c3dc" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M28,35 Q23,43 28,48 Q25,39 30,36 Z" fill="#a5e1ed"/>
+      <path d="M44,25 Q42,32 45,36" fill="none" stroke="#a5e1ed" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="combined-organoid-axons" inkscape:label="combined organoid axons">
+      <path d="M652,823 Q673,806 695,805" fill="none" stroke="#86a1dc" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M654,832 Q672,818 700,829 Q719,841 741,842" fill="none" stroke="#86a1dc" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M655,844 Q675,841 693,847 Q708,837 713,832" fill="none" stroke="#86a1dc" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M656,851 Q677,854 696,859 Q715,860 739,857" fill="none" stroke="#86a1dc" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M656,864 Q674,862 689,876 Q693,881 705,884" fill="none" stroke="#86a1dc" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="interpretation-1" inkscape:label="interpretation 1">
+      <circle cx="35" cy="802" r="3.3" fill="#141414"/>
+      <text x="73" y="811" font-family="Arial, Helvetica, sans-serif" font-size="27" text-anchor="start" fill="#161616" font-weight="normal" font-style="italic">Cardiac innervation</text>
+    </g>
+    <g id="interpretation-2" inkscape:label="interpretation 2">
+      <circle cx="35" cy="846" r="3.3" fill="#141414"/>
+      <text x="73" y="855" font-family="Arial, Helvetica, sans-serif" font-size="27" text-anchor="start" fill="#161616" font-weight="normal" font-style="italic">Functional control</text>
+    </g>
+    <g id="interpretation-3" inkscape:label="interpretation 3">
+      <circle cx="35" cy="891" r="3.3" fill="#141414"/>
+      <text x="73" y="900" font-family="Arial, Helvetica, sans-serif" font-size="27" text-anchor="start" fill="#161616" font-weight="normal" font-style="italic">Mutual effects on development</text>
+    </g>
+    <g id="connection-conclusion" inkscape:label="connection conclusion">
+      <text x="637" y="961" font-family="Arial, Helvetica, sans-serif" font-size="35" text-anchor="middle" fill="#111" font-weight="bold"><tspan>Sympathetic-heart connection </tspan><tspan font-style="italic" dx="8">in vitro</tspan></text>
+    </g>
+  </g>
+<metadata id="biofigure-source-credit">{"source_title": "Human PSC-derived organoids model sympathetic ganglion development and its functional crosstalk with the heart", "original_creators": "Yantong Liu, Jinkui Zhu, Xiaoxiang Lu, Xuran Zhuang, Jianfeng Wei, Linlin Jiang, Wei Zhou, Wei Pang, Yao Yin, Ziling Chen, Yajing Cao, Qinzhi Zhang, Sisi Chen, Siyuan Chu, Xinrui Zhang, Yangfei Xiang", "source_journal": "Cell Stem Cell", "source_year": 2026, "source_doi": "https://doi.org/10.1016/j.stem.2025.11.003", "source_image": "https://ars.els-cdn.com/content/image/1-s2.0-S1934590925004102-fx1_lrg.jpg", "source_file_sha256": "e2c88f6655f5596ede1a4efee00d2c41e1fcb0787d5fd82e018247cd991a3122", "adaptation": "BioFigure. Scientific subjects, annotations and relationships rebuilt as editable groups for figure study. Quantitative and structural limitations are described in the case review.", "reuse": "https://creativecommons.org/licenses/by/4.0/"}</metadata>
+</svg>

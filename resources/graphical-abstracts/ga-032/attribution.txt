@@ -1,0 +1,7 @@
+GA-032 · Early and late stages of zebrafish heart development / 斑马鱼心脏的早晚发育对照
+Original graphical abstract: Toby G.R. Andrews, Jake Cornwall-Scoones, Marie-Christine Ramel, Kirti Gupta, James Briscoe, Rashmi Priya, Developmental Cell (2025).
+Article: https://doi.org/10.1016/j.devcel.2025.07.011
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S153458072500468X-fx1_lrg.jpg
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。

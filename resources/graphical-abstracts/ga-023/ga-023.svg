@@ -1,0 +1,1030 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="ga-023" width="996" height="996" viewBox="0 0 996 996" version="1.1">
+  <title>Neurons undergo IFNγ-driven persistent epigenetic shifts and synaptopathy in encephalitis</title>
+  <desc>Editable graphical abstract study. Redrawn and grouped by scientific object. Original: Ghazal Shammas, Margot Piccinno, Kristof Egervari, Sylvain Lemeille, Alexandre Mariotte, Federica Maltese, Alessandra Panzeri, Ingrid Wagner, Nicolas Fonta, Tiphaine Furlan, Mario Kreutzfeldt, Ilena Vincenti, Alexander Yermanos, Nicolas Page, Camilla Bellone, Carmen Picon Muñoz, Giovanni Di Liberto, Doron Merkler, https://doi.org/10.1016/j.neuron.2025.11.006. Source and adaptation: https://creativecommons.org/licenses/by/4.0/.</desc>
+  <metadata>{"doi": "10.1016/j.neuron.2025.11.006", "title": "Neurons undergo IFNγ-driven persistent epigenetic shifts and synaptopathy in encephalitis", "credit": "Ghazal Shammas, Margot Piccinno, Kristof Egervari, Sylvain Lemeille, Alexandre Mariotte, Federica Maltese, Alessandra Panzeri, Ingrid Wagner, Nicolas Fonta, Tiphaine Furlan, Mario Kreutzfeldt, Ilena Vincenti, Alexander Yermanos, Nicolas Page, Camilla Bellone, Carmen Picon Muñoz, Giovanni Di Liberto, Doron Merkler", "author_list_source": "https://pubmed.ncbi.nlm.nih.gov/41448185/", "license": "https://creativecommons.org/licenses/by/4.0/", "adaptation": "BioFigure object-level vector reconstruction for review."}</metadata>
+  <g id="background">
+    <title>background</title>
+    <rect x="0" y="0" width="996" height="996" rx="0" fill="white" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="steady-stage-background">
+    <title>steady stage background</title>
+    <rect x="38" y="38" width="307" height="922" rx="0" fill="#fffdf5" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="acute-stage-background">
+    <title>acute stage background</title>
+    <rect x="345" y="38" width="308" height="922" rx="0" fill="#fcf4f3" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="late-stage-background">
+    <title>late stage background</title>
+    <rect x="653" y="38" width="307" height="922" rx="0" fill="#f3f7fc" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="steady-state" transform="translate(0 0)">
+    <title>steady state</title>
+    <g id="steady-stage-title">
+      <title>steady stage title</title>
+      <text x="191" y="91.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">Steady state</text>
+    </g>
+    <g id="steady-neuron">
+      <title>steady neuron</title>
+      <path d="M190 549 Q190 516 183 490 Q179 478 166 478 Q143 478 126 485 Q139 474 150 469 Q119 459 106 465 Q86 474 78 495 Q73 505 61 515 Q70 500 74 489 Q81 468 93 461 Q81 457 62 466 Q70 457 81 455 Q93 451 113 457 Q133 458 146 451 Q152 442 135 431 Q123 423 110 420 Q92 413 83 419 Q72 432 55 436 Q67 428 76 417 Q83 407 92 407 Q88 396 78 394 Q69 392 53 395 Q65 387 76 387 Q94 388 103 400 Q111 410 124 410 Q139 410 153 405 Q164 395 163 382 Q161 373 150 369 Q135 360 122 361 Q111 360 96 366 Q74 373 75 356 Q79 368 92 362 Q106 357 115 356 Q96 346 77 328 Q103 347 125 351 Q137 353 144 357 Q134 340 139 327 Q143 317 152 315 Q142 324 143 339 Q143 351 155 360 Q155 347 157 334 Q158 322 154 317 Q164 327 162 339 Q159 362 169 376 Q178 388 188 385 Q204 382 208 364 Q210 344 198 321 L178 288 Q192 300 207 325 Q216 336 220 326 Q226 312 222 301 Q231 315 226 325 Q222 337 214 343 Q215 354 212 364 Q224 352 239 349 Q253 346 261 333 Q260 345 251 351 Q243 357 229 361 Q217 366 213 381 Q210 393 221 400 Q236 408 251 402 Q263 398 263 385 Q262 361 273 352 Q269 368 269 384 Q271 395 265 400 Q291 397 319 380 Q303 397 279 404 Q304 405 326 422 Q305 414 284 413 Q270 410 256 416 Q239 422 234 433 Q231 445 249 450 Q265 453 277 446 Q295 436 302 421 Q301 443 286 452 Q274 458 260 459 Q281 473 300 478 Q310 485 311 496 Q299 481 288 479 L260 469 Q235 458 224 462 Q210 468 202 481 Q198 498 200 549 Z" fill="#e7f1dd" stroke="#6d9c43" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="steady-neuronal-nucleus">
+        <title>steady neuronal nucleus</title>
+        <ellipse cx="189" cy="432" rx="18" ry="18" fill="#cde0f5" stroke="#9bb7d8" stroke-width="1"/>
+        <ellipse cx="186" cy="435" rx="6" ry="7" fill="#7f9bbc" stroke="none" stroke-width="1"/>
+        <path d="M177 426 Q186 414 197 426" fill="none" stroke="#dfebfa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-1" transform="translate(125 370) rotate(0)">
+        <title>steady synaptic bouton 1</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-2" transform="translate(109 406) rotate(37)">
+        <title>steady synaptic bouton 2</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-3" transform="translate(140 406) rotate(74)">
+        <title>steady synaptic bouton 3</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-4" transform="translate(143 380) rotate(111)">
+        <title>steady synaptic bouton 4</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-5" transform="translate(163 388) rotate(148)">
+        <title>steady synaptic bouton 5</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-6" transform="translate(192 384) rotate(185)">
+        <title>steady synaptic bouton 6</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-7" transform="translate(218 382) rotate(222)">
+        <title>steady synaptic bouton 7</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-8" transform="translate(220 345) rotate(259)">
+        <title>steady synaptic bouton 8</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-9" transform="translate(239 344) rotate(296)">
+        <title>steady synaptic bouton 9</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-10" transform="translate(251 337) rotate(333)">
+        <title>steady synaptic bouton 10</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-11" transform="translate(238 398) rotate(10)">
+        <title>steady synaptic bouton 11</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-12" transform="translate(258 391) rotate(47)">
+        <title>steady synaptic bouton 12</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-13" transform="translate(266 417) rotate(84)">
+        <title>steady synaptic bouton 13</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-14" transform="translate(241 420) rotate(121)">
+        <title>steady synaptic bouton 14</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-15" transform="translate(243 441) rotate(158)">
+        <title>steady synaptic bouton 15</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-16" transform="translate(267 446) rotate(195)">
+        <title>steady synaptic bouton 16</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-17" transform="translate(208 483) rotate(232)">
+        <title>steady synaptic bouton 17</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-18" transform="translate(177 487) rotate(269)">
+        <title>steady synaptic bouton 18</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-19" transform="translate(156 480) rotate(306)">
+        <title>steady synaptic bouton 19</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-20" transform="translate(128 478) rotate(343)">
+        <title>steady synaptic bouton 20</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-21" transform="translate(138 453) rotate(20)">
+        <title>steady synaptic bouton 21</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-22" transform="translate(119 455) rotate(57)">
+        <title>steady synaptic bouton 22</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-23" transform="translate(102 453) rotate(94)">
+        <title>steady synaptic bouton 23</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-24" transform="translate(98 421) rotate(131)">
+        <title>steady synaptic bouton 24</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-synaptic-bouton-25" transform="translate(128 425) rotate(168)">
+        <title>steady synaptic bouton 25</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-virus-0" opacity="0.95">
+        <title>steady virus 0</title>
+        <ellipse cx="162" cy="413" rx="7.4" ry="7.4" fill="#efd8e5" stroke="#c37b9a" stroke-width="0.7"/>
+        <path d="M168.70 413.00 L170.50 413.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M167.80 416.35 L169.36 417.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M165.35 418.80 L166.25 420.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M162.00 419.70 L162.00 421.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M158.65 418.80 L157.75 420.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M156.20 416.35 L154.64 417.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M155.30 413.00 L153.50 413.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M156.20 409.65 L154.64 408.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M158.65 407.20 L157.75 405.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M162.00 406.30 L162.00 404.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M165.35 407.20 L166.25 405.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M167.80 409.65 L169.36 408.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="162" cy="413" rx="3.7" ry="3.7" fill="#e2e6f4" stroke="#799ab9" stroke-width="0.8"/>
+        <path d="M160 414 q0 -3 2 -2 t1 2" fill="none" stroke="#8e7da4" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-virus-1" opacity="0.76">
+        <title>steady virus 1</title>
+        <ellipse cx="159" cy="430" rx="7.4" ry="7.4" fill="#efd8e5" stroke="#c37b9a" stroke-width="0.7"/>
+        <path d="M165.70 430.00 L167.50 430.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M164.80 433.35 L166.36 434.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M162.35 435.80 L163.25 437.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M159.00 436.70 L159.00 438.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M155.65 435.80 L154.75 437.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M153.20 433.35 L151.64 434.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M152.30 430.00 L150.50 430.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M153.20 426.65 L151.64 425.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M155.65 424.20 L154.75 422.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M159.00 423.30 L159.00 421.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M162.35 424.20 L163.25 422.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M164.80 426.65 L166.36 425.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="159" cy="430" rx="3.7" ry="3.7" fill="#e2e6f4" stroke="#799ab9" stroke-width="0.8"/>
+        <path d="M157 431 q0 -3 2 -2 t1 2" fill="none" stroke="#8e7da4" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-virus-2" opacity="1">
+        <title>steady virus 2</title>
+        <ellipse cx="214" cy="426" rx="7.4" ry="7.4" fill="#efd8e5" stroke="#c37b9a" stroke-width="0.7"/>
+        <path d="M220.70 426.00 L222.50 426.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M219.80 429.35 L221.36 430.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M217.35 431.80 L218.25 433.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M214.00 432.70 L214.00 434.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M210.65 431.80 L209.75 433.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M208.20 429.35 L206.64 430.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M207.30 426.00 L205.50 426.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M208.20 422.65 L206.64 421.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M210.65 420.20 L209.75 418.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M214.00 419.30 L214.00 417.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M217.35 420.20 L218.25 418.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M219.80 422.65 L221.36 421.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="214" cy="426" rx="3.7" ry="3.7" fill="#e2e6f4" stroke="#799ab9" stroke-width="0.8"/>
+        <path d="M212 427 q0 -3 2 -2 t1 2" fill="none" stroke="#8e7da4" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-virus-3" opacity="0.73">
+        <title>steady virus 3</title>
+        <ellipse cx="211" cy="445" rx="7.4" ry="7.4" fill="#efd8e5" stroke="#c37b9a" stroke-width="0.7"/>
+        <path d="M217.70 445.00 L219.50 445.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M216.80 448.35 L218.36 449.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M214.35 450.80 L215.25 452.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M211.00 451.70 L211.00 453.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M207.65 450.80 L206.75 452.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M205.20 448.35 L203.64 449.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M204.30 445.00 L202.50 445.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M205.20 441.65 L203.64 440.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M207.65 439.20 L206.75 437.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M211.00 438.30 L211.00 436.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M214.35 439.20 L215.25 437.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M216.80 441.65 L218.36 440.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="211" cy="445" rx="3.7" ry="3.7" fill="#e2e6f4" stroke="#799ab9" stroke-width="0.8"/>
+        <path d="M209 446 q0 -3 2 -2 t1 2" fill="none" stroke="#8e7da4" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-virus-4" opacity="0.95">
+        <title>steady virus 4</title>
+        <ellipse cx="197" cy="465" rx="7.4" ry="7.4" fill="#efd8e5" stroke="#c37b9a" stroke-width="0.7"/>
+        <path d="M203.70 465.00 L205.50 465.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M202.80 468.35 L204.36 469.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M200.35 470.80 L201.25 472.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M197.00 471.70 L197.00 473.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M193.65 470.80 L192.75 472.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M191.20 468.35 L189.64 469.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M190.30 465.00 L188.50 465.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M191.20 461.65 L189.64 460.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M193.65 459.20 L192.75 457.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M197.00 458.30 L197.00 456.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M200.35 459.20 L201.25 457.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M202.80 461.65 L204.36 460.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="197" cy="465" rx="3.7" ry="3.7" fill="#e2e6f4" stroke="#799ab9" stroke-width="0.8"/>
+        <path d="M195 466 q0 -3 2 -2 t1 2" fill="none" stroke="#8e7da4" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="steady-ifng-receptor">
+      <title>steady ifng receptor</title>
+      <path d="M166 367 q-5 0 -2 7 q4 5 1 14 l1 12" fill="none" stroke="#e6a2a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M168 367 q4 3 1 8 q-1 7 0 21" fill="none" stroke="#f0bdb9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M172 367 q-5 0 -2 7 q4 5 1 14 l1 12" fill="none" stroke="#e6a2a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M174 367 q4 3 1 8 q-1 7 0 21" fill="none" stroke="#f0bdb9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M177 367 q-5 0 -2 7 q4 5 1 14 l1 12" fill="none" stroke="#e6a2a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179 367 q4 3 1 8 q-1 7 0 21" fill="none" stroke="#f0bdb9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="steady-nuclear-chromatin">
+      <title>steady nuclear chromatin</title>
+      <ellipse cx="191" cy="683" rx="94" ry="96" fill="#e2effa" stroke="none" stroke-width="1"/>
+      <path d="M202.70 585.73 A96 98 0 0 1 250.10 605.77" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M202.70 585.73 A96 98 0 0 1 250.10 605.77" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M260.06 614.92 A96 98 0 0 1 286.28 671.06" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M260.06 614.92 A96 98 0 0 1 286.28 671.06" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M286.47 693.24 A96 98 0 0 1 267.67 741.98" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M286.47 693.24 A96 98 0 0 1 267.67 741.98" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M253.98 756.96 A96 98 0 0 1 204.36 780.05" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M253.98 756.96 A96 98 0 0 1 204.36 780.05" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179.30 780.27 A96 98 0 0 1 129.29 758.07" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179.30 780.27 A96 98 0 0 1 129.29 758.07" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M114.33 741.98 A96 98 0 0 1 95.93 696.64" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M114.33 741.98 A96 98 0 0 1 95.93 696.64" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95.72 671.06 A96 98 0 0 1 116.39 621.33" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95.72 671.06 A96 98 0 0 1 116.39 621.33" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M130.59 606.84 A96 98 0 0 1 177.64 585.95" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M130.59 606.84 A96 98 0 0 1 177.64 585.95" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="steady-chromatin-state">
+        <title>steady chromatin state</title>
+        <text x="191" y="631.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Accessible</text>
+        <text x="191" y="649.5" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">chromatin</text>
+        <text x="191" y="668.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Active state</text>
+      </g>
+      <g id="steady-chromatin-fiber">
+        <title>steady chromatin fiber</title>
+        <path d="M106 722 Q126 726 144 719 T183 721 T219 719 T275 721" fill="none" stroke="#3c6992" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-nucleosome-0" transform="translate(137 706) rotate(23)">
+        <title>steady nucleosome 0</title>
+        <ellipse cx="0" cy="0" rx="10" ry="15" fill="#247fa1" stroke="none" stroke-width="1"/>
+        <path d="M-8 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-2 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-nucleosome-1" transform="translate(192 706) rotate(23)">
+        <title>steady nucleosome 1</title>
+        <ellipse cx="0" cy="0" rx="10" ry="15" fill="#247fa1" stroke="none" stroke-width="1"/>
+        <path d="M-8 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-2 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="steady-nucleosome-2" transform="translate(246 706) rotate(23)">
+        <title>steady nucleosome 2</title>
+        <ellipse cx="0" cy="0" rx="10" ry="15" fill="#247fa1" stroke="none" stroke-width="1"/>
+        <path d="M-8 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-2 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M141 696 q6 -8 3 -15" fill="none" stroke="#5c7a73" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="144" cy="676" rx="4.3" ry="4.3" fill="#5ba53b" stroke="#3f5141" stroke-width="0.8"/>
+      <path d="M195 696 q6 -8 3 -15" fill="none" stroke="#5c7a73" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="198" cy="676" rx="4.3" ry="4.3" fill="#5ba53b" stroke="#3f5141" stroke-width="0.8"/>
+      <g id="steady-transcription-factor-0">
+        <title>steady transcription factor 0</title>
+        <ellipse cx="163" cy="712" rx="12" ry="9" fill="#eafafa" stroke="#238798" stroke-width="1.15"/>
+        <text x="163" y="716" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle">TF</text>
+      </g>
+      <g id="steady-transcription-factor-1">
+        <title>steady transcription factor 1</title>
+        <ellipse cx="220" cy="712" rx="12" ry="9" fill="#eafafa" stroke="#238798" stroke-width="1.15"/>
+        <text x="220" y="716" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle">TF</text>
+      </g>
+    </g>
+    <g id="steady-receptor-label">
+      <title>steady receptor label</title>
+      <text x="137" y="288.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">IFNγ</text>
+      <text x="137" y="307.62" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">receptor</text>
+    </g>
+    <path d="M164 312 L170 365" fill="none" stroke="#272b28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="steady-bouton-label">
+      <title>steady bouton label</title>
+      <text x="290" y="280.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Synaptic</text>
+      <text x="290" y="299.62" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">bouton</text>
+    </g>
+    <path d="M271 304 L256 326" fill="none" stroke="#272b28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="steady-virus-label">
+      <title>steady virus label</title>
+      <text x="169" y="469.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Virus</text>
+    </g>
+    <g id="steady-neuron-label">
+      <title>steady neuron label</title>
+      <text x="151" y="533.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Neuron</text>
+    </g>
+    <g id="steady-nucleus-label">
+      <title>steady nucleus label</title>
+      <text x="89" y="595.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Neuronal</text>
+      <text x="89" y="614.62" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">nucleus</text>
+    </g>
+    <g id="steady-expression-direction">
+      <title>steady expression direction</title>
+      <path d="M191 771 L191 800" fill="none" stroke="#63872d" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M191.00 812.00 L183.80 796.00 L191.00 800.80 L198.20 796.00 Z" fill="#63872d" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="steady-expression-label">
+      <title>steady expression label</title>
+      <text x="191" y="848.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Synaptic gene</text>
+      <text x="191" y="867.62" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">expression</text>
+    </g>
+    <g id="steady-transcript-one">
+      <title>steady transcript one</title>
+      <path d="M146.0 885.0 L148.0 885.9 L150.0 886.7 L152.0 887.6 L154.0 888.4 L156.0 889.1 L158.0 889.8 L160.0 890.4 L162.0 890.9 L164.0 891.3 L166.0 891.6 L168.0 891.9 L170.0 892.0 L172.0 892.0 L174.0 891.9 L176.0 891.7 L178.0 891.4 L180.0 891.0 L182.0 890.4 L184.0 889.9 L186.0 889.2 L188.0 888.5 L190.0 887.7 L192.0 886.8 L194.0 886.0 L196.0 885.1 L198.0 884.2 L200.0 883.4 L202.0 882.5 L204.0 881.7 L206.0 881.0 L208.0 880.3 L210.0 879.7 L212.0 879.2 L214.0 878.7 L216.0 878.4 L218.0 878.2 L220.0 878.0 L222.0 878.0 L224.0 878.1 L226.0 878.3 L228.0 878.6 L230.0 879.0 L232.0 879.5 L234.0 880.1 L236.0 880.7 L238.0 881.4 L240.0 882.2 L242.0 883.0 L244.0 883.9 L246.0 884.8 L248.0 885.6 L250.0 886.5 L252.0 887.3 L254.0 888.2 L256.0 888.9 L258.0 889.6" fill="none" stroke="#264d27" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M146.0 887.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M151.0 889.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M156.0 891.1 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M161.0 892.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M166.0 893.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M171.0 894.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M176.0 893.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M181.0 892.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M186.0 891.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M191.0 889.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M196.0 887.1 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M201.0 885.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M206.0 883.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M211.0 881.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M216.0 880.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M221.0 880.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M226.0 880.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M231.0 881.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M236.0 882.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M241.0 884.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M246.0 886.8 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M251.0 888.9 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M256.0 890.9 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="steady-transcript-two">
+      <title>steady transcript two</title>
+      <path d="M126.0 911.3 L128.0 912.1 L130.0 913.0 L132.0 913.8 L134.0 914.7 L136.0 915.6 L138.0 916.4 L140.0 917.2 L142.0 918.0 L144.0 918.6 L146.0 919.3 L148.0 919.8 L150.0 920.2 L152.0 920.6 L154.0 920.8 L156.0 921.0 L158.0 921.0 L160.0 920.9 L162.0 920.7 L164.0 920.4 L166.0 920.0 L168.0 919.6 L170.0 919.0 L172.0 918.3 L174.0 917.6 L176.0 916.8 L178.0 916.0 L180.0 915.2 L182.0 914.3 L184.0 913.4 L186.0 912.6 L188.0 911.7 L190.0 910.9 L192.0 910.1 L194.0 909.4 L196.0 908.8 L198.0 908.3 L200.0 907.8 L202.0 907.5 L204.0 907.2 L206.0 907.0 L208.0 907.0 L210.0 907.1 L212.0 907.2 L214.0 907.5 L216.0 907.9 L218.0 908.4 L220.0 908.9 L222.0 909.6 L224.0 910.3 L226.0 911.1 L228.0 911.9 L230.0 912.7 L232.0 913.6 L234.0 914.5 L236.0 915.3 L238.0 916.2 L240.0 917.0 L242.0 917.8 L244.0 918.5 L246.0 919.1 L248.0 919.7 L250.0 920.1 L252.0 920.5 L254.0 920.8 L256.0 920.9 L258.0 921.0" fill="none" stroke="#264d27" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M126.0 913.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M131.0 915.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M136.0 917.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M141.0 919.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M146.0 921.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M151.0 922.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M156.0 923.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M161.0 922.8 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M166.0 922.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M171.0 920.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M176.0 918.8 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M181.0 916.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M186.0 914.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M191.0 912.5 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M196.0 910.8 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M201.0 909.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M206.0 909.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M211.0 909.1 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M216.0 909.9 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M221.0 911.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M226.0 913.1 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M231.0 915.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M236.0 917.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M241.0 919.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M246.0 921.1 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M251.0 922.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M256.0 922.9 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="steady-transcript-three">
+      <title>steady transcript three</title>
+      <path d="M139.0 946.2 L141.0 945.6 L143.0 944.9 L145.0 944.1 L147.0 943.3 L149.0 942.5 L151.0 941.6 L153.0 940.8 L155.0 939.9 L157.0 939.0 L159.0 938.2 L161.0 937.4 L163.0 936.7 L165.0 936.1 L167.0 935.5 L169.0 935.0 L171.0 934.6 L173.0 934.3 L175.0 934.1 L177.0 934.0 L179.0 934.0 L181.0 934.2 L183.0 934.4 L185.0 934.7 L187.0 935.2 L189.0 935.7 L191.0 936.3 L193.0 937.0 L195.0 937.7 L197.0 938.5 L199.0 939.4 L201.0 940.2 L203.0 941.1 L205.0 942.0 L207.0 942.8 L209.0 943.7 L211.0 944.5 L213.0 945.2 L215.0 945.9 L217.0 946.4 L219.0 947.0 L221.0 947.4 L223.0 947.7 L225.0 947.9 L227.0 948.0 L229.0 948.0" fill="none" stroke="#264d27" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M139.0 948.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M144.0 946.5 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M149.0 944.5 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M154.0 942.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M159.0 940.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M164.0 938.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M169.0 937.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M174.0 936.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179.0 936.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M184.0 936.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M189.0 937.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M194.0 939.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M199.0 941.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M204.0 943.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M209.0 945.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M214.0 947.5 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M219.0 949.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M224.0 949.8 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="acute-state" transform="translate(307 0)">
+    <title>acute state</title>
+    <g id="acute-stage-title">
+      <title>acute stage title</title>
+      <text x="191" y="91.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">Acute stage</text>
+    </g>
+    <g id="acute-neuron">
+      <title>acute neuron</title>
+      <path d="M190 549 Q190 516 183 490 Q179 478 166 478 Q143 478 126 485 Q139 474 150 469 Q119 459 106 465 Q86 474 78 495 Q73 505 61 515 Q70 500 74 489 Q81 468 93 461 Q81 457 62 466 Q70 457 81 455 Q93 451 113 457 Q133 458 146 451 Q152 442 135 431 Q123 423 110 420 Q92 413 83 419 Q72 432 55 436 Q67 428 76 417 Q83 407 92 407 Q88 396 78 394 Q69 392 53 395 Q65 387 76 387 Q94 388 103 400 Q111 410 124 410 Q139 410 153 405 Q164 395 163 382 Q161 373 150 369 Q135 360 122 361 Q111 360 96 366 Q74 373 75 356 Q79 368 92 362 Q106 357 115 356 Q96 346 77 328 Q103 347 125 351 Q137 353 144 357 Q134 340 139 327 Q143 317 152 315 Q142 324 143 339 Q143 351 155 360 Q155 347 157 334 Q158 322 154 317 Q164 327 162 339 Q159 362 169 376 Q178 388 188 385 Q204 382 208 364 Q210 344 198 321 L178 288 Q192 300 207 325 Q216 336 220 326 Q226 312 222 301 Q231 315 226 325 Q222 337 214 343 Q215 354 212 364 Q224 352 239 349 Q253 346 261 333 Q260 345 251 351 Q243 357 229 361 Q217 366 213 381 Q210 393 221 400 Q236 408 251 402 Q263 398 263 385 Q262 361 273 352 Q269 368 269 384 Q271 395 265 400 Q291 397 319 380 Q303 397 279 404 Q304 405 326 422 Q305 414 284 413 Q270 410 256 416 Q239 422 234 433 Q231 445 249 450 Q265 453 277 446 Q295 436 302 421 Q301 443 286 452 Q274 458 260 459 Q281 473 300 478 Q310 485 311 496 Q299 481 288 479 L260 469 Q235 458 224 462 Q210 468 202 481 Q198 498 200 549 Z" fill="#e7f1dd" stroke="#6d9c43" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="acute-neuronal-nucleus">
+        <title>acute neuronal nucleus</title>
+        <ellipse cx="189" cy="432" rx="18" ry="18" fill="#cde0f5" stroke="#9bb7d8" stroke-width="1"/>
+        <ellipse cx="186" cy="435" rx="6" ry="7" fill="#7f9bbc" stroke="none" stroke-width="1"/>
+        <path d="M177 426 Q186 414 197 426" fill="none" stroke="#dfebfa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-1" transform="translate(125 370) rotate(0)">
+        <title>acute synaptic bouton 1</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-2" transform="translate(109 406) rotate(37)">
+        <title>acute synaptic bouton 2</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-3" transform="translate(140 406) rotate(74)">
+        <title>acute synaptic bouton 3</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-4" transform="translate(143 380) rotate(111)">
+        <title>acute synaptic bouton 4</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-6" transform="translate(192 384) rotate(185)">
+        <title>acute synaptic bouton 6</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-7" transform="translate(218 382) rotate(222)">
+        <title>acute synaptic bouton 7</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-8" transform="translate(220 345) rotate(259)">
+        <title>acute synaptic bouton 8</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-10" transform="translate(251 337) rotate(333)">
+        <title>acute synaptic bouton 10</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-12" transform="translate(258 391) rotate(47)">
+        <title>acute synaptic bouton 12</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-13" transform="translate(266 417) rotate(84)">
+        <title>acute synaptic bouton 13</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-14" transform="translate(241 420) rotate(121)">
+        <title>acute synaptic bouton 14</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-15" transform="translate(243 441) rotate(158)">
+        <title>acute synaptic bouton 15</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-16" transform="translate(267 446) rotate(195)">
+        <title>acute synaptic bouton 16</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-17" transform="translate(208 483) rotate(232)">
+        <title>acute synaptic bouton 17</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-19" transform="translate(156 480) rotate(306)">
+        <title>acute synaptic bouton 19</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-20" transform="translate(128 478) rotate(343)">
+        <title>acute synaptic bouton 20</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-22" transform="translate(119 455) rotate(57)">
+        <title>acute synaptic bouton 22</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-24" transform="translate(98 421) rotate(131)">
+        <title>acute synaptic bouton 24</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-synaptic-bouton-25" transform="translate(128 425) rotate(168)">
+        <title>acute synaptic bouton 25</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-clearing-virus-0" opacity="0.23">
+        <title>acute clearing virus 0</title>
+        <ellipse cx="156" cy="433" rx="7.4" ry="7.4" fill="#efd8e5" stroke="#c37b9a" stroke-width="0.7"/>
+        <path d="M162.70 433.00 L164.50 433.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M161.80 436.35 L163.36 437.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M159.35 438.80 L160.25 440.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M156.00 439.70 L156.00 441.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M152.65 438.80 L151.75 440.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M150.20 436.35 L148.64 437.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M149.30 433.00 L147.50 433.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M150.20 429.65 L148.64 428.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M152.65 427.20 L151.75 425.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M156.00 426.30 L156.00 424.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M159.35 427.20 L160.25 425.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M161.80 429.65 L163.36 428.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="156" cy="433" rx="3.7" ry="3.7" fill="#e2e6f4" stroke="#799ab9" stroke-width="0.8"/>
+        <path d="M154 434 q0 -3 2 -2 t1 2" fill="none" stroke="#8e7da4" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-clearing-virus-1" opacity="0.42">
+        <title>acute clearing virus 1</title>
+        <ellipse cx="184" cy="471" rx="7.4" ry="7.4" fill="#efd8e5" stroke="#c37b9a" stroke-width="0.7"/>
+        <path d="M190.70 471.00 L192.50 471.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M189.80 474.35 L191.36 475.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M187.35 476.80 L188.25 478.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M184.00 477.70 L184.00 479.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M180.65 476.80 L179.75 478.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M178.20 474.35 L176.64 475.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M177.30 471.00 L175.50 471.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M178.20 467.65 L176.64 466.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M180.65 465.20 L179.75 463.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M184.00 464.30 L184.00 462.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M187.35 465.20 L188.25 463.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M189.80 467.65 L191.36 466.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="184" cy="471" rx="3.7" ry="3.7" fill="#e2e6f4" stroke="#799ab9" stroke-width="0.8"/>
+        <path d="M182 472 q0 -3 2 -2 t1 2" fill="none" stroke="#8e7da4" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-clearing-virus-2" opacity="0.23">
+        <title>acute clearing virus 2</title>
+        <ellipse cx="206" cy="458" rx="7.4" ry="7.4" fill="#efd8e5" stroke="#c37b9a" stroke-width="0.7"/>
+        <path d="M212.70 458.00 L214.50 458.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M211.80 461.35 L213.36 462.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M209.35 463.80 L210.25 465.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M206.00 464.70 L206.00 466.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M202.65 463.80 L201.75 465.36" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M200.20 461.35 L198.64 462.25" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M199.30 458.00 L197.50 458.00" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M200.20 454.65 L198.64 453.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M202.65 452.20 L201.75 450.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M206.00 451.30 L206.00 449.50" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M209.35 452.20 L210.25 450.64" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M211.80 454.65 L213.36 453.75" fill="none" stroke="#af6a8d" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="206" cy="458" rx="3.7" ry="3.7" fill="#e2e6f4" stroke="#799ab9" stroke-width="0.8"/>
+        <path d="M204 459 q0 -3 2 -2 t1 2" fill="none" stroke="#8e7da4" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="acute-lost-synapse-1">
+      <title>acute lost synapse 1</title>
+      <path d="M237.2 367.0 L235.4 371.0 L231.0 372.2 L226.4 372.5 L223.4 369.1 L224.5 365.2 L226.4 361.5 L231.2 360.8 L234.5 363.6 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="acute-lost-synapse-2">
+      <title>acute lost synapse 2</title>
+      <path d="M260.8 480.7 L256.7 482.9 L252.4 483.6 L248.0 481.9 L247.9 477.6 L249.3 474.0 L253.2 471.4 L257.4 473.5 L260.3 476.4 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="acute-lost-synapse-3">
+      <title>acute lost synapse 3</title>
+      <path d="M273.5 504.5 L269.2 505.3 L264.4 505.2 L262.4 501.2 L263.7 497.5 L266.2 493.9 L271.1 494.3 L274.1 497.2 L276.3 500.9 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="acute-lost-synapse-4">
+      <title>acute lost synapse 4</title>
+      <path d="M214.8 522.0 L210.4 522.6 L206.5 520.0 L207.2 515.9 L208.8 512.2 L213.3 510.5 L217.0 513.1 L219.8 516.2 L219.2 520.5 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="acute-ifng-receptor">
+      <title>acute ifng receptor</title>
+      <path d="M166 367 q-5 0 -2 7 q4 5 1 14 l1 12" fill="none" stroke="#e6a2a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M168 367 q4 3 1 8 q-1 7 0 21" fill="none" stroke="#f0bdb9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M172 367 q-5 0 -2 7 q4 5 1 14 l1 12" fill="none" stroke="#e6a2a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M174 367 q4 3 1 8 q-1 7 0 21" fill="none" stroke="#f0bdb9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M177 367 q-5 0 -2 7 q4 5 1 14 l1 12" fill="none" stroke="#e6a2a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179 367 q4 3 1 8 q-1 7 0 21" fill="none" stroke="#f0bdb9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="acute-nuclear-chromatin">
+      <title>acute nuclear chromatin</title>
+      <ellipse cx="191" cy="683" rx="94" ry="96" fill="#e2effa" stroke="none" stroke-width="1"/>
+      <path d="M202.70 585.73 A96 98 0 0 1 250.10 605.77" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M202.70 585.73 A96 98 0 0 1 250.10 605.77" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M260.06 614.92 A96 98 0 0 1 286.28 671.06" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M260.06 614.92 A96 98 0 0 1 286.28 671.06" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M286.47 693.24 A96 98 0 0 1 267.67 741.98" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M286.47 693.24 A96 98 0 0 1 267.67 741.98" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M253.98 756.96 A96 98 0 0 1 204.36 780.05" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M253.98 756.96 A96 98 0 0 1 204.36 780.05" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179.30 780.27 A96 98 0 0 1 129.29 758.07" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179.30 780.27 A96 98 0 0 1 129.29 758.07" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M114.33 741.98 A96 98 0 0 1 95.93 696.64" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M114.33 741.98 A96 98 0 0 1 95.93 696.64" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95.72 671.06 A96 98 0 0 1 116.39 621.33" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95.72 671.06 A96 98 0 0 1 116.39 621.33" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M130.59 606.84 A96 98 0 0 1 177.64 585.95" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M130.59 606.84 A96 98 0 0 1 177.64 585.95" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="acute-chromatin-state">
+        <title>acute chromatin state</title>
+        <text x="191" y="641.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Closed chromatin</text>
+        <text x="191" y="659.5" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Repressive state</text>
+      </g>
+      <g id="acute-chromatin-fiber">
+        <title>acute chromatin fiber</title>
+        <path d="M105 717 Q122 722 146 717 T178 715" fill="none" stroke="#3c6992" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-nucleosome-0" transform="translate(123 706) rotate(23)">
+        <title>acute nucleosome 0</title>
+        <ellipse cx="0" cy="0" rx="10" ry="15" fill="#247fa1" stroke="none" stroke-width="1"/>
+        <path d="M-8 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-2 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-nucleosome-1" transform="translate(144 706) rotate(23)">
+        <title>acute nucleosome 1</title>
+        <ellipse cx="0" cy="0" rx="10" ry="15" fill="#247fa1" stroke="none" stroke-width="1"/>
+        <path d="M-8 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-2 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="acute-nucleosome-2" transform="translate(165 706) rotate(23)">
+        <title>acute nucleosome 2</title>
+        <ellipse cx="0" cy="0" rx="10" ry="15" fill="#247fa1" stroke="none" stroke-width="1"/>
+        <path d="M-8 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-2 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M123 696 q6 -8 3 -15" fill="none" stroke="#5c7a73" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="126" cy="676" rx="4.3" ry="4.3" fill="#d84d4a" stroke="#3f5141" stroke-width="0.8"/>
+      <path d="M145 696 q6 -8 3 -15" fill="none" stroke="#5c7a73" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="148" cy="676" rx="4.3" ry="4.3" fill="#d84d4a" stroke="#3f5141" stroke-width="0.8"/>
+      <g id="acute-transcription-factor-0">
+        <title>acute transcription factor 0</title>
+        <ellipse cx="252" cy="676" rx="12" ry="9" fill="#eafafa" stroke="#238798" stroke-width="1.15"/>
+        <text x="252" y="680" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle">TF</text>
+      </g>
+      <g id="acute-transcription-factor-1">
+        <title>acute transcription factor 1</title>
+        <ellipse cx="262" cy="706" rx="12" ry="9" fill="#eafafa" stroke="#238798" stroke-width="1.15"/>
+        <text x="262" y="710" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle">TF</text>
+      </g>
+      <g id="acute-transcription-block">
+        <title>acute transcription block</title>
+        <path d="M186 707h54 M188 702v10 M240 702v10" fill="none" stroke="#2a2628" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+        <path d="M201 687 l31 32 M232 687 l-31 32" fill="none" stroke="#ea383a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="acute-clearance-label">
+      <title>acute clearance label</title>
+      <text x="142" y="507.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Viral</text>
+      <text x="142" y="526.62" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">clearance</text>
+    </g>
+    <path d="M163 495 L179 479" fill="none" stroke="#343432" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="acute-loss-label">
+      <title>acute loss label</title>
+      <text x="251" y="537.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Synaptic</text>
+      <text x="251" y="556.62" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">loss</text>
+    </g>
+    <g id="acute-gene-repression">
+      <title>acute gene repression</title>
+      <path d="M191 770 v42 m-10 1 h20" fill="none" stroke="#ef1b21" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="acute-expression-label">
+      <title>acute expression label</title>
+      <text x="191" y="848.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Synaptic gene</text>
+      <text x="191" y="867.62" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">expression</text>
+    </g>
+    <g id="acute-decrease-0">
+      <title>acute decrease 0</title>
+      <path d="M251 832 q12 1 16 17" fill="none" stroke="#df1d24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M270.00 858.00 L264.90 850.86 L268.90 852.51 L271.96 849.45 Z" fill="#df1d24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="acute-transcript-one">
+      <title>acute transcript one</title>
+      <path d="M137.0 902.0 L139.0 902.9 L141.0 903.7 L143.0 904.6 L145.0 905.4 L147.0 906.1 L149.0 906.8 L151.0 907.4 L153.0 907.9 L155.0 908.3 L157.0 908.6 L159.0 908.9 L161.0 909.0 L163.0 909.0 L165.0 908.9 L167.0 908.7 L169.0 908.4 L171.0 908.0 L173.0 907.4 L175.0 906.9 L177.0 906.2 L179.0 905.5 L181.0 904.7 L183.0 903.8 L185.0 903.0 L187.0 902.1 L189.0 901.2 L191.0 900.4 L193.0 899.5 L195.0 898.7 L197.0 898.0 L199.0 897.3 L201.0 896.7 L203.0 896.2 L205.0 895.7 L207.0 895.4 L209.0 895.2 L211.0 895.0 L213.0 895.0 L215.0 895.1 L217.0 895.3 L219.0 895.6 L221.0 896.0 L223.0 896.5 L225.0 897.1 L227.0 897.7 L229.0 898.4 L231.0 899.2 L233.0 900.0 L235.0 900.9 L237.0 901.8 L239.0 902.6 L241.0 903.5 L243.0 904.3 L245.0 905.2 L247.0 905.9 L249.0 906.6 L251.0 907.2 L253.0 907.8" fill="none" stroke="#264d27" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M137.0 904.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M142.0 906.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M147.0 908.1 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M152.0 909.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M157.0 910.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M162.0 911.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M167.0 910.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M172.0 909.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M177.0 908.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M182.0 906.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M187.0 904.1 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M192.0 902.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M197.0 900.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M202.0 898.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M207.0 897.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M212.0 897.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M217.0 897.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M222.0 898.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M227.0 899.7 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M232.0 901.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M237.0 903.8 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M242.0 905.9 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M247.0 907.9 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M252.0 909.5 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="acute-transcript-two">
+      <title>acute transcript two</title>
+      <path d="M182.0 935.4 L184.0 935.0 L186.0 934.4 L188.0 933.9 L190.0 933.2 L192.0 932.5 L194.0 931.7 L196.0 930.8 L198.0 930.0 L200.0 929.1 L202.0 928.2 L204.0 927.4 L206.0 926.5 L208.0 925.7 L210.0 925.0 L212.0 924.3 L214.0 923.7 L216.0 923.2 L218.0 922.7 L220.0 922.4 L222.0 922.2 L224.0 922.0 L226.0 922.0 L228.0 922.1 L230.0 922.3 L232.0 922.6 L234.0 923.0 L236.0 923.5 L238.0 924.1 L240.0 924.7 L242.0 925.4 L244.0 926.2 L246.0 927.0 L248.0 927.9 L250.0 928.8" fill="none" stroke="#264d27" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M182.0 937.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M187.0 936.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M192.0 934.5 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M197.0 932.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M202.0 930.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M207.0 928.1 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M212.0 926.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M217.0 924.9 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M222.0 924.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M227.0 924.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M232.0 924.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M237.0 925.8 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M242.0 927.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M247.0 929.5 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="late-state" transform="translate(614 0)">
+    <title>late state</title>
+    <g id="late-stage-title">
+      <title>late stage title</title>
+      <text x="191" y="91.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">Late stage</text>
+    </g>
+    <g id="late-neuron">
+      <title>late neuron</title>
+      <path d="M190 549 Q190 516 183 490 Q179 478 166 478 Q143 478 126 485 Q139 474 150 469 Q119 459 106 465 Q86 474 78 495 Q73 505 61 515 Q70 500 74 489 Q81 468 93 461 Q81 457 62 466 Q70 457 81 455 Q93 451 113 457 Q133 458 146 451 Q152 442 135 431 Q123 423 110 420 Q92 413 83 419 Q72 432 55 436 Q67 428 76 417 Q83 407 92 407 Q88 396 78 394 Q69 392 53 395 Q65 387 76 387 Q94 388 103 400 Q111 410 124 410 Q139 410 153 405 Q164 395 163 382 Q161 373 150 369 Q135 360 122 361 Q111 360 96 366 Q74 373 75 356 Q79 368 92 362 Q106 357 115 356 Q96 346 77 328 Q103 347 125 351 Q137 353 144 357 Q134 340 139 327 Q143 317 152 315 Q142 324 143 339 Q143 351 155 360 Q155 347 157 334 Q158 322 154 317 Q164 327 162 339 Q159 362 169 376 Q178 388 188 385 Q204 382 208 364 Q210 344 198 321 L178 288 Q192 300 207 325 Q216 336 220 326 Q226 312 222 301 Q231 315 226 325 Q222 337 214 343 Q215 354 212 364 Q224 352 239 349 Q253 346 261 333 Q260 345 251 351 Q243 357 229 361 Q217 366 213 381 Q210 393 221 400 Q236 408 251 402 Q263 398 263 385 Q262 361 273 352 Q269 368 269 384 Q271 395 265 400 Q291 397 319 380 Q303 397 279 404 Q304 405 326 422 Q305 414 284 413 Q270 410 256 416 Q239 422 234 433 Q231 445 249 450 Q265 453 277 446 Q295 436 302 421 Q301 443 286 452 Q274 458 260 459 Q281 473 300 478 Q310 485 311 496 Q299 481 288 479 L260 469 Q235 458 224 462 Q210 468 202 481 Q198 498 200 549 Z" fill="#e7f1dd" stroke="#6d9c43" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="late-neuronal-nucleus">
+        <title>late neuronal nucleus</title>
+        <ellipse cx="189" cy="432" rx="18" ry="18" fill="#cde0f5" stroke="#9bb7d8" stroke-width="1"/>
+        <ellipse cx="186" cy="435" rx="6" ry="7" fill="#7f9bbc" stroke="none" stroke-width="1"/>
+        <path d="M177 426 Q186 414 197 426" fill="none" stroke="#dfebfa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-1" transform="translate(125 370) rotate(0)">
+        <title>late synaptic bouton 1</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-2" transform="translate(109 406) rotate(37)">
+        <title>late synaptic bouton 2</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-3" transform="translate(140 406) rotate(74)">
+        <title>late synaptic bouton 3</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-6" transform="translate(192 384) rotate(185)">
+        <title>late synaptic bouton 6</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-8" transform="translate(220 345) rotate(259)">
+        <title>late synaptic bouton 8</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-10" transform="translate(251 337) rotate(333)">
+        <title>late synaptic bouton 10</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-13" transform="translate(266 417) rotate(84)">
+        <title>late synaptic bouton 13</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-14" transform="translate(241 420) rotate(121)">
+        <title>late synaptic bouton 14</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-16" transform="translate(267 446) rotate(195)">
+        <title>late synaptic bouton 16</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-17" transform="translate(208 483) rotate(232)">
+        <title>late synaptic bouton 17</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-20" transform="translate(128 478) rotate(343)">
+        <title>late synaptic bouton 20</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-22" transform="translate(119 455) rotate(57)">
+        <title>late synaptic bouton 22</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-synaptic-bouton-24" transform="translate(98 421) rotate(131)">
+        <title>late synaptic bouton 24</title>
+        <path d="M-6 4 Q-7 0 -4 -4 Q0 -8 3 -5 Q6 -2 6 1 Q4 4 -1 5 Z" fill="#52a650" stroke="#336b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="late-lost-synapse-1">
+      <title>late lost synapse 1</title>
+      <path d="M241.2 367.0 L239.4 371.0 L235.0 372.2 L230.4 372.5 L227.4 369.1 L228.5 365.2 L230.4 361.5 L235.2 360.8 L238.5 363.6 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-2">
+      <title>late lost synapse 2</title>
+      <path d="M233.8 397.7 L229.7 399.9 L225.4 400.6 L221.0 398.9 L220.9 394.6 L222.3 391.0 L226.2 388.4 L230.4 390.5 L233.3 393.4 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-3">
+      <title>late lost synapse 3</title>
+      <path d="M115.5 498.5 L111.2 499.3 L106.4 499.2 L104.4 495.2 L105.7 491.5 L108.2 487.9 L113.1 488.3 L116.1 491.2 L118.3 494.9 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-4">
+      <title>late lost synapse 4</title>
+      <path d="M170.8 503.0 L166.4 503.6 L162.5 501.0 L163.2 496.9 L164.8 493.2 L169.3 491.5 L173.0 494.1 L175.8 497.2 L175.2 501.5 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-5">
+      <title>late lost synapse 5</title>
+      <path d="M166.3 536.5 L161.6 535.6 L160.6 531.4 L162.0 527.7 L165.2 524.5 L169.8 525.9 L172.7 528.8 L174.2 532.9 L170.5 535.7 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-6">
+      <title>late lost synapse 6</title>
+      <path d="M221.4 496.5 L218.4 493.1 L219.5 489.2 L221.5 485.5 L226.3 484.8 L229.5 487.6 L232.2 491.0 L230.4 495.1 L226.0 496.2 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-7">
+      <title>late lost synapse 7</title>
+      <path d="M247.9 481.9 L247.9 477.6 L249.3 473.9 L253.3 471.4 L257.4 473.5 L260.3 476.4 L260.8 480.7 L256.6 482.9 L252.4 483.6 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-8">
+      <title>late lost synapse 8</title>
+      <path d="M262.4 501.2 L263.7 497.5 L266.3 493.9 L271.1 494.3 L274.1 497.2 L276.3 501.0 L273.4 504.5 L269.2 505.3 L264.4 505.2 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-9">
+      <title>late lost synapse 9</title>
+      <path d="M207.2 513.9 L208.8 510.2 L213.3 508.5 L217.0 511.1 L219.8 514.2 L219.2 518.5 L214.8 520.0 L210.4 520.6 L206.5 518.0 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-10">
+      <title>late lost synapse 10</title>
+      <path d="M243.0 512.7 L246.3 509.5 L250.9 510.9 L253.7 513.8 L255.2 517.9 L251.5 520.7 L247.3 521.5 L242.6 520.6 L241.6 516.3 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-lost-synapse-11">
+      <title>late lost synapse 11</title>
+      <path d="M298.5 515.4 L303.3 514.9 L306.6 517.7 L309.2 521.1 L307.3 525.1 L303.0 526.2 L298.3 526.5 L295.4 523.1 L296.5 519.1 Z" fill="#d1d4d5" stroke="#93989b" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-ifng-receptor">
+      <title>late ifng receptor</title>
+      <path d="M166 367 q-5 0 -2 7 q4 5 1 14 l1 12" fill="none" stroke="#e6a2a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M168 367 q4 3 1 8 q-1 7 0 21" fill="none" stroke="#f0bdb9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M172 367 q-5 0 -2 7 q4 5 1 14 l1 12" fill="none" stroke="#e6a2a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M174 367 q4 3 1 8 q-1 7 0 21" fill="none" stroke="#f0bdb9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M177 367 q-5 0 -2 7 q4 5 1 14 l1 12" fill="none" stroke="#e6a2a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179 367 q4 3 1 8 q-1 7 0 21" fill="none" stroke="#f0bdb9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-nuclear-chromatin">
+      <title>late nuclear chromatin</title>
+      <ellipse cx="191" cy="683" rx="94" ry="96" fill="#e2effa" stroke="none" stroke-width="1"/>
+      <path d="M202.70 585.73 A96 98 0 0 1 250.10 605.77" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M202.70 585.73 A96 98 0 0 1 250.10 605.77" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M260.06 614.92 A96 98 0 0 1 286.28 671.06" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M260.06 614.92 A96 98 0 0 1 286.28 671.06" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M286.47 693.24 A96 98 0 0 1 267.67 741.98" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M286.47 693.24 A96 98 0 0 1 267.67 741.98" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M253.98 756.96 A96 98 0 0 1 204.36 780.05" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M253.98 756.96 A96 98 0 0 1 204.36 780.05" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179.30 780.27 A96 98 0 0 1 129.29 758.07" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179.30 780.27 A96 98 0 0 1 129.29 758.07" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M114.33 741.98 A96 98 0 0 1 95.93 696.64" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M114.33 741.98 A96 98 0 0 1 95.93 696.64" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95.72 671.06 A96 98 0 0 1 116.39 621.33" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95.72 671.06 A96 98 0 0 1 116.39 621.33" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M130.59 606.84 A96 98 0 0 1 177.64 585.95" fill="none" stroke="#7593be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M130.59 606.84 A96 98 0 0 1 177.64 585.95" fill="none" stroke="#acc8e2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="late-chromatin-state">
+        <title>late chromatin state</title>
+        <text x="191" y="641.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Closed chromatin</text>
+        <text x="191" y="659.5" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Repressive state</text>
+      </g>
+      <g id="late-chromatin-fiber">
+        <title>late chromatin fiber</title>
+        <path d="M105 717 Q122 722 146 717 T178 715" fill="none" stroke="#3c6992" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-nucleosome-0" transform="translate(123 706) rotate(23)">
+        <title>late nucleosome 0</title>
+        <ellipse cx="0" cy="0" rx="10" ry="15" fill="#247fa1" stroke="none" stroke-width="1"/>
+        <path d="M-8 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-2 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-nucleosome-1" transform="translate(144 706) rotate(23)">
+        <title>late nucleosome 1</title>
+        <ellipse cx="0" cy="0" rx="10" ry="15" fill="#247fa1" stroke="none" stroke-width="1"/>
+        <path d="M-8 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-2 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="late-nucleosome-2" transform="translate(165 706) rotate(23)">
+        <title>late nucleosome 2</title>
+        <ellipse cx="0" cy="0" rx="10" ry="15" fill="#247fa1" stroke="none" stroke-width="1"/>
+        <path d="M-8 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-2 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 -12 q7 8 2 24" fill="none" stroke="#5fc2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M123 696 q6 -8 3 -15" fill="none" stroke="#5c7a73" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="126" cy="676" rx="4.3" ry="4.3" fill="#d84d4a" stroke="#3f5141" stroke-width="0.8"/>
+      <path d="M145 696 q6 -8 3 -15" fill="none" stroke="#5c7a73" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="148" cy="676" rx="4.3" ry="4.3" fill="#d84d4a" stroke="#3f5141" stroke-width="0.8"/>
+      <g id="late-transcription-factor-0">
+        <title>late transcription factor 0</title>
+        <ellipse cx="252" cy="676" rx="12" ry="9" fill="#eafafa" stroke="#238798" stroke-width="1.15"/>
+        <text x="252" y="680" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle">TF</text>
+      </g>
+      <g id="late-transcription-factor-1">
+        <title>late transcription factor 1</title>
+        <ellipse cx="262" cy="706" rx="12" ry="9" fill="#eafafa" stroke="#238798" stroke-width="1.15"/>
+        <text x="262" y="710" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle">TF</text>
+      </g>
+      <g id="late-transcription-block">
+        <title>late transcription block</title>
+        <path d="M186 707h54 M188 702v10 M240 702v10" fill="none" stroke="#2a2628" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+        <path d="M201 687 l31 32 M232 687 l-31 32" fill="none" stroke="#ea383a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="late-loss-label">
+      <title>late loss label</title>
+      <text x="254" y="537.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Synaptic</text>
+      <text x="254" y="556.62" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">loss</text>
+    </g>
+    <g id="late-gene-repression">
+      <title>late gene repression</title>
+      <path d="M191 770 v42 m-10 1 h20" fill="none" stroke="#ef1b21" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-expression-label">
+      <title>late expression label</title>
+      <text x="191" y="848.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Synaptic gene</text>
+      <text x="191" y="867.62" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">expression</text>
+    </g>
+    <g id="late-decrease-0">
+      <title>late decrease 0</title>
+      <path d="M251 832 q12 1 16 17" fill="none" stroke="#df1d24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M270.00 858.00 L264.90 850.86 L268.90 852.51 L271.96 849.45 Z" fill="#df1d24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-decrease-1">
+      <title>late decrease 1</title>
+      <path d="M265 832 q12 1 16 17" fill="none" stroke="#df1d24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M284.00 858.00 L278.90 850.86 L282.90 852.51 L285.96 849.45 Z" fill="#df1d24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-decrease-2">
+      <title>late decrease 2</title>
+      <path d="M279 832 q12 1 16 17" fill="none" stroke="#df1d24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M298.00 858.00 L292.90 850.86 L296.90 852.51 L299.96 849.45 Z" fill="#df1d24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="late-transcript-one">
+      <title>late transcript one</title>
+      <path d="M174.0 935.4 L176.0 935.0 L178.0 934.4 L180.0 933.9 L182.0 933.2 L184.0 932.5 L186.0 931.7 L188.0 930.8 L190.0 930.0 L192.0 929.1 L194.0 928.2 L196.0 927.4 L198.0 926.5 L200.0 925.7 L202.0 925.0 L204.0 924.3 L206.0 923.7 L208.0 923.2 L210.0 922.7 L212.0 922.4 L214.0 922.2 L216.0 922.0 L218.0 922.0 L220.0 922.1 L222.0 922.3 L224.0 922.6 L226.0 923.0 L228.0 923.5 L230.0 924.1 L232.0 924.7 L234.0 925.4 L236.0 926.2 L238.0 927.0 L240.0 927.9" fill="none" stroke="#264d27" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M174.0 937.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M179.0 936.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M184.0 934.5 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M189.0 932.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M194.0 930.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M199.0 928.1 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M204.0 926.3 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M209.0 924.9 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M214.0 924.2 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M219.0 924.0 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M224.0 924.6 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M229.0 925.8 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M234.0 927.4 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M239.0 929.5 l-2.2 4.2" fill="none" stroke="#638f4d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="attack-timeline">
+    <title>attack timeline</title>
+    <path d="M47 200 H323 Q338 200 347 190 L388 132 Q397 117 416 117 H587 Q601 117 611 132 L645 184 Q655 200 673 200 H952" fill="none" stroke="#cb5170" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="attack-timeline-label">
+      <title>attack timeline label</title>
+      <text x="46" y="189.0" fill="#c73b61" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="start">CD8 T cell mediated immune attack</text>
+    </g>
+  </g>
+  <g id="acute-immune-signal">
+    <title>acute immune signal</title>
+    <g id="cd8-cell-label">
+      <title>cd8 cell label</title>
+      <text x="441" y="195.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">CD8 T cell</text>
+    </g>
+    <g id="cd8-t-cell">
+      <title>cd8 t cell</title>
+      <ellipse cx="441" cy="228" rx="28" ry="29" fill="#fae0e5" stroke="#eb8296" stroke-width="1.2"/>
+      <ellipse cx="444" cy="231" rx="17" ry="17" fill="#e96784" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="ifng-release">
+      <title>ifng release</title>
+      <path d="M465 247 Q477 248 482 258" fill="none" stroke="#333735" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M483.00 264.00 L479.18 258.65 L482.18 259.88 L484.47 257.59 Z" fill="#333735" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="ifng-label">
+      <title>ifng label</title>
+      <text x="503" y="278.0" fill="#171b1b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">IFNγ</text>
+    </g>
+    <g id="ifng-particle-0" opacity="1">
+      <title>ifng particle 0</title>
+      <ellipse cx="476" cy="276" rx="5.3" ry="5.4" fill="#e56b8d" stroke="#bb4766" stroke-width="0.65"/>
+    </g>
+    <g id="ifng-particle-1" opacity="0.9">
+      <title>ifng particle 1</title>
+      <ellipse cx="427" cy="296" rx="5.3" ry="5.4" fill="#e56b8d" stroke="#bb4766" stroke-width="0.65"/>
+    </g>
+    <g id="ifng-particle-2" opacity="0.67">
+      <title>ifng particle 2</title>
+      <ellipse cx="457" cy="296" rx="5.3" ry="5.4" fill="#e56b8d" stroke="#bb4766" stroke-width="0.65"/>
+    </g>
+    <g id="ifng-particle-3" opacity="0.95">
+      <title>ifng particle 3</title>
+      <ellipse cx="506" cy="291" rx="5.3" ry="5.4" fill="#e56b8d" stroke="#bb4766" stroke-width="0.65"/>
+    </g>
+    <g id="ifng-particle-4" opacity="0.75">
+      <title>ifng particle 4</title>
+      <ellipse cx="415" cy="325" rx="5.3" ry="5.4" fill="#e56b8d" stroke="#bb4766" stroke-width="0.65"/>
+    </g>
+    <g id="ifng-particle-5" opacity="0.3">
+      <title>ifng particle 5</title>
+      <ellipse cx="450" cy="334" rx="5.3" ry="5.4" fill="#e56b8d" stroke="#bb4766" stroke-width="0.65"/>
+    </g>
+    <g id="ifng-particle-6" opacity="0.7">
+      <title>ifng particle 6</title>
+      <ellipse cx="476" cy="324" rx="5.3" ry="5.4" fill="#e56b8d" stroke="#bb4766" stroke-width="0.65"/>
+    </g>
+    <g id="ifng-particle-7" opacity="0.4">
+      <title>ifng particle 7</title>
+      <ellipse cx="494" cy="346" rx="5.3" ry="5.4" fill="#e56b8d" stroke="#bb4766" stroke-width="0.65"/>
+    </g>
+  </g>
+<metadata id="biofigure-source-credit">{"source_title": "Neurons undergo IFNγ-driven persistent epigenetic shifts and synaptopathy in encephalitis", "original_creators": "Ghazal Shammas, Margot Piccinno, Kristof Egervari, Sylvain Lemeille, Alexandre Mariotte, Federica Maltese, Alessandra Panzeri, Ingrid Wagner, Nicolas Fonta, Tiphaine Furlan, Mario Kreutzfeldt, Ilena Vincenti, Alexander Yermanos, Nicolas Page, Camilla Bellone, Carmen Picon Muñoz, Giovanni Di Liberto, Doron Merkler", "source_journal": "Neuron", "source_year": 2026, "source_doi": "https://doi.org/10.1016/j.neuron.2025.11.006", "source_image": "https://ars.els-cdn.com/content/image/1-s2.0-S0896627325008530-fx1_lrg.jpg", "source_file_sha256": "03f1c694ebec4c14e0f2e13dc64050c07729ba6396ed0e49b77c18962601c692", "adaptation": "BioFigure. Scientific subjects, annotations and relationships rebuilt as editable groups for figure study. Quantitative and structural limitations are described in the case review.", "reuse": "https://creativecommons.org/licenses/by/4.0/"}</metadata>
+</svg>

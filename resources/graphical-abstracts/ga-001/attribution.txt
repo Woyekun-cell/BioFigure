@@ -1,0 +1,7 @@
+GA-001 · From body location to tissue detail / 人体定位与组织放大
+Original graphical abstract: Jutta Jalkanen, Jiawei Zhong, Pamela A. Nono Nankam, Nayanika Bhalla, Merve Elmastas, Jiaxin Luo, Sophie Weinbrenner, Scott Frendo-Cumbo, Benedek Pesti, William Gourash, Anita Courcoulas, Zinger Yang Loureiro, Arne Dietrich, Jesper Bäckdahl, Anders Thorell, Marcus Buggert, Joanna Kalucka, Margo P. Emont, Evan D. Rosen, Matthias Blüher, Peter Kovacs, Patrik L. Ståhl, Lucas Massier, Mikael Rydén, Niklas Mejhert, Cell Metabolism (2026).
+Article: https://doi.org/10.1016/j.cmet.2025.12.008
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S155041312500539X-fx1_lrg.jpg
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。

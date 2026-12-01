@@ -1,0 +1,7 @@
+GA-023 · Three aligned stages of neuroinflammation / 神经炎症的三阶段对照
+Original graphical abstract: Ghazal Shammas, Margot Piccinno, Kristof Egervari, Sylvain Lemeille, Alexandre Mariotte, Federica Maltese, Alessandra Panzeri, Ingrid Wagner, Nicolas Fonta, Tiphaine Furlan, Mario Kreutzfeldt, Ilena Vincenti, Alexander Yermanos, Nicolas Page, Camilla Bellone, Carmen Picon Muñoz, Giovanni Di Liberto, Doron Merkler, Neuron (2026).
+Article: https://doi.org/10.1016/j.neuron.2025.11.006
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S0896627325008530-fx1_lrg.jpg
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。

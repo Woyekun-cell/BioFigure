@@ -1,0 +1,7 @@
+GA-002 · A translucent cutaway of a lipid droplet / 脂滴的半立体剖面
+Original graphical abstract: Chengxin Ma, Yan Liang, Xinmeng Che, Yuqi Li, Jin Wu, Li Xu, Hongyuan Yang, Tong-Jin Zhao, Feng-Jung Chen, Peng Li, Cell Reports (2025).
+Article: https://doi.org/10.1016/j.celrep.2025.116100
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S221112472500871X-fx1_lrg.jpg
+License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。

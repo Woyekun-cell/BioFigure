@@ -1,0 +1,7 @@
+GA-018 · A shared metastasis route for two conditions / 两种条件共用转移路线
+Original graphical abstract: Shilpa Gurung, Timothy Budden, Karthik Mallela, Benjamin Jenkins, Alex von Kriegsheim, Esperanza Manrique, David Millán-Esteban, Isabel Romero-Camarero, Fabio Amaral, Sarah Craig, Pedro Durao, Joanna Pozniak, Laura Stennett, Duncan Smith, Garry Ashton, Alex Baker, Kang Zeng, Gilbert Fruhwirth, Victoria Sanz-Moreno, Jair Marques, Albert Koulman, Jean-Christophe Marine, Tim C.P. Somervaille, Luisa Motta, Caroline Gaudy-Marqueste, Eduardo Nagore, Amaya Virós, Cancer Cell (2025).
+Article: https://doi.org/10.1016/j.ccell.2025.04.001
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S1535610825001382-fx1_lrg.jpg
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。

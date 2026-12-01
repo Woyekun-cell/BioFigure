@@ -1,0 +1,366 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 996 996" width="996" height="996" version="1.1">
+  <title>Thyroid hormone (T3) across scales</title>
+  <desc>Editable reconstruction of Hochbaum et al., Cell (2024), doi:10.1016/j.cell.2024.07.041. Adapted under CC BY 4.0. The electrical traces and illustrations summarize the reference and do not encode new measurements.</desc>
+  <defs>
+    <linearGradient id="t3-level-colour" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fcea22"/>
+      <stop offset="37%" stop-color="#f6b62c"/>
+      <stop offset="74%" stop-color="#ed7736"/>
+      <stop offset="100%" stop-color="#dc4141"/>
+    </linearGradient>
+    <linearGradient id="receptor-shading" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e92b70"/>
+      <stop offset="65%" stop-color="#dd7196"/>
+      <stop offset="100%" stop-color="#7196b6"/>
+    </linearGradient>
+    <linearGradient id="shelter-side" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c8e1f5"/>
+      <stop offset="100%" stop-color="#7b96a9"/>
+    </linearGradient>
+  </defs>
+  <g id="paper" inkscape:label="paper">
+    <rect x="0" y="0" width="996" height="996" fill="white"/>
+  </g>
+  <g id="hormone-and-gradient" inkscape:label="hormone and gradient">
+    <g id="t3-title" inkscape:label="t3 title">
+      <text x="507" y="48" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" fill="#151515" font-weight="normal">Thyroid hormone (T3)</text>
+    </g>
+    <g id="t3-molecular-structure" inkscape:label="3,5,3-prime triiodothyronine">
+      <g id="aromatic-ring-1" inkscape:label="aromatic ring 1">
+        <path d="M485.00,77.00 L499.72,85.50 L499.72,102.50 L485.00,111.00 L470.28,102.50 L470.28,85.50 Z" fill="none" stroke="#222" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M485.00,80.74 L496.48,87.37" fill="none" stroke="#222" stroke-width="0.94" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M496.48,100.63 L485.00,107.26" fill="none" stroke="#222" stroke-width="0.94" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M473.52,100.63 L473.52,87.37" fill="none" stroke="#222" stroke-width="0.94" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aromatic-ring-2" inkscape:label="aromatic ring 2">
+        <path d="M544.00,77.00 L558.72,85.50 L558.72,102.50 L544.00,111.00 L529.28,102.50 L529.28,85.50 Z" fill="none" stroke="#222" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M555.48,87.37 L555.48,100.63" fill="none" stroke="#222" stroke-width="0.94" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M544.00,107.26 L532.52,100.63" fill="none" stroke="#222" stroke-width="0.94" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M532.52,87.37 L544.00,80.74" fill="none" stroke="#222" stroke-width="0.94" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M500,85 L509,80 M520,80 L529,85 M485,77 V66 M500,103 L510,109 M544,111 V123 M559,103 L568,108 M470,102 L455,111 V128 L441,136" fill="none" stroke="#222" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="485" y="64" font-family="Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="middle" fill="#151515" font-weight="normal">I</text>
+      <text x="515" y="81" font-family="Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="middle" fill="#151515" font-weight="normal">O</text>
+      <text x="515" y="116" font-family="Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="middle" fill="#151515" font-weight="normal">I</text>
+      <text x="544" y="132" font-family="Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="middle" fill="#151515" font-weight="normal">I</text>
+      <text x="578" y="115" font-family="Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="middle" fill="#151515" font-weight="normal">OH</text>
+      <text x="477" y="142" font-family="Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="middle" fill="#151515" font-weight="normal">NH₂</text>
+      <path d="M457.0,128.6 l0,0.8" fill="none" stroke="#222" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M458.6,129.18 l0,1.52" fill="none" stroke="#222" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M460.2,129.76000000000002 l0,2.24" fill="none" stroke="#222" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M461.8,130.33999999999997 l0,2.96" fill="none" stroke="#222" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M463.4,130.92 l0,3.6799999999999997" fill="none" stroke="#222" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M441,136 l-9,-5 M441,133 l-8,-4 M441,137 l0,9" fill="none" stroke="#222" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="425" y="133" font-family="Arial, Helvetica, sans-serif" font-size="10.6" text-anchor="middle" fill="#111" font-weight="normal">O</text>
+      <text x="444" y="158" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#111" font-weight="normal">OH</text>
+    </g>
+    <g id="t3-level-wedge" inkscape:label="t3 level wedge">
+      <path d="M154,203 H778 V120 Z" fill="url(#t3-level-colour)" stroke="#181818" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="t3-level-label" inkscape:label="t3 level label">
+      <text x="788" y="166" font-family="Arial, Helvetica, sans-serif" font-size="25" text-anchor="start" fill="#151515" font-weight="normal">T3 levels</text>
+    </g>
+  </g>
+  <g id="body" inkscape:label="Whole-body metabolism">
+    <g id="body-heading" inkscape:label="body heading">
+      <text x="500" y="265" font-family="Arial, Helvetica, sans-serif" font-size="27" text-anchor="middle" fill="#101010" font-weight="bold">BODY</text>
+    </g>
+    <g id="metabolic-rate-text" inkscape:label="metabolic rate text">
+      <text x="500" y="344" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#151515" font-weight="normal">Metabolic rate</text>
+    </g>
+    <g id="low-metabolic-body" inkscape:label="low metabolic body">
+      <circle cx="337" cy="276" r="28.6" fill="#292929"/>
+      <rect x="326" y="294" width="22" height="26" fill="#292929" rx="2"/>
+      <path d="M284,402 V362 C284,304 390,304 390,362 V402" fill="none" stroke="#292929" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="low-metabolic-body-energy" inkscape:label="low metabolic body energy">
+        <path d="M337.00,349.00 L339.56,361.74 L347.23,349.90 L342.50,366.85 L356.32,356.79 L346.96,369.33 L361.45,368.41 L348.89,375.00 L360.97,381.46 L345.07,379.59 L355.26,392.21 L343.59,384.76 L346.44,398.17 L339.71,389.01 L337.00,398.90 L334.95,385.63 L328.68,395.43 L330.72,384.31 L322.19,388.96 L325.92,381.31 L317.93,380.14 L327.40,375.00 L316.66,369.51 L328.33,370.07 L319.42,358.43 L329.33,363.63 L326.60,349.47 L334.76,363.43 Z" fill="#f6a41c"/>
+        <path d="M353.93,376.62 L346.16,378.34 L351.28,384.76 L343.65,382.47 L345.36,390.67 L339.61,384.88 L337.52,392.99 L334.97,385.03 L329.57,391.19 L330.80,382.89 L323.31,385.68 L328.05,378.93 L320.20,377.72 L327.35,374.08 L320.93,369.14 L328.86,369.43 L325.34,361.90 L332.23,366.07 L332.42,357.66 L336.70,364.74 L340.56,357.40 L341.24,365.77 L347.88,361.17 L344.80,368.91 L352.70,368.10 L346.58,373.45Z" fill="#fff"/>
+        <path d="M349.02,376.15 L343.50,377.37 L347.14,381.93 L341.72,380.30 L342.94,386.13 L338.85,382.02 L337.37,387.77 L335.56,382.12 L331.72,386.49 L332.60,380.60 L327.28,382.58 L330.65,377.79 L325.07,376.93 L330.15,374.35 L325.59,370.84 L331.22,371.05 L328.72,365.70 L333.62,368.66 L333.75,362.69 L336.79,367.72 L339.53,362.50 L340.01,368.45 L344.72,365.18 L342.54,370.68 L348.15,370.10 L343.80,373.90Z" fill="#f9a51f"/>
+      </g>
+    </g>
+    <g id="high-metabolic-body" inkscape:label="high metabolic body">
+      <circle cx="659" cy="276" r="28.6" fill="#292929"/>
+      <rect x="648" y="294" width="22" height="26" fill="#292929" rx="2"/>
+      <path d="M606,402 V362 C606,304 712,304 712,362 V402" fill="none" stroke="#292929" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="high-metabolic-body-energy" inkscape:label="high metabolic body energy">
+        <path d="M659.00,308.00 L665.05,345.23 L683.18,310.62 L671.99,360.18 L704.66,330.78 L682.55,367.42 L716.79,364.72 L687.10,384.00 L715.65,402.90 L678.07,397.42 L702.17,434.32 L674.57,412.54 L681.31,451.71 L665.39,424.94 L659.00,453.85 L654.15,415.06 L639.32,443.71 L644.15,411.21 L624.00,424.80 L632.81,402.44 L613.93,399.04 L636.32,384.00 L610.92,367.96 L638.51,369.58 L617.45,335.57 L640.87,350.77 L634.41,309.38 L653.72,350.17 Z" fill="#f6a41c"/>
+        <path d="M701.83,391.31 L682.17,395.91 L695.12,413.04 L675.81,406.91 L680.15,428.79 L665.60,413.35 L660.33,434.98 L653.87,413.75 L640.20,430.17 L643.32,408.03 L624.38,415.47 L636.36,397.49 L616.49,394.25 L634.59,384.54 L618.34,371.37 L638.41,372.16 L629.51,352.07 L646.95,363.18 L647.43,340.77 L658.24,359.65 L668.00,340.06 L669.72,362.39 L686.51,350.11 L678.73,370.77 L698.72,368.60 L683.23,382.87Z" fill="#fff"/>
+        <path d="M689.41,390.06 L675.45,393.33 L684.65,405.49 L670.94,401.14 L674.01,416.67 L663.68,405.71 L659.94,421.06 L655.36,406.00 L645.65,417.65 L647.87,401.93 L634.42,407.22 L642.93,394.45 L628.82,392.15 L641.67,385.25 L630.13,375.90 L644.38,376.46 L638.06,362.20 L650.44,370.09 L650.78,354.18 L658.46,367.58 L665.39,353.67 L666.61,369.53 L678.53,360.81 L673.01,375.48 L687.20,373.94 L676.20,384.07Z" fill="#f9a51f"/>
+        <ellipse cx="659" cy="391" rx="45" ry="14" fill="white"/>
+        <text x="659" y="397" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" fill="#171717" font-weight="normal">ENERGY</text>
+      </g>
+    </g>
+  </g>
+  <g id="brain" inkscape:label="Frontal-cortex transcription and synaptic plasticity">
+    <g id="brain-heading" inkscape:label="brain heading">
+      <text x="500" y="473" font-family="Arial, Helvetica, sans-serif" font-size="27" text-anchor="middle" fill="#111" font-weight="bold">BRAIN</text>
+    </g>
+    <g id="transcription-label" inkscape:label="transcription label">
+      <text x="502" y="542" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#111" font-weight="normal">Transcriptional programs</text>
+      <text x="502" y="571" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#111" font-weight="normal">in frontal cortex</text>
+    </g>
+    <g id="synaptic-plasticity-label" inkscape:label="synaptic plasticity label">
+      <text x="498" y="727" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#111" font-weight="normal">Synaptic plasticity</text>
+    </g>
+    <g id="transcription-to-plasticity" inkscape:label="transcription to plasticity">
+      <path d="M498,612 v50" fill="none" stroke="#252325" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M488,660 h20 l-10,18 Z" fill="#252325"/>
+    </g>
+    <g id="plasticity-to-behavior" inkscape:label="plasticity to behavior">
+      <path d="M498,762 v50" fill="none" stroke="#252325" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M488,810 h20 l-10,18 Z" fill="#252325"/>
+    </g>
+    <g id="low-cortical-neuron-a" transform="translate(261 551) scale(1.05 1.05)" inkscape:label="low cortical neuron a">
+      <path d="M-6,1 C-1,-11 0,-17 -4,-25 M-4,-25 C-6,-33 -2,-37 2,-45 M-4,-25 Q-11,-36 -23,-36 M-10,-31 Q-19,-40 -17,-48 M-16,-36 Q-25,-36 -27,-40 M0,-39 Q1,-49 -2,-51 M-3,-29 Q13,-35 12,-44 M4,-34 Q14,-30 18,-38 M-2,5 Q15,17 24,14 M12,12 Q17,6 21,7 M16,14 Q24,19 26,17 M-3,4 Q-10,11 -21,12 M-10,9 Q-17,10 -17,16 M-13,11 Q-21,6 -24,9" fill="none" stroke="#15954c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-13,10 Q-8,-5 -3,-13 Q1,-3 15,8 L-13,13 Z" fill="#16994f"/>
+      <ellipse cx="1" cy="3" rx="9.7" ry="9.1" fill="#623583"/>
+      <path d="M2,11 C5,36 4,56 -9,68 Q-14,73 -24,79 M-10,68 Q-7,78 -13,82" fill="none" stroke="#15954c" stroke-width="2.95" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="low-cortical-neuron-b" transform="translate(303 512) scale(0.99 0.99)" inkscape:label="low cortical neuron b">
+      <path d="M-6,1 C-1,-11 0,-17 -4,-25 M-4,-25 C-6,-33 -2,-37 2,-45 M-4,-25 Q-11,-36 -23,-36 M-10,-31 Q-19,-40 -17,-48 M-16,-36 Q-25,-36 -27,-40 M0,-39 Q1,-49 -2,-51 M-3,-29 Q13,-35 12,-44 M4,-34 Q14,-30 18,-38 M-2,5 Q15,17 24,14 M12,12 Q17,6 21,7 M16,14 Q24,19 26,17 M-3,4 Q-10,11 -21,12 M-10,9 Q-17,10 -17,16 M-13,11 Q-21,6 -24,9" fill="none" stroke="#15954c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-13,10 Q-8,-5 -3,-13 Q1,-3 15,8 L-13,13 Z" fill="#16994f"/>
+      <ellipse cx="1" cy="3" rx="9.7" ry="9.1" fill="#623583"/>
+      <path d="M2,11 C5,36 4,56 -9,68 Q-14,73 -24,79 M-10,68 Q-7,78 -13,82" fill="none" stroke="#15954c" stroke-width="2.95" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="high-cortical-neuron-a" transform="translate(694 518) scale(-0.98 0.98)" inkscape:label="high cortical neuron a">
+      <path d="M-6,1 C-1,-11 0,-17 -4,-25 M-4,-25 C-6,-33 -2,-37 2,-45 M-4,-25 Q-11,-36 -23,-36 M-10,-31 Q-19,-40 -17,-48 M-16,-36 Q-25,-36 -27,-40 M0,-39 Q1,-49 -2,-51 M-3,-29 Q13,-35 12,-44 M4,-34 Q14,-30 18,-38 M-2,5 Q15,17 24,14 M12,12 Q17,6 21,7 M16,14 Q24,19 26,17 M-3,4 Q-10,11 -21,12 M-10,9 Q-17,10 -17,16 M-13,11 Q-21,6 -24,9" fill="none" stroke="#15954c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-13,10 Q-8,-5 -3,-13 Q1,-3 15,8 L-13,13 Z" fill="#16994f"/>
+      <ellipse cx="1" cy="3" rx="9.7" ry="9.1" fill="#623583"/>
+      <path d="M2,11 C5,36 4,56 -9,68 Q-14,73 -24,79 M-10,68 Q-7,78 -13,82" fill="none" stroke="#15954c" stroke-width="2.95" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="high-cortical-neuron-b" transform="translate(737 557) scale(-1.04 1.04)" inkscape:label="high cortical neuron b">
+      <path d="M-6,1 C-1,-11 0,-17 -4,-25 M-4,-25 C-6,-33 -2,-37 2,-45 M-4,-25 Q-11,-36 -23,-36 M-10,-31 Q-19,-40 -17,-48 M-16,-36 Q-25,-36 -27,-40 M0,-39 Q1,-49 -2,-51 M-3,-29 Q13,-35 12,-44 M4,-34 Q14,-30 18,-38 M-2,5 Q15,17 24,14 M12,12 Q17,6 21,7 M16,14 Q24,19 26,17 M-3,4 Q-10,11 -21,12 M-10,9 Q-17,10 -17,16 M-13,11 Q-21,6 -24,9" fill="none" stroke="#15954c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-13,10 Q-8,-5 -3,-13 Q1,-3 15,8 L-13,13 Z" fill="#16994f"/>
+      <ellipse cx="1" cy="3" rx="9.7" ry="9.1" fill="#623583"/>
+      <path d="M2,11 C5,36 4,56 -9,68 Q-14,73 -24,79 M-10,68 Q-7,78 -13,82" fill="none" stroke="#15954c" stroke-width="2.95" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="low-cortex-zoom" inkscape:label="low cortex zoom">
+      <path d="M182,504 L252,545 M188,613 L253,561" fill="none" stroke="#b29bca" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="high-cortex-zoom" inkscape:label="high cortex zoom">
+      <path d="M752,547 L815,505 M754,574 L817,623" fill="none" stroke="#b29bca" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="low-t3-receptor-inset" inkscape:label="low t3 receptor inset">
+      <ellipse cx="126" cy="561" rx="80" ry="81" fill="#f8f4fa" stroke="#e1dbea" stroke-width="1.1"/>
+      <g id="low-dna" transform="translate(126 580)" inkscape:label="low dna">
+        <path d="M0,0 C10,0 13,20 22,20 S36,0 45,0 S57,20 69,20 L76,20 C64,18 62,0 52,0 S38,20 29,20 S17,0 6,0 Z" fill="#91bace"/>
+        <path d="M0,20 C10,20 13,0 22,0 S36,20 45,20 S57,0 69,0 L76,0 C64,2 62,20 52,20 S38,0 29,0 S17,20 6,20 Z" fill="#4e8db0"/>
+      </g>
+      <g id="unoccupied-receptor" transform="translate(147 526)" inkscape:label="unoccupied receptor">
+        <path d="M0,54 L0,15 Q15,16 16,1 H30 Q34,1 34,8 V54 Z" fill="url(#receptor-shading)"/>
+        <text x="17" y="36" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" fill="#151515" font-weight="bold">THR</text>
+      </g>
+      <text x="57" y="552" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#161616" font-weight="bold">mRNA</text>
+      <path d="M142,573 Q141,551 117,547" fill="none" stroke="#202020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M111,546 l10,-3 -3,8 Z" fill="#222"/>
+      <path d="M113,536 L141,564 M141,536 L113,564" fill="none" stroke="#dc3334" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="high-t3-receptor-inset" inkscape:label="high t3 receptor inset">
+      <ellipse cx="872" cy="568" rx="81" ry="81" fill="#f8f4fa" stroke="#e1dbea" stroke-width="1.1"/>
+      <g id="high-dna" transform="translate(794 588)" inkscape:label="high dna">
+        <path d="M0,0 C10,0 13,20 22,20 S36,0 45,0 S57,20 69,20 L76,20 C64,18 62,0 52,0 S38,20 29,20 S17,0 6,0 Z" fill="#91bace"/>
+        <path d="M0,20 C10,20 13,0 22,0 S36,20 45,20 S57,0 69,0 L76,0 C64,2 62,20 52,20 S38,0 29,0 S17,20 6,20 Z" fill="#4e8db0"/>
+      </g>
+      <g id="occupied-receptor" transform="translate(817 534)" inkscape:label="occupied receptor">
+        <path d="M0,54 L0,15 Q15,16 16,1 H30 Q34,1 34,8 V54 Z" fill="url(#receptor-shading)"/>
+        <text x="17" y="36" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" fill="#151515" font-weight="bold">THR</text>
+      </g>
+      <circle cx="845" cy="538" r="10" fill="#f8be24" stroke="#fff" stroke-width="0.7"/>
+      <circle cx="889" cy="479" r="10" fill="#f8be24" stroke="#fff" stroke-width="0.7"/>
+      <text x="871" y="526" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" fill="#161616" font-weight="bold">T3</text>
+      <text x="877" y="557" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#171717" font-weight="bold">mRNA</text>
+      <path d="M856,580 Q857,558 872,554" fill="none" stroke="#222" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M876,554 l-6,-4 0,8 Z" fill="#222"/>
+      <g id="transcribed-rna-1" transform="translate(893 566)" inkscape:label="transcribed rna 1">
+        <path d="M0,0 Q4,0 7,8 T15,15 Q20,15 23,7 T30,0 H54" fill="none" stroke="#288750" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M32.0,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M34.55,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M37.1,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M39.65,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M42.2,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M44.75,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M47.3,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M49.849999999999994,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M52.4,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="transcribed-rna-2" transform="translate(887 586)" inkscape:label="transcribed rna 2">
+        <path d="M0,0 Q4,0 7,8 T15,15 Q20,15 23,7 T30,0 H54" fill="none" stroke="#288750" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M32.0,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M34.55,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M37.1,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M39.65,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M42.2,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M44.75,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M47.3,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M49.849999999999994,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M52.4,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="transcribed-rna-3" transform="translate(881 606)" inkscape:label="transcribed rna 3">
+        <path d="M0,0 Q4,0 7,8 T15,15 Q20,15 23,7 T30,0 H54" fill="none" stroke="#288750" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M32.0,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M34.55,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M37.1,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M39.65,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M42.2,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M44.75,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M47.3,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M49.849999999999994,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M52.4,0 v4" fill="none" stroke="#348f56" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="low-cortical-synapse" transform="translate(314 739) scale(1 1)" inkscape:label="low cortical synapse">
+      <path d="M4,4 Q-7,-23 -4,-37 Q-2,-51 7,-62 M-3,-39 Q-17,-49 -29,-50 M-17,-45 Q-27,-59 -26,-69 M-21,-47 Q-36,-48 -39,-55 M-5,-39 Q8,-44 17,-49 Q27,-54 25,-64 M4,-46 Q18,-56 13,-73 M-4,-37 Q-7,-48 -4,-57" fill="none" stroke="#15964a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-10,-19 L33,14 L-14,27 Z" fill="#159c52"/>
+      <ellipse cx="4" cy="6" rx="13.5" ry="13" fill="#653a82"/>
+      <path d="M-117,16 Q-93,12 -76,3 Q-53,-10 -47,-37 Q-44,-48 -38,-48 M-47,-30 Q-43,-39 -35,-37" fill="none" stroke="#15964a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="low-cortical-synapse-terminal-1" inkscape:label="low cortical synapse terminal 1">
+        <circle cx="-42" cy="-45" r="5.1" fill="#bbdfce"/>
+        <circle cx="-42" cy="-45" r="2.2" fill="#80aecd"/>
+      </g>
+      <g id="low-cortical-synapse-terminal-2" inkscape:label="low cortical synapse terminal 2">
+        <circle cx="-33" cy="-37" r="5.1" fill="#bbdfce"/>
+        <circle cx="-33" cy="-37" r="2.2" fill="#80aecd"/>
+      </g>
+      <g id="low-cortical-synapse-terminal-3" inkscape:label="low cortical synapse terminal 3">
+        <circle cx="-22" cy="-34" r="5.1" fill="#bbdfce"/>
+        <circle cx="-22" cy="-34" r="2.2" fill="#80aecd"/>
+      </g>
+    </g>
+    <g id="high-cortical-synapse" transform="translate(677 729) scale(-1 1)" inkscape:label="high cortical synapse">
+      <path d="M4,4 Q-7,-23 -4,-37 Q-2,-51 7,-62 M-3,-39 Q-17,-49 -29,-50 M-17,-45 Q-27,-59 -26,-69 M-21,-47 Q-36,-48 -39,-55 M-5,-39 Q8,-44 17,-49 Q27,-54 25,-64 M4,-46 Q18,-56 13,-73 M-4,-37 Q-7,-48 -4,-57" fill="none" stroke="#15964a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-10,-19 L33,14 L-14,27 Z" fill="#159c52"/>
+      <ellipse cx="4" cy="6" rx="13.5" ry="13" fill="#653a82"/>
+      <path d="M-117,16 Q-93,12 -76,3 Q-53,-10 -47,-37 Q-44,-48 -38,-48 M-47,-30 Q-43,-39 -35,-37" fill="none" stroke="#15964a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="high-cortical-synapse-terminal-1" inkscape:label="high cortical synapse terminal 1">
+        <circle cx="-54" cy="-66" r="9.8" fill="#f5252e"/>
+        <circle cx="-54" cy="-66" r="4" fill="#efa91c"/>
+      </g>
+      <g id="high-cortical-synapse-terminal-2" inkscape:label="high cortical synapse terminal 2">
+        <circle cx="-30" cy="-51" r="9.8" fill="#f5252e"/>
+        <circle cx="-30" cy="-51" r="4" fill="#efa91c"/>
+      </g>
+    </g>
+    <g id="low-synaptic-current" transform="translate(131 664)" inkscape:label="low synaptic current">
+      <path d="M0,33 V71 H31" fill="none" stroke="#262526" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="-9" y="51" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" fill="#181818" font-weight="normal" transform="rotate(-90 -9 51)">current</text>
+      <text x="16" y="89" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" fill="#181818" font-weight="normal">time</text>
+      <path d="M10,0 H18 Q22,0 24,25.30 T29,55 C34,53.35 34,25 50,10 Q58,3 92,2" fill="none" stroke="#2b3c78" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="high-synaptic-current" transform="translate(835 665)" inkscape:label="high synaptic current">
+      <path d="M0,76 V114 H31" fill="none" stroke="#262526" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="-9" y="94" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" fill="#181818" font-weight="normal" transform="rotate(-90 -9 94)">current</text>
+      <text x="16" y="132" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" fill="#181818" font-weight="normal">time</text>
+      <path d="M10,0 H18 Q22,0 24,47.38 T29,103 C34,99.91 34,25 50,10 Q58,3 92,2" fill="none" stroke="#e84e23" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="exploratory-behavior" inkscape:label="exploratory behavior">
+    <g id="behavior-text" inkscape:label="behavior text">
+      <text x="490" y="881" font-family="Arial, Helvetica, sans-serif" font-size="23" text-anchor="middle" fill="#131313" font-weight="normal">Exploratory behavior</text>
+    </g>
+    <g id="shelter" inkscape:label="shelter">
+      <path d="M130,822 L327,802 L374,834 L179,854 Z" fill="#415770"/>
+      <path d="M130,822 L179,854 L171,929 L98,937 Q95,933 99,923 Z" fill="#c8dded"/>
+      <path d="M179,854 L374,832 V944 L290,954 L168,929 Z" fill="url(#shelter-side)"/>
+      <path d="M335,837 L374,832 V945 L335,914 Z" fill="#617b8f"/>
+    </g>
+    <g id="low-exploration-mouse" transform="translate(239 890) scale(-1.06 1.06)" inkscape:label="low exploration mouse">
+      <g id="low-exploration-mouse-tail" inkscape:label="low exploration mouse tail">
+        <path d="M-35,13 C-56,20 -70,41 -55,54 C-33,74 21,73 54,55" fill="none" stroke="#84675f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-35,13 C-56,20 -70,41 -55,54 C-33,74 21,73 54,55" fill="none" stroke="#c59387" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="low-exploration-mouse-foot-1" inkscape:label="low exploration mouse foot 1">
+        <path d="M-22,20 q5,0 5,13 l1,6 4,4 -2,2 -3,-2 -1,3 -3,-3 -3,2 0,-4 -2,1 0,-3 3,-3 z" fill="#b9887b" stroke="#7e6862" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="low-exploration-mouse-foot-2" inkscape:label="low exploration mouse foot 2">
+        <path d="M24,15 q5,0 5,13 l1,6 4,4 -2,2 -3,-2 -1,3 -3,-3 -3,2 0,-4 -2,1 0,-3 3,-3 z" fill="#b9887b" stroke="#7e6862" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="low-exploration-mouse-foot-3" inkscape:label="low exploration mouse foot 3">
+        <path d="M-36,18 q5,0 5,13 l1,6 4,4 -2,2 -3,-2 -1,3 -3,-3 -3,2 0,-4 -2,1 0,-3 3,-3 z" fill="#b9887b" stroke="#7e6862" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="low-exploration-mouse-foot-4" inkscape:label="low exploration mouse foot 4">
+        <path d="M32,12 q5,0 5,13 l1,6 4,4 -2,2 -3,-2 -1,3 -3,-3 -3,2 0,-4 -2,1 0,-3 3,-3 z" fill="#b9887b" stroke="#7e6862" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="low-exploration-mouse-body" inkscape:label="low exploration mouse body">
+        <path d="M-41,14 Q-50,-10 -42,-24 Q-29,-45 -12,-37 Q-1,-34 13,-35 Q32,-48 56,-35 Q69,-34 75,-25 Q76,-16 64,-7 Q53,1 47,17 Q42,29 27,27 Q1,27 -11,35 Q-18,44 -29,35 Q-40,30 -41,14 Z" fill="#544e49" stroke="#49413d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-39,-11 Q-35,3 -38,14 Q-36,31 -24,32 Q-29,19 -22,5 Q-27,11 -28,18 Q-39,9 -39,-11 Z" fill="#685a50"/>
+        <path d="M33,-40 Q37,-46 36,-55 Q41,-54 49,-45 Q53,-42 55,-38 Z" fill="#544a43" stroke="#5b5049" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="low-exploration-mouse-near-ear" inkscape:label="low exploration mouse near ear">
+        <path d="M1,-30 C-5,-37 -8,-46 -3,-51 C8,-62 22,-51 20,-40 Q18,-37 18,-27 Q12,-23 1,-30 Z" fill="#b78d85" stroke="#5a4a43" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M4,-35 Q-3,-46 6,-49 Q15,-51 17,-42 Q11,-45 11,-35 Z" fill="#cba29b"/>
+      <ellipse cx="48" cy="-26" rx="4.6" ry="3.4" fill="#251f20" transform="rotate(-18 48 -26)"/>
+      <circle cx="49" cy="-27" r="1" fill="#c2b7ad"/>
+      <ellipse cx="73" cy="-23" rx="3.8" ry="2.5" fill="#bd8c82"/>
+      <path d="M65,-21 Q77,-28 86,-29" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M65,-20 Q77,-25 89,-24" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M65,-19 Q77,-22 86,-19" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M65,-18 Q77,-19 89,-14" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M65,-17 Q77,-16 86,-9" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M179,853 L327,838 L327,915 L287,943 L253,896 Z" fill="#a8c1d2" opacity=".31"/>
+    <g id="high-exploration-mouse" transform="translate(713 874) scale(1.12 1.12)" inkscape:label="high exploration mouse">
+      <g id="high-exploration-mouse-tail" inkscape:label="high exploration mouse tail">
+        <path d="M-35,6 C-54,10 -78,-12 -94,-8 C-113,-3 -102,6 -91,10 Q-80,14 -86,20" fill="none" stroke="#84675f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-35,6 C-54,10 -78,-12 -94,-8 C-111,-3 -102,5 -91,9 Q-79,14 -86,19" fill="none" stroke="#c59387" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="high-exploration-mouse-foot-1" inkscape:label="high exploration mouse foot 1">
+        <path d="M-22,20 q5,0 5,13 l1,6 4,4 -2,2 -3,-2 -1,3 -3,-3 -3,2 0,-4 -2,1 0,-3 3,-3 z" fill="#b9887b" stroke="#7e6862" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="high-exploration-mouse-foot-2" inkscape:label="high exploration mouse foot 2">
+        <path d="M24,15 q5,0 5,13 l1,6 4,4 -2,2 -3,-2 -1,3 -3,-3 -3,2 0,-4 -2,1 0,-3 3,-3 z" fill="#b9887b" stroke="#7e6862" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="high-exploration-mouse-foot-3" inkscape:label="high exploration mouse foot 3">
+        <path d="M-36,18 q5,0 5,13 l1,6 4,4 -2,2 -3,-2 -1,3 -3,-3 -3,2 0,-4 -2,1 0,-3 3,-3 z" fill="#b9887b" stroke="#7e6862" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="high-exploration-mouse-foot-4" inkscape:label="high exploration mouse foot 4">
+        <path d="M32,12 q5,0 5,13 l1,6 4,4 -2,2 -3,-2 -1,3 -3,-3 -3,2 0,-4 -2,1 0,-3 3,-3 z" fill="#b9887b" stroke="#7e6862" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="high-exploration-mouse-body" inkscape:label="high exploration mouse body">
+        <path d="M-41,14 Q-50,-10 -42,-24 Q-29,-45 -12,-37 Q-1,-34 13,-35 Q32,-48 56,-35 Q69,-34 75,-25 Q76,-16 64,-7 Q53,1 47,17 Q42,29 27,27 Q1,27 -11,35 Q-18,44 -29,35 Q-40,30 -41,14 Z" fill="#544e49" stroke="#49413d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-39,-11 Q-35,3 -38,14 Q-36,31 -24,32 Q-29,19 -22,5 Q-27,11 -28,18 Q-39,9 -39,-11 Z" fill="#685a50"/>
+        <path d="M33,-40 Q37,-46 36,-55 Q41,-54 49,-45 Q53,-42 55,-38 Z" fill="#544a43" stroke="#5b5049" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="high-exploration-mouse-near-ear" inkscape:label="high exploration mouse near ear">
+        <path d="M1,-30 C-5,-37 -8,-46 -3,-51 C8,-62 22,-51 20,-40 Q18,-37 18,-27 Q12,-23 1,-30 Z" fill="#b78d85" stroke="#5a4a43" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M4,-35 Q-3,-46 6,-49 Q15,-51 17,-42 Q11,-45 11,-35 Z" fill="#cba29b"/>
+      <ellipse cx="48" cy="-26" rx="4.6" ry="3.4" fill="#251f20" transform="rotate(-18 48 -26)"/>
+      <circle cx="49" cy="-27" r="1" fill="#c2b7ad"/>
+      <ellipse cx="73" cy="-23" rx="3.8" ry="2.5" fill="#bd8c82"/>
+      <path d="M65,-21 Q77,-28 86,-29" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M65,-20 Q77,-25 89,-24" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M65,-19 Q77,-22 86,-19" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M65,-18 Q77,-19 89,-14" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M65,-17 Q77,-16 86,-9" fill="none" stroke="#726b67" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="cheese" inkscape:label="cheese">
+      <path d="M784,899 Q823,868 848,867 Q873,867 901,881 Q911,889 911,904 L909,926 Q909,934 900,937 L785,956 Q781,953 784,949 Z" fill="#edc16c" stroke="#b77954" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M784,900 Q828,869 849,868 Q876,868 902,881 Q883,879 848,885 L785,903 Z" fill="#da704e" stroke="#ba683f" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M787,904 Q850,888 898,885 Q910,884 908,907 L906,927 Q904,932 896,934 L787,951 Z" fill="#fce49c"/>
+      <g id="cheese-pore-1" inkscape:label="cheese pore 1">
+        <ellipse cx="804" cy="910" rx="2" ry="2" fill="#e9b665" transform="rotate(18 804 910)"/>
+      </g>
+      <g id="cheese-pore-2" inkscape:label="cheese pore 2">
+        <ellipse cx="819" cy="922" rx="3.2" ry="4.1" fill="#e9b665" transform="rotate(18 819 922)"/>
+      </g>
+      <g id="cheese-pore-3" inkscape:label="cheese pore 3">
+        <ellipse cx="848" cy="906" rx="5.7" ry="7.1" fill="#e9b665" transform="rotate(18 848 906)"/>
+      </g>
+      <g id="cheese-pore-4" inkscape:label="cheese pore 4">
+        <ellipse cx="858" cy="923" rx="2.7" ry="3.3" fill="#e9b665" transform="rotate(18 858 923)"/>
+      </g>
+      <g id="cheese-pore-5" inkscape:label="cheese pore 5">
+        <ellipse cx="875" cy="917" rx="4" ry="5" fill="#e9b665" transform="rotate(18 875 917)"/>
+      </g>
+      <g id="cheese-pore-6" inkscape:label="cheese pore 6">
+        <ellipse cx="893" cy="898" rx="2.2" ry="3.3" fill="#e9b665" transform="rotate(18 893 898)"/>
+      </g>
+      <g id="cheese-pore-7" inkscape:label="cheese pore 7">
+        <ellipse cx="796" cy="938" rx="2.4" ry="2" fill="#e9b665" transform="rotate(18 796 938)"/>
+      </g>
+    </g>
+  </g>
+<metadata id="biofigure-source-credit">{"source_title": "Thyroid hormone remodels cortex to coordinate body-wide metabolism and exploration", "original_creators": "Daniel R. Hochbaum, Lauren Hulshof, Amanda Urke, Wengang Wang, Alexandra C. Dubinsky, Hannah C. Farnsworth, Richard Hakim, Sherry Lin, Giona Kleinberg, Keiramarie Robertson, Canaria Park, Alyssa Solberg, Yechan Yang, Caroline Baynard, Naeem M. Nadaf, Celia C. Beron, Allison E. Girasole, Lynne Chantranupong, Marissa D. Cortopassi, Shannon Prouty, Ludwig Geistlinger, Alexander S. Banks, Thomas S. Scanlan, Sandeep Robert Datta, Michael E. Greenberg, Gabriella L. Boulting, Evan Z. Macosko, Bernardo L. Sabatini", "source_journal": "Cell", "source_year": 2024, "source_doi": "https://doi.org/10.1016/j.cell.2024.07.041", "source_image": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867424008353-fx1_lrg.jpg", "source_file_sha256": "4938c84bbe8120b3a90dd7d70f3eebae0f86fd3533de8a0c3ea092160a12b1b5", "adaptation": "BioFigure. Scientific subjects, annotations and relationships rebuilt as editable groups for figure study. Quantitative and structural limitations are described in the case review.", "reuse": "https://creativecommons.org/licenses/by/4.0/"}</metadata>
+</svg>

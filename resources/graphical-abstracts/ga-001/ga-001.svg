@@ -1,0 +1,608 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="ga-001" width="996" height="996" viewBox="0 0 996 996" version="1.1">
+  <title>From adipose tissue depots to epiploic adipose tissue signaling</title>
+  <desc>Editable graphical abstract study. Redrawn and grouped by scientific object. Original: Jalkanen et al., Cell Metabolism (2026), https://doi.org/10.1016/j.cmet.2025.12.008. Source and adaptation: https://creativecommons.org/licenses/by/4.0/.</desc>
+  <defs>
+    <linearGradient id="paper-wash" x1="0%" y1="5%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#fdfdfd"/>
+      <stop offset="0.7" stop-color="#fffcf8"/>
+      <stop offset="1" stop-color="#ffeacb"/>
+    </linearGradient>
+    <clipPath id="epithelial-panel-limit">
+      <rect x="339" y="379" width="627" height="583" rx="0" fill="white" stroke="none" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="page">
+    <title>page</title>
+    <rect x="0" y="0" width="996" height="996" rx="0" fill="url(#paper-wash)" stroke="#c5c5c5" stroke-width="1"/>
+  </g>
+  <g id="section-headings">
+    <title>section headings</title>
+    <text x="63" y="60" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" text-anchor="start">adipose tissue depots</text>
+    <text x="764" y="60" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">spatial and single-nuclei</text>
+    <text x="764" y="97" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">RNA sequencing</text>
+  </g>
+  <g id="human-body">
+    <title>human body</title>
+    <path d="M201 150 C170 148 153 172 158 209 Q159 221 170 230 L169 254 Q157 263 119 276 C88 288 69 294 61 323 L42 402 Q30 449 33 513 Q32 537 30 552 Q28 568 51 583 Q63 593 63 578 L56 561 L59 548 Q65 557 66 574 Q76 581 72 559 L68 515 Q68 493 82 461 L95 418 L107 377 L106 404 C77 445 78 501 85 559 Q84 600 105 664 Q117 702 117 731 Q110 779 144 833 Q136 847 107 862 Q90 874 103 878 Q122 887 141 877 Q149 870 172 869 Q182 866 180 845 L183 798 Q191 764 189 740 Q178 709 191 663 L204 597 L215 663 Q228 700 222 723 Q210 751 220 792 L224 846 Q221 866 236 870 Q253 869 265 877 Q288 887 307 876 Q315 869 297 860 Q276 849 265 832 Q291 785 292 741 Q291 692 306 650 Q333 578 326 530 C334 473 319 435 301 402 L297 378 Q317 425 330 486 L341 555 Q342 579 355 574 L358 550 Q359 570 369 572 L377 551 Q371 458 358 406 L342 334 Q335 301 309 286 L235 258 Q224 254 229 230 Q243 220 242 201 Q240 153 201 150 Z" fill="#d8d8d8" stroke="#cecece" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="subcutaneous-depot-0" transform="translate(99 475) rotate(8) scale(1)">
+      <title>subcutaneous depot 0</title>
+      <ellipse cx="0" cy="0" rx="14" ry="32" fill="#f9d8b8" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="subcutaneous-depot-1" transform="translate(101 561) rotate(-8) scale(1)">
+      <title>subcutaneous depot 1</title>
+      <ellipse cx="0" cy="0" rx="18" ry="53" fill="#f9d8b8" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="subcutaneous-depot-2" transform="translate(305 476) rotate(-7) scale(1)">
+      <title>subcutaneous depot 2</title>
+      <ellipse cx="0" cy="0" rx="13" ry="30" fill="#f9d8b8" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="subcutaneous-depot-3" transform="translate(304 562) rotate(8) scale(1)">
+      <title>subcutaneous depot 3</title>
+      <ellipse cx="0" cy="0" rx="18" ry="53" fill="#f9d8b8" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="visceral-depots">
+      <title>visceral depots</title>
+      <ellipse cx="205" cy="478" rx="82" ry="84" fill="none" stroke="#9b9d9f" stroke-width="1.5"/>
+      <ellipse cx="211" cy="421" rx="51" ry="20" fill="#ffcea5" stroke="none" stroke-width="1"/>
+      <path d="M151 430 C168 425 181 438 192 444 C204 450 225 442 241 437 Q260 430 270 428 Q283 439 274 476 Q267 491 265 515 Q261 539 220 543 Q194 547 201 584 Q178 560 192 532 C203 510 239 525 256 506 Q269 489 264 451 Q253 454 237 461 Q208 472 176 461 L154 452 Q151 463 154 485 L151 520 Q155 532 148 539 Q148 529 139 525 Q127 508 134 467 Q133 442 151 430 Z" fill="#d4ad89" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M155 455 Q175 460 193 466 Q224 471 255 455 L258 481 Q257 508 231 516 L181 525 Q153 528 154 500 Z" fill="#ffdbb5" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="epiploic-appendage-1" transform="translate(158 443) rotate(-28) scale(1)">
+        <title>epiploic appendage 1</title>
+        <ellipse cx="0" cy="0" rx="4" ry="7" fill="#f9ecda" stroke="none" stroke-width="1"/>
+      </g>
+      <g id="epiploic-appendage-2" transform="translate(185 454) rotate(-31) scale(1)">
+        <title>epiploic appendage 2</title>
+        <ellipse cx="0" cy="0" rx="4" ry="7" fill="#f9ecda" stroke="none" stroke-width="1"/>
+      </g>
+      <g id="epiploic-appendage-3" transform="translate(213 454) rotate(55) scale(1)">
+        <title>epiploic appendage 3</title>
+        <ellipse cx="0" cy="0" rx="4" ry="7" fill="#f9ecda" stroke="none" stroke-width="1"/>
+      </g>
+      <g id="epiploic-appendage-4" transform="translate(240 449) rotate(32) scale(1)">
+        <title>epiploic appendage 4</title>
+        <ellipse cx="0" cy="0" rx="4" ry="7" fill="#f9ecda" stroke="none" stroke-width="1"/>
+      </g>
+      <g id="epiploic-appendage-5" transform="translate(265 440) rotate(34) scale(1)">
+        <title>epiploic appendage 5</title>
+        <ellipse cx="0" cy="0" rx="4" ry="7" fill="#f9ecda" stroke="none" stroke-width="1"/>
+      </g>
+      <g id="epiploic-appendage-6" transform="translate(273 462) rotate(18) scale(1)">
+        <title>epiploic appendage 6</title>
+        <ellipse cx="0" cy="0" rx="4" ry="7" fill="#f9ecda" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+  <g id="adipose-depot-labels">
+    <title>adipose depot labels</title>
+    <text x="473" y="148" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="end">abdominal</text>
+    <text x="473" y="205" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="end">omental</text>
+    <text x="473" y="245" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="end">mesenteric</text>
+    <text x="473" y="282" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="end">mesocolic</text>
+    <text x="473" y="321" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="end">epiploic</text>
+    <text x="90" y="255" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" transform="rotate(-90 90 255)">subcutaneous</text>
+    <text x="294" y="253" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" transform="rotate(-90 294 253)">visceral</text>
+    <g id="depot-guide-0">
+      <title>depot guide 0</title>
+      <path d="M100 461 V138 H304" fill="none" stroke="#545557" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="depot-guide-1">
+      <title>depot guide 1</title>
+      <path d="M211 393 V249 H269" fill="none" stroke="#545557" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="depot-guide-2">
+      <title>depot guide 2</title>
+      <path d="M304 178 V335" fill="none" stroke="#545557" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="depot-guide-3">
+      <title>depot guide 3</title>
+      <path d="M492 121 V337" fill="none" stroke="#9ea2a8" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <ellipse cx="100" cy="461" rx="3.3" ry="3.3" fill="#626468" stroke="none" stroke-width="1"/>
+    <ellipse cx="211" cy="393" rx="3.3" ry="3.3" fill="#626468" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="to-sequencing">
+    <title>to sequencing</title>
+    <path d="M494 227 H548" fill="none" stroke="#38393a" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M554.00 227.00 L544.00 231.50 L547.00 227.00 L544.00 222.50 Z" fill="#38393a" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="spatial-assay-slide" transform="translate(566 148) rotate(0) scale(1)">
+    <title>spatial assay slide</title>
+    <rect x="0" y="0" width="122" height="45" rx="10" fill="#6091a8" stroke="#34768d" stroke-width="1"/>
+    <rect x="4" y="3" width="29" height="38" rx="8" fill="#bdd8e9" stroke="none" stroke-width="1"/>
+    <rect x="38" y="24" width="16" height="16" rx="4" fill="#96becd" stroke="none" stroke-width="1"/>
+    <rect x="58" y="24" width="16" height="16" rx="4" fill="#96becd" stroke="none" stroke-width="1"/>
+    <rect x="78" y="24" width="16" height="16" rx="4" fill="#96becd" stroke="none" stroke-width="1"/>
+    <rect x="98" y="24" width="16" height="16" rx="4" fill="#96becd" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="sequencing-cell-population">
+    <title>sequencing cell population</title>
+    <g id="seq-adipocyte" transform="translate(600 284) rotate(-30) scale(1)">
+      <title>seq adipocyte</title>
+      <ellipse cx="0" cy="0" rx="25" ry="25" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="22.25" ry="22.25" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-20.0 -5.5 Q-18.5 -18.0 -8.0 -19.0 Q-11.0 -13.25 -13.25 -8.75 Q-18.5 -2.0 -20.0 -5.5Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="seq-aspc" transform="translate(602 241) rotate(-55) scale(1.03)">
+      <title>seq aspc</title>
+      <path d="M-18 0 Q-15 -17 -2 -17 Q5 -16 10 -8 Q13 -4 20 -3 Q24 -2 15 8 Q3 19 -7 16 Q-22 12 -18 0 Z" fill="#e7ac55" stroke="#cd8926" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="-8" cy="-5" rx="3.9" ry="6.8" fill="#d38924" stroke="none" stroke-width="1" transform="rotate(14 -8 -5)"/>
+    </g>
+    <g id="seq-myeloid" transform="translate(630 265) rotate(-13) scale(1.1)">
+      <title>seq myeloid</title>
+      <path d="M-17 3 Q-16 -3 -14 -10 Q-14 -16 -7 -13 L1 -12 Q7 -17 11 -12 L14 -6 Q20 -4 17 3 L19 9 Q19 14 12 13 L4 15 Q-2 19 -9 14 L-15 13 Q-21 13 -17 3 Z" fill="#5592a8" stroke="#3a778e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="1" cy="1" rx="6.7" ry="7" fill="#35697f" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="seq-lymphocyte" transform="translate(664 273) rotate(0) scale(1.12)">
+      <title>seq lymphocyte</title>
+      <ellipse cx="0" cy="0" rx="14" ry="14" fill="#987397" stroke="#815c7d" stroke-width="0.75"/>
+      <ellipse cx="-3" cy="0" rx="5.8" ry="5.8" fill="#68406a" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="seq-spindle-cell-1">
+      <title>seq spindle cell 1</title>
+      <path d="M617 240 Q647 211 679 242 Q653 247 617 240Z" fill="#65a98e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="647" cy="238" rx="12" ry="3.8" fill="#3b705a" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="seq-spindle-cell-2">
+      <title>seq spindle cell 2</title>
+      <path d="M613 300 Q643 271 675 302 Q649 307 613 300Z" fill="#e4724f" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="643" cy="298" rx="12" ry="3.8" fill="#b44d37" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="to-atlas">
+    <title>to atlas</title>
+    <path d="M707 227 H760" fill="none" stroke="#333436" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M767.00 227.00 L756.00 231.95 L759.30 227.00 L756.00 222.05 Z" fill="#333436" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="sequencing-clusters">
+    <title>sequencing clusters</title>
+    <path d="M874.00 161.00 A66 66 0 0 1 891.08 163.25 L878.92 208.65 A19 19 0 0 0 874.00 208.00 Z" fill="#172e5c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M891.08 163.25 A66 66 0 0 1 907.00 169.84 L883.50 210.55 A19 19 0 0 0 878.92 208.65 Z" fill="#285674" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M907.00 169.84 A66 66 0 0 1 920.67 180.33 L887.44 213.56 A19 19 0 0 0 883.50 210.55 Z" fill="#367c97" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M920.67 180.33 A66 66 0 0 1 931.16 194.00 L890.45 217.50 A19 19 0 0 0 887.44 213.56 Z" fill="#5094a1" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M931.16 194.00 A66 66 0 0 1 937.75 209.92 L892.35 222.08 A19 19 0 0 0 890.45 217.50 Z" fill="#60a58d" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M937.75 209.92 A66 66 0 0 1 940.00 227.00 L893.00 227.00 A19 19 0 0 0 892.35 222.08 Z" fill="#87bc9e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M940.00 227.00 A66 66 0 0 1 937.75 244.08 L892.35 231.92 A19 19 0 0 0 893.00 227.00 Z" fill="#b2e1dd" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M937.75 244.08 A66 66 0 0 1 931.16 260.00 L890.45 236.50 A19 19 0 0 0 892.35 231.92 Z" fill="#66416c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M931.16 260.00 A66 66 0 0 1 920.67 273.67 L887.44 240.44 A19 19 0 0 0 890.45 236.50 Z" fill="#8d3058" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M920.67 273.67 A66 66 0 0 1 907.00 284.16 L883.50 243.45 A19 19 0 0 0 887.44 240.44 Z" fill="#c2493c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M907.00 284.16 A66 66 0 0 1 891.08 290.75 L878.92 245.35 A19 19 0 0 0 883.50 243.45 Z" fill="#e8723b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M891.08 290.75 A66 66 0 0 1 874.00 293.00 L874.00 246.00 A19 19 0 0 0 878.92 245.35 Z" fill="#eda039" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="872" cy="227" rx="11" ry="11" fill="#080808" stroke="none" stroke-width="1"/>
+    <path d="M832 175 L834 196" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M810 191 L834 196" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M810 191 L817 214" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M798 217 L817 214" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M817 214 L840 216" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M834 196 L840 216" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M800 237 L819 240" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M819 240 L840 237" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M840 237 L833 260" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M809 262 L833 260" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M833 260 L832 280" fill="none" stroke="#999da0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M840 216 H854 V238 H840 M854 227 H861" fill="none" stroke="#a0a2a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="cluster-node-1">
+      <title>cluster node 1</title>
+      <ellipse cx="832" cy="175" rx="7" ry="7" fill="#367c97" stroke="#367c97" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-2">
+      <title>cluster node 2</title>
+      <ellipse cx="810" cy="191" rx="7" ry="7" fill="#b2e1dd" stroke="#b2e1dd" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-3">
+      <title>cluster node 3</title>
+      <ellipse cx="834" cy="196" rx="7" ry="7" fill="#285674" stroke="#285674" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-4">
+      <title>cluster node 4</title>
+      <ellipse cx="798" cy="217" rx="7" ry="7" fill="#60a58d" stroke="#60a58d" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-5">
+      <title>cluster node 5</title>
+      <ellipse cx="817" cy="214" rx="7" ry="7" fill="#60a58d" stroke="#60a58d" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-6">
+      <title>cluster node 6</title>
+      <ellipse cx="840" cy="216" rx="7" ry="7" fill="#172e5c" stroke="#172e5c" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-7">
+      <title>cluster node 7</title>
+      <ellipse cx="800" cy="237" rx="7" ry="7" fill="#66416c" stroke="#66416c" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-8">
+      <title>cluster node 8</title>
+      <ellipse cx="819" cy="240" rx="7" ry="7" fill="#eda039" stroke="#eda039" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-9">
+      <title>cluster node 9</title>
+      <ellipse cx="840" cy="237" rx="7" ry="7" fill="#eda039" stroke="#eda039" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-10">
+      <title>cluster node 10</title>
+      <ellipse cx="809" cy="262" rx="7" ry="7" fill="#eda039" stroke="#eda039" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-11">
+      <title>cluster node 11</title>
+      <ellipse cx="833" cy="260" rx="7" ry="7" fill="#c2493c" stroke="#c2493c" stroke-width="0.5"/>
+    </g>
+    <g id="cluster-node-12">
+      <title>cluster node 12</title>
+      <ellipse cx="832" cy="280" rx="7" ry="7" fill="#e8723b" stroke="#e8723b" stroke-width="0.5"/>
+    </g>
+  </g>
+  <g id="epiploic-enlargement">
+    <title>epiploic enlargement</title>
+    <path d="M271 479 L337 378 V963 Z" fill="none" stroke="#464646" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="338" y="378" width="629" height="586" rx="0" fill="#fcfaf6" stroke="#39393b" stroke-width="1.2"/>
+    <path d="M339 379 H563 C526 436 494 512 478 572 C459 643 420 688 339 725 Z" fill="#dce7ef" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="epithelial-wall" clip-path="url(#epithelial-panel-limit)">
+      <title>epithelial wall</title>
+      <g id="epithelial-cell-1" transform="translate(345.0 738.0) rotate(-25.186206754504347) scale(1)">
+        <title>epithelial cell 1</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-2" transform="translate(376.9189453125 720.960693359375) rotate(-31.23826931826011) scale(1)">
+        <title>epithelial cell 2</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-3" transform="translate(403.7109375 702.560546875) rotate(-37.919189314306166) scale(1)">
+        <title>epithelial cell 3</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-4" transform="translate(425.9912109375 682.938720703125) rotate(-44.93873888289289) scale(1)">
+        <title>epithelial cell 4</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-5" transform="translate(444.375 662.234375) rotate(-51.86936013007867) scale(1)">
+        <title>epithelial cell 5</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-6" transform="translate(459.4775390625 640.586669921875) rotate(-58.235349625190956) scale(1)">
+        <title>epithelial cell 6</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-7" transform="translate(471.9140625 618.134765625) rotate(-63.626622100093904) scale(1)">
+        <title>epithelial cell 7</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-8" transform="translate(482.2998046875 595.017822265625) rotate(-67.76892260381841) scale(1)">
+        <title>epithelial cell 8</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-9" transform="translate(491.25 571.375) rotate(-70.52464465055276) scale(1)">
+        <title>epithelial cell 9</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-10" transform="translate(499.3798828125 547.345458984375) rotate(-71.85140511530734) scale(1)">
+        <title>epithelial cell 10</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-11" transform="translate(507.3046875 523.068359375) rotate(-71.75756129099952) scale(1)">
+        <title>epithelial cell 11</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-12" transform="translate(515.6396484375 498.682861328125) rotate(-70.27700317103933) scale(1)">
+        <title>epithelial cell 12</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-13" transform="translate(525.0 474.328125) rotate(-67.46850590586656) scale(1)">
+        <title>epithelial cell 13</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-14" transform="translate(536.0009765625 450.143310546875) rotate(-63.43564668386949) scale(1)">
+        <title>epithelial cell 14</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-15" transform="translate(549.2578125 426.267578125) rotate(-58.356117728444026) scale(1)">
+        <title>epithelial cell 15</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-16" transform="translate(565.3857421875 402.840087890625) rotate(-52.50065856712091) scale(1)">
+        <title>epithelial cell 16</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="epithelial-cell-17" transform="translate(585.0 380.0) rotate(-46.2188752351313) scale(1)">
+        <title>epithelial cell 17</title>
+        <rect x="-15" y="-16" width="33" height="31" rx="7" fill="#f5e4e1" stroke="#ddbfc0" stroke-width="0.55"/>
+        <ellipse cx="0" cy="1" rx="8.8" ry="5.7" fill="#d0b8bb" stroke="none" stroke-width="1"/>
+        <rect x="-14.0" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-7.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="-1.5999999999999996" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="4.600000000000001" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <rect x="10.8" y="-28" width="2.5" height="10.5" rx="1" fill="#f9e6df" stroke="#ddbdb3" stroke-width="0.5"/>
+        <path d="M-8 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0 -19 l8 1" fill="none" stroke="#814d4a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <text x="351" y="414" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="start">lumen</text>
+    <text x="570" y="414" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="start">epithelium</text>
+    <text x="849" y="414" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="start">epiploic</text>
+    <g id="tissue-adipocyte-1" transform="translate(905 493) rotate(-6) scale(1)">
+      <title>tissue adipocyte 1</title>
+      <ellipse cx="0" cy="0" rx="32" ry="32" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="28.48" ry="28.48" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-25.6 -7.04 Q-23.68 -23.04 -10.24 -24.32 Q-14.08 -16.96 -16.96 -11.2 Q-23.68 -2.56 -25.6 -7.04Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-2" transform="translate(883 582) rotate(-73) scale(1)">
+      <title>tissue adipocyte 2</title>
+      <ellipse cx="0" cy="0" rx="43" ry="43" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="38.27" ry="38.27" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-34.4 -9.46 Q-31.82 -30.959999999999997 -13.76 -32.68 Q-18.92 -22.790000000000003 -22.790000000000003 -15.049999999999999 Q-31.82 -3.44 -34.4 -9.46Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-3" transform="translate(770 626) rotate(15) scale(1)">
+      <title>tissue adipocyte 3</title>
+      <ellipse cx="0" cy="0" rx="50" ry="50" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="44.5" ry="44.5" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-40.0 -11.0 Q-37.0 -36.0 -16.0 -38.0 Q-22.0 -26.5 -26.5 -17.5 Q-37.0 -4.0 -40.0 -11.0Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-4" transform="translate(718 720) rotate(165) scale(1)">
+      <title>tissue adipocyte 4</title>
+      <ellipse cx="0" cy="0" rx="42" ry="42" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="37.38" ry="37.38" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-33.6 -9.24 Q-31.08 -30.24 -13.44 -31.92 Q-18.48 -22.26 -22.26 -14.7 Q-31.08 -3.36 -33.6 -9.24Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-5" transform="translate(881 711) rotate(70) scale(1)">
+      <title>tissue adipocyte 5</title>
+      <ellipse cx="0" cy="0" rx="49" ry="49" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="43.61" ry="43.61" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-39.2 -10.78 Q-36.26 -35.28 -15.68 -37.24 Q-21.56 -25.970000000000002 -25.970000000000002 -17.15 Q-36.26 -3.92 -39.2 -10.78Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-6" transform="translate(641 805) rotate(4) scale(1)">
+      <title>tissue adipocyte 6</title>
+      <ellipse cx="0" cy="0" rx="50" ry="50" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="44.5" ry="44.5" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-40.0 -11.0 Q-37.0 -36.0 -16.0 -38.0 Q-22.0 -26.5 -26.5 -17.5 Q-37.0 -4.0 -40.0 -11.0Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-7" transform="translate(826 829) rotate(-20) scale(1)">
+      <title>tissue adipocyte 7</title>
+      <ellipse cx="0" cy="0" rx="48" ry="48" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="42.72" ry="42.72" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-38.400000000000006 -10.56 Q-35.519999999999996 -34.56 -15.36 -36.480000000000004 Q-21.12 -25.44 -25.44 -16.799999999999997 Q-35.519999999999996 -3.84 -38.400000000000006 -10.56Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-8" transform="translate(920 798) rotate(0) scale(1)">
+      <title>tissue adipocyte 8</title>
+      <ellipse cx="0" cy="0" rx="36" ry="36" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="32.04" ry="32.04" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-28.8 -7.92 Q-26.64 -25.919999999999998 -11.52 -27.36 Q-15.84 -19.080000000000002 -19.080000000000002 -12.6 Q-26.64 -2.88 -28.8 -7.92Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-9" transform="translate(735 870) rotate(85) scale(1)">
+      <title>tissue adipocyte 9</title>
+      <ellipse cx="0" cy="0" rx="37" ry="37" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="32.93" ry="32.93" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-29.6 -8.14 Q-27.38 -26.64 -11.84 -28.12 Q-16.28 -19.61 -19.61 -12.95 Q-27.38 -2.96 -29.6 -8.14Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-10" transform="translate(628 905) rotate(0) scale(1)">
+      <title>tissue adipocyte 10</title>
+      <ellipse cx="0" cy="0" rx="42" ry="42" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="37.38" ry="37.38" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-33.6 -9.24 Q-31.08 -30.24 -13.44 -31.92 Q-18.48 -22.26 -22.26 -14.7 Q-31.08 -3.36 -33.6 -9.24Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-adipocyte-11" transform="translate(896 907) rotate(90) scale(1)">
+      <title>tissue adipocyte 11</title>
+      <ellipse cx="0" cy="0" rx="46" ry="46" fill="#ffcc95" stroke="#efb87f" stroke-width="0.8"/>
+      <ellipse cx="1" cy="1" rx="40.94" ry="40.94" fill="#ffdfbf" stroke="none" stroke-width="1"/>
+      <path d="M-36.800000000000004 -10.12 Q-34.04 -33.12 -14.72 -34.96 Q-20.24 -24.380000000000003 -24.380000000000003 -16.099999999999998 Q-34.04 -3.68 -36.800000000000004 -10.12Z" fill="#d6b88e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-cell-1" transform="translate(414 467) rotate(-5) scale(0.92)">
+      <title>tissue cell 1</title>
+      <path d="M-18 -2 Q-22 -16 -11 -17 Q-4 -17 -1 -10 Q2 -6 9 -9 Q19 -11 18 0 Q17 11 3 13 Q-11 14 -18 -2 Z" fill="#6aa78c" stroke="#42836b" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-cell-2" transform="translate(381 558) rotate(40) scale(0.95)">
+      <title>tissue cell 2</title>
+      <path d="M-18 -2 Q-22 -16 -11 -17 Q-4 -17 -1 -10 Q2 -6 9 -9 Q19 -11 18 0 Q17 11 3 13 Q-11 14 -18 -2 Z" fill="#6aa78c" stroke="#42836b" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-cell-3" transform="translate(645 567) rotate(10) scale(0.87)">
+      <title>tissue cell 3</title>
+      <path d="M-17 3 Q-16 -3 -14 -10 Q-14 -16 -7 -13 L1 -12 Q7 -17 11 -12 L14 -6 Q20 -4 17 3 L19 9 Q19 14 12 13 L4 15 Q-2 19 -9 14 L-15 13 Q-21 13 -17 3 Z" fill="#5592a8" stroke="#3a778e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="1" cy="1" rx="6.7" ry="7" fill="#35697f" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="tissue-cell-4" transform="translate(683 566) rotate(10) scale(1.02)">
+      <title>tissue cell 4</title>
+      <path d="M-18 0 Q-15 -17 -2 -17 Q5 -16 10 -8 Q13 -4 20 -3 Q24 -2 15 8 Q3 19 -7 16 Q-22 12 -18 0 Z" fill="#e7ac55" stroke="#cd8926" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="-8" cy="-5" rx="3.9" ry="6.8" fill="#d38924" stroke="none" stroke-width="1" transform="rotate(14 -8 -5)"/>
+    </g>
+    <g id="tissue-cell-5" transform="translate(805 540) rotate(0) scale(1)">
+      <title>tissue cell 5</title>
+      <ellipse cx="0" cy="0" rx="14" ry="14" fill="#987397" stroke="#815c7d" stroke-width="0.75"/>
+      <ellipse cx="-3" cy="0" rx="5.8" ry="5.8" fill="#68406a" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="tissue-cell-6" transform="translate(931 646) rotate(0) scale(1)">
+      <title>tissue cell 6</title>
+      <ellipse cx="0" cy="0" rx="14" ry="14" fill="#987397" stroke="#815c7d" stroke-width="0.75"/>
+      <ellipse cx="-3" cy="0" rx="5.8" ry="5.8" fill="#68406a" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="tissue-cell-7" transform="translate(807 752) rotate(-8) scale(0.88)">
+      <title>tissue cell 7</title>
+      <path d="M-17 3 Q-16 -3 -14 -10 Q-14 -16 -7 -13 L1 -12 Q7 -17 11 -12 L14 -6 Q20 -4 17 3 L19 9 Q19 14 12 13 L4 15 Q-2 19 -9 14 L-15 13 Q-21 13 -17 3 Z" fill="#5592a8" stroke="#3a778e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="1" cy="1" rx="6.7" ry="7" fill="#35697f" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="tissue-cell-8" transform="translate(741 800) rotate(5) scale(0.87)">
+      <title>tissue cell 8</title>
+      <path d="M-17 3 Q-16 -3 -14 -10 Q-14 -16 -7 -13 L1 -12 Q7 -17 11 -12 L14 -6 Q20 -4 17 3 L19 9 Q19 14 12 13 L4 15 Q-2 19 -9 14 L-15 13 Q-21 13 -17 3 Z" fill="#5592a8" stroke="#3a778e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="1" cy="1" rx="6.7" ry="7" fill="#35697f" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="359" y="529" fill="#171719" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="start">LPS</text>
+    <text x="636" y="538" fill="#171719" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="normal" text-anchor="start">TNF</text>
+    <text x="783" y="629" fill="#171719" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="start">SAA</text>
+    <g id="tissue-signal-1">
+      <title>tissue signal 1</title>
+      <path d="M420 521 L624 562" fill="none" stroke="#37383b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M629.00 563.00 L617.24 565.70 L621.45 561.49 L619.18 555.99 Z" fill="#37383b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-signal-2">
+      <title>tissue signal 2</title>
+      <path d="M420 521 L713 609" fill="none" stroke="#37383b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M718.00 612.00 L705.98 613.04 L710.73 609.46 L709.25 603.69 Z" fill="#37383b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-signal-3">
+      <title>tissue signal 3</title>
+      <path d="M699 578 L721 585" fill="none" stroke="#37383b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M726.00 586.00 L714.05 587.65 L718.61 583.83 L716.84 578.15 Z" fill="#37383b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-signal-4">
+      <title>tissue signal 4</title>
+      <path d="M844 645 H899" fill="none" stroke="#37383b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M905.00 645.00 L894.00 649.95 L897.30 645.00 L894.00 640.05 Z" fill="#37383b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="tissue-signal-5">
+      <title>tissue signal 5</title>
+      <path d="M813 679 V725" fill="none" stroke="#37383b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M813.00 731.00 L808.05 720.00 L813.00 723.30 L817.95 720.00 Z" fill="#37383b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="saa-molecules">
+      <title>saa molecules</title>
+      <ellipse cx="796" cy="654" rx="6" ry="6" fill="#cf6043" stroke="#b74c33" stroke-width="0.7"/>
+      <ellipse cx="809" cy="644" rx="6" ry="6" fill="#cf6043" stroke="#b74c33" stroke-width="0.7"/>
+      <ellipse cx="810" cy="663" rx="6" ry="6" fill="#cf6043" stroke="#b74c33" stroke-width="0.7"/>
+      <ellipse cx="827" cy="651" rx="6" ry="6" fill="#cf6043" stroke="#b74c33" stroke-width="0.7"/>
+    </g>
+    <text x="507" y="800" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="normal" text-anchor="end">ASPC</text>
+    <g id="legend-aspc" transform="translate(541 791) rotate(0) scale(0.95)">
+      <title>legend aspc</title>
+      <path d="M-18 0 Q-15 -17 -2 -17 Q5 -16 10 -8 Q13 -4 20 -3 Q24 -2 15 8 Q3 19 -7 16 Q-22 12 -18 0 Z" fill="#e7ac55" stroke="#cd8926" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="-8" cy="-5" rx="3.9" ry="6.8" fill="#d38924" stroke="none" stroke-width="1" transform="rotate(14 -8 -5)"/>
+    </g>
+    <text x="507" y="857" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="normal" text-anchor="end">lymphocyte</text>
+    <g id="legend-lymph" transform="translate(541 848) rotate(0) scale(0.95)">
+      <title>legend lymph</title>
+      <ellipse cx="0" cy="0" rx="14" ry="14" fill="#987397" stroke="#815c7d" stroke-width="0.75"/>
+      <ellipse cx="-3" cy="0" rx="5.8" ry="5.8" fill="#68406a" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="507" y="915" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="normal" text-anchor="end">myeloid cell</text>
+    <g id="legend-myeloid" transform="translate(541 906) rotate(0) scale(0.95)">
+      <title>legend myeloid</title>
+      <path d="M-17 3 Q-16 -3 -14 -10 Q-14 -16 -7 -13 L1 -12 Q7 -17 11 -12 L14 -6 Q20 -4 17 3 L19 9 Q19 14 12 13 L4 15 Q-2 19 -9 14 L-15 13 Q-21 13 -17 3 Z" fill="#5592a8" stroke="#3a778e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="1" cy="1" rx="6.7" ry="7" fill="#35697f" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="692" y="942" fill="#464646" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="normal" text-anchor="start">adipocytes</text>
+  </g>
+<metadata id="biofigure-source-credit">{"source_title": "Cytoarchitectural multi-depot profiling reveals immune-metabolic crosstalk in human colon-associated adipose tissue", "original_creators": "Jutta Jalkanen, Jiawei Zhong, Pamela A. Nono Nankam, Nayanika Bhalla, Merve Elmastas, Jiaxin Luo, Sophie Weinbrenner, Scott Frendo-Cumbo, Benedek Pesti, William Gourash, Anita Courcoulas, Zinger Yang Loureiro, Arne Dietrich, Jesper Bäckdahl, Anders Thorell, Marcus Buggert, Joanna Kalucka, Margo P. Emont, Evan D. Rosen, Matthias Blüher, Peter Kovacs, Patrik L. Ståhl, Lucas Massier, Mikael Rydén, Niklas Mejhert", "source_journal": "Cell Metabolism", "source_year": 2026, "source_doi": "https://doi.org/10.1016/j.cmet.2025.12.008", "source_image": "https://ars.els-cdn.com/content/image/1-s2.0-S155041312500539X-fx1_lrg.jpg", "source_file_sha256": "98cab6dd2fbe8df307466d54f0dc51b0ec1846c0b1decee7001f01039733a702", "adaptation": "BioFigure. Scientific subjects, annotations and relationships rebuilt as editable groups for figure study. Quantitative and structural limitations are described in the case review.", "reuse": "https://creativecommons.org/licenses/by/4.0/"}</metadata>
+</svg>

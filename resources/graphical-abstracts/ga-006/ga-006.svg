@@ -1,0 +1,342 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 996 996" width="996" height="996" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Water-droplet focusing and high-light calcium dynamics</title>
+  <desc id="figure-description">Editable scientific illustration adapted from Kuang et al. (2025), doi:10.1016/j.cub.2025.04.065. Named groups contain native vector shapes and selectable text.</desc>
+  <metadata>{"attribution": "Kuang et al. (2025), Current Biology. Graphical abstract.", "doi": "10.1016/j.cub.2025.04.065", "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225005627-fx1_lrg.jpg", "license": "https://creativecommons.org/licenses/by/4.0/", "adaptation": "BioFigure editable vector reconstruction; independent semantic groups, redrawn symbols and manually recreated labels."}</metadata><defs>
+    <marker id="arrow-black" refX="8" refY="4" viewBox="0 0 8 8" orient="auto" markerWidth="6" markerHeight="6">
+      <path d="M 0 0 L 8 4 L 0 8 L 2.4 4 Z" fill="#121714" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <radialGradient id="sun-glow">
+      <stop offset="0%" stop-color="#ffdf47" stop-opacity="0.85"/>
+      <stop offset="58%" stop-color="#fce77d" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#fcf4b4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leaf-green" x1="0%" y1="70%" x2="95%" y2="25%">
+      <stop offset="0%" stop-color="#357441"/>
+      <stop offset="53%" stop-color="#5d9c37"/>
+      <stop offset="100%" stop-color="#9dcc50"/>
+    </linearGradient>
+    <radialGradient id="blue-drop" cx="32%" cy="25%" r="85%">
+      <stop offset="0%" stop-color="#d3f8ff" stop-opacity="0.96"/>
+      <stop offset="35%" stop-color="#56bde7" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1677af" stop-opacity="0.92"/>
+    </radialGradient>
+    <clipPath id="inside-cell">
+      <path d="M 501 79 H 778 C 888 79 965 156 965 259 C 965 371 888 455 786 455 H 504 C 394 455 316 377 316 269 C 316 165 394 79 501 79 Z" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="996" height="996" fill="#fdfbf7"/>
+  <g id="sunlight" aria-label="sunlight">
+    <ellipse cx="67" cy="66" rx="310" ry="310" fill="url(#sun-glow)"/>
+    <ellipse cx="67" cy="66" rx="145" ry="145" fill="#fae66d"/>
+  </g>
+  <g id="leaf-magnification-link" aria-label="leaf magnification link">
+    <path d="M 245 477 L 317 262 L 490 451 Z" fill="#d2dcd3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="arabidopsis-rosette" aria-label="arabidopsis rosette">
+    <g id="leaf-left-low" transform="translate(149 474) rotate(160) scale(1.260 1.111)" aria-label="leaf left low">
+      <path d="M 0 0 Q 12 -3 23 -7 C 31 -16 43 -17 50 -14 C 63 -19 80 -18 90 -11 C 101 -7 103 -1 97 4 C 87 10 73 18 61 16 C 51 20 45 15 39 12 C 32 13 24 6 16 5 Z" fill="url(#leaf-green)" stroke="#4d883c" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 5 1 C 38 0 65 -6 93 -1" fill="none" stroke="#4b873d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 34 0 q 7 -6 11 -10 M 39 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 53 0 q 7 -6 11 -10 M 58 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 72 0 q 7 -6 11 -10 M 77 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="leaf-left-mid" transform="translate(149 474) rotate(171) scale(1.030 0.722)" aria-label="leaf left mid">
+      <path d="M 0 0 Q 12 -3 23 -7 C 31 -16 43 -17 50 -14 C 63 -19 80 -18 90 -11 C 101 -7 103 -1 97 4 C 87 10 73 18 61 16 C 51 20 45 15 39 12 C 32 13 24 6 16 5 Z" fill="url(#leaf-green)" stroke="#4d883c" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 5 1 C 38 0 65 -6 93 -1" fill="none" stroke="#4b873d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 34 0 q 7 -6 11 -10 M 39 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 53 0 q 7 -6 11 -10 M 58 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 72 0 q 7 -6 11 -10 M 77 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="leaf-left-top" transform="translate(149 474) rotate(229) scale(1.190 1.222)" aria-label="leaf left top">
+      <path d="M 0 0 Q 12 -3 23 -7 C 31 -16 43 -17 50 -14 C 63 -19 80 -18 90 -11 C 101 -7 103 -1 97 4 C 87 10 73 18 61 16 C 51 20 45 15 39 12 C 32 13 24 6 16 5 Z" fill="url(#leaf-green)" stroke="#4d883c" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 5 1 C 38 0 65 -6 93 -1" fill="none" stroke="#4b873d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 34 0 q 7 -6 11 -10 M 39 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 53 0 q 7 -6 11 -10 M 58 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 72 0 q 7 -6 11 -10 M 77 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="leaf-top" transform="translate(149 474) rotate(288) scale(0.740 0.889)" aria-label="leaf top">
+      <path d="M 0 0 Q 12 -3 23 -7 C 31 -16 43 -17 50 -14 C 63 -19 80 -18 90 -11 C 101 -7 103 -1 97 4 C 87 10 73 18 61 16 C 51 20 45 15 39 12 C 32 13 24 6 16 5 Z" fill="url(#leaf-green)" stroke="#4d883c" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 5 1 C 38 0 65 -6 93 -1" fill="none" stroke="#4b873d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 34 0 q 7 -6 11 -10 M 39 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 53 0 q 7 -6 11 -10 M 58 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 72 0 q 7 -6 11 -10 M 77 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="leaf-right-top" transform="translate(149 474) rotate(336) scale(0.700 0.722)" aria-label="leaf right top">
+      <path d="M 0 0 Q 12 -3 23 -7 C 31 -16 43 -17 50 -14 C 63 -19 80 -18 90 -11 C 101 -7 103 -1 97 4 C 87 10 73 18 61 16 C 51 20 45 15 39 12 C 32 13 24 6 16 5 Z" fill="url(#leaf-green)" stroke="#4d883c" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 5 1 C 38 0 65 -6 93 -1" fill="none" stroke="#4b873d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 34 0 q 7 -6 11 -10 M 39 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 53 0 q 7 -6 11 -10 M 58 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 72 0 q 7 -6 11 -10 M 77 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="leaf-right" transform="translate(149 474) rotate(4) scale(1.360 1.222)" aria-label="leaf right">
+      <path d="M 0 0 Q 12 -3 23 -7 C 31 -16 43 -17 50 -14 C 63 -19 80 -18 90 -11 C 101 -7 103 -1 97 4 C 87 10 73 18 61 16 C 51 20 45 15 39 12 C 32 13 24 6 16 5 Z" fill="url(#leaf-green)" stroke="#4d883c" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 5 1 C 38 0 65 -6 93 -1" fill="none" stroke="#4b873d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 34 0 q 7 -6 11 -10 M 39 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 53 0 q 7 -6 11 -10 M 58 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 72 0 q 7 -6 11 -10 M 77 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="leaf-right-low" transform="translate(149 474) rotate(41) scale(0.880 1.056)" aria-label="leaf right low">
+      <path d="M 0 0 Q 12 -3 23 -7 C 31 -16 43 -17 50 -14 C 63 -19 80 -18 90 -11 C 101 -7 103 -1 97 4 C 87 10 73 18 61 16 C 51 20 45 15 39 12 C 32 13 24 6 16 5 Z" fill="url(#leaf-green)" stroke="#4d883c" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 5 1 C 38 0 65 -6 93 -1" fill="none" stroke="#4b873d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 34 0 q 7 -6 11 -10 M 39 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 53 0 q 7 -6 11 -10 M 58 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 72 0 q 7 -6 11 -10 M 77 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="leaf-bottom" transform="translate(149 474) rotate(99) scale(0.600 0.833)" aria-label="leaf bottom">
+      <path d="M 0 0 Q 12 -3 23 -7 C 31 -16 43 -17 50 -14 C 63 -19 80 -18 90 -11 C 101 -7 103 -1 97 4 C 87 10 73 18 61 16 C 51 20 45 15 39 12 C 32 13 24 6 16 5 Z" fill="url(#leaf-green)" stroke="#4d883c" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 5 1 C 38 0 65 -6 93 -1" fill="none" stroke="#4b873d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 34 0 q 7 -6 11 -10 M 39 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 53 0 q 7 -6 11 -10 M 58 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 72 0 q 7 -6 11 -10 M 77 0 q 8 5 13 8" fill="none" stroke="#85ae58" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="water-droplet-1" aria-label="water droplet 1">
+      <ellipse cx="60" cy="519" rx="6" ry="6" fill="url(#blue-drop)"/>
+      <ellipse cx="58.4" cy="517.3" rx="1.5" ry="1.0" fill="#a6def5" opacity="0.7"/>
+    </g>
+    <g id="water-droplet-2" aria-label="water droplet 2">
+      <ellipse cx="121" cy="420" rx="6" ry="6" fill="url(#blue-drop)"/>
+      <ellipse cx="119.4" cy="418.3" rx="1.5" ry="1.0" fill="#a6def5" opacity="0.7"/>
+    </g>
+    <g id="water-droplet-3" aria-label="water droplet 3">
+      <ellipse cx="171" cy="423" rx="4" ry="4" fill="url(#blue-drop)"/>
+      <ellipse cx="169.4" cy="421.3" rx="1.0" ry="0.6666666666666666" fill="#a6def5" opacity="0.7"/>
+    </g>
+    <g id="water-droplet-4" aria-label="water droplet 4">
+      <ellipse cx="148" cy="505" rx="4.5" ry="4.5" fill="url(#blue-drop)"/>
+      <ellipse cx="146.4" cy="503.3" rx="1.125" ry="0.75" fill="#a6def5" opacity="0.7"/>
+    </g>
+    <g id="water-droplet-5" aria-label="water droplet 5">
+      <ellipse cx="181" cy="519" rx="5" ry="5" fill="url(#blue-drop)"/>
+      <ellipse cx="179.4" cy="517.3" rx="1.25" ry="0.8333333333333334" fill="#a6def5" opacity="0.7"/>
+    </g>
+    <g id="water-droplet-6" aria-label="water droplet 6">
+      <ellipse cx="238" cy="484" rx="7" ry="7" fill="url(#blue-drop)"/>
+      <ellipse cx="236.4" cy="482.3" rx="1.75" ry="1.1666666666666667" fill="#a6def5" opacity="0.7"/>
+    </g>
+  </g>
+  <g id="focal-droplet" aria-label="focal droplet">
+    <ellipse cx="240" cy="485" rx="25" ry="25" fill="none" stroke="#303d2c" stroke-width="1.1"/>
+    <text x="294" y="538" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#141519">lensing effect</text>
+    <text x="294" y="562" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#141519">high light</text>
+  </g>
+  <g id="cytosol-context" aria-label="cytosol context">
+    <path d="M 501 79 H 778 C 888 79 965 156 965 259 C 965 371 888 455 786 455 H 504 C 394 455 316 377 316 269 C 316 165 394 79 501 79 Z" fill="#fffdf0" stroke="#557255" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="635" y="108" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">Cytosol</text>
+  </g>
+  <g id="endoplasmic-reticulum" clip-path="url(#inside-cell)" aria-label="endoplasmic reticulum">
+    <path d="M 765 74 Q 775 135 799 179" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 765 74 Q 775 135 799 179" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 800 112 Q 825 220 905 268 Q 947 298 987 286" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 800 112 Q 825 220 905 268 Q 947 298 987 286" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 815 81 C 826 164 867 236 903 252 C 935 265 956 265 978 261" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 815 81 C 826 164 867 236 903 252 C 935 265 956 265 978 261" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 810 200 C 831 254 871 291 936 304 L 975 321" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 810 200 C 831 254 871 291 936 304 L 975 321" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 687 230 Q 756 226 852 261 Q 887 278 928 309" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 687 230 Q 756 226 852 261 Q 887 278 928 309" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 749 258 Q 804 258 844 293 L 863 324" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 749 258 Q 804 258 844 293 L 863 324" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 819 321 Q 838 323 859 340 Q 900 337 936 304" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 819 321 Q 838 323 859 340 Q 900 337 936 304" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 856 341 L 846 353" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 856 341 L 846 353" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 893 258 L 898 247" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 893 258 L 898 247" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 806 123 L 785 143" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 806 123 L 785 143" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 818 157 L 831 144" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 818 157 L 831 144" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 820 214 L 833 204" fill="none" stroke="#9ea8a3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 820 214 L 833 204" fill="none" stroke="#c8d0c9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="886" y="268" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519" transform="rotate(33 886 268)">ER</text>
+  </g>
+  <g id="nucleus" clip-path="url(#inside-cell)" aria-label="nucleus">
+    <path d="M 820 75 C 832 144 850 193 884 225 C 905 244 935 258 968 258 L 980 73 Z" fill="#969c99" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="896" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">Nucleus</text>
+  </g>
+  <g id="chloroplast" aria-label="chloroplast">
+    <path d="M 430 382 C 433 328 502 267 577 249 C 644 232 708 245 764 283 C 806 312 843 365 834 399 C 826 433 772 442 689 442 L 565 442 C 471 442 423 425 430 382 Z" fill="#8ba68c" stroke="#244f26" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 442 383 C 444 340 507 281 580 259 C 643 244 699 255 752 290 C 791 316 826 362 822 390 C 817 419 766 432 690 432 L 566 432 C 483 432 439 422 442 383 Z" fill="#b0c4b5" stroke="#365e3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="438" y="333" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519" transform="rotate(-47 438 333)">Chloroplast</text>
+    <text x="705" y="416" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">Stroma</text>
+    <g id="thylakoids" aria-label="thylakoids">
+      <g id="granum-1" aria-label="granum 1">
+        <path d="M 485 385.0 v -4 q 0 -4 19 -5 q 19 0 19 5 v 4 c 0 8 -38 8 -38 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="504" cy="381.0" rx="19" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 485 377.8 v -4 q 0 -4 19 -5 q 19 0 19 5 v 4 c 0 8 -38 8 -38 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="504" cy="373.8" rx="19" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 485 370.6 v -4 q 0 -4 19 -5 q 19 0 19 5 v 4 c 0 8 -38 8 -38 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="504" cy="366.6" rx="19" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 485 363.4 v -4 q 0 -4 19 -5 q 19 0 19 5 v 4 c 0 8 -38 8 -38 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="504" cy="359.4" rx="19" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 485 356.2 v -4 q 0 -4 19 -5 q 19 0 19 5 v 4 c 0 8 -38 8 -38 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="504" cy="352.2" rx="19" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 485 349.0 v -4 q 0 -4 19 -5 q 19 0 19 5 v 4 c 0 8 -38 8 -38 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="504" cy="345.0" rx="19" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 485 341.8 v -4 q 0 -4 19 -5 q 19 0 19 5 v 4 c 0 8 -38 8 -38 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="504" cy="337.8" rx="19" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+      </g>
+      <g id="granum-2" aria-label="granum 2">
+        <path d="M 532 346.0 v -4 q 0 -4 17 -5 q 17 0 17 5 v 4 c 0 8 -34 8 -34 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="549" cy="342.0" rx="17" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 532 338.8 v -4 q 0 -4 17 -5 q 17 0 17 5 v 4 c 0 8 -34 8 -34 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="549" cy="334.8" rx="17" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 532 331.6 v -4 q 0 -4 17 -5 q 17 0 17 5 v 4 c 0 8 -34 8 -34 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="549" cy="327.6" rx="17" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 532 324.4 v -4 q 0 -4 17 -5 q 17 0 17 5 v 4 c 0 8 -34 8 -34 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="549" cy="320.4" rx="17" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 532 317.2 v -4 q 0 -4 17 -5 q 17 0 17 5 v 4 c 0 8 -34 8 -34 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="549" cy="313.2" rx="17" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 532 310.0 v -4 q 0 -4 17 -5 q 17 0 17 5 v 4 c 0 8 -34 8 -34 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="549" cy="306.0" rx="17" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 532 302.8 v -4 q 0 -4 17 -5 q 17 0 17 5 v 4 c 0 8 -34 8 -34 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="549" cy="298.8" rx="17" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+      </g>
+      <g id="granum-3" aria-label="granum 3">
+        <path d="M 553 390.0 v -4 q 0 -4 20 -5 q 20 0 20 5 v 4 c 0 8 -40 8 -40 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="573" cy="386.0" rx="20" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 553 382.8 v -4 q 0 -4 20 -5 q 20 0 20 5 v 4 c 0 8 -40 8 -40 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="573" cy="378.8" rx="20" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 553 375.6 v -4 q 0 -4 20 -5 q 20 0 20 5 v 4 c 0 8 -40 8 -40 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="573" cy="371.6" rx="20" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 553 368.4 v -4 q 0 -4 20 -5 q 20 0 20 5 v 4 c 0 8 -40 8 -40 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="573" cy="364.4" rx="20" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 553 361.2 v -4 q 0 -4 20 -5 q 20 0 20 5 v 4 c 0 8 -40 8 -40 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="573" cy="357.2" rx="20" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 553 354.0 v -4 q 0 -4 20 -5 q 20 0 20 5 v 4 c 0 8 -40 8 -40 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="573" cy="350.0" rx="20" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+        <path d="M 553 346.8 v -4 q 0 -4 20 -5 q 20 0 20 5 v 4 c 0 8 -40 8 -40 0 Z" fill="#486c33" stroke="#345529" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="573" cy="342.8" rx="20" ry="4.5" fill="#839e7d" stroke="#496749" stroke-width="0.6"/>
+      </g>
+      <path d="M 525 348 q 8 0 8 -12 M 523 381 q 19 -6 29 3" fill="none" stroke="#507549" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="501" y="418" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">Thylakoids</text>
+    </g>
+    <g id="photodamage-and-ros" aria-label="photodamage and ros">
+      <path d="M 589.0 327.0 L 592.1 335.6 L 600.3 331.7 L 596.4 339.9 L 605.0 343.0 L 596.4 346.1 L 600.3 354.3 L 592.1 350.4 L 589.0 359.0 L 585.9 350.4 L 577.7 354.3 L 581.6 346.1 L 573.0 343.0 L 581.6 339.9 L 577.7 331.7 L 585.9 335.6 Z" fill="#ff2444" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M603 373 Q625 375 637 364" fill="none" stroke="#18211d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+      <path d="M603 380 Q622 378 637 391" fill="none" stroke="#18211d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+      <text x="628" y="359" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">¹O₂</text>
+      <text x="631" y="417" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">H₂O₂</text>
+      <path d="M658 340 Q679 330 683 305" fill="none" stroke="#26372b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3" marker-end="url(#arrow-black)"/>
+      <text x="659" y="328" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#141519">?</text>
+    </g>
+  </g>
+  <g id="calcium-exchange-1" aria-label="calcium exchange 1">
+    <g id="bicat2-1" transform="translate(689 264) rotate(23) scale(1)" aria-label="bicat2 1">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#fdd04a" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#fdd04a" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <g id="eca-1" transform="translate(718 244) rotate(23) scale(1)" aria-label="eca 1">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#33bde9" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#33bde9" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <text x="655" y="300" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141519">Ca²⁺</text>
+    <text x="735" y="246" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141519">Ca²⁺</text>
+    <path d="M 694.5 251.1 l -2.0 4.6" fill="none" stroke="#18211d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 685.5 272.3 l -2.1 4.9" fill="none" stroke="#18211d" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+    <path d="M 712.5 256.9 l 2.0 -4.6" fill="none" stroke="#18211d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 721.5 235.7 l 2.1 -4.9" fill="none" stroke="#18211d" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+  </g>
+  <g id="calcium-exchange-2" aria-label="calcium exchange 2">
+    <g id="bicat2-2" transform="translate(741 284) rotate(35) scale(1)" aria-label="bicat2 2">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#fdd04a" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#fdd04a" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <g id="eca-2" transform="translate(770 274) rotate(35) scale(1)" aria-label="eca 2">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#33bde9" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#33bde9" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <text x="701" y="316" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141519">Ca²⁺</text>
+    <text x="785" y="273" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141519">Ca²⁺</text>
+    <path d="M 749.0 272.5 l -2.9 4.1" fill="none" stroke="#18211d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 735.8 291.4 l -3.0 4.3" fill="none" stroke="#18211d" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+    <path d="M 762.0 285.5 l 2.9 -4.1" fill="none" stroke="#18211d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 775.2 266.6 l 3.0 -4.3" fill="none" stroke="#18211d" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+  </g>
+  <g id="calcium-exchange-3" aria-label="calcium exchange 3">
+    <g id="bicat2-3" transform="translate(777 314) rotate(45) scale(1)" aria-label="bicat2 3">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#fdd04a" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#fdd04a" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <g id="eca-3" transform="translate(808 306) rotate(45) scale(1)" aria-label="eca 3">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#33bde9" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#33bde9" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <text x="735" y="342" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141519">Ca²⁺</text>
+    <text x="825" y="302" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141519">Ca²⁺</text>
+    <path d="M 786.9 304.1 l -3.5 3.5" fill="none" stroke="#18211d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 770.6 320.4 l -3.7 3.7" fill="none" stroke="#18211d" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+    <path d="M 798.1 315.9 l 3.5 -3.5" fill="none" stroke="#18211d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 814.4 299.6 l 3.7 -3.7" fill="none" stroke="#18211d" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+  </g>
+  <g id="calcium-exchange-4" aria-label="calcium exchange 4">
+    <g id="bicat2-4" transform="translate(810 351) rotate(60) scale(1)" aria-label="bicat2 4">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#fdd04a" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#fdd04a" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <g id="eca-4" transform="translate(841 350) rotate(60) scale(1)" aria-label="eca 4">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#33bde9" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#33bde9" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <text x="763" y="377" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141519">Ca²⁺</text>
+    <text x="850" y="340" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141519">Ca²⁺</text>
+    <path d="M 822.1 344.0 l -4.3 2.5" fill="none" stroke="#18211d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 802.2 355.5 l -4.6 2.7" fill="none" stroke="#18211d" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+    <path d="M 828.9 357.0 l 4.3 -2.5" fill="none" stroke="#18211d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 848.8 345.5 l 4.6 -2.7" fill="none" stroke="#18211d" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-black)"/>
+  </g>
+  <g id="possible-contact-site" aria-label="possible contact site">
+    <ellipse cx="700" cy="252" rx="35" ry="35" fill="none" stroke="#29332c" stroke-width="1.15"/>
+    <text x="697" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#141519">Contact site?</text>
+  </g>
+  <g id="cpa-inhibition" aria-label="cpa inhibition">
+    <path d="M 860 392 l -15 -20 M 839 377 l 13 -8" fill="none" stroke="#763898" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="845" y="412" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#67318c">CPA</text>
+  </g>
+  <g id="legend" aria-label="legend">
+    <text x="445" y="494" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">Legend:</text>
+    <path d="M 531.0 473.0 L 533.7 479.5 L 540.2 476.8 L 537.5 483.3 L 544.0 486.0 L 537.5 488.7 L 540.2 495.2 L 533.7 492.5 L 531.0 499.0 L 528.3 492.5 L 521.8 495.2 L 524.5 488.7 L 518.0 486.0 L 524.5 483.3 L 521.8 476.8 L 528.3 479.5 Z" fill="#ff2444" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="548" y="494" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">Photodamage</text>
+    <g id="legend-bicat2" transform="translate(681 487) rotate(0) scale(0.9)" aria-label="legend bicat2">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#fdd04a" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#fdd04a" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <text x="692" y="494" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">BICAT2</text>
+    <g id="legend-eca" transform="translate(776 487) rotate(0) scale(0.9)" aria-label="legend eca">
+      <path d="M -6 -8 Q 0 -11 6 -8 L 6 6 Q 5 10 0 10 Q -5 10 -6 6 Z" fill="#33bde9" stroke="#4d5952" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-8" rx="6" ry="2.4" fill="#33bde9" stroke="#4d5952" stroke-width="0.6"/>
+    </g>
+    <text x="787" y="494" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">ECA</text>
+  </g>
+  <g id="calcium-dynamics-heading" aria-label="calcium dynamics heading">
+    <text x="498" y="662" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141519">Calcium dynamics during high light exposure</text>
+  </g>
+  <g id="chloroplast-calcium-trace" aria-label="chloroplast calcium trace">
+    <rect x="144" y="721" width="29" height="190" fill="#e3e5e6"/>
+    <path d="M 145 865 H 359" fill="none" stroke="#8e9696" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 1"/>
+    <path d="M 144 722 V 912 H 358 M 140 726 l 4 -5 l 4 5 M 354 907 l 4 5 l -4 4" fill="none" stroke="#434948" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 145 864 C 156 864 163 870 171 868 Q 176 853 181 866 Q 185 870 205 870 C 225 872 237 864 251 846 C 272 820 279 789 309 769 C 324 759 335 754 359 756" fill="none" stroke="#161b19" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="250" y="938" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#141519">Chloroplast stroma</text>
+    <text x="135" y="842" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#141519" transform="rotate(-90 135 842)">[Ca²⁺]</text>
+    <text x="183" y="842" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#141519" transform="rotate(-90 183 842)">Initial spike</text>
+    <rect x="168" y="849" width="17" height="30" fill="none" stroke="#646d64" stroke-width="0.9"/>
+    <path d="M217 733 v-5 h155 v5" fill="none" stroke="#696d69" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="294" y="722" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#141519">Persistent increase</text>
+  </g>
+  <g id="er-calcium-trace" aria-label="er calcium trace">
+    <rect x="408" y="721" width="29" height="190" fill="#e3e5e6"/>
+    <path d="M 409 822 H 623" fill="none" stroke="#8e9696" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 1"/>
+    <path d="M 408 722 V 912 H 622 M 404 726 l 4 -5 l 4 5 M 618 907 l 4 5 l -4 4" fill="none" stroke="#434948" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 409 817 C 418 825 431 823 437 831 S 448 791 466 760 C 477 742 488 785 507 815 C 513 819 527 816 535 822 C 548 833 552 853 578 869 C 599 882 611 879 617 878" fill="none" stroke="#161b19" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="514" y="938" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#141519">Endoplasmic reticulum</text>
+  </g>
+  <g id="cytosol-nucleus-calcium-trace" aria-label="cytosol nucleus calcium trace">
+    <rect x="662" y="721" width="29" height="190" fill="#e3e5e6"/>
+    <path d="M 663 866 H 877" fill="none" stroke="#8e9696" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 1"/>
+    <path d="M 662 722 V 912 H 876 M 658 726 l 4 -5 l 4 5 M 872 907 l 4 5 l -4 4" fill="none" stroke="#434948" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 663 866 C 682 865 700 869 711 856 C 722 846 726 856 737 858 C 753 863 764 859 777 862 C 812 864 840 858 874 862" fill="none" stroke="#161b19" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="768" y="938" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#141519">Cytosol/Nucleus</text>
+  </g>
+<metadata id="biofigure-source-credit">{"source_title": "The burning glass effect of water droplets triggers a high light-induced calcium response in the chloroplast stroma", "original_creators": "Dominic Kuang, Shanna Romand, Anna S. Zvereva, Bianca Maria Orlando Marchesano, Matteo Grenzi, Stefano Buratti, Qun Yang, Ke Zheng, Dimitra Valadorou, Evelien Mylle, Zuzana Benedikty, Martin Trtílek, Maria Tenje, Cornelia Spetea, Daniël Van Damme, Bernhard Wurzinger, Markus Schwarzländer, Markus Teige, Alex Costa, Simon Stael", "source_journal": "Current Biology", "source_year": 2025, "source_doi": "https://doi.org/10.1016/j.cub.2025.04.065", "source_image": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225005627-fx1_lrg.jpg", "source_file_sha256": "bd0a78a53dff4bbcd09946dd99ee8855f8e20ae3d6435233490efee0e506b6ca", "adaptation": "BioFigure. Scientific subjects, annotations and relationships rebuilt as editable groups for figure study. Quantitative and structural limitations are described in the case review.", "reuse": "https://creativecommons.org/licenses/by/4.0/"}</metadata>
+</svg>

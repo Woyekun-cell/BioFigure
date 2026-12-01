@@ -1,0 +1,7 @@
+GA-024 · An organelle inset inside a liver silhouette / 肝脏轮廓中的细胞器放大
+Original graphical abstract: Shunxing Rong, Mingfeng Xia, Goncalo Vale, Simeng Wang, Chai-Wan Kim, Shili Li, Jeffrey G. McDonald, Arun Radhakrishnan, Jay D. Horton, Cell Metabolism (2024).
+Article: https://doi.org/10.1016/j.cmet.2024.01.011
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S1550413124000111-fx1_lrg.jpg
+License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。

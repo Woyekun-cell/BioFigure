@@ -375,6 +375,32 @@ function fillDetail(row) {
       sources.append(" · ",publisherLink(ref.license,"CC "+license+" 4.0"));
     }
     source.replaceChildren(node("h3","",text().source),credit,sources);
+    if(row.editable){
+      const vector=row.editable;
+      const zh=lang==="zh";
+      const links=node("p");
+      const preview=publisherLink(vector.review||vector.svg,zh?"预览审核版":"Preview review version");
+      const download=node("a","",vector.kind==="mixed"
+        ? (zh?"下载含原始观测图层的 SVG":"Download editable SVG with original image fields")
+        : (zh?"下载可编辑 SVG":"Download editable SVG"));
+      download.href=vector.svg;
+      download.download=row.id+".svg";
+      links.append(preview," · ",download);
+      if(vector.pptx){
+        const deck=node("a","",zh?"下载可编辑 PPTX":"Download editable PPTX");
+        deck.href=vector.pptx;
+        deck.download=row.id+".pptx";
+        links.append(" · ",deck);
+      }
+      if(vector.drawio){
+        const sourceFile=node("a","",zh?"下载 draw.io 源文件":"Download draw.io source");
+        sourceFile.href=vector.drawio;
+        sourceFile.download=row.id+".drawio";
+        links.append(" · ",sourceFile);
+      }
+      links.append(" · ",publisherLink(vector.attribution,zh?"署名与改编说明":"Attribution and changes"));
+      source.append(links);
+    }
   }
   const data=row.resources.data;
   $("data-title").textContent=data.length&&data.every(item=>item.origin==="synthetic")?

@@ -1,0 +1,8 @@
+GA-017 · Two lineage-tracing tracks for plant regeneration / 植物再生的两条示踪轨道
+Original graphical abstract: Xinyue Lu, Qiyan Zhang, Zejia Wang, Xuanzhi Cheng, Huiru Yan, Shuyi Cai, Huawei Zhang, Qikun Liu, Developmental Cell (2025).
+Article: https://doi.org/10.1016/j.devcel.2024.10.023
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S1534580724006634-fx1_lrg.jpg
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。
+Original raster fields retained: 3. Each retained original observation (photograph, micrograph or published data plot) is a separate movable image object.

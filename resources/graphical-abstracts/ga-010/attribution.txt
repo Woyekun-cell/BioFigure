@@ -1,0 +1,7 @@
+GA-010 · Hormone gradients across scales / 激素梯度与跨尺度对照
+Original graphical abstract: Daniel R. Hochbaum, Lauren Hulshof, Amanda Urke, Wengang Wang, Alexandra C. Dubinsky, Hannah C. Farnsworth, Richard Hakim, Sherry Lin, Giona Kleinberg, Keiramarie Robertson, Canaria Park, Alyssa Solberg, Yechan Yang, Caroline Baynard, Naeem M. Nadaf, Celia C. Beron, Allison E. Girasole, Lynne Chantranupong, Marissa D. Cortopassi, Shannon Prouty, Ludwig Geistlinger, Alexander S. Banks, Thomas S. Scanlan, Sandeep Robert Datta, Michael E. Greenberg, Gabriella L. Boulting, Evan Z. Macosko, Bernardo L. Sabatini, Cell (2024).
+Article: https://doi.org/10.1016/j.cell.2024.07.041
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S0092867424008353-fx1_lrg.jpg
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。

@@ -1,0 +1,7 @@
+GA-006 · A focused droplet and the chloroplast response / 水滴聚光与叶绿体响应
+Original graphical abstract: Dominic Kuang, Shanna Romand, Anna S. Zvereva, Bianca Maria Orlando Marchesano, Matteo Grenzi, Stefano Buratti, Qun Yang, Ke Zheng, Dimitra Valadorou, Evelien Mylle, Zuzana Benedikty, Martin Trtílek, Maria Tenje, Cornelia Spetea, Daniël Van Damme, Bernhard Wurzinger, Markus Schwarzländer, Markus Teige, Alex Costa, Simon Stael, Current Biology (2025).
+Article: https://doi.org/10.1016/j.cub.2025.04.065
+Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S0960982225005627-fx1_lrg.jpg
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。
