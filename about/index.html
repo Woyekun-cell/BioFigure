@@ -128,7 +128,7 @@ p,h1,h2,h3 { margin: 0; }
 .pill.primary:hover { background: #ecf3ff; }
 .pill.secondary { color: #edf3ff; background: #192446; border-color: #4c5e8a; }
 .pill.secondary:hover { background: #253759; }
-.pill:active, .motion-toggle:active { transform: translateY(2px); }
+.pill:active, .next-section:active { transform: translateY(2px); }
 .constellation { position: absolute; inset: 0; pointer-events: none; }
 .orbit-card {
   position: absolute;
@@ -145,13 +145,13 @@ p,h1,h2,h3 { margin: 0; }
   pointer-events: auto;
   box-shadow: 0 18px 38px #060d1c95;
 }
-.orbit-card.heatmap { left: max(3%, calc((100% - 1340px) / 2)); top: 19%; --angle: -8deg; }
-.orbit-card.synteny { right: max(3%, calc((100% - 1340px) / 2)); top: 15%; --angle: 8deg; width: clamp(152px,16vw,235px); }
-.orbit-card.hic { right: max(9%, calc((100% - 1160px) / 2)); bottom: 9%; --angle: -6deg; width: clamp(158px,17vw,245px); }
+.orbit-card.sankey { left: max(3%, calc((100% - 1340px) / 2)); top: 19%; --angle: -8deg; }
+.orbit-card.ridges { right: max(3%, calc((100% - 1340px) / 2)); top: 15%; --angle: 8deg; width: clamp(152px,16vw,235px); }
+.orbit-card.network { right: max(9%, calc((100% - 1160px) / 2)); bottom: 9%; --angle: -6deg; width: clamp(158px,17vw,245px); }
 .orbit-card img { width: 100%; aspect-ratio: 1.65; object-fit: contain; background: #fff; border-radius: 6px; }
 .orbit-card>span { min-height: 34px; padding: 5px 2px 1px; display: flex; align-items: center; justify-content: space-between; gap: 5px; font-size: 15px; font-weight: 650; }
 .orbit-card:hover, .orbit-card:focus-visible { z-index: 2; transform: translateY(-8px) rotate(0); box-shadow: 0 0 35px #81adfa66; }
-.motion-toggle {
+.next-section {
   position: absolute;
   right: max(18px, 5%);
   bottom: 18px;
@@ -162,7 +162,8 @@ p,h1,h2,h3 { margin: 0; }
   border: 1px solid #516792;
   background: #192542;
 }
-.motion-toggle[hidden] { display: none; }
+.next-section { display: grid; place-items: center; font-size: 22px; }
+.next-section:hover { background: #253759; }
 
 .process { background: var(--paper); padding-block: clamp(52px,7vw,100px); border-bottom: 1px solid var(--line); }
 .process-intro, .examples-head { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,.75fr); align-items: end; gap: 20px clamp(25px,6vw,75px); }
@@ -220,9 +221,9 @@ h2 { font-size: clamp(34px,4.7vw,68px); line-height: 1.04; letter-spacing: -.05e
 .figure-links a { display: flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
 
 @media(max-width:1190px) {
-  .orbit-card.heatmap { top: 20%; left: 3%; }
-  .orbit-card.synteny { top: 15%; right: 3%; }
-  .orbit-card.hic { right: 6%; bottom: 8%; }
+  .orbit-card.sankey { top: 20%; left: 3%; }
+  .orbit-card.ridges { top: 15%; right: 3%; }
+  .orbit-card.network { right: 6%; bottom: 8%; }
 }
 @media(max-width:1080px) {
   .observatory { min-height: 0; padding: 76px 20px 64px; }
@@ -231,7 +232,7 @@ h2 { font-size: clamp(34px,4.7vw,68px); line-height: 1.04; letter-spacing: -.05e
   .constellation .orbit-card { position: relative; inset: auto; width: auto; --angle: 0deg; }
   .orbit { top: 38%; }
   .orbit-two { top: 20%; }
-  .motion-toggle { right: 17px; bottom: 10px; }
+  .next-section { right: 17px; bottom: 10px; }
 }
 @media(max-width:700px) {
   .nav { grid-template-columns: 1fr auto; gap: 10px; min-height: 61px; }
@@ -444,8 +445,7 @@ h2,h3 { text-wrap: balance; }
 .workspace-visual img { width: 100%; border-radius: 6px; border: 1px solid #c8d5ef; }
 .questions .steps { margin-top: 24px; }
 .questions { background: #fff; }
-.section-enter { animation: section-up .36s var(--ease) both; }
-@keyframes section-up { from { opacity: .72; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
 @media (max-width:960px) {
   .nav { grid-template-columns: 1fr auto; gap: 10px; }
   .nav nav { display: none; }
@@ -469,7 +469,7 @@ h2,h3 { text-wrap: balance; }
 }
 @media (prefers-reduced-motion:reduce) {
   .workspace-visual::before { transition: none; }
-  .section-enter { animation: none; }
+
 }
 
 #workflow { padding-block: clamp(34px,4.1vw,58px); }
@@ -556,7 +556,41 @@ h2,h3 { text-wrap: balance; }
   .reference-card:hover,.reference-card:focus-visible,.cp-actions button:active { transform: none; }
 }
 
+
+@media (prefers-reduced-motion:no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-image-pair(root), ::view-transition-image-pair(content) { isolation: isolate; }
+  ::view-transition-old(*), ::view-transition-new(*) { mix-blend-mode: plus-lighter; }
+  /* Dissolve the two snapshots in place, including sections of different heights. */
+  ::view-transition-group(*) { animation-duration: 230ms; animation-timing-function: ease-out; }
+  ::view-transition-old(root), ::view-transition-old(content) { animation: bf-out 230ms ease-in-out both; }
+  ::view-transition-new(root), ::view-transition-new(content) { animation: bf-in 230ms ease-in-out both; }
+  html[data-fade="panel"] { view-transition-name: none; }
+  html[data-fade="panel"] [data-fade-panel] { view-transition-name: content; }
+  .setup-panel:not([hidden]), .trace:not([hidden]), .cp-detail:not([hidden]) { animation: none; }
+
+  @keyframes bf-in { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes bf-out { from { opacity: 1; } to { opacity: 0; } }
+
+}
+html[data-fade="page"] { scroll-behavior: auto; }
+
+@media screen and (prefers-reduced-motion:no-preference) {
+  main > section:not(.observatory) > *,
+  .observatory > :is(.hero-content,.constellation,#stars) {
+    opacity: var(--chapter-opacity, 1);
+    transition: opacity var(--scroll-fade-lag, 0ms) linear;
+  }
+  main > section > :has(:focus-visible) { opacity: 1; }
+}
+.build-gallery { padding-block:clamp(36px,5vw,68px);background:#101a36;color:#edf3ff;border-bottom:1px solid #435575; }
+.build-gallery h2 {font-size:clamp(30px,3.7vw,52px);line-height:1.15;letter-spacing:-.045em;}
+.build-gallery .plain {color:#bcd5ff}.build-gallery .build-tabs {grid-template-columns:repeat(2,max-content);width:fit-content}
+.build-gallery .setup-wrap > p,.build-gallery .setup-panel > p {margin:14px 0;color:#d0dced}
+.build-gallery .setup-panel {min-height:0}
 </style>
+<link rel="stylesheet" href="assets/library-demo.css">
+<script src="assets/library-demo.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-zh="跳到正文">Skip to content</a>
@@ -585,21 +619,22 @@ h2,h3 { text-wrap: balance; }
       <p class="hero-description" data-zh="给 BioFigure 一张数据表和一个研究问题。让你的 Agent 帮你选图、审图，留下可编辑的代码和绘图数据。">Start with a question and a data table. Leave with a reviewed figure, editable code, and the data used to draw it.</p>
       <div class="hero-actions">
         <a class="pill primary" href="#workflow" data-zh="看出图流程 ↓">See the workflow ↓</a>
-        <a class="pill secondary" href="https://woyekun-cell.github.io/BioFigure/" data-zh="打开图廊 ↗">Open the gallery ↗</a>
+        <a class="pill secondary" href="../" data-zh="打开图廊 ↗">Open the gallery ↗</a>
       </div>
     </div>
     <div class="constellation">
-      <a class="orbit-card heatmap" href="https://woyekun-cell.github.io/BioFigure/?figure=2f5e88faafd10e05a255" data-figure="heatmap" aria-label="Inspect Semicircular multitrack heatmap" data-label-zh="查看半环多轨热图">
-        <img src="assets/heatmap.webp" width="3242" height="2090" alt=""><span><span data-zh="多轨热图">Heatmap</span><b aria-hidden="true">↗</b></span>
+      <a class="orbit-card sankey" href="../?figure=8ffc913c085269fad822" data-figure="sankey" aria-label="Inspect Gradient Sankey diagram" data-label-zh="查看渐变桑基图">
+        <img src="../assets/8ffc913c085269fad822-preview.webp" width="720" height="540" alt=""><span><span data-zh="桑基图">Sankey diagram</span><b aria-hidden="true">↗</b></span>
       </a>
-      <a class="orbit-card synteny" href="https://woyekun-cell.github.io/BioFigure/?figure=cfee44dad91e33156eb1" data-figure="synteny" aria-label="Inspect Multi-track synteny with a detailed view" data-label-zh="查看多轨共线性与局部放大">
-        <img src="assets/synteny.webp" width="2881" height="2299" alt=""><span><span data-zh="基因组共线性">Genomic synteny</span><b aria-hidden="true">↗</b></span>
+      <a class="orbit-card ridges" href="../?figure=d85ef6ef72c55008f7e4" data-figure="ridges" aria-label="Inspect Gradient-filled ridgelines" data-label-zh="查看渐变色山峦图">
+        <img src="../assets/d85ef6ef72c55008f7e4-preview.webp" width="581" height="540" alt=""><span><span data-zh="山峦图">Ridgelines</span><b aria-hidden="true">↗</b></span>
       </a>
-      <a class="orbit-card hic" href="https://woyekun-cell.github.io/BioFigure/?figure=5733d1858b9d509cb309" data-figure="hic" aria-label="Inspect Hi-C contact map and multi-omics tracks" data-label-zh="查看Hi-C 接触图与多组学轨道">
-        <img src="assets/hic.webp" width="2881" height="1763" alt=""><span><span data-zh="Hi-C 与多组学">Hi-C & multi-omics</span><b aria-hidden="true">↗</b></span>
+      <a class="orbit-card sunburst" href="../?figure=89ecc517d710b5c10c7d" data-figure="89ecc517d710b5c10c7d" aria-label="Inspect the seven-level sunburst" data-label-zh="查看七层旭日图"><img src="../assets/89ecc517d710b5c10c7d-preview.webp" width="682" height="540" alt="" ><span><span data-zh="七层旭日图">Seven-level sunburst</span><b aria-hidden="true">↗</b></span></a>
+      <a class="orbit-card network" href="../?figure=babb14f7792a2df2a7e4" data-figure="network" aria-label="Inspect Fungal co-occurrence networks" data-label-zh="查看真菌共现网络">
+        <img src="../assets/babb14f7792a2df2a7e4-preview.webp" width="740" height="335" alt=""><span><span data-zh="共现网络">Co-occurrence networks</span><b aria-hidden="true">↗</b></span>
       </a>
     </div>
-    <button type="button" id="motion-toggle" class="motion-toggle" aria-label="Pause animation" title="Pause animation"><span aria-hidden="true">Ⅱ</span></button>
+    <a class="next-section" href="#routes" aria-label="Explore how to get started" data-label-zh="向下浏览，从这里开始"><span aria-hidden="true">↓</span></a>
   </section>
 
     <section class="routes wrap" id="routes" aria-labelledby="routes-title">
@@ -608,9 +643,9 @@ h2,h3 { text-wrap: balance; }
       <p data-zh="BioFigure 是给编程 Agent 用的开源科研绘图 Skill。可以从数据、参考构图或论文面板开始。">BioFigure is an open-source figure design skill for coding agents. Start from data, a reference layout, or a specific paper panel.</p>
     </header>
     <div class="route-grid">
-      <article><img src="assets/heatmap.webp" width="3242" height="2090" loading="lazy" alt=""><h3 data-zh="从自己的数据出发">Draw from your data</h3><p data-zh="提供数据表和研究问题。先核对实验单位、比较方向和配对关系，再选择图型和统计表达。">Bring a table and a research question. Check the experimental unit, comparison direction and pairing before choosing the plot.</p><a class="plain" href="#workflow" data-zh="看出图流程 ↓">See the workflow ↓</a></article>
-      <article><img src="assets/synteny.webp" width="2881" height="2299" loading="lazy" alt=""><h3 data-zh="借鉴一张好图">Adapt a reference</h3><p data-zh="只借符合新数据的设计。可以把第一张的面板结构和第二张的数据图层组合起来。">Borrow what fits the new data. Combine the panel layout from one reference with a point layer from another.</p><a class="plain" href="#local" data-zh="看多图参考 ↓">See reference selection ↓</a></article>
-      <article><img src="assets/hic.webp" width="2881" height="1763" loading="lazy" alt=""><h3 data-zh="复画指定论文面板">Reproduce a paper panel</h3><p data-zh="指定图号和面板。核对原图、可取得的源代码和数据，再确定能复画到什么程度。">Name the figure and panel. Check what the available image, code and data support before making a reproduction claim.</p><a class="plain" href="#examples" data-zh="看图例来源 ↓">Explore case sources ↓</a></article>
+      <article><img src="../assets/32f118ca4be61a204966-preview.webp" width="740" height="378" alt="GWAS Manhattan plot" data-alt-zh="GWAS曼哈顿图" loading="lazy"><h3 data-zh="从自己的数据出发">Draw from your data</h3><p data-zh="提供数据表和研究问题。先核对实验单位、比较方向和配对关系，再选择图型和统计表达。">Bring a table and a research question. Check the experimental unit, comparison direction and pairing before choosing the plot.</p><a class="plain" href="#workflow" data-zh="看出图流程 ↓">See the workflow ↓</a></article>
+      <article><img src="../assets/93152615550feaee7a43-preview.webp" width="704" height="540" alt="Ternary density and group plot" data-alt-zh="三元密度与分组图" loading="lazy"><h3 data-zh="借鉴一张好图">Adapt a reference</h3><p data-zh="只借符合新数据的设计。可以把第一张的面板结构和第二张的数据图层组合起来。">Borrow what fits the new data. Combine the panel layout from one reference with a point layer from another.</p><a class="plain" href="#local" data-zh="看多图参考 ↓">See reference selection ↓</a></article>
+      <article><img src="../assets/2d16e88eab0c0018c565-preview.webp" width="633" height="540" alt="Radial protein dendrogram with half violins, composition and prevalence" data-alt-zh="环形蛋白聚类树与半小提琴、组成及比例点环" loading="lazy"><h3 data-zh="复画指定论文面板">Reproduce a paper panel</h3><p data-zh="指定图号和面板。核对原图、可取得的源代码和数据，再确定能复画到什么程度。">Name the figure and panel. Check what the available image, code and data support before making a reproduction claim.</p><a class="plain" href="#examples" data-zh="看图例来源 ↓">Explore case sources ↓</a></article>
     </div>
   </section>
 
@@ -691,7 +726,7 @@ h2,h3 { text-wrap: balance; }
 
 
 <section class="examples wrap" id="examples">
-    <header class="examples-head"><h2 data-zh="打开一张图，找到它的代码和数据。">Open a figure.<br>See what made it.</h2><a class="plain" href="https://woyekun-cell.github.io/BioFigure/" data-zh="浏览完整图廊 ↗">Browse the full gallery ↗</a></header>
+    <header class="examples-head"><h2 data-zh="打开一张图，找到它的代码和数据。">Open a figure.<br>See what made it.</h2><a class="plain" href="../" data-zh="浏览完整图廊 ↗">Browse the full gallery ↗</a></header>
     <div class="plates">
       <article class="plate">
         <a href="https://woyekun-cell.github.io/BioFigure/?figure=2f5e88faafd10e05a255" data-figure="heatmap" class="plate-art" aria-label="Inspect Semicircular multitrack heatmap" data-label-zh="查看半环多轨热图">
@@ -718,7 +753,7 @@ h2,h3 { text-wrap: balance; }
     <div class="wrap">
       <div class="feature-lead">
         <h2 id="local-title" data-zh="参考、反馈与复用">References, feedback and reuse.</h2>
-        <a class="plain" href="#setup" data-zh="安装本地图廊 ↓">Set up the local gallery ↓</a>
+        <a class="plain" href="#build-gallery" data-zh="构建自己的本地图廊 ↓">Build your local gallery ↓</a>
       </div>
       <div class="workspace-visual">
         <div class="features">
@@ -727,12 +762,12 @@ h2,h3 { text-wrap: balance; }
           <article><h3 data-zh="个人图库">Keep a private gallery</h3><p data-zh="在本机导入、收藏和继续改图。多个 Agent 可共用个人档案。">Import, save and revise figures locally. Your agents can share the same local profile.</p></article>
         </div>
         <div class="reference-pair" role="group" aria-label="Example reference figures" data-label-zh="参考图示例">
-          <a class="reference-card" data-figure="synteny" href="https://woyekun-cell.github.io/BioFigure/?figure=cfee44dad91e33156eb1" aria-label="View the layout example" data-label-zh="查看布局示例">
-            <img src="assets/synteny.webp" width="2881" height="2299" alt="" loading="lazy">
+          <a class="reference-card" data-figure="7e430281eaceb4ee6d24" href="../?figure=7e430281eaceb4ee6d24" aria-label="View the layout example" data-label-zh="查看布局示例">
+            <img src="../assets/7e430281eaceb4ee6d24-preview.webp" width="740" height="419" alt="UpSet intersection plot" data-alt-zh="UpSet 交集图" loading="lazy">
             <strong data-zh="借鉴布局">Borrow a layout</strong><span aria-hidden="true">↗</span>
           </a>
-          <a class="reference-card" data-figure="heatmap" href="https://woyekun-cell.github.io/BioFigure/?figure=2f5e88faafd10e05a255" aria-label="View the plot-layer example" data-label-zh="查看图层示例">
-            <img src="assets/heatmap.webp" width="3242" height="2090" alt="" loading="lazy">
+          <a class="reference-card" data-figure="494558b26a214519839a" href="../?figure=494558b26a214519839a" aria-label="View the plot-layer example" data-label-zh="查看图层示例">
+            <img src="../assets/494558b26a214519839a-preview.webp" width="740" height="481" alt="Violin, box and beeswarm plot" data-alt-zh="小提琴、箱线与蜂群" loading="lazy">
             <strong data-zh="借鉴图层">Borrow a layer</strong><span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -740,6 +775,34 @@ h2,h3 { text-wrap: balance; }
     </div>
   </section>
 
+  <section id="build-gallery" class="build-gallery" aria-labelledby="build-heading"><div class="wrap setup-wrap">
+<header class="feature-lead"><h2 id="build-heading" data-zh="打造你的个人 AI 科研绘图助手">Build your personal AI figure assistant</h2><a class="plain" href="#setup" data-zh="获取 BioFigure ↓">Get BioFigure ↓</a></header>
+<p class="library-pitch" data-zh="从自己的图库开始。收藏你喜欢的图，告诉助手哪一处值得借鉴。">Start with your own gallery. Save figures you like and tell your assistant what to borrow.</p>
+<div class="library-showcase" id="library-showcase">
+  <div class="library-controls">
+    <button type="button" data-mode="overview" aria-pressed="true" data-zh="图库实景">Gallery view</button>
+    <button type="button" data-mode="star" aria-pressed="false" data-zh="星标收藏">Star</button>
+    <button type="button" data-mode="compare" aria-pressed="false" data-zh="并排对比">Compare</button>
+    <button type="button" data-mode="import" aria-pressed="false" data-zh="导入图卡">Import</button>
+    <button type="button" data-mode="manage" aria-pressed="false" data-zh="管理图卡">Manage</button>
+  </div>
+  <div class="library-surface">
+    <img id="library-screen" src="assets/library-en.webp" width="1254" height="615" alt="Local BioFigure gallery with star, comparison and import controls" data-alt-zh="本机 BioFigure 图库，含星标、对比和导入控件" loading="lazy">
+    <div id="library-workbench" hidden>
+      <div class="library-tools"><p id="library-hint"></p><button id="library-action" type="button" hidden></button></div>
+      <div id="library-figures"></div>
+      <p role="status" id="library-status"></p>
+    </div>
+  </div>
+</div>
+
+<div class="library-feedback">
+  <blockquote data-zh="“下次画云雨图，也把每个样本的点保留下来。”">“Next time you draw a raincloud plot, keep the individual sample points.”</blockquote>
+  <p data-zh="你来定审美。绘图时，助手可通过 BioFigure CLI 在后台整理参考图和修图反馈。下次画同类图时，它可以读回你的偏好，再按这次的数据决定怎么画。">You set the style. While you work, your assistant can use the BioFigure CLI to organize references and feedback in the background. For the next plot of the same kind, it can look up your preferences and apply what fits the data.</p>
+</div>
+<h3 class="library-install-title" data-zh="建立你的本地图廊">Set up your local gallery</h3>
+<p data-zh="在下载好的 BioFigure 文件夹打开终端。启动命令会准备 Python 环境，并在浏览器打开你的图库。首次启动需要联网。">Open a terminal in your downloaded BioFigure folder. The launcher prepares Python and opens your gallery in the browser. The first launch needs an internet connection.</p>
+<div class="setup-tabs build-tabs" role="tablist" aria-label="Gallery commands by platform" data-label-zh="按平台查看图库命令"><button type="button" role="tab" id="build-tab-mac" aria-controls="build-panel-mac" aria-selected="true" tabindex="0">macOS / Linux</button><button type="button" role="tab" id="build-tab-win" aria-controls="build-panel-win" aria-selected="false" tabindex="-1">Windows</button></div><div role="tabpanel" class="setup-panel" id="build-panel-mac" aria-labelledby="build-tab-mac"><div class="snippet"><div class="snippet-head"><h4 data-zh="启动本地图廊">Start the local gallery</h4><button type="button" data-copy="gallery-mac-start" data-zh="复制命令">Copy</button></div><pre tabindex="0"><code id="gallery-mac-start">sh biofigure/bin/gallery-local --open</code></pre><p class="copy-status" role="status"></p></div><p data-zh="保持图库运行，在同一文件夹另开终端。把 my-figure.png 换成自己的图片路径，导入后刷新图库。">Keep the gallery running and open a second terminal in the same folder. Replace my-figure.png with your image path, then refresh the gallery after importing.</p><div class="snippet"><div class="snippet-head"><h4 data-zh="导入自己的第一张图">Add your first figure</h4><button type="button" data-copy="gallery-mac-import" data-zh="复制命令">Copy</button></div><pre tabindex="0"><code id="gallery-mac-import">./.biofigure-gallery-venv/bin/python biofigure/bin/biofigure gallery import &quot;my-figure.png&quot;</code></pre><p class="copy-status" role="status"></p></div></div><div role="tabpanel" class="setup-panel" id="build-panel-win" aria-labelledby="build-tab-win" hidden><div class="snippet"><div class="snippet-head"><h4 data-zh="启动本地图廊">Start the local gallery</h4><button type="button" data-copy="gallery-win-start" data-zh="复制命令">Copy</button></div><pre tabindex="0"><code id="gallery-win-start">.\Open BioFigure.cmd</code></pre><p class="copy-status" role="status"></p></div><p data-zh="保持图库运行，在同一文件夹另开终端。把 my-figure.png 换成自己的图片路径，导入后刷新图库。">Keep the gallery running and open a second terminal in the same folder. Replace my-figure.png with your image path, then refresh the gallery after importing.</p><div class="snippet"><div class="snippet-head"><h4 data-zh="导入自己的第一张图">Add your first figure</h4><button type="button" data-copy="gallery-win-import" data-zh="复制命令">Copy</button></div><pre tabindex="0"><code id="gallery-win-import">.\.biofigure-gallery-venv\Scripts\python.exe .\biofigure\bin\biofigure gallery import &quot;my-figure.png&quot;</code></pre><p class="copy-status" role="status"></p></div></div></div></section>
   <section class="setup" id="setup" aria-labelledby="setup-title">
     <div class="wrap setup-wrap">
       <h2 id="setup-title" data-zh="安装 BioFigure">Set up BioFigure.</h2>
@@ -780,7 +843,7 @@ if ($LASTEXITCODE -eq 0) {
         </div>
       </div>
       <div id="setup-panel-cli" class="setup-panel" role="tabpanel" aria-labelledby="setup-tab-cli" hidden>
-        <h3 data-zh="从终端使用 BioFigure">Use BioFigure from the terminal</h3>
+        <h3 data-zh="从终端使用 BioFigure">Use BioFigure from the terminal</h3><a class="plain" href="#build-gallery" data-zh="构建个人图库与导入图片 ↑">Build a local gallery and import figures ↑</a>
         <p data-zh="在仓库根目录运行。第一条验证命令，后两条查看时序图偏好和反馈队列。">Run from the repository root. Check the CLI, look up time-series preferences, or inspect the feedback queue.</p>
         <div class="snippet">
           <div class="snippet-head"><h4 data-zh="macOS／Linux">macOS / Linux</h4><button type="button" data-copy="cli-shell" data-zh="复制命令">Copy</button></div>
@@ -866,7 +929,7 @@ if (-not (Test-Path (Join-Path $skillsDir 'biofigure'))) {
 <footer class="wrap footer">
   <a class="brand" href="#main"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BioFigure</a>
   <a href="#setup" data-zh="安装">Install</a>
-  <a href="https://woyekun-cell.github.io/BioFigure/" data-zh="图廊 ↗">Gallery ↗</a>
+  <a href="../" data-zh="图廊 ↗">Gallery ↗</a>
   <a href="https://github.com/Woyekun-cell/BioFigure">GitHub ↗</a>
 </footer>
 
@@ -881,6 +944,37 @@ if (-not (Test-Path (Join-Path $skillsDir 'biofigure'))) {
 
 const siteRoot = "https://woyekun-cell.github.io/BioFigure/";
 const figures = {
+"89ecc517d710b5c10c7d": {"name": "Seven-level hierarchical sunburst", "zh": "七层层级旭日图", "id": "89ecc517d710b5c10c7d", "image": "../assets/89ecc517d710b5c10c7d.webp", "about": "Seven concentric rings show nested groups in the moonBook acs dataset.", "aboutZh": "七层同心环展示 moonBook 的 acs 数据集中逐层细分的组别。", "codeUrl": "resources/89ecc517d710b5c10c7d/code/render.R", "dataUrl": "resources/89ecc517d710b5c10c7d/data/input.csv"}, "7e430281eaceb4ee6d24": {"name": "UpSet intersection plot", "zh": "UpSet 交集图", "id": "7e430281eaceb4ee6d24", "image": "../assets/7e430281eaceb4ee6d24.webp", "about": "Nine bars show the displayed chromatin-loop intersections. A dot matrix connects the participating stages, and side bars summarize the complete intersection table.", "aboutZh": "上方九根柱表示出版图展示的染色质环交集。点阵连接参与阶段，侧柱按完整交集表汇总。", "codeUrl": "resources/7e430281eaceb4ee6d24/code/draw_figure.R", "dataUrl": "resources/7e430281eaceb4ee6d24/data/maziak-fig1g-intersections.csv"}, "494558b26a214519839a": {"name": "Violin, box and beeswarm plot", "zh": "小提琴、箱线与蜂群", "id": "494558b26a214519839a", "image": "../assets/494558b26a214519839a.webp", "about": "The figure uses simulated data. Combines distributions, observations and summary statistics.", "aboutZh": "图中使用模拟数据。结合分布形态、观测点和统计摘要。", "codeUrl": "resources/494558b26a214519839a/code/generate_batch20.R", "dataUrl": "resources/494558b26a214519839a/data/07_violin_dotplot.csv"},
+  "sankey": {
+    "name": "Gradient Sankey diagram",
+    "zh": "渐变桑基图",
+    "id": "8ffc913c085269fad822",
+    "image": "../assets/8ffc913c085269fad822.webp",
+    "about": "Simulated data. Flow colors transition between their source and destination.",
+    "aboutZh": "模拟数据。连带颜色随来源和去向过渡。",
+    "codeUrl": "resources/8ffc913c085269fad822/code/draw_gradient_sankey.R",
+    "dataUrl": "resources/8ffc913c085269fad822/data/sankey-links.csv"
+  },
+  "ridges": {
+    "name": "Gradient-filled ridgelines",
+    "zh": "渐变色山峦图",
+    "id": "d85ef6ef72c55008f7e4",
+    "image": "../assets/d85ef6ef72c55008f7e4.webp",
+    "about": "Three dimensions share topic rows. Position encodes global percentile and gradients encode standardized raw scores, using public data for 10,006 communities from Waller and Anderson.",
+    "aboutZh": "三个指标共享主题分组。横轴表示全局百分位，渐变色表示原始分数的全局标准化值。使用 Waller 与 Anderson 公开的 10,006 个社区数据。",
+    "codeUrl": "resources/d85ef6ef72c55008f7e4/code/draw_figure.R",
+    "dataUrl": "https://raw.githubusercontent.com/CSSLab/social-dimensions/93a0ac41dfe454e3c71124470a8254ca30cb33a3/data/figure_data/fig_2.csv"
+  },
+  "network": {
+    "name": "Fungal co-occurrence networks",
+    "zh": "真菌共现网络",
+    "id": "babb14f7792a2df2a7e4",
+    "image": "../assets/babb14f7792a2df2a7e4.webp",
+    "about": "Simulated topology for two habitat networks. Node area reflects degree, fills encode fungal phylum, and red/green curves encode edge sign. Layout inspired by Ma et al., Fig. 4A/B.",
+    "aboutZh": "用模拟拓扑展示根际土壤与根内生圈的共现网络。节点面积按度数缩放，填色区分真菌门，红绿曲线区分正负边。参考 Ma 等 Fig. 4A/B。",
+    "codeUrl": "resources/babb14f7792a2df2a7e4/code/draw_figure.R",
+    "dataUrl": "resources/babb14f7792a2df2a7e4/data/sim-nodes.csv"
+  },
   "heatmap": {
     "key": "heatmap",
     "name": "Semicircular multitrack heatmap",
@@ -945,11 +1039,9 @@ const translations = [
 const hero = document.querySelector(".observatory");
 const canvas = document.getElementById("stars");
 const context = canvas.getContext("2d");
-const toggle = document.getElementById("motion-toggle");
 const reduce = matchMedia("(prefers-reduced-motion: reduce)");
 const hoverMotion = matchMedia("(hover: hover) and (pointer: fine)");
 let chinese = false;
-let paused = false;
 let onScreen = false;
 let request = 0;
 let width = 0;
@@ -968,15 +1060,14 @@ function updateDialog() {
   if (!currentFigure) return;
   const title = chinese ? currentFigure.zh : currentFigure.name;
   document.getElementById("figure-title").textContent = title;
-  if (sample.getAttribute("src") !== "assets/" + currentFigure.key + ".webp") {
-    sample.src = "assets/" + currentFigure.key + ".webp";
-  }
+  const image = currentFigure.image || "assets/" + currentFigure.key + ".webp";
+  if (sample.getAttribute("src") !== image) sample.src = image;
   sample.alt = title;
   document.getElementById("figure-about").textContent = chinese ? currentFigure.aboutZh : currentFigure.about;
   const resources = siteRoot + "resources/" + currentFigure.id + "/";
-  document.getElementById("figure-code").href = resources + "code/" + currentFigure.code;
-  document.getElementById("figure-data").href = resources + "data/" + currentFigure.data;
-  document.getElementById("figure-source").href = siteRoot + "?figure=" + currentFigure.id;
+  document.getElementById("figure-code").href = currentFigure.codeUrl ? new URL(currentFigure.codeUrl, siteRoot).href : resources + "code/" + currentFigure.code;
+  document.getElementById("figure-data").href = currentFigure.dataUrl ? new URL(currentFigure.dataUrl, siteRoot).href : resources + "data/" + currentFigure.data;
+  document.getElementById("figure-source").href = "../?figure=" + currentFigure.id;
 }
 
 function setLanguage(zh) {
@@ -992,16 +1083,8 @@ function setLanguage(zh) {
     else item.element.innerHTML = item.en;
   }
   updateDialog();
-  updateMotionControl();
 }
 
-function updateMotionControl() {
-  toggle.hidden = !context || reduce.matches;
-  const action = paused ? (chinese ? "播放动效" : "Play animation") : (chinese ? "暂停动效" : "Pause animation");
-  toggle.setAttribute("aria-label", action);
-  toggle.title = action;
-  toggle.firstElementChild.textContent = paused ? "▶" : "Ⅱ";
-}
 
 function resize() {
   if (!context) return;
@@ -1058,9 +1141,8 @@ function frame(time) {
 }
 
 function syncMotion() {
-  updateMotionControl();
   if (!context) return;
-  const active = !reduce.matches && !paused && onScreen && !document.hidden && !dialog.open;
+  const active = !reduce.matches && onScreen && !document.hidden && !dialog.open;
   if (active) {
     if (!request) request = requestAnimationFrame(frame);
   } else {
@@ -1075,14 +1157,79 @@ function syncMotion() {
   }
 }
 
+
+const root = document.documentElement;
+let pendingFade;
+function dissolve(change, oldPanel = null, newPanel = null) {
+  const prior = pendingFade;
+  prior?.cancel();
+  const scope = oldPanel ? "panel" : "page";
+  let active = true, animation, transition;
+  const surface = oldPanel || document.querySelector("main");
+  const finish = () => {
+    if (pendingFade !== job) return;
+    delete root.dataset.fade;
+    oldPanel?.removeAttribute("data-fade-panel");
+    newPanel?.removeAttribute("data-fade-panel");
+    pendingFade = null;
+  };
+  const job = {cancel() {
+    active = false;
+    transition?.skipTransition();
+    animation?.cancel();
+    finish();
+  }};
+  pendingFade = job;
+  root.dataset.fade = scope;
+  if (reduce.matches) { change(); finish(); return; }
+  if (document.startViewTransition) {
+    oldPanel?.setAttribute("data-fade-panel","");
+    transition = document.startViewTransition(() => {
+      if (!active) return;
+      oldPanel?.removeAttribute("data-fade-panel");
+      change();
+      newPanel?.setAttribute("data-fade-panel","");
+    });
+    transition.ready.catch(() => {}); // A newer click can skip an uncaptured snapshot.
+    transition.finished.then(finish, finish);
+    return;
+  }
+  animation = surface.animate([{opacity:1},{opacity:.45}],{duration:100,easing:"ease-in",fill:"both"});
+  animation.finished.then(() => {
+    if (!active) return;
+    change();
+    animation.cancel();
+    animation = (newPanel || surface).animate([{opacity:.45},{opacity:1}],{duration:150,easing:"ease-out"});
+    animation.finished.then(finish,finish);
+  },finish);
+}
+
+document.addEventListener("click",event => {
+  const link = event.target.closest("a[href]");
+  if (!link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey ||
+      event.shiftKey || event.altKey || link.target || link.hasAttribute("download")) return;
+  if (!link.getAttribute("href").startsWith("#")) return;
+  const target = document.getElementById(link.hash.slice(1));
+  if (!target) return;
+  event.preventDefault();
+  dissolve(() => {
+    if (location.hash !== link.hash) location.hash = link.hash;
+    target.scrollIntoView({behavior:"instant",block:"start"});
+    if (!target.hasAttribute("tabindex")) target.tabIndex = -1;
+    target.focus({preventScroll:true});
+  });
+});
+
 const params = new URLSearchParams(location.search);
 setLanguage(params.get("lang") === "zh");
 language.addEventListener("click", () => {
-  setLanguage(!chinese);
+  dissolve(() => {
+    setLanguage(!chinese);
   const url = new URL(location.href);
   if (chinese) url.searchParams.set("lang","zh");
   else url.searchParams.delete("lang");
   if (location.protocol !== "file:") history.replaceState(null,"", url);
+  });
 });
 
 for (const link of document.querySelectorAll("[data-figure]")) {
@@ -1105,12 +1252,17 @@ dialog.addEventListener("close", () => {
 for (const list of document.querySelectorAll("[role=tablist]")) {
   const tabs = [...list.querySelectorAll("[role=tab]")];
   function selectTab(selected) {
+    const oldTab = tabs.find(tab => tab.getAttribute("aria-selected") === "true");
+    if (oldTab === selected) { pendingFade?.cancel(); return; }
+    const panelFor = tab => document.getElementById(tab.getAttribute("aria-controls"));
+    dissolve(() => {
     for (const tab of tabs) {
       const active = tab === selected;
       tab.setAttribute("aria-selected", String(active));
       tab.tabIndex = active ? 0 : -1;
-      document.getElementById(tab.getAttribute("aria-controls")).hidden = !active;
+      panelFor(tab).hidden = !active;
     }
+    }, panelFor(oldTab), panelFor(selected));
   }
   tabs.forEach((tab,index) => {
     tab.addEventListener("click", () => selectTab(tab));
@@ -1152,9 +1304,34 @@ const chapterNav = [...document.querySelectorAll(".nav nav a[href^='#']")].map(l
   section: document.getElementById(link.hash.slice(1)),
 }));
 const readingBar = document.querySelector(".reading-progress");
+const chapters = [...document.querySelectorAll("main > section")];
+const masthead = document.querySelector(".mast");
+
+function updateChapterOpacity() {
+  if (reduce.matches) return;
+  const top = masthead.getBoundingClientRect().bottom;
+  const bottom = document.documentElement.clientHeight;
+  const height = bottom - top;
+  if (height <= 0) return;
+  // Finish the incoming fade before the section occupies the reading area.
+  // Long sections stay fully visible until their trailing edge approaches.
+  const bounds = chapters.map(section => section.getBoundingClientRect());
+  for (const [index, rect] of bounds.entries()) {
+    const ramp = Math.min(height * .67, (height + rect.height) * .47);
+    const entering = index === 0 ? 1 : (bottom - rect.top) / ramp;
+    const leaving = index === chapters.length - 1 ? 1 : (rect.bottom - top) / ramp;
+    const t = Math.max(0, Math.min(1, entering, leaving));
+    const value = (t*t*(3 - 2*t)).toFixed(3);
+    const section = chapters[index];
+    if (section.style.getPropertyValue("--chapter-opacity") !== value)
+      section.style.setProperty("--chapter-opacity", value);
+  }
+}
+
 let scrolling = 0;
 function updateReading() {
   scrolling = 0;
+  updateChapterOpacity();
   const distance = Math.max(1, document.documentElement.scrollHeight - innerHeight);
   readingBar.style.setProperty("--reading", Math.min(1, Math.max(0,scrollY / distance)));
   let active;
@@ -1169,19 +1346,15 @@ function updateReading() {
 function scheduleReading() {
   if (!scrolling) scrolling = requestAnimationFrame(updateReading);
 }
+updateChapterOpacity();
+requestAnimationFrame(() => document.documentElement.style.setProperty("--scroll-fade-lag", "100ms"));
 window.addEventListener("scroll", scheduleReading, {passive:true});
-new ResizeObserver(scheduleReading).observe(document.body);
+const readingResize = new ResizeObserver(scheduleReading);
+[document.body, masthead, ...chapters].forEach(el => readingResize.observe(el));
+window.addEventListener("resize", scheduleReading);
+window.addEventListener("pageshow", scheduleReading);
+reduce.addEventListener("change", scheduleReading);
 scheduleReading();
-
-const reveal = new IntersectionObserver(entries => {
-  if (reduce.matches) return;
-  for (const entry of entries) {
-    if (!entry.isIntersecting) continue;
-    entry.target.classList.add("section-enter");
-    reveal.unobserve(entry.target);
-  }
-}, {threshold:.22});
-document.querySelectorAll(".route-grid,.workspace-visual,.plates,.setup-wrap").forEach(node => reveal.observe(node));
 
 for (const surface of document.querySelectorAll(".workspace-visual")) {
   surface.addEventListener("pointermove", event => {
@@ -1216,10 +1389,7 @@ for (const button of document.querySelectorAll("[data-copy]")) {
   });
 }
 
-toggle.addEventListener("click", () => {
-  paused = !paused;
-  syncMotion();
-});
+
 hero.addEventListener("pointermove", event => {
   if (!request || !hoverMotion.matches || event.pointerType === "touch") return;
   const bounds = hero.getBoundingClientRect();
