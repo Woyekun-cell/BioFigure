@@ -52,6 +52,15 @@ function inspect(root, host) {
   for (const node of nodes) {
     const tag=node.localName;
     if (node.namespaceURI!==svgNS || !elements.has(tag)) reject(tag);
+    if(node.hasAttribute('style')){
+      const allowed = new Set(['fill','fill-opacity','fill-rule','stroke','stroke-width','stroke-opacity','stroke-linecap','stroke-linejoin','stroke-dasharray','opacity','clip-path','mask','color','stop-color','stop-opacity','font-size','font-family','font-style','font-weight','text-anchor','dominant-baseline','display','visibility']);
+      const css=node.getAttribute('style');node.removeAttribute('style');
+      for(const entry of css.split(';').map(part=>part.trim()).filter(Boolean)){
+        const colon=entry.indexOf(':'), prop=entry.slice(0,colon).trim(), value=entry.slice(colon+1).trim();
+        if(colon<1||!allowed.has(prop)||!value||/[!{}]/.test(value))reject('unsupported inline style');
+        node.setAttribute(prop,value);
+      }
+    }
     for (const attr of node.attributes) {
       const key=attr.localName, v=attr.value.trim();
       if (attr.namespaceURI === 'http://www.w3.org/2000/xmlns/') continue;
@@ -108,7 +117,8 @@ export function exportSvg(svg) {
   return new XMLSerializer().serializeToString(clone);
 }
 function makeInteractive(svg) {
-  if(svg.querySelector('g[id]')) return;
+  const contentGroup=g=>!g.closest('defs,marker,pattern,symbol,mask,clipPath');
+  if([...svg.querySelectorAll('g[id]')].some(contentGroup)) return;
   let n=0;
   for(const child of [...svg.children]) {
     if(!['g','path','rect','circle','ellipse','line','polygon','polyline','text','image','use','svg'].includes(child.localName))continue;
@@ -120,7 +130,7 @@ function makeInteractive(svg) {
     do {id='layer-'+(++n);} while(svg.querySelector('[id="'+id+'"]')||document.getElementById(id));
     group.id=id;
   }
-  if (!svg.querySelector('g[id]')) throw new Error('No movable artwork / 未找到可移动图层');
+  if (![...svg.querySelectorAll('g[id]')].some(contentGroup)) throw new Error('No movable artwork / 未找到可移动图层');
 }
 
 export async function loadSvg(row,host,signal) {

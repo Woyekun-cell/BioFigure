@@ -1,4 +1,4 @@
-import {fetchRows, loadSvg, exportSvg} from './catalog.js';
+import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=7362da994355';
 (() => {
   'use strict';
   const byId = id => document.getElementById(id);
@@ -27,7 +27,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js';
 
   function currentCase() {
     const hash = location.hash.slice(1).toUpperCase();
-    return Math.max(0, rows.findIndex(row => row.id === hash));
+    return hash ? rows.findIndex(row => row.id === hash) : 0;
   }
 
   function setLocation(index, push) {
@@ -242,7 +242,9 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js';
   function restoreLocation() {
     locale = readLocale();
     localize();
-    if (requested !== currentCase()) show(currentCase());
+    const next=currentCase();
+    if(next<0){++sequence;inflight?.abort();requested=-1;failure(new Error('Unknown case / 未找到该案例：'+location.hash.slice(1)));return;}
+    if (requested !== next) show(next);
   }
   window.addEventListener('popstate', restoreLocation);
   window.addEventListener('hashchange', restoreLocation);
@@ -325,6 +327,14 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js';
     for(const id of ['undo','reset','layers']) byId(id).disabled=true;
     layers.replaceChildren();byId('facts').textContent='';
     for(const id of ['figure-name','case-title']) byId(id).textContent=row?title(row):'';
+    const back=byId('return-card'),browse=byId('browse-figures');
+    if(row){
+      const card=new URL('../../',location.href);card.searchParams.set('figure',row.key);card.searchParams.set('lang',locale);back.href=card.href;
+      const all=new URL('./',location.href);all.hash=row.id;all.searchParams.set('lang',locale);browse.href=all.href;
+    }else{
+      back.href=byId('back-gallery').href;browse.href=new URL('./',location.href).href;
+      byId('count').textContent='';menu.selectedIndex=-1;thumbs.forEach(t=>t.setAttribute('aria-pressed','false'));
+    }
     byId('case-id').textContent=row?.id||'';
     if(row){byId('count').textContent=(requested+1)+' / '+rows.length;revealThumb(requested);}
     message.textContent=word('Unable to open ','无法打开 ')+(row?.id||'gallery.json')+' · '+error.message;
@@ -344,6 +354,11 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js';
       await show(currentCase());
     } catch(error){failure(error);}
   }
-  byId('retry-load').onclick=()=>rows.length?show(requested>=0?requested:currentCase()):start();
+  byId('retry-load').onclick=()=>{
+    if(!rows.length){start();return;}
+    const index=currentCase();
+    if(index>=0)show(index);
+    else failure(new Error('Unknown case / 未找到该案例：'+location.hash.slice(1)));
+  };
   start();
 })();
