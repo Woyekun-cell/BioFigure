@@ -316,6 +316,46 @@ function publisherLink(url,label) {
   link.href=url;link.target="_blank";link.rel="noopener noreferrer";
   return link;
 }
+function appendEditableLinks(source,row,vector) {
+  const base=new URL("./",document.baseURI);
+  const studio=new URL("figures/graphical-abstracts/",base);
+  const resolve=value=>{
+    if(typeof value!=="string"||!value.trim())return null;
+    try{
+      const url=new URL(value,base);
+      return ["https:","http:"].includes(url.protocol) ? url : null;
+    }catch{return null;}
+  };
+  const svg=resolve(vector.svg);
+  if(!svg)return;
+  const inGallery=url=>url.origin===base.origin && url.pathname.startsWith(base.pathname);
+  const explicit=resolve(vector.viewer)||resolve(vector.review);
+  const oldStudio=new URL("review/graphical-abstracts/",base);
+  const shared=!explicit || [studio.pathname,oldStudio.pathname].includes(explicit.pathname)&&explicit.origin===studio.origin;
+  let preview=explicit||svg;
+  if(shared&&inGallery(svg)){
+    studio.searchParams.set("view","figure");
+    studio.searchParams.set("lang",lang);
+    studio.hash=/^ga-\d+$/i.test(row.id)?row.id.toUpperCase():row.id;
+    preview=studio;
+  }
+  const zh=lang==="zh";
+  const links=node("p");
+  links.append(publisherLink(preview.href,zh?"打开可编辑图":"Open editable figure"));
+  function addFile(url,ext,label){
+    if(!url)return;
+    const a=node("a","",label);
+    a.href=url.href;a.download=row.id+"."+ext;
+    links.append(" · ",a);
+  }
+  const mixed=vector.kind==="mixed";
+  addFile(svg,"svg",mixed?(zh?"下载含原始观测图层的 SVG":"Download editable SVG with original image fields"):(zh?"下载可编辑 SVG":"Download editable SVG"));
+  addFile(resolve(vector.pptx),"pptx",zh?"下载可编辑 PPTX":"Download editable PPTX");
+  addFile(resolve(vector.drawio),"drawio",zh?"下载 draw.io 源文件":"Download draw.io source");
+  const attribution=resolve(vector.attribution);
+  if(attribution)links.append(" · ",publisherLink(attribution.href,zh?"署名与改编说明":"Attribution and changes"));
+  source.append(links);
+}
 function fillDetail(row) {
   const ref=row.reference;
   const imageLabel=ref?.version==="author-manuscript"?(lang==="zh"?"查看作者稿原图":"View author manuscript image"):text().publisherImage;
@@ -372,7 +412,9 @@ function fillDetail(row) {
   $("detail-code").closest("section").hidden=Boolean(ref);
   $("detail-data").closest("section").hidden=Boolean(ref);
   const source=$("detail-source");
-  source.hidden=!ref;
+  const vector=row.editable;
+  source.replaceChildren();
+  source.hidden=!ref&&!vector?.svg;
   if(ref){
     const credit=node("p","",ref.credit+" · "+ref.journal+" · "+ref.year);
     const sources=node("p");
@@ -382,38 +424,10 @@ function fillDetail(row) {
       sources.append(" · ",publisherLink(ref.license,"CC "+license+" 4.0"));
     }
     source.replaceChildren(node("h3","",text().source),credit,sources);
-    if(row.editable){
-      const vector=row.editable;
-      const zh=lang==="zh";
-      const links=node("p");
-      const viewer=vector.viewer||vector.review;
-      const url=new URL(viewer||vector.svg,document.baseURI);
-      if(viewer){
-        url.searchParams.set("view","figure");
-        url.searchParams.set("lang",lang);
-      }
-      const preview=publisherLink(url.href,zh?"打开可编辑图":"Open editable figure");
-      const download=node("a","",vector.kind==="mixed"
-        ? (zh?"下载含原始观测图层的 SVG":"Download editable SVG with original image fields")
-        : (zh?"下载可编辑 SVG":"Download editable SVG"));
-      download.href=vector.svg;
-      download.download=row.id+".svg";
-      links.append(preview," · ",download);
-      if(vector.pptx){
-        const deck=node("a","",zh?"下载可编辑 PPTX":"Download editable PPTX");
-        deck.href=vector.pptx;
-        deck.download=row.id+".pptx";
-        links.append(" · ",deck);
-      }
-      if(vector.drawio){
-        const sourceFile=node("a","",zh?"下载 draw.io 源文件":"Download draw.io source");
-        sourceFile.href=vector.drawio;
-        sourceFile.download=row.id+".drawio";
-        links.append(" · ",sourceFile);
-      }
-      links.append(" · ",publisherLink(vector.attribution,zh?"署名与改编说明":"Attribution and changes"));
-      source.append(links);
-    }
+  }
+  if(vector?.svg){
+    appendEditableLinks(source,row,vector);
+    source.hidden=!source.childElementCount;
   }
   const data=row.resources.data;
   $("data-title").textContent=data.length&&data.every(item=>item.origin==="synthetic")?
@@ -573,53 +587,70 @@ reduce.addEventListener("change",()=>{
 });
 new IntersectionObserver(([entry])=>{onScreen=entry.isIntersecting;updatePlayback();},{threshold:.35}).observe(showcase);
 setLanguage();
-try {
-  atlas=JSON.parse($("atlas-data").textContent);
-  categories=new Map(atlas.categories.map(item=>[item.id,item.label]));
-  const byId=new Map(atlas.figures.map(row=>[row.id,row]));
-  const settings=window.biofigureShowcase;
-  function curatedRows(key, count, fallback) {
-    const ids=settings?.[key];
-    if(!Array.isArray(ids)||ids.length!==count||new Set(ids).size!==count||ids.some(id=>!byId.has(id))){
-      return fallback.map(id=>byId.get(id)).filter(Boolean);
+async function loadPublicCatalog(){
+  if(location.protocol==="http:"||location.protocol==="https:"){
+    try{
+      const response=await fetch("./gallery.json",{cache:"no-cache",signal:AbortSignal.timeout(8000)});
+      if(!response.ok)throw new Error("HTTP "+response.status);
+      const current=await response.json();
+      if(!["figures","categories","featured","editorial"].every(key=>Array.isArray(current?.[key])))throw new Error("Invalid gallery catalog");
+      return current;
+    }catch(error){
+      console.warn("Could not load gallery.json; using the embedded gallery snapshot.",error);
     }
-    return ids.map(id=>byId.get(id));
   }
-  featured=curatedRows("featured",5,atlas.featured);
-  plates=atlas.editorial.map(id=>byId.get(id));
-  const skyRows=curatedRows("sky",6,[...atlas.editorial,...atlas.featured.slice(0,3)]);
-  sky=window.createAtlasSky({
-    rows:skyRows,
-    open: row=>openDetail(row,skyRows),
-    overlayOpen: ()=>detail.open,
-    reduced:reduce,
-  });
-  $("inventory").hidden=false;
-  showcase.hidden=false;
-  $("editorial").hidden=false;
-  const params=new URLSearchParams(location.search);
-  const requestedType=params.get("type");
-  const directFigure=byId.get(params.get("figure"));
-  if(categories.has(requestedType))category=requestedType;
-  else if(directFigure)category=directFigure.category;
-  setLanguage();
-  if(directFigure){
-    const selection=filteredRows.includes(directFigure)?filteredRows:[directFigure];
-    openDetail(directFigure,selection);
-    detail.addEventListener("close",()=>search.focus({preventScroll:true}),{once:true});
-  }
-  // A short, one-time entrance based on the React Bits Animated Content pattern.
-  if(!reduce.matches&&window.anime){
-    const {createTimeline,stagger}=window.anime;
-    const entrance=createTimeline()
-      .add(".hero-line", {y:[24,0],opacity:[.15,1],duration:660,delay:stagger(105)},0)
-      .add(".hero-intro, .hero-actions, .inventory",{y:[12,0],opacity:[.5,1],duration:430,delay:stagger(60)},225)
-      .add(showcase,{y:[18,0],opacity:[.5,1],duration:570},140);
-    reduce.addEventListener("change",()=>{if(reduce.matches)entrance.revert();});
-  }
-} catch(error) {
-  empty.textContent=text().error;
-  empty.hidden=false;
-  console.error(error);
+  return JSON.parse($("atlas-data").textContent);
 }
+async function startPublicAtlas(){
+  try {
+    atlas=await loadPublicCatalog();
+    categories=new Map(atlas.categories.map(item=>[item.id,item.label]));
+    const byId=new Map(atlas.figures.map(row=>[row.id,row]));
+    const settings=window.biofigureShowcase;
+    function curatedRows(key, count, fallback) {
+      const ids=settings?.[key];
+      if(!Array.isArray(ids)||ids.length!==count||new Set(ids).size!==count||ids.some(id=>!byId.has(id))){
+        return fallback.map(id=>byId.get(id)).filter(Boolean);
+      }
+      return ids.map(id=>byId.get(id));
+    }
+    featured=curatedRows("featured",5,atlas.featured);
+    plates=atlas.editorial.map(id=>byId.get(id));
+    const skyRows=curatedRows("sky",6,[...atlas.editorial,...atlas.featured.slice(0,3)]);
+    sky=window.createAtlasSky({
+      rows:skyRows,
+      open: row=>openDetail(row,skyRows),
+      overlayOpen: ()=>detail.open,
+      reduced:reduce,
+    });
+    $("inventory").hidden=false;
+    showcase.hidden=false;
+    $("editorial").hidden=false;
+    const params=new URLSearchParams(location.search);
+    const requestedType=params.get("type");
+    const directFigure=byId.get(params.get("figure"));
+    if(categories.has(requestedType))category=requestedType;
+    else if(directFigure)category=directFigure.category;
+    setLanguage();
+    if(directFigure){
+      const selection=filteredRows.includes(directFigure)?filteredRows:[directFigure];
+      openDetail(directFigure,selection);
+      detail.addEventListener("close",()=>search.focus({preventScroll:true}),{once:true});
+    }
+    // A short, one-time entrance based on the React Bits Animated Content pattern.
+    if(!reduce.matches&&window.anime){
+      const {createTimeline,stagger}=window.anime;
+      const entrance=createTimeline()
+        .add(".hero-line", {y:[24,0],opacity:[.15,1],duration:660,delay:stagger(105)},0)
+        .add(".hero-intro, .hero-actions, .inventory",{y:[12,0],opacity:[.5,1],duration:430,delay:stagger(60)},225)
+        .add(showcase,{y:[18,0],opacity:[.5,1],duration:570},140);
+      reduce.addEventListener("change",()=>{if(reduce.matches)entrance.revert();});
+    }
+  } catch(error) {
+    empty.textContent=text().error;
+    empty.hidden=false;
+    console.error(error);
+  }
 
+}
+startPublicAtlas();
