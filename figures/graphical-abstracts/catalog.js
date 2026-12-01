@@ -2,7 +2,8 @@
 const siteRoot = new URL('../../', location.href);
 function asset(value) {
   if (typeof value !== 'string' || !value.trim()) return null;
-  const url = new URL(value, siteRoot);
+  let url;
+  try {url = new URL(value, siteRoot);} catch {return null;}
   if (!['https:', 'http:'].includes(url.protocol) || url.username || url.password) return null;
   return url.href;
 }
@@ -21,7 +22,7 @@ export async function fetchRows() {
     return {id:row.id.toUpperCase(), key:row.id, title:name.zh || name.en || row.id,
       title_en:name.en || name.zh || row.id, original:asset(edit.original) || asset(row.image) || asset(row.thumbnail),
       thumbnail:asset(row.thumbnail) || asset(row.image) || asset(edit.original),
-      file:localResource(edit.svg), native:localResource(edit.pptx), version:ref.version,
+      file:localResource(edit.svg), native:localResource(edit.pptx), version:ref.version || (ref.paper || ref.doi ? 'published' : 'unspecified'),
       paper:asset(ref.paper) || (ref.doi ? asset('https://doi.org/'+ref.doi) : null),
       attribution:asset(edit.attribution) || asset(ref.license), raster:edit.raster_fields};
   });

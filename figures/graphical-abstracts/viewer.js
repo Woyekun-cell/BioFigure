@@ -1,4 +1,4 @@
-import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=7362da994355';
+import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
 (() => {
   'use strict';
   const byId = id => document.getElementById(id);
@@ -113,7 +113,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=7362da994355';
     if (!state) return;
     const row = rows[shown], manuscript = row.version === 'author-manuscript';
     const raster = row.raster ?? state.svg.querySelectorAll('image').length;
-    const original = manuscript ? word('Author manuscript original', '作者稿原图') : word('Published original', '出版原图');
+    const original = manuscript ? word('Author manuscript original', '作者稿原图') : row.version === 'published' ? word('Published original', '出版原图') : word('Original figure', '原图');
     document.querySelector('.pair section:first-child h2').textContent = original;
     byId('src').alt = original + ' · ' + title(row);
     if (single) {
