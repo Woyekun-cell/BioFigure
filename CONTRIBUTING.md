@@ -37,3 +37,7 @@ For a published gallery card, set `editable.svg` in `gallery.json` to its SVG pa
 [可编辑画廊](https://woyekun-cell.github.io/BioFigure/figures/graphical-abstracts/?view=gallery&lang=zh) 自动读取带有 `editable.svg` 的公开图卡。为新图提供轻量 `thumbnail`。发布前可在含 Pillow 的环境、从 `gh-pages` 站点根目录运行 `python3 figures/graphical-abstracts/build_previews.py`，一并提交生成的预览与页面，新访客即可在完整目录送达前看到这一批图。高清原图和可编辑 SVG 使用各自的原始文件。
 
 The [editable gallery](https://woyekun-cell.github.io/BioFigure/figures/graphical-abstracts/?view=gallery&lang=en) discovers published cards from the same catalog. Supply a lightweight `thumbnail`. To refresh the first paint before publishing, run `python3 figures/graphical-abstracts/build_previews.py` with Pillow from the `gh-pages` site root and commit the generated previews and page together. The full-resolution original and editable SVG remain available from the editor.
+
+整座公开图库的卡片共用轻量预览。更新图卡或替换图片后，在 `gh-pages` 站点根目录运行 `python3 tools/build_card_previews.py .`（Pillow），把新预览、索引、离线快照及更新后的首页一起发布。此命令一次处理整个目录。进入「图形摘要」时，文件筛选器右侧的「可编辑画廊」可直接打开可编辑集合。
+
+After adding or replacing artwork, run `python3 tools/build_card_previews.py .` with Pillow from the `gh-pages` site root. Commit the new previews, indexes, offline snapshot and updated homepage together. This refreshes the entire atlas. In the Graphical abstracts category, **Editable gallery** sits beside the file filter.
