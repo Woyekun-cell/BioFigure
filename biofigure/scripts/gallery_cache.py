@@ -1,18 +1,23 @@
 """Cache the published gallery UI and fetch only requested public figure files."""
 import hashlib
+from contextlib import closing, contextmanager
 from html.parser import HTMLParser
+from http.client import HTTPException
 import json
 import os
 from pathlib import Path
 import re
+import sqlite3
 import tempfile
 import threading
+import time
 from urllib.error import HTTPError
 from urllib.parse import quote, unquote, urlsplit
 from urllib.request import Request, urlopen
 
 
 DEFAULT_BASE = "https://woyekun-cell.github.io/BioFigure/"
+SYNC_INTERVAL = 300
 MAX_FILE_BYTES = 64 * 1024 * 1024
 UI_FILES = (
     "atlas.js", "atlas.css", "showcase.js", "sky.js", "sky.css",
@@ -87,12 +92,39 @@ class OnlineGallery:
             raise ValueError("The gallery path escapes its cache")
         return target
 
-    def _download(self, relative, destination, expected=None, timeout=30):
+    @contextmanager
+    def _snapshot_lock(self):
+        """Serialize publication and reads across gallery-web and CLI processes on this profile."""
+        self.cache.mkdir(parents=True, exist_ok=True)
+        with self._lock, closing(sqlite3.connect(self._local(".sync.sqlite"), timeout=30)) as db, db:
+            db.execute("BEGIN EXCLUSIVE")
+            db.execute("CREATE TABLE IF NOT EXISTS checks (id INTEGER PRIMARY KEY, checked REAL, offline INTEGER)")
+            yield db
+
+    def _adopt_published(self):
+        marker = self._local(".revision")
+        if marker.is_file() and marker.read_text(encoding="ascii") != self.revision:
+            self._load()
+
+    def catalog(self):
+        """Return the catalogue and its revision from the same committed snapshot."""
+        with self._snapshot_lock():
+            self._adopt_published()
+            data = json.loads(self._local("gallery.json").read_text(encoding="utf-8"))
+            data["gallery_revision"] = self.revision
+            return data
+
+    def _download(self, relative, destination, expected=None, timeout=30, validators=None):
         url = self.base + quote(relative, safe="/")
         destination.parent.mkdir(parents=True, exist_ok=True)
         temporary = None
         try:
-            request = Request(url, headers={"User-Agent": "BioFigure gallery cache", "Cache-Control": "no-cache"})
+            headers = {"User-Agent": "BioFigure gallery cache", "Cache-Control": "no-cache"}
+            if validators:
+                for key, value in zip(("If-None-Match", "If-Modified-Since"), validators):
+                    if isinstance(value, str) and value and not re.search(r"[\r\n]", value):
+                        headers[key] = value
+            request = Request(url, headers=headers)
             with urlopen(request, timeout=timeout) as response:
                 final, base = urlsplit(response.geturl()), urlsplit(self.base)
                 if ((final.scheme, final.netloc) != (base.scheme, base.netloc)
@@ -171,6 +203,12 @@ class OnlineGallery:
 
     def load(self) -> Path:
         """Read the existing local catalogue without refreshing any cached file."""
+        if not self.cache.is_dir():
+            raise FileNotFoundError("No local gallery snapshot is available")
+        with self._snapshot_lock():
+            return self._load()
+
+    def _load(self) -> Path:
         rows, allowed, hashes, references = self._catalog(self.cache)
         for name in UI_FILES:
             if self._local(name).is_file():
@@ -183,11 +221,43 @@ class OnlineGallery:
         if revision_file.is_file():
             self.revision = revision_file.read_text(encoding="ascii")
             self._revision_time = revision_file.stat().st_mtime_ns
+        else:
+            # A pre-revision installation can still have a complete, valid offline snapshot.
+            self.revision = hashlib.sha256(self._local("gallery.json").read_bytes()).hexdigest()
+            self._revision_time = 0
         return self.cache
 
     def prepare(self, *, only_if_changed=False, timeout=30) -> Path:
-        with self._lock:
-            return self._prepare(only_if_changed, timeout)
+        with self._snapshot_lock() as db:
+            if only_if_changed:
+                self._adopt_published()
+            path = self._prepare(only_if_changed, timeout)
+            db.execute("INSERT OR REPLACE INTO checks VALUES (1, ?, 0)", (time.time(),))
+            return path
+
+    def refresh_if_due(self, *, force=False, timeout=5):
+        """Share recent checks across launches and retain the last validated snapshot offline."""
+        with self._snapshot_lock() as db:
+            try:
+                self._adopt_published()
+                if self.revision is None and (self.cache / "gallery.json").is_file():
+                    self._load()
+            except (ValueError, OSError):
+                self.revision, self.rows, self.allowed = None, {}, set()
+            last = db.execute("SELECT checked, offline FROM checks WHERE id=1").fetchone()
+            if last and not force and 0 <= time.time() - last[0] < (60 if last[1] else SYNC_INTERVAL):
+                if self.revision or last[1]:
+                    return "offline" if last[1] else "recent"
+            try:
+                self._prepare(only_if_changed=True, timeout=timeout)
+            except (OSError, ValueError, HTTPException) as error:
+                if force:
+                    raise
+                self.warnings = [str(error)]
+                db.execute("INSERT OR REPLACE INTO checks VALUES (1, ?, 1)", (time.time(),))
+                return "offline"
+            db.execute("INSERT OR REPLACE INTO checks VALUES (1, ?, 0)", (time.time(),))
+            return "checked"
 
     def _prepare(self, only_if_changed, timeout):
         self.cache.mkdir(parents=True, exist_ok=True)
@@ -195,13 +265,37 @@ class OnlineGallery:
         with tempfile.TemporaryDirectory(prefix=".refresh-", dir=self.cache) as staging:
             stage = Path(staging)
             fingerprint = hashlib.sha256()
+            previous = {}
+            header_file = self._local(".http-validators.json")
+            if self.revision and only_if_changed and header_file.is_file():
+                try:
+                    saved = json.loads(header_file.read_text(encoding="utf-8"))
+                    stored = saved.get("headers")
+                    if saved.get("revision") == self.revision and isinstance(stored, dict):
+                        previous = {name: values for name, values in stored.items()
+                                    if isinstance(values, list) and len(values) == 2
+                                    and all(v is None or isinstance(v, str) for v in values)}
+                except (ValueError, KeyError, AttributeError):
+                    pass
+            headers = {}
             for name in ("gallery.json", "index.html"):
-                validators = self._download(name, stage / name, timeout=timeout)
+                try:
+                    validators = self._download(name, stage / name, timeout=timeout, validators=previous.get(name))
+                except HTTPError as error:
+                    error.close()
+                    if error.code != 304 or not any(previous.get(name, [])):
+                        raise
+                    os.link(self._local(name), stage / name)
+                    validators = previous[name]
+                headers[name] = validators
                 fingerprint.update((stage / name).read_bytes())
                 fingerprint.update(json.dumps(validators).encode())
             revision = fingerprint.hexdigest()
             by_id, allowed, hashes, references = self._catalog(stage)
             if only_if_changed and revision == self.revision:
+                if not previous:
+                    (stage / ".http-validators.json").write_text(json.dumps({"revision": revision, "headers": headers}))
+                    (stage / ".http-validators.json").replace(header_file)
                 return self.cache
             for name in UI_FILES:
                 try:
@@ -215,6 +309,8 @@ class OnlineGallery:
                 allowed.add(name)
             changed = revision != self.revision
             updates = sorted(allowed.intersection({"gallery.json", "index.html", *UI_FILES}))
+            (stage / ".http-validators.json").write_text(json.dumps({"revision": revision, "headers": headers}))
+            updates.append(".http-validators.json")
             if changed:
                 (stage / ".revision").write_text(revision, encoding="ascii")
                 updates.append(".revision")
@@ -248,11 +344,12 @@ class OnlineGallery:
                     self._local(relative).unlink(missing_ok=True)
             raise
 
-    def ensure(self, path, *, allow_stale=False) -> Path:
-        with self._lock:
-            return self._ensure(path, allow_stale)
+    def ensure(self, path, *, allow_stale=False, download=True, timeout=30) -> Path:
+        with self._snapshot_lock():
+            self._adopt_published()
+            return self._ensure(path, allow_stale, download, timeout)
 
-    def _ensure(self, path, allow_stale):
+    def _ensure(self, path, allow_stale, download, timeout):
         relative = _relative(path)
         if relative not in self.allowed:
             raise FileNotFoundError("The file is not in the current public gallery")
@@ -269,8 +366,10 @@ class OnlineGallery:
                         digest.update(chunk)
                     if digest.hexdigest() == expected:
                         return target
+        if not download:
+            raise FileNotFoundError("No current local copy of the requested gallery file")
         try:
-            self._download(relative, target, expected)
+            self._download(relative, target, expected, timeout=timeout)
         except OSError:
             if allow_stale and target.is_file() and not expected:
                 return target

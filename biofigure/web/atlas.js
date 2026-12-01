@@ -113,6 +113,8 @@ const renderSessionKey="biofigure-render-session";
 let stars=new Set(), starredOnly=false, libraryConnected=false, hostAvailable=false, checkingHost=localAtlas;
 let askRefs=[], asking=false, rendering=false, lastRenderJob=null, renderRequest=null, renderPoll=0;
 let hostStatus=null, hostSaving=false, catalogAction=null, catalogNavigating=false;
+let skillUpdate=null, skillUpdateTimer;
+const skillSeenKey="biofigure-skill-release-seen";
 const galleryViewKey="biofigure-atlas-view";
 try { stars=new Set(JSON.parse(localStorage.getItem(browserStarsKey)||"[]")); } catch {}
 
@@ -135,6 +137,7 @@ function icon(name) {
   return el;
 }
 function setLanguage() {
+  renderSkillUpdate();
   document.documentElement.lang=lang==="en"?"en":"zh-CN";
   document.title="BioFigure · "+text().title;
   document.querySelectorAll("[data-copy]").forEach(el=>{el.textContent=text()[el.dataset.copy];});
@@ -836,6 +839,44 @@ function consumeAskTransfer() {
   openAsk(ids);
   history.replaceState(null,"",location.pathname+location.search+"#catalog");
 }
+function renderSkillUpdate() {
+  const box=$("skill-update");
+  box.hidden=!skillUpdate;
+  if(!skillUpdate)return;
+  const zh=lang==="zh";
+  $("skill-update-title").textContent=zh?"BioFigure 有新版 "+skillUpdate.latest:"BioFigure "+skillUpdate.latest+" is available.";
+  $("skill-update-summary").textContent=skillUpdate.summary||"";
+  const release=$("skill-update-release"), guide=$("skill-update-guide");
+  release.textContent=zh?"本次改动":"Release notes";
+  release.href=skillUpdate.url;
+  guide.textContent=zh?"升级步骤":"How to update";
+  guide.href="https://github.com/Woyekun-cell/BioFigure/blob/main/README."+(zh?"zh-CN":"en")+".md#updating-biofigure";
+  $("skill-update-dismiss").textContent=zh?"知道了":"Dismiss";
+}
+$("skill-update-dismiss").addEventListener("click",()=>{
+  try {localStorage.setItem(skillSeenKey,skillUpdate.latest);} catch {}
+  skillUpdate=null;
+  renderSkillUpdate();
+});
+async function checkSkillUpdate(attempt=0) {
+  if(!localAtlas||document.hidden)return;
+  try {
+    const state=await api("skill-update");
+    if((state.status==="unchecked"||state.stale)&&attempt<2) {
+      clearTimeout(skillUpdateTimer);
+      skillUpdateTimer=setTimeout(()=>checkSkillUpdate(attempt+1),3500);
+    }
+    if(state.status!=="update_available"){skillUpdate=null;renderSkillUpdate();return;}
+    if(typeof state.latest!=="string"||
+       !/^https:\/\/github\.com\/Woyekun-cell\/BioFigure\/releases\/tag\/[\w.-]+$/i.test(state.url))return;
+    try {if(localStorage.getItem(skillSeenKey)===state.latest)return;} catch {}
+    skillUpdate=state;
+    renderSkillUpdate();
+  } catch { /* An offline gallery can still be used. */ }
+}
+document.addEventListener("visibilitychange",()=>{
+  if(!document.hidden&&libraryConnected)void checkSkillUpdate();
+});
 async function connectLibrary() {
   if(!localAtlas){updateAgent();return;}
   for(const id of ["ask-open","compare-ask","detail-ask","filter-stars"])$(id).hidden=false;
@@ -843,6 +884,7 @@ async function connectLibrary() {
   try {
     const status=await api("status");
     libraryConnected=true;
+    void checkSkillUpdate();
     applyHostStatus(status);
     if(Array.isArray(status.stars))stars=new Set(status.stars);
     try {
@@ -1366,6 +1408,26 @@ $("personal-file").addEventListener("change",async()=>{
     catalogNavigating=false;showError($("catalog-action-status"));showError($("catalog-action-error"),error.message);
   } finally {if(!catalogNavigating){catalogAction=null;updateAgent();}}
 });
+let catalogCheckPending=false, lastCatalogCheck=0, pendingGalleryRevision=false;
+async function checkGalleryWhileOpen() {
+  if(!localAtlas||!atlas?.gallery_revision||!libraryConnected||document.hidden||catalogBusy()||
+     catalogAction||catalogCheckPending||pendingGalleryRevision||Date.now()-lastCatalogCheck<30000)return;
+  catalogCheckPending=true;lastCatalogCheck=Date.now();
+  try {
+    const result=await api("sync",{automatic:true});
+    if(result.revision&&result.revision!==atlas.gallery_revision){
+      pendingGalleryRevision=true;
+      showError($("catalog-action-status"),lang==="zh"?"官方图库有更新，点击「同步官方图库」查看。":
+        "New official figures are available. Choose Sync official gallery to view them.");
+    }
+  } catch { /* Existing figures and drafts remain usable during connection loss or an active job. */ }
+  finally {catalogCheckPending=false;}
+}
+if(localAtlas){
+  window.setInterval(checkGalleryWhileOpen,300000);
+  document.addEventListener("visibilitychange",checkGalleryWhileOpen);
+  window.addEventListener("focus",checkGalleryWhileOpen);
+}
 $("catalog-sync").addEventListener("click",async()=>{
   if(!localAtlas||!libraryConnected||catalogBusy()||catalogAction)return;
   catalogAction="sync";updateAgent();
@@ -1373,8 +1435,9 @@ $("catalog-sync").addEventListener("click",async()=>{
   try {
     const result=await api("sync",{});
     if(typeof result.changed!=="boolean"||!Number.isInteger(result.figures)||result.figures<0)throw new Error(text().connectionError);
-    const message=text()[result.changed?"syncedOfficial":"officialCurrent"](result.figures);
-    if(result.changed){saveGalleryView(message);catalogNavigating=true;location.reload();}
+    const changed=result.changed||pendingGalleryRevision||Boolean(result.revision&&result.revision!==atlas.gallery_revision);
+    const message=text()[changed?"syncedOfficial":"officialCurrent"](result.figures);
+    if(changed){saveGalleryView(message);catalogNavigating=true;location.reload();}
     else showError($("catalog-action-status"),message);
   } catch(error) {
     catalogNavigating=false;showError($("catalog-action-status"));showError($("catalog-action-error"),error.message);

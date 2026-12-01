@@ -1,4 +1,6 @@
 import hashlib
+from concurrent.futures import ThreadPoolExecutor
+import os
 from io import BytesIO
 import json
 from pathlib import Path
@@ -85,6 +87,87 @@ class OnlineGalleryTests(unittest.TestCase):
         self.gallery.ensure_figures(["a"])
         self.assertEqual(len(self.calls), 8 + len(selected))
         self.assertFalse((self.root / "personal.sqlite").exists())
+
+    def test_checked_snapshot_is_shared_and_conditional_requests_reuse_payloads(self):
+        for key in ("gallery.json", "index.html"):
+            self.validators[key] = {"ETag": '"v1"'}
+        self.gallery.prepare()
+        second = gallery_cache.OnlineGallery(self.gallery.cache)
+        self.calls.clear()
+        self.assertEqual(second.refresh_if_due(timeout=30), "recent")
+        self.assertFalse(self.calls)
+        def conditional(req, timeout):
+            self.assertEqual(req.get_header("If-none-match"), '"v1"')
+            self.calls.append(req.full_url)
+            raise HTTPError(req.full_url, 304, "Not Modified", {}, None)
+        with patch.object(gallery_cache, "urlopen", side_effect=conditional):
+            self.assertEqual(second.refresh_if_due(force=True, timeout=30), "checked")
+        self.assertEqual(len(self.calls), 2)
+        self.assertEqual(second.revision, self.gallery.revision)
+        self.catalog["figures"] = []
+        self.update_metadata()
+        second.refresh_if_due(force=True, timeout=30)
+        with self.assertRaises(FileNotFoundError):
+            self.gallery.ensure("assets/a.webp")  # An older server adopts another process's committed catalogue.
+
+    def test_two_active_clients_share_one_first_check(self):
+        objects = [gallery_cache.OnlineGallery(self.gallery.cache) for _ in range(2)]
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            states = list(pool.map(lambda gallery: gallery.refresh_if_due(timeout=30), objects))
+        self.assertEqual(sorted(states), ["checked", "recent"])
+        self.assertEqual(self.calls.count("gallery.json"), 1)
+        self.assertEqual(objects[0].revision, objects[1].revision)
+
+    def test_legacy_snapshot_without_revision_survives_offline_check(self):
+        self.gallery.prepare()
+        (self.gallery.cache / ".revision").unlink()
+        (self.gallery.cache / ".sync.sqlite").unlink()
+        restarted = gallery_cache.OnlineGallery(self.gallery.cache)
+        with patch.object(gallery_cache, "urlopen", side_effect=OSError("offline")):
+            self.assertEqual(restarted.refresh_if_due(), "offline")
+        self.assertIn("a", restarted.rows)
+        self.assertTrue(restarted.revision)
+
+    def test_cards_discover_new_public_preview_and_preserve_personal_choices_offline(self):
+        from PIL import Image
+        from gallery_personal import import_personal
+        from gallery_reference_cards import gallery_cards
+        from personal_style import list_references
+        from urllib.error import URLError
+        profile = self.root / "private.sqlite"
+        def png(color):
+            data = BytesIO()
+            Image.new("RGB", (24, 16), color).save(data, format="PNG")
+            return data.getvalue()
+        personal = import_personal(profile, "个人热图.png", "image/png", png("blue"))["id"]
+        before = list_references(profile)
+        self.catalog["figures"][0]["title"] = {"zh": "三角相关热图"}
+        self.payloads["assets/a-preview.webp"] = png("red")
+        self.update_metadata()
+        def request(req, timeout):
+            return self.open(req, 30)
+        with patch.dict(os.environ, BIOFIGURE_PERSONAL_DB=str(profile)), patch.object(gallery_cache, "urlopen", side_effect=request):
+            os.environ.pop("BIOFIGURE_GALLERY_DIR", None)
+            found = gallery_cards("三角相关热图")
+            self.assertEqual([r["gallery_id"] for r in found["results"]], ["a"])
+            self.assertIn("assets/a-preview.webp", self.calls)
+            self.assertNotIn("assets/a.webp", self.calls)
+            self.assertFalse(any(x.startswith(("resources/","api/")) for x in self.calls))
+            self.catalog["figures"] = [{"id":"new", "title":{"zh":"环形热图"}, "image":"assets/new.webp",
+                                       "thumbnail":"assets/new-preview.webp"}]
+            self.payloads["assets/new-preview.webp"] = png("green")
+            self.update_metadata()
+            result = gallery_cards("环形热图", refresh=True)
+            self.assertEqual([r["gallery_id"] for r in result["results"]], ["new"])
+            with self.assertRaisesRegex(ValueError, "unknown gallery"):
+                gallery_cards("", case_id="a", offline=True)
+            with patch.object(gallery_cache, "urlopen", side_effect=URLError("unavailable")), \
+                    patch.object(gallery_cache.time, "time", return_value=gallery_cache.time.time()+600):
+                fallback = gallery_cards("环形热图")
+                self.assertEqual(fallback["sync_status"], "offline")
+                self.assertEqual([r["gallery_id"] for r in fallback["results"]], ["new"])
+            self.assertTrue(gallery_cards("", case_id=personal, offline=True)["results"][0]["personal"])
+            self.assertEqual(list_references(profile), before)
 
     def test_every_selected_id_is_downloaded_even_when_there_are_more_than_twelve(self):
         for number in range(13):

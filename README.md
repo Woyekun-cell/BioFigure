@@ -6,7 +6,7 @@
 
 **Reference-guided design and quality control for biological figures**
 
-[![BioFigure](https://img.shields.io/badge/BioFigure-3.8.0-28527A)](biofigure/SKILL.md)
+[![BioFigure](https://img.shields.io/badge/BioFigure-3.9.0-28527A)](biofigure/SKILL.md)
 [![R first](https://img.shields.io/badge/backend-R%20first-4F8F8A)](biofigure/renderer-registry.yaml)
 [![Python compatible](https://img.shields.io/badge/Python-compatible-7D719B)](biofigure/renderer-registry.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-C97864)](LICENSE)
@@ -54,6 +54,30 @@ $biofigureDir = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'Bi
 ```
 
 The command downloads BioFigure to your Desktop and opens the gallery in your default browser. To reopen it, double-click `Open BioFigure.command` on Mac or `Open BioFigure.cmd` on Windows in the Desktop `BioFigure` folder. The gallery runs at `http://127.0.0.1:18807/BioFigure/`.
+
+<a id="updating-biofigure"></a>
+
+### Already installed? Update BioFigure
+
+**Desktop installation.** If you used the official Desktop command and have no local code changes, stop the running gallery service, run the line for your platform, then double-click the same launcher. Start a new host session to load the updated Skill.
+
+macOS Terminal
+
+```bash
+git -C "$HOME/Desktop/BioFigure" pull --ff-only
+```
+
+Windows PowerShell
+
+```powershell
+git -C (Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure') pull --ff-only
+```
+
+**Copied Skill or custom branch.** Get the [latest release](https://github.com/Woyekun-cell/BioFigure/releases/latest). Preserve custom files and any local learning records, including an existing `atlas/feedback-learning/`, then merge the changes into the `biofigure/` directory your host loads. Personal images, stars and preferences stay in your local profile.
+
+**How will I hear about updates?** Starting with 3.9.0, the local gallery and Skill check for a stable release when used, normally once a day. A notice summarizes the changes and links to upgrade instructions. You choose when to install. Run `biofigure update` to check now or set `BIOFIGURE_UPDATE_CHECK=off` to turn off automatic notices. Older installations need the one-time update above. You can also subscribe to **Watch → Custom → Releases** on GitHub.
+
+Official figures refresh separately. While open, the local gallery checks every five minutes and checks again when you return. Reference searches with `biofigure find --cards` share that cache. Use `--refresh` to check now or `--offline` to use existing material.
 
 ### Multitrack synteny with a detailed view
 
@@ -292,7 +316,7 @@ The Skill supplies methods and checks. It does not change model parameters or gu
 ## Versions and history
 
 - [Releases: download named versions](https://github.com/Woyekun-cell/BioFigure/releases)
-- [Current 3.8.0 code and public cases](https://github.com/Woyekun-cell/BioFigure/tree/main)
+- [Current 3.9.0 code and public cases](https://github.com/Woyekun-cell/BioFigure/tree/main)
 - [v3.7.1 historical update](https://github.com/Woyekun-cell/BioFigure/tree/v3.7.1) · [Pre-refresh snapshot](https://github.com/Woyekun-cell/BioFigure/tree/snapshot-20261011-pre-gallery-refresh)
 - [v3.5.1 release notes](docs/RELEASE-NOTES-3.5.1.md) · [v3.5.0 release notes](docs/RELEASE-NOTES-3.5.0.md)
 - [Complete commit history](https://github.com/Woyekun-cell/BioFigure/commits/main/): inspect each change and its contemporary files.

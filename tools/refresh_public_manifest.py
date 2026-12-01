@@ -75,6 +75,7 @@ for c in cases:
  documented_options=set(re.findall(r'(?<![\w-])--[a-z][a-z0-9-]*',help_result.stdout))
  missing=[arg for arg in c['command'] if arg.startswith('--') and arg.split('=',1)[0] not in documented_options]
  if missing:raise SystemExit('Undocumented command flags: '+c['id']+' '+str(missing))
-manifest={'schema_version':1,'skill_version':'3.8.0','scope':'Declared public cases plus the complete first-party runtime. The historical learned catalog is searchable, not a runnable certification.','expected_case_ids':OLD+NEW,'shared_runtime_files':sorted(common,key=lambda x:x['path']),'distribution_exclusions':exclusions,'cases':cases}
+version=re.search(r'^version:\s*(\d+\.\d+\.\d+)\s*$',(SKILL/'manifest.yaml').read_text(encoding='utf-8'),re.MULTILINE).group(1)
+manifest={'schema_version':1,'skill_version':version,'scope':'Declared public cases plus the complete first-party runtime. The historical learned catalog is searchable, not a runnable certification.','expected_case_ids':OLD+NEW,'shared_runtime_files':sorted(common,key=lambda x:x['path']),'distribution_exclusions':exclusions,'cases':cases}
 (SKILL/'public-cases.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
 print(json.dumps({'cases':len(cases),'status_counts':{s:sum(x['status']==s for x in cases) for s in ['runnable','reference-only','blocked']},'shared_files':len(common)}))

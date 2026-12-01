@@ -8,6 +8,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 COMMANDS = {
+    "update": ("skill_update.py", "Check the latest stable Skill release and read what changed"),
+    "profile": ("profile_figure_data.py", "Inspect input tables and check explicit annotation keys"),
     "find": ("find_figure_reference.py", "Look up scientific figure references"),
     "prepare": ("prepare_figure.py", "Prepare a figure request and its evidence receipt"),
     "check": ("validate_checkpoints.py", "Validate a figure checkpoint ledger"),
@@ -31,6 +33,10 @@ def main():
                        (ROOT/"manifest.yaml").read_text().splitlines() if line.startswith("version:"))
         print("BioFigure", version)
     elif args.command:
+        if args.command in {"find", "prepare", "preview-time"} and not {"--help", "-h", "--offline"}.intersection(sys.argv[2:]) and sys.stderr.isatty():
+            sys.path.insert(0, str(ROOT / "scripts"))
+            from skill_update import notify_cli
+            notify_cli()
         script = ROOT / "scripts" / COMMANDS[args.command][0]
         command = [sys.executable, str(script), *sys.argv[2:]]
         if os.name == "nt":

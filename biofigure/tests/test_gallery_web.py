@@ -18,6 +18,25 @@ import gallery_web
 
 
 class LocalGalleryWebTests(unittest.TestCase):
+    def test_automatic_sync_returns_display_revision_and_leaves_active_work_alone(self):
+        online = SimpleNamespace(revision="old", rows={"paper": {}}, refresh_if_due=None)
+        server = SimpleNamespace(online=online, host_lock=threading.RLock(), ask_lock=threading.Lock(),
+                                 renderer=SimpleNamespace(lock=threading.Lock()))
+        def refresh(*, force, timeout):
+            self.assertFalse(force)
+            online.revision = "updated"
+            return "checked"
+        online.refresh_if_due = refresh
+        with patch.object(gallery_web, "current_catalog") as reload_catalog:
+            with server.ask_lock, self.assertRaises(gallery_web.HostBusy):
+                gallery_web.sync_gallery(server, automatic=True)
+            self.assertFalse(reload_catalog.called)
+            result = gallery_web.sync_gallery(server, automatic=True)
+            self.assertTrue(result["changed"])
+            self.assertEqual(result["revision"], "updated")
+            # Another open page can notice its obsolete revision even after one client synchronized.
+            self.assertFalse(gallery_web.sync_gallery(server, automatic=True)["changed"])
+
     def test_gallery_cli_reuses_python_and_round_trips_unicode(self):
         with tempfile.TemporaryDirectory(prefix="BioFigure 中文 ") as tmp:
             site = Path(tmp)

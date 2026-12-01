@@ -3,41 +3,45 @@ name: biofigure
 description: Use when choosing a suitable chart from biological data, designing, drawing, reproducing, reviewing, or revising research figures; 根据生物数据判断适合的图型、按数据选图、设计、绘制、复现、审查或修订科研图。
 ---
 
-# BioFigure 3.8.0
+# BioFigure 3.9.0
 
-按数据、实验设计与问题选图、绘制、核验；选图咨询给首选、备选与理由。
+每个新会话首次运行 `biofigure update --notice`。有通知就转述变化和升级入口，继续任务。未入 PATH 用 `bin/biofigure`，Windows 可用 `python <Skill根>/bin/biofigure`。
+
+## 先理解研究，再选图
+
+点名图型时，核数据及实验设计，运行 `biofigure find --cards --query "图型 + 数据含义"`。看实图，按字段选三张结构不同的图。列编号、预览、各一句理由及首推；不足三张照实列，模拟图标明。等用户选定再用 `biofigure find --cards --case-id <图库ID>` 查配套素材，读代码与 Benchmark。指定原图或授权代选可直接继续。查离线缓存加 `--offline`。
 
 ## 启动与模式
 
-先定位Skill根，读`static/core/execution-contract.yaml`与[绘图门禁](references/figure-execution-gates.md)。[证据模式](references/reference-modes.md)贯穿request、Spec、授权与CP4：
-- `original`：普通新画默认；须先检索、审阅匹配模板与参考代码，再按当前数据设计。不以DOI、作者数据或私人档案作前置。
+先定位 Skill 根，读`static/core/execution-contract.yaml`与[绘图门禁](references/figure-execution-gates.md)。[证据模式](references/reference-modes.md)贯穿request、Spec、授权与CP4：
+- `original`：新画默认；查阅模板与参考代码，按数据设计。无需DOI、作者数据或私人档案。
 - `reference-guided`：采用来源/learned/reuse；绑定真实来源、采用/拒绝、适配与renderer哈希。
-- `reproduction`：`operation: reproduce`；保留原图、作者码、源数据与panel映射。模式冲突拒绝，缺材料不偷换原创。
+- `reproduction`：`operation: reproduce`；保留原图、作者码、源数据与panel映射。模式冲突或缺材料时暂停。
 
-**所有绘图写代码前必须轻检索匹配模板与参考代码，读图读码并适配；原创不豁免。** 检索与采用分开，不预读图库：
+查方法档案
 
 ```bash
 python3 <Skill根>/scripts/find_figure_reference.py --query "图型 + 数据含义 + 科研问题"
 ```
 
-前三卡只定位；`--list-types`/`--type`筛型。选ID后读原尺寸图、代码/合同/缺陷；learned用`retrieve_learned_methods.py --case-id <ID>`。原创用回执`design_discovery`和Spec的`reference_evidence.design_precedent`按[模式合同](references/reference-modes.md)绑定候选、哈希、六项review及适配；无可用候选逐项说明拒绝后走`pattern-fallback`，缺私人档案不锁死。来源/复现保留原source/template/learned证据合同，不强加这两个新字段。排名不是视觉证据，锁定模板按[复用规则](references/stable-template-reuse.md)执行。
+可按 `--list-types`/`--type` 筛选，以 `retrieve_learned_methods.py --case-id <方法ID>` 查看。原创用 `design_discovery` 与 `reference_evidence.design_precedent` 按[模式合同](references/reference-modes.md)绑定来源、哈希、审阅与适配。缺候选，记依据并走 `pattern-fallback`。锁定模板遵循[复用规则](references/stable-template-reuse.md)。
 
 ## 统一执行
 
 请求、回执存现有项目`work/<任务>/`；同主题不另建Project。
 
-**R为主，Python仅候补**：常规统计、矩阵、树、基因组与组图优先R；仅用户指定、保留既有Python原生流程或R无合适实现时选Python，并记录原因。Spec前锁定；R失败不静默切换。切换须更新Spec、准备、授权与审阅；候补不降低质控。
+**R为主，Python仅候补**：仅用户指定、已有Python原生流程或R无合适实现时选Python，记录原因。Spec前锁定；R失败时若切换，重做Spec、准备、授权与审阅，同等质控。
 
 ```bash
 python3 <Skill根>/scripts/prepare_figure.py request.yaml --output preparation-receipt.json
 ```
 
 1. 核问题、实验单位、分组/方向、配对、尺度与缺失；技术重复非独立n。关键语义缺失返`NEEDS_SPEC`；未指定图型先选型，不猜显著性。
-2. 完成参考审阅及适配，写完整`reference_analysis`：面板、元素、映射、拓扑、层级、包职责；`design_target`保留六维。原创不虚填来源；来源/复现继续绑定原图、代码和输入。首图建`project-style.yaml`，后续绑定其哈希、语义色、字体角色与尺寸。
+2. 审阅参考、确认适配，写`reference_analysis`：面板、元素、映射、拓扑、层级、包职责；`design_target`保留六维。原创不虚填来源；来源/复现绑定原图、代码与输入。首图建`project-style.yaml`，后续绑定哈希、语义色、字体角色与尺寸。
 3. 按[布局](references/layout.md)锁最终画布/字号。运行`validate_design_spec.py <Spec> --preparation-receipt <回执>`，成功才可开始编码；预检或CP2失败禁写图代码。编码后、渲染前签发一次性授权；默认R用`bf_render_png()`，Python Matplotlib Figure用[官方`bf_render()`](references/python-rendering.md)消费。授权须绑定实际脚本、输入、Spec及所用helper；其他CLI导出不自动取得正式凭据。
 4. CP3打开当前PNG/PDF，核真实字体、终尺寸与哈希；CP4检查字号/位置、碰撞、裁切、对齐、配色与图文比例。原创`design-quality`、来源`reference-quality`均须hierarchy/geometry/palette/typography/marks/annotation六维实际观察。重绘使旧检查失效；自动检查不能替代human/model审图。
 
-按[变更范围复核与收口](references/workflow.md)：日常单次出图，将输入/统计核验与最终PNG/PDF审图合并一轮；必要检查通过即交付。无硬缺陷不继续润色，登记文字、路径整理和基准归档不触发重画；新输入、绑定变更或实际重渲染仍执行相应门禁，不沿用旧审阅。
+按[变更范围收口](references/workflow.md)。输入/统计核验与终稿审图合并一轮，通过即交付。登记、整理路径、归档基准无需重画；输入、绑定或渲染变更须重跑相应门禁。
 
 ## 专项硬门
 

@@ -7,6 +7,7 @@ import hashlib
 import json
 import os
 import shlex
+import sqlite3
 import sys
 import tempfile
 from pathlib import Path
@@ -18,6 +19,16 @@ ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / 'atlas/learned-method-index.json'
 CATALOG = ROOT / 'atlas/figure-reference-catalog.json'
 REGISTRY = ROOT / 'atlas/learned-method-validations.json'
+
+
+def gallery_cards(*args, **kwargs):
+    from gallery_reference_cards import gallery_cards as cards
+    return cards(*args, **kwargs)
+
+
+def format_gallery_cards(result):
+    from gallery_reference_cards import format_gallery_cards as format_cards
+    return format_cards(result)
 
 
 def digest(path):
@@ -140,20 +151,32 @@ def main():
     parser.add_argument('--case-id')
     parser.add_argument('--limit', type=int, default=3)
     parser.add_argument('--refresh', action='store_true')
+    parser.add_argument('--offline', action='store_true', help='Use cached gallery previews without checking for updates')
+    parser.add_argument('--cards', action='store_true', help='Show up to three distinct gallery previews and wait for a choice')
+    parser.add_argument('--gallery-dir', type=Path, help='Existing gallery.json directory for --cards; no downloads or private-profile merge')
     parser.add_argument('--type', dest='category', help='Chinese category label or numbered key from --list-types')
     parser.add_argument('--list-types', action='store_true')
     args = parser.parse_args()
+    if args.gallery_dir and not args.cards:
+        parser.error('--gallery-dir requires --cards')
+    if args.offline and (not args.cards or args.refresh):
+        parser.error('--offline requires --cards and cannot be combined with --refresh')
+    if args.cards and args.list_types:
+        parser.error('--cards cannot be combined with --list-types')
     try:
-        if args.list_types:
+        if args.cards:
+            result = gallery_cards(args.query, args.limit, args.case_id, args.gallery_dir, args.category,
+                                   offline=args.offline, refresh=args.refresh)
+        elif args.list_types:
             if args.query or args.case_id or args.category:
                 raise ValueError('--list-types cannot be combined with --query, --case-id or --type')
             result = list_types(args.refresh)
         else:
             result = find(args.query, args.limit, args.case_id, args.refresh, args.category)
-    except (ValueError, OSError) as exc:
+    except (ValueError, OSError, sqlite3.Error) as exc:
         print(str(exc), file=sys.stderr)
         return 2
-    print(json.dumps(result, ensure_ascii=False, indent=2))
+    print(format_gallery_cards(result) if args.cards else json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if args.list_types or result['results'] else 1
 
 

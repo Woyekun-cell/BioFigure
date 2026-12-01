@@ -72,7 +72,8 @@ def public_ids(server, ids):
 
 
 def current_catalog(server):
-    catalog = json.loads((server.site / "gallery.json").read_text(encoding="utf-8"))
+    online = getattr(server, "online", None)
+    catalog = online.catalog() if online else json.loads((server.site / "gallery.json").read_text(encoding="utf-8"))
     profile = getattr(server, "profile", None)
     if profile is None:
         return catalog
@@ -90,7 +91,7 @@ def materialize(server, ids):
         server.online.ensure_figures([key for key in ids if not server.rows[key].get("personal")])
 
 
-def sync_gallery(server, *, timeout=30):
+def sync_gallery(server, *, automatic=False, timeout=30):
     if not server.online:
         raise ValueError("Official gallery sync is unavailable in offline or custom-site mode")
     if not server.host_lock.acquire(blocking=False):
@@ -99,9 +100,10 @@ def sync_gallery(server, *, timeout=30):
         if server.ask_lock.locked() or server.renderer.lock.locked():
             raise HostBusy("Wait for the current question or drawing to finish before syncing.")
         previous = server.online.revision
-        server.online.prepare(only_if_changed=True, timeout=timeout)
+        state = server.online.refresh_if_due(force=not automatic, timeout=5 if automatic else timeout)
         current_catalog(server)
-        return {"changed": previous != server.online.revision, "figures": len(server.online.rows)}
+        return {"changed": previous != server.online.revision, "figures": len(server.online.rows),
+                "revision": server.online.revision, "sync_status": state}
     finally:
         server.host_lock.release()
 
@@ -384,8 +386,8 @@ class GalleryHandler(SimpleHTTPRequestHandler):
                 with lock:
                     catalog = current_catalog(self.server)
             online = getattr(self.server, "online", None)
-            if online and online.revision:
-                stamp = f"?revision={online.revision[:16]}"
+            if online and catalog.get("gallery_revision"):
+                stamp = f"?revision={catalog['gallery_revision'][:16]}"
                 catalog["figures"] = [dict(row, **{
                     field: row[field] + stamp for field in ("image", "thumbnail", "pdf")
                     if row.get(field) and not urlsplit(row[field]).scheme and not row.get("personal")
@@ -436,6 +438,9 @@ class GalleryHandler(SimpleHTTPRequestHandler):
             self.send_response(HTTPStatus.FOUND)
             self.send_header("Location", PREFIX)
             self.end_headers()
+        elif path == API + "skill-update":
+            from skill_update import gallery_status
+            self.send_json(gallery_status(self.server.profile, offline=self.server.online is None))
         elif path == API + "curation":
             try:
                 self.send_json(read_curation(self.server.curation))
@@ -510,7 +515,7 @@ class GalleryHandler(SimpleHTTPRequestHandler):
             if not isinstance(body, dict):
                 raise ValueError("Expected a JSON object")
             if path == API + "sync":
-                result = sync_gallery(self.server)
+                result = sync_gallery(self.server, automatic=body.get("automatic") is True)
             elif path == API + "host":
                 result = change_host(self.server,body)
                 result["stars"] = self.starred()
@@ -604,18 +609,15 @@ def main():
     elif args.online or args.site is None:
         from gallery_cache import OnlineGallery
         online = OnlineGallery(cache)
-        if args.online or not (cache/"gallery.json").is_file():
+        if args.online:
             site = online.prepare()
         else:
-            try:
-                site = online.load()
-            except (OSError, ValueError):
-                site = online.prepare()
-            else:
-                try:
-                    online.prepare(only_if_changed=True, timeout=5)
-                except (OSError, ValueError, RuntimeError, HTTPException) as error:
-                    print(f"Official gallery sync unavailable. Using the local snapshot: {error}", file=sys.stderr)
+            state = online.refresh_if_due()
+            if not online.revision:
+                parser.error("The official gallery is unavailable and no validated local snapshot exists. Retry online or supply --site.")
+            if state == "offline":
+                print("Official gallery sync unavailable. Using the local snapshot.", file=sys.stderr)
+            site = online.cache
     else:
         site = args.site.resolve()
     with ThreadingHTTPServer(("127.0.0.1", args.port), functools.partial(GalleryHandler, directory=site)) as server:

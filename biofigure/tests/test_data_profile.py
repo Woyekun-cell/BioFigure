@@ -1,6 +1,9 @@
 """Scientific data boundaries, without asserting model chart-choice quality."""
 import importlib.util
+import json
 from pathlib import Path
+import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -63,6 +66,88 @@ class DataProfileTests(unittest.TestCase):
     def test_unknown_group_rejected(self):
         with self.assertRaisesRegex(ValueError, 'unknown column'):
             self.run_profile('x\n1\n', groups=['group'])
+
+
+class JoinPreflightTests(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.left = Path(directory.name) / 'measurements.csv'
+        self.right = Path(directory.name) / 'metadata.tsv'
+
+    def write_tables(self, left, right):
+        self.left.write_text(left, encoding='utf-8-sig')
+        self.right.write_text(right, encoding='utf-8')
+
+    def test_composite_many_to_one_preserves_exact_keys_order_and_unused_lookup(self):
+        self.write_tables(
+            'sample,visit,value\n"patient,001",week2,1\npatient-2,week1,2\n"patient,001",week2,3\n',
+            'id\ttime\tbatch\npatient-2\tweek1\tB\npatient,001\tweek2\tA\npatient,001\tweek1\tC\n'
+            'unused\tweek3\tU\nunused\tweek3\tV\n\tweek1\tU\n',
+        )
+        before = (self.left.read_bytes(), self.right.read_bytes())
+        result = module.join_preflight(self.left, self.right, [('sample', 'id'), ('visit', 'time')])
+        self.assertEqual(result['status'], 'READY')
+        self.assertEqual(result['left']['duplicate_keys'], 1)
+        self.assertEqual(result['right']['empty_key_rows'], 1)
+        self.assertEqual(result['matches'], {'matched_left_rows': 3, 'unmatched_left_rows': 0,
+                                            'ambiguous_left_rows': 0, 'unused_right_rows': 3,
+                                            'unused_right_duplicate_keys': 1})
+        self.assertEqual({w['code'] for w in result['warnings']},
+                         {'right_empty_key_rows', 'unused_right_rows', 'unused_right_duplicate_keys'})
+        self.assertNotIn('patient,001', json.dumps(result))
+        self.assertEqual((self.left.read_bytes(), self.right.read_bytes()), before)
+
+    def test_empty_unmatched_and_ambiguous_keys_are_distinct_blockers(self):
+        self.write_tables('id,panel\nmatch,yes\nmatch,yes\n001,yes\n   ,yes\nNA,yes\nother,\n'
+                          'match ,yes\nleft-case,Yes\n',
+                          'id\tpanel\nmatch\tyes\nmatch\tyes\n1\tyes\nNA\tyes\nleft-case\tyes\n')
+        result = module.join_preflight(self.left, self.right, [('id', 'id'), ('panel', 'panel')], ['NA'])
+        self.assertEqual(result['status'], 'BLOCKED')
+        self.assertEqual(result['left']['empty_key_rows'], 3)
+        self.assertEqual(result['matches']['ambiguous_left_rows'], 2)
+        self.assertEqual(result['matches']['unmatched_left_rows'], 3)
+        self.assertEqual({b['code'] for b in result['blockers']},
+                         {'left_empty_key_rows', 'left_unmatched_rows', 'referenced_right_key_duplicates'})
+
+    def test_missing_columns_do_not_report_a_false_zero_match(self):
+        self.write_tables('value\n1\n', 'id\tbucket\na\tT\n')
+        result = module.join_preflight(self.left, self.right, [('sample', 'id'), ('time', 'visit')])
+        self.assertEqual(result['status'], 'BLOCKED')
+        self.assertEqual(result['left']['missing_key_columns'], ['sample', 'time'])
+        self.assertEqual(result['right']['missing_key_columns'], ['visit'])
+        self.assertIsNone(result['left']['empty_key_rows'])
+        self.assertIsNone(result['matches'])
+
+    def test_header_only_table_does_not_produce_false_readiness(self):
+        self.write_tables('sample\n', 'id\na\n')
+        result = module.join_preflight(self.left, self.right, [('sample', 'id')])
+        self.assertIn({'code': 'left_no_data_rows'}, result['blockers'])
+        self.write_tables('sample\na\n', 'id\n')
+        result = module.join_preflight(self.left, self.right, [('sample', 'id')])
+        self.assertEqual(result['status'], 'BLOCKED')
+        self.assertEqual(result['matches']['unmatched_left_rows'], 1)
+
+    def test_cli_preserves_profile_and_returns_machine_readable_blocker(self):
+        self.write_tables('id,value\nprivate-unit,1\n', 'sample_id\nother\n')
+        command = [sys.executable, str(SCRIPT), str(self.left)]
+        legacy = subprocess.run(command, check=True, capture_output=True, text=True)
+        self.assertEqual(json.loads(legacy.stdout)['schema'], 'biofigure.data-profile.v1')
+        joined = command + ['--join-to', str(self.right), '--join-key', 'id', 'sample_id']
+        result = subprocess.run(joined, capture_output=True, text=True)
+        self.assertEqual(result.returncode, 2)
+        self.assertEqual(json.loads(result.stdout)['status'], 'BLOCKED')
+        self.assertNotIn('private-unit', result.stdout + result.stderr)
+        self.right.write_text('sample_id\nprivate-unit\n', encoding='utf-8')
+        result = subprocess.run(joined, check=True, capture_output=True, text=True)
+        self.assertEqual(json.loads(result.stdout)['status'], 'READY')
+
+    def test_malformed_table_and_reused_key_declarations_are_rejected(self):
+        self.write_tables('id,value\na,1\n', 'sample_id\tcondition\nb\n')
+        with self.assertRaisesRegex(ValueError, 'right table: ragged'):
+            module.join_preflight(self.left, self.right, [('id', 'sample_id')])
+        with self.assertRaisesRegex(ValueError, 'only once'):
+            module.join_preflight(self.left, self.right, [('id', 'sample_id'), ('id', 'condition')])
 
 
 if __name__ == '__main__':

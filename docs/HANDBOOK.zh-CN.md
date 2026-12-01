@@ -1,4 +1,6 @@
-# BioFigure 3.8.0 中文完整手册
+# BioFigure 3.9.0 中文完整手册
+
+[已有安装的升级步骤、提醒和离线选图](../README.zh-CN.md#updating-biofigure)
 
 ## 3.8.0 公开发行范围
 

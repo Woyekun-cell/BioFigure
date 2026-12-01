@@ -6,7 +6,7 @@
 
 **参考引导的生物科研图设计与质控 Skill**
 
-[![BioFigure](https://img.shields.io/badge/BioFigure-3.8.0-28527A)](biofigure/SKILL.md)
+[![BioFigure](https://img.shields.io/badge/BioFigure-3.9.0-28527A)](biofigure/SKILL.md)
 [![R first](https://img.shields.io/badge/backend-R%20first-4F8F8A)](biofigure/renderer-registry.yaml)
 [![Python compatible](https://img.shields.io/badge/Python-compatible-7D719B)](biofigure/renderer-registry.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-C97864)](LICENSE)
@@ -56,6 +56,30 @@ $biofigureDir = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'Bi
 ```
 
 命令会下载到桌面的 `BioFigure` 文件夹，并在默认浏览器打开图库。以后打开时，Mac 双击 `Open BioFigure.command`，Windows 双击 `Open BioFigure.cmd`。本机地址为 `http://127.0.0.1:18807/BioFigure/`。
+
+<a id="updating-biofigure"></a>
+
+### 已经安装？更新 BioFigure
+
+**桌面版**　如果你按上面的官方命令安装、工作目录里没有自己的代码改动，关闭正在运行的本机图库服务，执行对应的一行，再双击原启动文件。宿主中正在使用 Skill 的用户请重新打开会话。
+
+macOS 终端
+
+```bash
+git -C "$HOME/Desktop/BioFigure" pull --ff-only
+```
+
+Windows PowerShell
+
+```powershell
+git -C (Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure') pull --ff-only
+```
+
+**单独复制的 Skill 或自定义分支**　从[最新发行版](https://github.com/Woyekun-cell/BioFigure/releases/latest)取得新版。先保留自定义文件和本地学习记录（含已有的 `atlas/feedback-learning/`），按差异更新宿主实际加载的 `biofigure/`。个人图库、星标和偏好保存在本机档案中。
+
+**之后怎样知道有更新？**　从 3.9.0 起，本机图库或 Skill 在使用时默认每天检查一次正式版，发现新版会显示改动摘要与升级入口。你决定何时升级。运行 `biofigure update` 可立即检查，设置环境变量 `BIOFIGURE_UPDATE_CHECK=off` 可关闭自动提醒。更早的安装只需先按上面的步骤升级一次。也可在 GitHub 仓库选择 **Watch → Custom → Releases** 订阅发行通知。
+
+官方图卡单独更新。本机图库打开期间每五分钟检查，重新切回时也会检查。选图命令 `biofigure find --cards` 使用同一份缓存，`--refresh` 立即检查，`--offline` 只用已有资料。
 
 ### 多轨共线性与局部放大
 
@@ -304,7 +328,7 @@ Skill 提供方法与检查流程，不改变模型参数，也不保证不同�
 ## 版本与历史
 
 - [Releases：下载已命名版本](https://github.com/Woyekun-cell/BioFigure/releases)
-- [当前 3.8.0 代码与公开案例](https://github.com/Woyekun-cell/BioFigure/tree/main)
+- [当前 3.9.0 代码与公开案例](https://github.com/Woyekun-cell/BioFigure/tree/main)
 - [v3.7.1：历史更新](https://github.com/Woyekun-cell/BioFigure/tree/v3.7.1) · [更新前快照](https://github.com/Woyekun-cell/BioFigure/tree/snapshot-20261011-pre-gallery-refresh)
 - [v3.5.1 更新记录](docs/RELEASE-NOTES-3.5.1.md) · [v3.5.0 更新记录](docs/RELEASE-NOTES-3.5.0.md)
 - [完整提交历史](https://github.com/Woyekun-cell/BioFigure/commits/main/)：查看每次修改和当时的文件。

@@ -7,10 +7,12 @@
 读实际文件、数据字典、样本表与用户上下文。CSV/TSV可运行：
 
 ```bash
-python3 scripts/profile_figure_data.py data.csv --group condition --unit subject
+biofigure profile data.csv --group condition --unit subject
 ```
 
 参数仅使用已确认的列，可重复 `--group`。不确定实验单位时省略 `--unit`，不要猜。JSON默认到标准输出；需留存时写项目 `work/本次任务/`。XLSX、R对象、AnnData使用其读取工具，记录同等事实，不能只改后缀。
+
+若要按 ID 添加注释，先用 `biofigure profile data.csv --join-to samples.tsv --join-key sample_id sample_id` 核对主表每行是否唯一匹配。复合键重复传 `--join-key 左列 右列`。
 
 核对行列、ID、缺失、重复、范围、分组行数、独立单位数、测量层级、配对完整性、时间/剂量间隔、单位/变换、误差定义、批次及混杂。大对象可分块；若抽样，明确范围，不把抽样统计写成全量。
 
