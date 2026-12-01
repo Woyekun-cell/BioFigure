@@ -11,44 +11,58 @@ window.createAtlasSky = function ({rows, open, overlayOpen, reduced}) {
   const pauseButton = document.getElementById("sky-pause");
   const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
   const pointer = {x: 0, y: 0, active: false};
-  // Large and small arrangements keep the wordmark and reading controls clear.
-  const layout = [
-    [13, 31, 161, 17, 20, 83, 10, -19, -15],
-    [32, 16, 110, 48, 13, 66, -15, 13, 10],
-    [80, 20, 148, 80, 21, 89, 13, -21, 11],
-    [87, 61, 168, 81, 75, 88, -16, -18, 14],
-    [21, 74, 146, 17, 76, 84, -12, 13, -10],
-    [68, 80, 116, 51, 83, 64, -16, 14, -11],
-  ];
-  const models = rows.map((row, index) => {
-    const element = document.createElement("button");
-    element.type = "button";
-    element.className = "sky-model";
-    const values = layout[index];
-    const properties = ["model-x", "model-y", "model-size", "small-x", "small-y", "small-size", "rest-x", "rest-y", "rest-z"];
-    properties.forEach((property, i) => element.style.setProperty(
-      "--" + property, values[i] + (i >= 6 ? "deg" : i % 3 === 2 ? "px" : "%")
-    ));
-    const float = document.createElement("span");
-    float.className = "sky-model-float";
-    const face = document.createElement("span");
-    face.className = "sky-model-face";
-    const image = new Image();
-    image.src = row.thumbnail;
-    image.alt = "";
-    image.decoding = "async";
-    const name = document.createElement("span");
-    name.className = "sky-model-name";
-    name.setAttribute("aria-hidden", "true");
-    face.append(image);
-    float.append(face);
-    element.append(float, name);
-    element.addEventListener("click", () => open(row));
-    container.append(element);
-    return {row, element, float, face, name, lift: 0, depth: 0, offset: 0, velocity: 0, tiltX: values[6], tiltY: values[7]};
+  let models = [];
+  function setRows(nextRows) {
+    const previous = new Map(Array.from(container.children, el => [el.dataset.figure, el]));
+    models = nextRows.slice(0, 6).map(row => {
+      const element = previous.get(row.id) || document.createElement("a");
+      element.className = "sky-model";
+      element.dataset.figure = row.id;
+      if (!element.firstElementChild) {
+        const float = document.createElement("span");
+        float.className = "sky-model-float";
+        const face = document.createElement("span");
+        face.className = "sky-model-face";
+        const image = new Image();
+        image.alt = "";
+        const name = document.createElement("span");
+        name.className = "sky-model-name";
+        name.setAttribute("aria-hidden", "true");
+        face.append(image);
+        float.append(face);
+        element.append(float, name);
+      }
+      const float = element.firstElementChild;
+      const face = float.firstElementChild;
+      const image = face.querySelector("img");
+      if (image.dataset.thumbnail !== row.thumbnail) {
+        image.dataset.thumbnail = row.thumbnail;
+        image.src = row.thumbnail;
+      }
+      const name = element.querySelector(".sky-model-name");
+      return {row, element, float, face, name, lift:0, depth:0, offset:0, velocity:0};
+    });
+    const ordered = models.map(model => model.element);
+    if (ordered.length !== container.children.length || ordered.some((el,i) => el !== container.children[i])) {
+      container.replaceChildren(...ordered);
+    }
+    for (const model of models) {
+      const style = getComputedStyle(model.element);
+      model.tiltX = parseFloat(style.getPropertyValue("--rest-x")) || 0;
+      model.tiltY = parseFloat(style.getPropertyValue("--rest-y")) || 0;
+    }
+    container.hidden = !models.length;
+    syncGeometry();
+  }
+  container.addEventListener("click", event => {
+    const anchor = event.target.closest("a[data-figure]");
+    if (!anchor || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    const model = models.find(item => item.element === anchor);
+    if (model) {
+      event.preventDefault();
+      open(model.row);
+    }
   });
-  container.hidden = false;
-
   let language, copy;
   let width = 0, height = 0, stars = [], bounds, wave, elapsed = 0, lastTime = 0, frameId = 0;
   let userPaused = false, inView = false, scrollDirty = true, scrollShift = 0;
@@ -64,6 +78,11 @@ window.createAtlasSky = function ({rows, open, overlayOpen, reduced}) {
     language = lang;
     copy = strings;
     for (const model of models) {
+      const target = new URL(location.href);
+      target.searchParams.set("figure", model.row.id);
+      target.searchParams.set("lang", language);
+      target.hash = "";
+      model.element.href = target.href;
       model.name.textContent = model.row.chart[language];
       model.element.setAttribute("aria-label", copy.open + ": " + model.row.chart[language]);
     }
@@ -280,6 +299,7 @@ window.createAtlasSky = function ({rows, open, overlayOpen, reduced}) {
     wake();
   }).observe(sky);
   document.fonts.ready.then(measure);
+  setRows(rows);
   measure();
-  return {translate};
+  return {translate,setRows};
 };

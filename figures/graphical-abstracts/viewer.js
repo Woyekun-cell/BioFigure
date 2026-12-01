@@ -5,6 +5,16 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
   let rows = [], inflight;
   const message = byId('viewer-status');
   const menu = byId('case'), layers = byId('layers'), host = byId('right');
+  const collection = document.documentElement.classList.contains('collection-view');
+  const initialCards = new Map([...byId('collection-seed').content.children].map(card=>[card.dataset.key,card]));
+  function previewSource(row) {
+    const card = initialCards.get(row.id), source = card?.dataset.source;
+    if (source && new URL(source, new URL('../../',location.href)).href === row.thumbnail) {
+      const preview = card.querySelector('img')?.getAttribute('src');
+      if (preview) return new URL(preview,location.href).href;
+    }
+    return row.thumbnail;
+  }
   const single = document.documentElement.classList.contains('single-figure');
   const pair = document.querySelector('.pair'), rail = single ? null : byId('rail'), download = byId('download');
   const states = new Map(), thumbs = [];
@@ -47,6 +57,43 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
       url.searchParams.set('lang', locale);
       link.href = url.href;
     }
+  }
+
+  function galleryURL() {
+    const url=new URL('./',location.href);
+    url.searchParams.set('view','gallery');
+    url.searchParams.set('lang',locale);
+    return url.href;
+  }
+
+  function renderCollection() {
+    const grid=byId('collection-grid');
+    const existing=new Map([...grid.children].map(card=>[card.dataset.key,card]));
+    const active=grid.contains(document.activeElement) ? document.activeElement.dataset.key : null;
+    const nodes=rows.map((row,i)=>{
+      let card=existing.get(row.id);
+      if(!card){
+        card=document.createElement('a');
+        card.className='collection-card';
+        card.dataset.key=row.id;
+        card.innerHTML='<span class="collection-image"></span><span class="collection-caption"><span class="collection-title"></span><span class="collection-open" aria-hidden="true">↗</span></span>';
+      }
+      const titleNode=card.querySelector('.collection-title');
+      titleNode.dataset.en=row.title_en;
+      titleNode.dataset.zh=row.title;
+      const frame=card.querySelector('.collection-image'), src=previewSource(row);
+      let img=frame.querySelector('img');
+      if(src){
+        if(!img){img=new Image();img.alt='';img.loading=i<4?'eager':'lazy';img.decoding='async';frame.append(img);}
+        if(img.src!==src){frame.style.backgroundImage='';img.src=src;}
+      }else{frame.replaceChildren();frame.style.backgroundImage='';}
+      return card;
+    });
+    if(nodes.length!==grid.childElementCount || nodes.some((n,i)=>n!==grid.children[i])){
+      grid.replaceChildren(...nodes);
+      if(active)nodes.find(node=>node.dataset.key===active)?.focus({preventScroll:true});
+    }
+    byId('collection-count').textContent=String(rows.length);
   }
 
   function createState(svg) {
@@ -99,6 +146,16 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     toggle.textContent = word('中文', 'EN');
     toggle.lang = word('zh-CN', 'en');
     toggle.setAttribute('aria-label', word('切换到中文', 'Switch to English'));
+    if(collection){
+      for(const card of byId('collection-grid').children){
+        const url=new URL('./',location.href);
+        url.searchParams.set('view','figure');url.searchParams.set('lang',locale);
+        url.hash=card.dataset.key;card.href=url.href;
+      }
+      document.title=word('Editable gallery · BioFigure','可编辑画廊 · BioFigure');
+      return;
+    }
+    byId('browse-figures').href=galleryURL();
     byId('prev').setAttribute('aria-label', word('Previous case', '上一案例'));
     byId('next').setAttribute('aria-label', word('Next case', '下一案例'));
     layers.setAttribute('aria-label', word('Select an object group', '选择对象组'));
@@ -122,10 +179,6 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
       card.searchParams.set('figure',row.key);
       card.searchParams.set('lang',locale);
       byId('return-card').href = card.href;
-      const browse = new URL('./',location.href);
-      browse.searchParams.set('lang',locale);
-      browse.hash = row.id;
-      byId('browse-figures').href = browse.href;
     }
     if (byId('case-title')) byId('case-title').textContent = title(row);
     if (byId('case-id')) byId('case-id').textContent = row.id;
@@ -158,8 +211,8 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     layers.replaceChildren(option('', ''), ...state.groups.map(group => option(group.id, group.id)));
     choose(null);
     byId('src').hidden = !row.original;
-    if(row.original) byId('src').src = row.original;
-    for (const [id, url] of [['paper',row.paper],['credits',row.attribution]]) {
+    if(row.original) byId('src').src = previewSource(row) || row.original;
+    for (const [id, url] of [['paper',row.paper],['credits',row.attribution],['full-original',row.original]]) {
       const a=byId(id); a.hidden=!url;
       if(url) a.href=url; else a.removeAttribute('href');
     }
@@ -193,16 +246,19 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     const first = !state;
     pair.setAttribute('aria-busy','true');
     byId('retry-load').hidden=true;
-    if (first) message.textContent=word('Loading figure…','正在加载图形…');
+    if (first) {
+      message.textContent=word('Loading figure…','正在加载图形…');
+      const row=rows[i], src=previewSource(row);
+      byId('figure-name').textContent=title(row);
+      if(src){
+        byId('src').src=src;byId('src').hidden=false;
+        const waiting=host.querySelector('.editor-preview img');
+        if(waiting && waiting.src!==src){waiting.parentElement.style.backgroundImage='';waiting.src=src;}
+      }
+    }
     const controller=inflight=new AbortController();
     try {
       const incoming = states.get(i) || createState(await loadSvg(rows[i],host,controller.signal));
-      if (ticket!==sequence) return;
-      if (!first && rows[i].original) {
-        const preload = new Image();
-        preload.src=rows[i].original;
-        try {await preload.decode();} catch {}
-      }
       if (ticket!==sequence) return;
       states.set(i,incoming);
       mount(i,!first);
@@ -219,7 +275,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     const button = document.createElement('button'), img = new Image(), label = document.createElement('span');
     button.type = 'button';
     button.className = 'case-thumb';
-    img.loading = 'lazy'; img.decoding = 'async'; img.alt = ''; if (row.thumbnail) img.src = row.thumbnail;
+    img.loading = 'lazy'; img.decoding = 'async'; img.alt = ''; if (row.thumbnail) img.src = previewSource(row);
     label.textContent = row.id;
     button.append(img, label);
     button.addEventListener('click', () => show(i, true));
@@ -236,12 +292,17 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
       localStorage.setItem('biofigure-review-lang', locale);
       localStorage.setItem('biofigure-atlas-lang', locale);
     } catch {}
-    if (requested>=0) setLocation(requested, false);
+    if (collection){
+      const url=new URL(location.href);
+      url.searchParams.set('lang',locale);
+      history.replaceState(null,'',url);
+    }else if (requested>=0) setLocation(requested, false);
     localize();
   };
   function restoreLocation() {
     locale = readLocale();
     localize();
+    if(collection)return;
     const next=currentCase();
     if(next<0){++sequence;inflight?.abort();requested=-1;failure(new Error('Unknown case / 未找到该案例：'+location.hash.slice(1)));return;}
     if (requested !== next) show(next);
@@ -323,16 +384,16 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     pair.removeAttribute('aria-busy');
     host.replaceChildren();host.hidden=true;
     byId('src').removeAttribute('src');byId('src').hidden=true;
-    for(const id of ['download','native','paper','credits']) {byId(id).removeAttribute('href');byId(id).hidden=true;}
+    for(const id of ['download','native','paper','credits','full-original']) {byId(id).removeAttribute('href');byId(id).hidden=true;}
     for(const id of ['undo','reset','layers']) byId(id).disabled=true;
     layers.replaceChildren();byId('facts').textContent='';
     for(const id of ['figure-name','case-title']) byId(id).textContent=row?title(row):'';
     const back=byId('return-card'),browse=byId('browse-figures');
     if(row){
       const card=new URL('../../',location.href);card.searchParams.set('figure',row.key);card.searchParams.set('lang',locale);back.href=card.href;
-      const all=new URL('./',location.href);all.hash=row.id;all.searchParams.set('lang',locale);browse.href=all.href;
+      browse.href=galleryURL();
     }else{
-      back.href=byId('back-gallery').href;browse.href=new URL('./',location.href).href;
+      back.href=byId('back-gallery').href;browse.href=galleryURL();
       byId('count').textContent='';menu.selectedIndex=-1;thumbs.forEach(t=>t.setAttribute('aria-pressed','false'));
     }
     byId('case-id').textContent=row?.id||'';
@@ -344,6 +405,12 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     localize();
     try {
       rows=await fetchRows();
+      if(collection){
+        renderCollection();localize();
+        byId('collection-status').textContent=rows.length?'':word('No editable figures yet.','暂时没有可编辑图。');
+        byId('collection-retry').hidden=true;
+        return;
+      }
       if(!rows.length) throw new Error('No editable figures / 图库中尚无可编辑图');
       createMenu();localize();
       const id=location.hash.slice(1);
@@ -352,8 +419,14 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
         return;
       }
       await show(currentCase());
-    } catch(error){failure(error);}
+    } catch(error){
+      if(collection){
+        byId('collection-status').textContent=word('The latest collection could not be loaded.','未能加载最新图廊。');
+        byId('collection-retry').hidden=false;
+      }else failure(error);
+    }
   }
+  byId('collection-retry').onclick=start;
   byId('retry-load').onclick=()=>{
     if(!rows.length){start();return;}
     const index=currentCase();

@@ -621,12 +621,12 @@ html[data-fade="page"] { scroll-behavior: auto; }
       <p class="hero-description" data-zh="给 BioFigure 一张数据表和一个研究问题。让你的 Agent 帮你选图、审图，留下可编辑的代码和绘图数据。">Start with a question and a data table. Leave with a reviewed figure, editable code, and the data used to draw it.</p>
       <div class="hero-actions">
         <a class="pill primary" href="#workflow" data-zh="看出图流程 ↓">See the workflow ↓</a>
-        <a class="pill secondary" href="../" data-zh="打开图廊 ↗">Open the gallery ↗</a>
+        <a class="pill secondary" href="../figures/graphical-abstracts/?view=gallery&amp;lang=en" data-href-zh="../figures/graphical-abstracts/?view=gallery&amp;lang=zh" data-zh="浏览可编辑画廊 →">Browse editable figures →</a>
       </div>
     </div>
     <div class="constellation">
       <a class="orbit-card sankey" href="../?figure=8ffc913c085269fad822" data-figure="sankey" aria-label="Inspect Gradient Sankey diagram" data-label-zh="查看渐变桑基图">
-        <img src="../assets/8ffc913c085269fad822-preview.webp" width="720" height="540" alt=""><span><span data-zh="桑基图">Sankey diagram</span><b aria-hidden="true">↗</b></span>
+        <img fetchpriority="high" src="../assets/8ffc913c085269fad822-preview.webp" width="720" height="540" alt=""><span><span data-zh="桑基图">Sankey diagram</span><b aria-hidden="true">↗</b></span>
       </a>
       <a class="orbit-card ridges" href="../?figure=d85ef6ef72c55008f7e4" data-figure="ridges" aria-label="Inspect Gradient-filled ridgelines" data-label-zh="查看渐变色山峦图">
         <img src="../assets/d85ef6ef72c55008f7e4-preview.webp" width="581" height="540" alt=""><span><span data-zh="山峦图">Ridgelines</span><b aria-hidden="true">↗</b></span>
@@ -699,16 +699,16 @@ html[data-fade="page"] { scroll-behavior: auto; }
           <button id="demo-tab-both" type="button" role="tab" aria-selected="false" aria-controls="demo-both" tabindex="-1" data-zh="并排比较">Side by side</button>
         </div>
         <figure role="tabpanel" class="trace" id="demo-repeat" aria-labelledby="demo-tab-repeat">
-          <img src="assets/repeated.png" width="1247" height="826" fetchpriority="low" alt="Time-course result with observations connected by subject" data-alt-zh="重复测量图，同一受试者的相邻观测有连线">
+          <img src="assets/repeated.png" width="1247" height="826" loading="lazy" fetchpriority="low" alt="Time-course result with observations connected by subject" data-alt-zh="重复测量图，同一受试者的相邻观测有连线">
           <figcaption data-zh="只连接同一实验单位的相邻观测，缺测处保留断点。">Lines connect adjacent visits from the same experimental unit. Missing visits leave breaks.</figcaption>
         </figure>
         <figure role="tabpanel" class="trace" id="demo-independent" aria-labelledby="demo-tab-independent" hidden>
-          <img src="assets/independent.png" width="1247" height="826" fetchpriority="low" alt="Time-course result with independent observations and no subject-level lines" data-alt-zh="独立取样图，没有个体连线">
+          <img src="assets/independent.png" width="1247" height="826" loading="lazy" fetchpriority="low" alt="Time-course result with independent observations and no subject-level lines" data-alt-zh="独立取样图，没有个体连线">
           <figcaption data-zh="各时间点独立取样。保留原始点与组趋势，取消个体连线。">Each time point has independent samples. Raw observations and group trends stay visible without subject-level lines.</figcaption>
         </figure>
         <div role="tabpanel" class="trace trace-pair" id="demo-both" aria-labelledby="demo-tab-both" hidden>
-          <figure><img src="assets/repeated.png" width="1247" height="826" fetchpriority="low" alt="Repeated measurements" data-alt-zh="重复测量图"><figcaption data-zh="重复测量">Repeated measures</figcaption></figure>
-          <figure><img src="assets/independent.png" width="1247" height="826" fetchpriority="low" alt="Independent samples" data-alt-zh="独立取样图"><figcaption data-zh="独立取样">Independent sampling</figcaption></figure>
+          <figure><img src="assets/repeated.png" width="1247" height="826" loading="lazy" fetchpriority="low" alt="Repeated measurements" data-alt-zh="重复测量图"><figcaption data-zh="重复测量">Repeated measures</figcaption></figure>
+          <figure><img src="assets/independent.png" width="1247" height="826" loading="lazy" fetchpriority="low" alt="Independent samples" data-alt-zh="独立取样图"><figcaption data-zh="独立取样">Independent sampling</figcaption></figure>
         </div>
         <details class="demo-files">
           <summary data-zh="打开示例的 R 脚本、CSV 和 PDF">Open the example files</summary>
@@ -728,23 +728,23 @@ html[data-fade="page"] { scroll-behavior: auto; }
 
 
 <section class="examples wrap" id="examples">
-    <header class="examples-head"><h2 data-zh="打开一张图，找到它的代码和数据。">Open a figure.<br>See what made it.</h2><div class="example-destinations"><a class="plain" href="../" data-zh="浏览完整图廊 ↗">Browse the full gallery ↗</a><a class="plain" href="../figures/graphical-abstracts/?lang=en" data-href-zh="../figures/graphical-abstracts/?lang=zh" data-zh="打开可编辑图形摘要 →">Open editable graphical abstracts →</a></div></header>
+    <header class="examples-head"><h2 data-zh="打开一张图，找到它的代码和数据。">Open a figure.<br>See what made it.</h2><div class="example-destinations"><a class="plain" href="../?lang=en" data-href-zh="../?lang=zh" data-zh="浏览完整图廊 ↗">Browse the full gallery ↗</a><a class="plain" href="../figures/graphical-abstracts/?view=gallery&amp;lang=en" data-href-zh="../figures/graphical-abstracts/?view=gallery&amp;lang=zh" data-zh="可编辑画廊 →">Editable gallery →</a></div></header>
     <div class="plates">
       <article class="plate">
         <a href="https://woyekun-cell.github.io/BioFigure/?figure=2f5e88faafd10e05a255" data-figure="heatmap" class="plate-art" aria-label="Inspect Semicircular multitrack heatmap" data-label-zh="查看半环多轨热图">
-          <img src="assets/heatmap.webp" loading="lazy" width="3242" height="2090" alt="">
+          <img src="../assets/2f5e88faafd10e05a255-preview.webp" loading="lazy" width="3242" height="2090" alt="">
         </a>
         <div class="plate-caption"><h3 data-zh="半环多轨热图">Semicircular multitrack heatmap</h3><a href="https://woyekun-cell.github.io/BioFigure/?figure=2f5e88faafd10e05a255" data-figure="heatmap" aria-label="Open Semicircular multitrack heatmap" data-label-zh="打开半环多轨热图">↗</a></div>
       </article>
       <article class="plate">
         <a href="https://woyekun-cell.github.io/BioFigure/?figure=cfee44dad91e33156eb1" data-figure="synteny" class="plate-art" aria-label="Inspect Multi-track synteny with a detailed view" data-label-zh="查看多轨共线性与局部放大">
-          <img src="assets/synteny.webp" loading="lazy" width="2881" height="2299" alt="">
+          <img src="../assets/cfee44dad91e33156eb1-preview.webp" loading="lazy" width="2881" height="2299" alt="">
         </a>
         <div class="plate-caption"><h3 data-zh="多轨共线性与局部放大">Multi-track synteny with a detailed view</h3><a href="https://woyekun-cell.github.io/BioFigure/?figure=cfee44dad91e33156eb1" data-figure="synteny" aria-label="Open Multi-track synteny with a detailed view" data-label-zh="打开多轨共线性与局部放大">↗</a></div>
       </article>
       <article class="plate">
         <a href="https://woyekun-cell.github.io/BioFigure/?figure=5733d1858b9d509cb309" data-figure="hic" class="plate-art" aria-label="Inspect Hi-C contact map and multi-omics tracks" data-label-zh="查看Hi-C 接触图与多组学轨道">
-          <img src="assets/hic.webp" loading="lazy" width="2881" height="1763" alt="">
+          <img src="../assets/5733d1858b9d509cb309-preview.webp" loading="lazy" width="2881" height="1763" alt="">
         </a>
         <div class="plate-caption"><h3 data-zh="Hi-C 接触图与多组学轨道">Hi-C contact map and multi-omics tracks</h3><a href="https://woyekun-cell.github.io/BioFigure/?figure=5733d1858b9d509cb309" data-figure="hic" aria-label="Open Hi-C contact map and multi-omics tracks" data-label-zh="打开Hi-C 接触图与多组学轨道">↗</a></div>
       </article>

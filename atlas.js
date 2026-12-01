@@ -1,7 +1,7 @@
 "use strict";
 const copy = {
   en:{
-    editableAbstracts:"Open editable graphical abstracts →",
+    editableAbstracts:"Editable gallery",
     title:"Figure Atlas", skip:"Skip to figures", catalog:"Atlas", allFiles:"Any files", withCode:"With plotting code", withData:"With plot data",
     withBoth:"With code and data", galleryLayout:"Gallery layout", fileFilter:"Filter by available files", gridMode:"Grid", largeMode:"Large",
     skyIntro:"A figure atlas for genomics and multi-omics.",
@@ -30,7 +30,7 @@ const copy = {
     count:n=>n===1?"1 figure":n+" figures", types:n=>n+" chart types", zoom:"Original size"
   },
   zh:{
-    editableAbstracts:"打开可编辑图形摘要 →",
+    editableAbstracts:"可编辑画廊",
     title:"科研图谱", skip:"跳到图库", catalog:"图库", allFiles:"不限文件", withCode:"有绘图代码", withData:"有绘图数据",
     withBoth:"有代码和数据", galleryLayout:"图库布局", fileFilter:"按可用文件筛选", gridMode:"网格", largeMode:"大图",
     skyIntro:"基因组与多组学图谱。",
@@ -92,7 +92,7 @@ function setLanguage() {
   document.documentElement.lang=lang==="en"?"en":"zh-CN";
   document.title="BioFigure · "+text().title;
   const abstractsLink=$("editable-abstracts");
-  if(abstractsLink)abstractsLink.search="?lang="+lang;
+  if(abstractsLink)abstractsLink.search="?view=gallery&lang="+lang;
   document.querySelectorAll("[data-copy]").forEach(el=>{el.textContent=text()[el.dataset.copy];});
   $("language").textContent=lang==="en"?"中文":"English";
   $("language").lang=lang==="en"?"zh-CN":"en";
@@ -114,14 +114,14 @@ function setLanguage() {
     button.type="button";button.dataset.index=i;
     button.setAttribute("aria-label",row.chart[lang]);
     button.title=row.chart[lang];
-    const image=node("img");image.src=row.thumbnail;image.alt="";
+    const image=node("img");image.alt="";image.loading="lazy";image.decoding="async";image.src=row.thumbnail;
     const caption=node("span","thumb-caption");
     caption.append(node("strong","",row.chart[lang]),node("span","",label(row.category)));
     button.append(image,caption);
     return button;
   });
   $("thumbs").replaceChildren(...thumbs);
-  show(current,0);
+  if(featured.length)show(current,0);
   updatePlayback();
   $("plates").replaceChildren(...plates.map(row=>card(row,plates)));
   categoryNav();render();showGuide(guideStep,false);
@@ -169,7 +169,7 @@ function updatePlayback() {
   control.querySelector("use").setAttribute("href",play?"#i-pause":"#i-play");
   const focused=showcase.contains(document.activeElement)&&document.activeElement!==control;
   const hovered=hoverable.matches&&showcase.matches(":hover")&&!control.matches(":hover");
-  if(play && onScreen && !document.hidden && !detail.open && !focused && !hovered) {
+  if(featured.length && play && onScreen && !document.hidden && !detail.open && !focused && !hovered) {
     if(!reduce.matches){
       meterAnimation=showcase.querySelector(".feature-meter span").animate(
         [{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{duration:4800,fill:"both"}
@@ -243,11 +243,11 @@ document.querySelector(".guide-choices").addEventListener("click",event=>{
 function packageTags(packages) {
   return packages.map(name=>node("span","package",name));
 }
-function card(row, source) {
+function card(row, source, eager=false) {
   const button=node("button","card action");button.type="button";
   const media=node("span","card-media");
   if(row.thumbnail){
-    const image=node("img");image.src=row.thumbnail;image.alt="";image.loading="lazy";image.decoding="async";
+    const image=node("img");image.alt="";image.loading=eager?"eager":"lazy";image.decoding="async";image.src=row.thumbnail;
     media.append(image);
   }else{
     media.append(node("span","publisher-note",row.intro[lang]));
@@ -275,7 +275,9 @@ function render({append=false,motion=false}={}) {
       ...row.categories.flatMap(id=>Object.values(categories.get(id)))].join(" ").toLowerCase();
     return words.every(word=>terms.includes(word));
   });
-  const next=rows.slice(append?grid.children.length:0,limit).map(row=>card(row));
+  const gridTop=grid.getBoundingClientRect().top;
+  const entering=location.hash==="#catalog"||(gridTop>=0&&gridTop<innerHeight);
+  const next=rows.slice(append?grid.children.length:0,limit).map((row,i)=>card(row,null,entering&&i<3));
   if(append)grid.append(...next);else grid.replaceChildren(...next);
   if((motion||append)&&!reduce.matches){
     next.slice(0,8).forEach((entry,index)=>entry.animate(
@@ -381,17 +383,11 @@ function fillDetail(row) {
     figure.classList.remove("actual-size");
     figure.removeAttribute("tabindex");
     figure.scrollTo(0,0);
-    $("detail-zoom").disabled=true;
-    $("detail-zoom").setAttribute("aria-pressed","false");
+    zoom.disabled=!(row.editable?.original||row.image);
+    zoom.removeAttribute("aria-busy");
+    zoom.setAttribute("aria-pressed","false");
     figure.replaceChildren(preview);
-    const full=new Image();
-    full.src=row.image;
-    full.decode().then(()=>{
-      if(!preview.isConnected||!detail.open)return;
-      full.id=preview.id;full.dataset.figure=row.id;full.alt=preview.alt;
-      preview.replaceWith(full);
-      $("detail-zoom").disabled=false;
-    }).catch(()=>{ /* Keep the current preview if the full-size image fails. */ });
+
   }
   $("detail-title").textContent=row.chart[lang];
   $("detail-packages").replaceChildren(...packageTags(row.packages));
@@ -517,12 +513,30 @@ if (!("closedBy" in HTMLDialogElement.prototype)) {
 }
 $("detail-prev").addEventListener("click",()=>showDetail(detailIndex-1));
 $("detail-next").addEventListener("click",()=>showDetail(detailIndex+1));
-$("detail-zoom").addEventListener("click",()=>{
-  const figure=$("detail-figure");
-  const enlarged=figure.classList.toggle("actual-size");
-  $("detail-zoom").setAttribute("aria-pressed",String(enlarged));
-  if(enlarged)figure.tabIndex=0;
-  else{figure.removeAttribute("tabindex");figure.scrollTo(0,0);}
+$("detail-zoom").addEventListener("click",async()=>{
+  const figure=$("detail-figure"), zoom=$("detail-zoom"), preview=$("detail-image");
+  if(!preview)return;
+  const enlarge=zoom.getAttribute("aria-pressed")!=="true";
+  zoom.setAttribute("aria-pressed",String(enlarge));
+  if(!enlarge){
+    zoom.removeAttribute("aria-busy");
+    figure.classList.remove("actual-size");figure.removeAttribute("tabindex");figure.scrollTo(0,0);
+    return;
+  }
+  if(!preview.dataset.original){
+    zoom.setAttribute("aria-busy","true");
+    const full=new Image();
+    full.src=currentFigure.editable?.original||currentFigure.image;
+    try{await full.decode();}catch{
+      if(preview.isConnected){zoom.removeAttribute("aria-busy");zoom.setAttribute("aria-pressed","false");}
+      return;
+    }
+    if(!detail.open||!preview.isConnected||zoom.getAttribute("aria-pressed")!=="true")return;
+    full.id=preview.id;full.dataset.figure=preview.dataset.figure;full.dataset.original="true";full.alt=preview.alt;
+    preview.replaceWith(full);
+    zoom.removeAttribute("aria-busy");
+  }
+  figure.classList.add("actual-size");figure.tabIndex=0;
 });
 detail.addEventListener("keydown",event=>{
   if(event.altKey||event.metaKey||event.ctrlKey||$("detail-figure").classList.contains("actual-size")||detailRows.length<2)return;
@@ -587,58 +601,55 @@ reduce.addEventListener("change",()=>{
 });
 new IntersectionObserver(([entry])=>{onScreen=entry.isIntersecting;updatePlayback();},{threshold:.35}).observe(showcase);
 setLanguage();
-async function loadPublicCatalog(){
-  if(location.protocol==="http:"||location.protocol==="https:"){
-    try{
-      const response=await fetch("./gallery.json",{cache:"no-cache",signal:AbortSignal.timeout(8000)});
-      if(!response.ok)throw new Error("HTTP "+response.status);
-      const current=await response.json();
-      if(!["figures","categories","featured","editorial"].every(key=>Array.isArray(current?.[key])))throw new Error("Invalid gallery catalog");
-      return current;
-    }catch(error){
-      console.warn("Could not load gallery.json; using the embedded gallery snapshot.",error);
-    }
-  }
-  return JSON.parse($("atlas-data").textContent);
-}
-async function startPublicAtlas(){
-  try {
-    atlas=await loadPublicCatalog();
+const initialParams=new URLSearchParams(location.search);
+let pendingFigure=initialParams.get("figure"), skyRows=[];
+function mountCatalog(data) {
+    const initial=!atlas;
+    atlas=data;
     categories=new Map(atlas.categories.map(item=>[item.id,item.label]));
     const byId=new Map(atlas.figures.map(row=>[row.id,row]));
     const settings=window.biofigureShowcase;
     function curatedRows(key, count, fallback) {
       const ids=settings?.[key];
       if(!Array.isArray(ids)||ids.length!==count||new Set(ids).size!==count||ids.some(id=>!byId.has(id))){
-        return fallback.map(id=>byId.get(id)).filter(Boolean);
+        return fallback.map(id=>byId.get(id)).filter(Boolean).slice(0,count);
       }
       return ids.map(id=>byId.get(id));
     }
     featured=curatedRows("featured",5,atlas.featured);
-    plates=atlas.editorial.map(id=>byId.get(id));
-    const skyRows=curatedRows("sky",6,[...atlas.editorial,...atlas.featured.slice(0,3)]);
-    sky=window.createAtlasSky({
+    plates=atlas.editorial.map(id=>byId.get(id)).filter(Boolean);
+    skyRows=curatedRows("sky",6,[...atlas.editorial,...atlas.featured.slice(0,3)]);
+    if(sky)sky.setRows(skyRows);
+    else sky=window.createAtlasSky({
       rows:skyRows,
-      open: row=>openDetail(row,skyRows),
-      overlayOpen: ()=>detail.open,
+      open:row=>openDetail(row,skyRows),
+      overlayOpen:()=>detail.open,
       reduced:reduce,
     });
     $("inventory").hidden=false;
-    showcase.hidden=false;
-    $("editorial").hidden=false;
-    const params=new URLSearchParams(location.search);
-    const requestedType=params.get("type");
-    const directFigure=byId.get(params.get("figure"));
-    if(categories.has(requestedType))category=requestedType;
+    showcase.hidden=!featured.length;
+    $("editorial").hidden=!plates.length;
+    current=featured.length?current%featured.length:0;
+    const directFigure=byId.get(pendingFigure), requestedType=initialParams.get("type");
+    if(initial&&categories.has(requestedType))category=requestedType;
     else if(directFigure)category=directFigure.category;
+    else if(!categories.has(category))category="all";
+    if(detail.open) {
+      const active=byId.get(currentFigure.id);
+      if(active){
+        detailRows=detailRows.map(row=>byId.get(row.id)).filter(Boolean);
+        currentFigure=active;detailIndex=detailRows.indexOf(active);
+      }else detail.close();
+    }
     setLanguage();
     if(directFigure){
+      pendingFigure=null;
       const selection=filteredRows.includes(directFigure)?filteredRows:[directFigure];
       openDetail(directFigure,selection);
       detail.addEventListener("close",()=>search.focus({preventScroll:true}),{once:true});
     }
     // A short, one-time entrance based on the React Bits Animated Content pattern.
-    if(!reduce.matches&&window.anime){
+    if(initial&&!reduce.matches&&window.anime){
       const {createTimeline,stagger}=window.anime;
       const entrance=createTimeline()
         .add(".hero-line", {y:[24,0],opacity:[.15,1],duration:660,delay:stagger(105)},0)
@@ -646,11 +657,25 @@ async function startPublicAtlas(){
         .add(showcase,{y:[18,0],opacity:[.5,1],duration:570},140);
       reduce.addEventListener("change",()=>{if(reduce.matches)entrance.revert();});
     }
-  } catch(error) {
-    empty.textContent=text().error;
-    empty.hidden=false;
-    console.error(error);
-  }
+}
 
+async function startPublicAtlas(){
+  const snapshot=$("atlas-data")?.textContent.trim();
+  if(snapshot){
+    try{mountCatalog(JSON.parse(snapshot));}catch(error){console.warn("Could not open the embedded catalog.",error);}
+  }
+  if(location.protocol==="http:"||location.protocol==="https:"){
+    try{
+      const response=await fetch("./gallery.json",{cache:"no-cache",signal:AbortSignal.timeout(15000)});
+      if(!response.ok)throw new Error("HTTP "+response.status);
+      const body=(await response.text()).trim();
+      if(!atlas||body!==snapshot){
+        const current=JSON.parse(body);
+        if(!["figures","categories","featured","editorial"].every(key=>Array.isArray(current?.[key])))throw new Error("Invalid gallery catalog");
+        mountCatalog(current);
+      }
+    }catch(error){console.warn("Could not refresh the public catalog.",error);}
+  }
+  if(!atlas){empty.textContent=text().error;empty.hidden=false;}
 }
 startPublicAtlas();

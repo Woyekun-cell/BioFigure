@@ -1,4 +1,14 @@
 .sky-header { background: #090f21; color: #deecff; border-bottom-color: #283b5b; }
+.sky-header #editable-abstracts {
+  min-height: 36px;
+  padding-inline: 11px;
+  border: 1px solid #425f87;
+  border-radius: 6px;
+  color: #e0efff;
+  background: #172b46;
+  white-space: nowrap;
+}
+.sky-header #editable-abstracts:hover, .sky-header #editable-abstracts:focus-visible { background: #234164; }
 .sky-header .brand .icon { background: #203b63; }
 .sky-header .lang { background: #111f39; color: #deecff; border-color: #435c80; }
 .sky-header a:hover { color: #a9d5ff; }
@@ -111,6 +121,12 @@
   color: inherit;
   overflow: visible;
 }
+.sky-model:nth-child(1) { --model-x: 13%; --model-y: 31%; --model-size: 161px; --small-x: 17%; --small-y: 20%; --small-size: 83px; --rest-x: 10deg; --rest-y: -19deg; --rest-z: -15deg; }
+.sky-model:nth-child(2) { --model-x: 32%; --model-y: 16%; --model-size: 110px; --small-x: 48%; --small-y: 13%; --small-size: 66px; --rest-x: -15deg; --rest-y: 13deg; --rest-z: 10deg; }
+.sky-model:nth-child(3) { --model-x: 80%; --model-y: 20%; --model-size: 148px; --small-x: 80%; --small-y: 21%; --small-size: 89px; --rest-x: 13deg; --rest-y: -21deg; --rest-z: 11deg; }
+.sky-model:nth-child(4) { --model-x: 87%; --model-y: 61%; --model-size: 168px; --small-x: 81%; --small-y: 75%; --small-size: 88px; --rest-x: -16deg; --rest-y: -18deg; --rest-z: 14deg; }
+.sky-model:nth-child(5) { --model-x: 21%; --model-y: 74%; --model-size: 146px; --small-x: 17%; --small-y: 76%; --small-size: 84px; --rest-x: -12deg; --rest-y: 13deg; --rest-z: -10deg; }
+.sky-model:nth-child(6) { --model-x: 68%; --model-y: 80%; --model-size: 116px; --small-x: 51%; --small-y: 83%; --small-size: 64px; --rest-x: -16deg; --rest-y: 14deg; --rest-z: -11deg; }
 .sky-model:hover, .sky-model:focus-visible { z-index: 8; }
 .sky-model:focus-visible { outline-offset: 6px; border-radius: 12px; }
 .sky-model-float { display: block; transform-style: preserve-3d; pointer-events: none; }
@@ -235,3 +251,15 @@
 @media (prefers-reduced-motion: reduce) {
   .sky-tools { display: none !important; }
 }
+
+@media (max-width: 760px) {
+  .sky-header .top-controls a[href="#editorial"] { display: none; }
+}
+@media (max-width: 650px) {
+  .sky-header .top-controls a[href="#guide"] { display: none; }
+}
+@media (max-width: 380px) {
+  .sky-header .top-controls a[href="#catalog"] { display: none; }
+  .sky-header .mast, .sky-header .mast-tools { gap: 5px; }
+}
+.sky-model { text-decoration: none; }
