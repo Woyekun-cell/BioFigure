@@ -142,8 +142,8 @@ function setLanguage() {
   document.title="BioFigure · "+text().title;
   const shortcut=$("editable-abstracts");
   if(shortcut){
-    shortcut.textContent=lang==="zh"?"打开可编辑图形摘要 →":"Open editable graphical abstracts →";
-    shortcut.search="?lang="+lang;
+    shortcut.textContent=lang==="zh"?"可编辑画廊 →":"Editable gallery →";
+    shortcut.search="?view=gallery&lang="+lang;
   }
   document.querySelectorAll("[data-copy]").forEach(el=>{el.textContent=text()[el.dataset.copy];});
   $("language").textContent=lang==="en"?"中文":"English";

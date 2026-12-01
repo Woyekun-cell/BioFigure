@@ -33,3 +33,7 @@ Maintainers evaluate proposals for scientific correctness, reproducibility, layo
 在公开图廊的 `gallery.json` 中沿用普通图卡字段，给卡片加上 `editable.svg`，填入相对图廊根目录的矢量文件路径。图廊和共用编辑页都会读取这条记录。若卡片预览和高清原图不同，另填 `editable.original`；有署名文件或原生幻灯片时可填 `editable.attribution` 和 `editable.pptx`。用稳定的卡片 ID 打开详情并点击 **Open editable figure**，检查原图、对象组和下载。后续新增案例沿用这套版式。
 
 For a published gallery card, set `editable.svg` in `gallery.json` to its SVG path relative to the gallery root. **Open editable figure** opens the shared editor for that card. Set `editable.original` when the full-size original differs from the card image. The same record can link credits and a source deck through `editable.attribution` and `editable.pptx`.
+
+[可编辑画廊](https://woyekun-cell.github.io/BioFigure/figures/graphical-abstracts/?view=gallery&lang=zh) 自动读取带有 `editable.svg` 的公开图卡。为新图提供轻量 `thumbnail`。发布前可在含 Pillow 的环境、从 `gh-pages` 站点根目录运行 `python3 figures/graphical-abstracts/build_previews.py`，一并提交生成的预览与页面，新访客即可在完整目录送达前看到这一批图。高清原图和可编辑 SVG 使用各自的原始文件。
+
+The [editable gallery](https://woyekun-cell.github.io/BioFigure/figures/graphical-abstracts/?view=gallery&lang=en) discovers published cards from the same catalog. Supply a lightweight `thumbnail`. To refresh the first paint before publishing, run `python3 figures/graphical-abstracts/build_previews.py` with Pillow from the `gh-pages` site root and commit the generated previews and page together. The full-resolution original and editable SVG remain available from the editor.
