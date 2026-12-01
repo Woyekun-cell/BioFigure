@@ -1,0 +1,11 @@
+GA-007 · DNA topology and RNA polymerase / DNA 拓扑与 RNA 聚合酶
+Apical localization of RNA polymerases modulates transcription dynamics and supercoiling domains revealed by cryo-ET
+Original authors: Meng Zhang, Cristhian Cañari-Chumpitaz, Jianfang Liu, Bibiana Onoa, Sinead de Cleir, Enze Cheng, Katherinne I. Requejo, Carlos Bustamante. Molecular Cell (2026).
+Article: https://doi.org/10.1016/j.molcel.2026.04.013
+Source: Author accepted manuscript, PMC13344188.1, graphical abstract (ABS3).
+Manuscript: https://pmc.ncbi.nlm.nih.gov/articles/PMC13344188/
+Original image: https://pmc-oa-opendata.s3.amazonaws.com/PMC13344188.1/nihms-2174472-f0001.jpg
+Manuscript license record: https://pmc-oa-opendata.s3.amazonaws.com/PMC13344188.1/PMC13344188.1.xml
+License: Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
+BioFigure adapted the schematic into editable groups. The cryo-EM density and two cryo-ET reconstructions are separate, masked fields from the licensed manuscript image. Labels, arrows and volume frames were redrawn.
+本图采用作者接受稿中的图形摘要。BioFigure 重绘并分组示意对象、标签和箭头。从该许可版原图分别提取一幅冷冻电镜密度与两幅冷冻电子断层观测。

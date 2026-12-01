@@ -312,6 +312,7 @@ function publisherLink(url,label) {
 }
 function fillDetail(row) {
   const ref=row.reference;
+  const imageLabel=ref?.version==="author-manuscript"?(lang==="zh"?"查看作者稿原图":"View author manuscript image"):text().publisherImage;
   const currentImage=$("detail-image");
   const figure=$("detail-figure");
   const zoom=$("detail-zoom");
@@ -321,7 +322,7 @@ function fillDetail(row) {
     figure.removeAttribute("tabindex");
     zoom.disabled=true;
     zoom.setAttribute("aria-pressed","false");
-    const original=publisherLink(ref.original,text().publisherImage);
+    const original=publisherLink(ref.original,imageLabel);
     original.className="secondary action";
     original.append(icon("link"));
     figure.replaceChildren(original);
@@ -353,7 +354,7 @@ function fillDetail(row) {
   const download=$("download");
   download.hidden=Boolean(ref&&!row.image);
   download.href=ref?ref.original:(row.pdf||row.image);
-  download.querySelector("span").textContent=ref?text().publisherImage:text().download;
+  download.querySelector("span").textContent=ref?imageLabel:text().download;
   download.querySelector("use").setAttribute("href",ref?"#i-link":"#i-down");
   if(ref){
     download.removeAttribute("download");
@@ -379,7 +380,7 @@ function fillDetail(row) {
       const vector=row.editable;
       const zh=lang==="zh";
       const links=node("p");
-      const preview=publisherLink(vector.review||vector.svg,zh?"预览审核版":"Preview review version");
+      const preview=publisherLink(vector.viewer||vector.review||vector.svg,zh?"打开可编辑图":"Open editable figure");
       const download=node("a","",vector.kind==="mixed"
         ? (zh?"下载含原始观测图层的 SVG":"Download editable SVG with original image fields")
         : (zh?"下载可编辑 SVG":"Download editable SVG"));

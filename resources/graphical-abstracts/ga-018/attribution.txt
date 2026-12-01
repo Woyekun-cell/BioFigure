@@ -3,5 +3,5 @@ Original graphical abstract: Shilpa Gurung, Timothy Budden, Karthik Mallela, Ben
 Article: https://doi.org/10.1016/j.ccell.2025.04.001
 Publisher image: https://ars.els-cdn.com/content/image/1-s2.0-S1535610825001382-fx1_lrg.jpg
 License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
-Changes: BioFigure reconstructed editable vector groups and labels from the published abstract. This is a review version.
-修改说明：BioFigure 依据原图重建图形对象、分组与标签，供审核。
+Changes: BioFigure reconstructed editable vector groups and labels from the published abstract.
+修改说明：BioFigure 依据原图重建图形对象、分组与标签。
