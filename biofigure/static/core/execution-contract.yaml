@@ -54,6 +54,10 @@ figure_text:
   actual_rendered_text_receipt_required_for_all_renderers: true
   final_footer_absent_observation_required: true
   phrase_checks_do_not_replace_final_visual_review: true
+gallery_handoff:
+  CP0: select_compatible_gallery_reference_by_default_and_bind_card_image_code_and_data
+  CP2: verify_selected_material_and_document_reuse_adaptation_or_independent_design
+  reuse_requires_reference_code_in_render_authorization: true
 host_boundary:
   manifest_role: dynamic_module_routing_only
   can_force_host_loading: false

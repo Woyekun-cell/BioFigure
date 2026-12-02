@@ -256,6 +256,15 @@ def validate_preparation_receipt(receipt_path: str, design_spec: dict) -> list[s
         receipt = json.loads(Path(receipt_path).expanduser().read_text(encoding='utf-8'))
         reference_mode = receipt_reference_mode(receipt)
         errors.extend(mode_binding_errors(receipt, design_spec))
+        request = receipt.get('request', {})
+        if 'gallery_reference_id' in request or 'gallery_handoff' in request or 'gallery_selection' in receipt:
+            from gallery_handoff import resolve, validate as validate_gallery
+            selection = resolve(request)
+            if selection is None or selection != receipt.get('gallery_selection'):
+                errors.append('Gallery selection or material changed since CP0; prepare again')
+            errors.extend(validate_gallery(selection, design_spec))
+            if 'scripts/gallery_handoff.py' not in receipt.get('source_hashes', {}):
+                errors.append('Gallery selection must bind the handoff validator source')
         if reference_mode == 'original':
             from design_discovery import validate_review
             errors.extend(validate_review(receipt.get('design_discovery'), design_spec))

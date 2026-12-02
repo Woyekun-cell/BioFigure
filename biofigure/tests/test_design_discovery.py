@@ -45,6 +45,45 @@ class DesignDiscoveryTests(unittest.TestCase):
         self.assertIn('optional_archive_search', discovery)
         self.assertNotEqual(receipt['retrievals'], {})
 
+    def test_gallery_choice_survives_preparation_and_is_rechecked_at_cp2(self):
+        from hashlib import sha256
+        figure = self.directory / 'chosen.png'
+        figure.write_bytes(b'fixture preview')
+        code = self.directory / 'draw.R'
+        code.write_text('plot(1)')
+        data = self.directory / 'observations.csv'
+        data.write_text('x\n1\n')
+        catalog = self.directory / 'gallery.json'
+        catalog.write_text(json.dumps({'figures': [{'id': 'chosen', 'image': figure.name, 'resources': {
+            role: [{'sha256': sha256(path.read_bytes()).hexdigest()}]
+            for role, path in [('code', code), ('data', data)]}}]}))
+        request = dict(original_request(), gallery_reference_id='chosen',
+                       gallery_handoff={'catalog': str(catalog), 'figure': str(figure),
+                                        'code': [str(code)], 'data': [str(data)]})
+        receipt = self.prepare.prepare(request)
+        self.assertEqual(receipt['gallery_selection']['gallery_id'], 'chosen')
+        spec = original_spec(self.directory, receipt)
+        reference = spec['reference_evidence']
+        reference['design_precedent']['strategy'] = 'gallery-reference'
+        for decision in ('reuse', 'adapt', 'independent'):
+            with self.subTest(decision=decision):
+                reference['gallery_review'] = {
+                    'gallery_id': 'chosen', 'decision': decision, 'figure_opened': True,
+                    'code_observation': 'Protocol fixture with reference renderer and one plotted value.',
+                    'data_compatibility': 'The fixture identifies a value column that aligns to a declared sample.',
+                    'design_reason': 'The fixture records individual observations and keeps group choices explicit.'}
+                self.assertEqual(self.binding_errors(receipt, spec), [])
+        reference['gallery_review']['gallery_id'] = 'wrong'
+        self.assertTrue(any('must match' in error for error in self.binding_errors(receipt, spec)))
+        reference['gallery_review']['gallery_id'] = 'chosen'
+        del reference['gallery_review']['design_reason']
+        self.assertTrue(any('design_reason' in error for error in self.binding_errors(receipt, spec)))
+        figure.write_bytes(b'changed preview')
+        self.assertTrue(any('changed since CP0' in error for error in self.binding_errors(receipt, spec)))
+        code.write_text('plot(2)')
+        with self.assertRaisesRegex(ValueError, 'not registered'):
+            self.prepare.prepare(request)
+
     def test_missing_review_cannot_pass_cp2_even_in_original_mode(self):
         receipt = self.prepare.prepare(original_request())
         doc = original_spec(self.directory, receipt)

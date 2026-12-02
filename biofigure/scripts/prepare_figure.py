@@ -72,6 +72,13 @@ def finalize_receipt(result: dict) -> dict:
                 result['personal_style'] = dict(advisory_only=True, **taste)
         except (OSError, sqlite3.Error) as error:
             result['personal_style'] = {'status': 'UNAVAILABLE', 'advisory_only': True, 'reason': str(error)}
+    request = result.get('request', {})
+    if result.get('status') == 'PREFLIGHT_COMPLETE' and (
+            'gallery_reference_id' in request or 'gallery_handoff' in request):
+        from gallery_handoff import resolve
+        result['gallery_selection'] = resolve(request)
+        result['source_hashes']['scripts/gallery_handoff.py'] = hashlib.sha256(
+            (ROOT / 'scripts/gallery_handoff.py').read_bytes()).hexdigest()
     result.pop('preparation_id', None)
     result.pop('planning_id', None)
     result.pop('invocation_id', None)
@@ -341,11 +348,16 @@ def main() -> int:
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8')
     method_plan = result.get('method_plan')
-    print(json.dumps({'status': result.get('status', 'INVALID_REQUEST'),
-                      'preparation_id': result.get('preparation_id'),
-                      'method_plan': method_plan.get('planning_status') if isinstance(method_plan, dict) else None,
-                      'code_gate': result.get('code_gate', 'BLOCKED'),
-                      'output': str(args.output)}, ensure_ascii=False))
+    summary = {
+        'status': result.get('status', 'INVALID_REQUEST'),
+        'preparation_id': result.get('preparation_id'),
+        'method_plan': method_plan.get('planning_status') if isinstance(method_plan, dict) else None,
+        'code_gate': result.get('code_gate', 'BLOCKED'),
+        'output': str(args.output),
+    }
+    if result.get('gallery_selection'):
+        summary['gallery_reference_id'] = result['gallery_selection']['gallery_id']
+    print(json.dumps(summary, ensure_ascii=False))
     return 0 if result['status'] == 'PREFLIGHT_COMPLETE' else 2
 
 

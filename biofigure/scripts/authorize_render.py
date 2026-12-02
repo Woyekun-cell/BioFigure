@@ -50,6 +50,13 @@ def issue(receipt: Path, design: Path, sources: list[Path], output: Path) -> dic
         binding_errors.extend(validate_fixture_sources(receipt_doc, sources))
         from retrieve_learned_methods import validate_adapter_sources
         binding_errors.extend(validate_adapter_sources(receipt_doc, design_doc, sources))
+    gallery = receipt_doc.get('gallery_selection')
+    if gallery:
+        reviewed = design_doc['reference_evidence'].get('gallery_review', {})
+        if reviewed.get('decision') == 'reuse':
+            selected = {entry['sha256'] for entry in gallery['code']}
+            if not selected.intersection(sha(path) for path in sources):
+                binding_errors.append('Gallery reuse requires the verified reference code as an authorized source')
     if binding_errors:
         raise ValueError('CP2 preparation binding failed: ' + '; '.join(binding_errors))
     bound = {'receipt': {'path': str(receipt.resolve()), 'sha256': sha(receipt)},

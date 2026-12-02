@@ -1,6 +1,6 @@
 schema_version: "1.1"
 required: [figure_task, data_shape, primary_domain, primary_role, backend, deliverable]
-optional: [reference_mode, statistics_required,figure_family, operation, use_personal_style, pattern_id, primary_source, learned_method_id, reusable_case_id, secondary_domains, secondary_roles, reference_sources, declared_tools, declared_permissions, required_tools, available_tools, required_permissions, available_permissions]
+optional: [reference_mode, statistics_required, gallery_reference_id, gallery_handoff, figure_family, operation, use_personal_style, pattern_id, primary_source, learned_method_id, reusable_case_id, secondary_domains, secondary_roles, reference_sources, declared_tools, declared_permissions, required_tools, available_tools, required_permissions, available_permissions]
 reference_mode: [original, reference-guided, reproduction]
 reference_mode_default: original_unless_explicit_source_reuse_or_reproduction
 reference_mode_conflict: reject_original_with_source_reuse_or_operation_reproduce

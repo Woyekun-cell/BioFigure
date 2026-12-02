@@ -107,6 +107,14 @@ def validate_review(discovery, doc):
             errors.append(prefix + '.review.' + key + ' requires a concrete current-input design/code decision')
     candidates = discovery.get('candidates', [])
     strategy = review.get('strategy')
+    if strategy == 'gallery-reference':
+        from gallery_handoff import resolve, validate as validate_gallery
+        try:
+            selection = resolve(doc.get('reference_evidence', {}).get('preparation_request', {}))
+            return errors + (validate_gallery(selection, doc) if selection else
+                             [prefix + ' requires a prepared Gallery selection'])
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            return errors + [prefix + ': ' + str(exc)]
     if strategy == 'pattern-fallback':
         rejected = review.get('rejected_candidates', [])
         if not isinstance(rejected, list) or any(not isinstance(row, dict) or not str(row.get('reason', '')).strip() for row in rejected):
@@ -121,7 +129,7 @@ def validate_review(discovery, doc):
             errors.append(prefix + '.fallback_reason must explain the new design and missing reference/code scope')
         return errors
     if strategy not in {'reviewed-reference', 'packaged-replay'}:
-        return errors + [prefix + '.strategy must be reviewed-reference, packaged-replay, or pattern-fallback']
+        return errors + [prefix + '.strategy must be reviewed-reference, packaged-replay, gallery-reference, or pattern-fallback']
     selected = next((row for row in candidates if row.get('candidate_id') == review.get('candidate_id')), None)
     if not selected:
         return errors + [prefix + '.candidate_id was not discovered for this Pattern; use the learned/source contract for external adoption']

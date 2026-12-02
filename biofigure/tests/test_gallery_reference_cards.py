@@ -68,7 +68,7 @@ class GalleryReferenceCardsTests(unittest.TestCase):
         self.assertEqual(len({card["preview_sha256"] for card in cards}), 3)
         self.assertFalse({"missing", "unsafe", "unrelated"} & {c["gallery_id"] for c in cards})
         self.assertTrue(all(Path(c["preview"]).is_file() for c in cards))
-        self.assertEqual(result["next_action"], "await-user-selection")
+        self.assertEqual(result["next_action"], "review-gallery-candidates")
         self.assertEqual(before, {p: p.read_bytes() for p in self.site.rglob("*") if p.is_file()})
         self.assertFalse(self.profile.exists())
 

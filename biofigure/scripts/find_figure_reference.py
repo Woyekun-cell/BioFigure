@@ -152,11 +152,15 @@ def main():
     parser.add_argument('--limit', type=int, default=3)
     parser.add_argument('--refresh', action='store_true')
     parser.add_argument('--offline', action='store_true', help='Use cached gallery previews without checking for updates')
-    parser.add_argument('--cards', action='store_true', help='Show up to three distinct gallery previews and wait for a choice')
+    parser.add_argument('--cards', action='store_true', help='Show up to three distinct local gallery previews')
     parser.add_argument('--gallery-dir', type=Path, help='Existing gallery.json directory for --cards; no downloads or private-profile merge')
     parser.add_argument('--type', dest='category', help='Chinese category label or numbered key from --list-types')
     parser.add_argument('--list-types', action='store_true')
+    parser.add_argument('--handoff', action='store_true',
+                        help='Emit prepare request fields for a selected card and its cached local resources')
     args = parser.parse_args()
+    if args.handoff and not (args.cards and args.case_id):
+        parser.error('--handoff requires --cards --case-id')
     if args.gallery_dir and not args.cards:
         parser.error('--gallery-dir requires --cards')
     if args.offline and (not args.cards or args.refresh):
@@ -176,7 +180,21 @@ def main():
     except (ValueError, OSError, sqlite3.Error) as exc:
         print(str(exc), file=sys.stderr)
         return 2
-    print(format_gallery_cards(result) if args.cards else json.dumps(result, ensure_ascii=False, indent=2))
+    if args.handoff:
+        cards = result['results']
+        if not cards or cards[0]['personal']:
+            print('Gallery handoff requires a selected catalog card with a local preview', file=sys.stderr)
+            return 2
+        card = cards[0]
+        fields = {'gallery_reference_id': card['gallery_id'], 'gallery_handoff': {
+            'catalog': str(Path(result['gallery_directory']) / 'gallery.json'),
+            'figure': card['preview'],
+            **{kind: [path for path in card['resources'][kind] if Path(path).is_absolute()]
+               for kind in ('code', 'data')},
+        }}
+        print(json.dumps(fields, ensure_ascii=False, indent=2))
+    else:
+        print(format_gallery_cards(result) if args.cards else json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if args.list_types or result['results'] else 1
 
 

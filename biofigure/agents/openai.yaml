@@ -1,6 +1,6 @@
 interface:
   display_name: BioFigure 生物科研绘图
   short_description: 设计、绘制、复现、审查或修订生物科研图
-  default_prompt: 使用 $biofigure。新会话先通过 update --notice 核对版本提示。点名图型时按数据用 find --cards 展示三张不同结构的图库预览、说明首推、等我选定。参考不足按实际数量；指定原图或获准代选时直接继续。选中后核配对图码、运行 prepare、验证 CP2 与终尺寸成图。
+  default_prompt: 使用 $biofigure。新会话先运行 update --notice，有新版就简短告知。点名图型时默认从 Gallery 选和数据最贴合的参考。需要我决定时发预览与异步选择通知，等待时继续独立准备。锁定后按 ID 核对图码和数据，CP2 记录沿用、改造或自创的理由。收藏和星标走本机 gallery。
 policy:
   allow_implicit_invocation: true

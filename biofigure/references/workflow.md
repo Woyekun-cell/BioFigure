@@ -24,3 +24,11 @@
 - 登记文字、链接、路径整理或归档：只检查受影响的链接、文件身份和绑定；图、输入与实际渲染源码未变时不重画。绑定变化使旧记录不能用于当前验收时，另列迁移状态，保留原验收范围，不循环重画补PASS。
 
 一次实际重渲染必须使用新的授权和审阅绑定，即使PNG字节相同也不能复用旧审阅。已通过检查不因无关整理重复执行；以上规则不跳过关键语义澄清、科学检查、CP2或当前成图审查，也不预设尚未测量的提速比例。
+
+## 图库参考交接
+
+CP0 默认从 Gallery 找最贴合当前数据的案例，记录图卡 ID 和理由。用户指定图卡或原图时优先使用。需求存在会改变结果的分歧、用户要求自己选或核心材料缺失时，发会话通知。先评估当前数据的字段、尺度和分组是否适用。
+
+在绘图请求中写 `gallery_reference_id` 和 `gallery_handoff`。后者含 `catalog`（本地 gallery.json）、`figure`（该目录中图卡登记的成图或缩略图）、`code` 和 `data`（本地文件绝对路径列表）。用 `biofigure find --cards --case-id <ID> --handoff` 输出已缓存的交接字段，按同一 ID 补齐未缓存的资源。资料未取得时在 CP2 写明缺项与原因。任务本身使用的数据仍在当前渲染凭据单独绑定。
+
+CP2 在 `reference_evidence.gallery_review` 填 `gallery_id`、`figure_opened`、`decision`、`code_observation`、`data_compatibility`、`design_reason`。决策可选 `reuse`（直接复用）、`adapt`（借结构改造）、`independent`（另做方案）。说明看过的脚本具体图层、数据映射、保留与改动依据。缺已登记的代码或数据补 `code_unavailable_reason` 或 `data_unavailable_reason`。直接复用时，渲染授权须包含配套代码。原创模式的 `design_precedent.strategy` 使用 `gallery-reference`，并保留四项具体设计观察。CP2 核对 ID、图、脚本和数据的当前哈希，再放行正式渲染。

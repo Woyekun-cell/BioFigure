@@ -299,7 +299,7 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
         "gallery_directory": str(directory), "indexed_records": len(rows), "candidate_records": len(entries),
         "previewable_records": local_count,
         "sync_status": sync_state,
-        "results": results, "next_action": "selected-gallery-lookup" if case_id else "await-user-selection"}
+        "results": results, "next_action": "selected-gallery-lookup" if case_id else "review-gallery-candidates"}
 
 
 def format_gallery_cards(result):
@@ -324,8 +324,8 @@ def format_gallery_cards(result):
                 locations = [f"<{p}>（在线）" if _https(p) else f"<{p}>" for p in paths]
                 lines.append(label + "：" + ("；".join(locations) if locations else "未提供可用文件"))
             lines.append("")
-    if result["next_action"] == "await-user-selection":
-        lines.append("请回复编号；选定后再核对应代码、数据与字段。当前仅找参考，未开始绘图。")
+    if result["next_action"] == "review-gallery-candidates":
+        lines.append("按当前数据择优；需要用户决定时展示编号。选定后核对应代码、数据与字段。")
     else:
         lines.append("这是图库 ID，不是 learned_method_id；本次仅定位素材，未开始绘图。")
     return warning + "\n".join(lines)
