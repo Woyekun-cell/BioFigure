@@ -26,7 +26,13 @@ button { cursor: pointer; }
 button:disabled { cursor: default; }
 a { color: inherit; text-underline-offset: .2em; }
 img { display: block; max-width: 100%; }
-img.atlas-preview { background-repeat: no-repeat; background-position: center; background-size: contain; }
+/* Reserve the frame. Artwork is shown once, after its selected file has decoded. */
+img[data-preview-state="loading"],img[data-preview-state="error"] { visibility: hidden; }
+.detail-figure { position: relative; }
+.detail-figure:not(.actual-size) { height: min(74dvh,760px); }
+.detail-figure:not(.actual-size) > img { width: 100%; height: 100%; min-height: 0; min-width: 0; object-fit: contain; }
+.detail-figure .retry-preview { position: absolute; justify-self: center; align-self: center; }
+@media (max-width:780px) { .detail-figure:not(.actual-size) { height: 48dvh; } }
 [hidden] { display:none!important; }
 :focus-visible { outline: 2px solid #2767d0; outline-offset: 4px; }
 ::selection { color: var(--ink); background: #c8deff; }
@@ -73,7 +79,6 @@ img.atlas-preview { background-repeat: no-repeat; background-position: center; b
 .feature-figure { margin: 0; }
 .stage { position: relative; display: grid; place-items: center; width: 100%; height: clamp(240px,22vw,323px); padding: 8px; border: 1px solid #dae5f3; border-radius: 8px; background: white; overflow: hidden; touch-action: pan-y; }
 .stage img { grid-area: 1 / 1; width: 100%; height: 100%; min-width: 0; min-height: 0; object-fit: contain; }
-.stage-outgoing { z-index: 1; pointer-events: none; }
 .stage .expand { position: absolute; z-index: 2; right: 8px; bottom: 8px; display: flex; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 6px; border: 1px solid #d0def0; background: #f2f7ff; color: #224c86; font-size: 12px; font-weight: 670; }
 .stage .expand .icon { width: 15px; height: 15px; }
 .stage:hover .expand { background: #e2efff; }
@@ -287,23 +292,12 @@ dialog[open] { animation: inspect-in .36s var(--ease) both; }
 .large-grid .card-media { aspect-ratio: 1.42; }
 .large-grid .card strong { font-size: 18px; }
 .card-media { position: relative; }
-.card-media img { transition: transform .25s var(--ease); }
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .card:hover .card-media img { transform: scale(1.035); }
-}
 @media (max-width: 520px) {
   .gallery-tools { gap: 6px; }
   .layout-controls button { padding-inline: 9px; min-height: 36px; }
   .resource-filter { font-size: 12px; }
   .grid.large-grid { grid-template-columns: minmax(0,1fr); }
 }
-:root.gallery-transition { view-transition-name: none; }
-::view-transition { pointer-events: none; }
-::view-transition-group(*) { animation-duration: 325ms; animation-timing-function: var(--ease); }
-@media (prefers-reduced-motion: reduce) {
-  ::view-transition-group(*) { animation-duration: 0s; }
-}
-
 /* Source-only graphical abstracts keep the existing card geometry. */
 .card-media .publisher-note {
   display: -webkit-box;

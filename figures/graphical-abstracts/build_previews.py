@@ -1,12 +1,12 @@
-"""Refresh the editable collection's first paint from the published gallery.json."""
+"""Build clear, single-source thumbnails and comparison-board images from gallery.json."""
 import argparse
-import base64
 import hashlib
 import html
 import io
 import json
+import re
 from pathlib import Path
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
 from PIL import Image, ImageOps
 
@@ -14,76 +14,79 @@ START = '<!-- generated editable collection -->'
 END = '<!-- end generated editable collection -->'
 
 
-def encode(image, limit, quality):
-    view = image.copy()
-    view.thumbnail((limit, limit), Image.Resampling.LANCZOS)
-    buffer = io.BytesIO()
-    view.save(buffer, 'WEBP', quality=quality, method=6)
-    return buffer.getvalue(), view.width, view.height
+def generate_image(root, folder, source, limit, quality):
+    uri = urlsplit(source)
+    relative = unquote(uri.path)
+    if uri.scheme or uri.netloc or relative.startswith('/') or '..' in Path(relative).parts:
+        return None
+    try:
+        with Image.open(root / relative) as opened:
+            image = ImageOps.exif_transpose(opened).convert('RGBA')
+            image.thumbnail((limit, limit), Image.Resampling.LANCZOS)
+            sheet = Image.new('RGB', image.size, 'white')
+            sheet.paste(image, mask=image.getchannel('A'))
+    except (OSError, ValueError, Image.DecompressionBombError):
+        return None
+    out = io.BytesIO()
+    sheet.save(out, 'WEBP', quality=quality, method=6)
+    data = out.getvalue()
+    filename = hashlib.sha256(data).hexdigest()[:16] + '.webp'
+    destination = folder / filename
+    if not destination.exists():
+        destination.write_bytes(data)
+    return 'previews/' + filename, sheet.width, sheet.height
+
+
+def fallback_url(source):
+    url = urlsplit(source)
+    if url.scheme in ('http', 'https') or (url.path.startswith('/') and not url.scheme):
+        return source
+    if source and not url.scheme and not url.netloc and '..' not in Path(unquote(url.path)).parts:
+        return '../../' + source
+    return ''
 
 
 def build(root):
     here = root / 'figures/graphical-abstracts'
-    target = here / 'previews'
-    target.mkdir(exist_ok=True)
+    output = here / 'previews'
+    output.mkdir(exist_ok=True)
     cards = []
-    escape = lambda value: html.escape(str(value), quote=True)
+    escape = html.escape
     for row in json.loads((root / 'gallery.json').read_text())['figures']:
         edit = row.get('editable') or {}
         if not edit.get('svg'):
             continue
-        key = row['id']
+        key = row['id'].upper()
         name = row.get('title') or row.get('chart') or {}
-        en, zh = name.get('en') or name.get('zh') or key, name.get('zh') or name.get('en') or key
+        en = name.get('en') or name.get('zh') or key
+        zh = name.get('zh') or en
         source = row.get('thumbnail') or row.get('image') or edit.get('original') or ''
-        uri = urlsplit(source)
-        local = root / uri.path
-        valid_source = not uri.scheme and not uri.netloc and not uri.path.startswith('/') and '..' not in Path(uri.path).parts
-        image = None
-        if valid_source and source and local.is_file():
-            try:
-                with Image.open(local) as img:
-                    # Scientific artwork sits on white, including transparent panels.
-                    rgba = ImageOps.exif_transpose(img).convert('RGBA')
-                    image = Image.new('RGB', rgba.size, 'white')
-                    image.paste(rgba, mask=rgba.getchannel('A'))
-            except (OSError, ValueError, Image.DecompressionBombError):
-                # SVG and some other browser image formats have no Pillow decoder.
-                image = None
-        if image is not None:
-            data, width, height = encode(image, 480, 73)
-            digest = hashlib.sha256(data).hexdigest()[:16]
-            preview = f'previews/{digest}.webp'
-            if not (here / preview).exists():
-                (here / preview).write_bytes(data)
-            # The first visible row has real, miniature artwork in the HTML itself.
-            if len(cards) < 4:
-                mini, _, _ = encode(image, 96, 43)
-                base = base64.b64encode(mini).decode('ascii')
-            else:
-                base = ''
-        else:
-            if source and valid_source:
-                preview = '../../' + source
-            elif uri.scheme in ('http', 'https') or (uri.path.startswith('/') and not uri.scheme):
-                preview = source
-            else:
-                preview = ''
-            size = row.get('size')
-            width, height = size if isinstance(size, list) and len(size) == 2 and all(type(v) is int and v > 0 for v in size) else (1, 1)
-            base = ''
-        card_id = key.upper()
-        url = '?view=figure&amp;lang=en#' + quote(card_id, safe='')
+        original = edit.get('original') or row.get('image') or source
+        # Both surfaces choose their final asset before painting. Favour the original's
+        # detail when the catalog thumbnail is itself a small rendition.
+        small = generate_image(root, output, original, 640, 86)
+        large = generate_image(root, output, original, 1280, 89)
+        if not small and source != original:
+            small = generate_image(root, output, source, 640, 86)
+            large = generate_image(root, output, source, 1280, 89)
+        size = row.get('size')
+        width, height = size if isinstance(size, list) and len(size) == 2 and all(type(v) is int and v > 0 for v in size) else (1, 1)
+        preview, width, height = small or (fallback_url(source), width, height)
+        display = large[0] if large else preview
         priority = 'loading="eager"' if len(cards) < 4 else 'loading="lazy"'
         if not cards:
             priority += ' fetchpriority="high"'
-        tile_style = f' style="background-image:url(data:image/webp;base64,{base})"' if base else ''
-        image_tag = f'<img src="{escape(preview)}" width="{width}" height="{height}" alt="" decoding="async" {priority}>' if preview else ''
-        cards.append(f'<a class="collection-card" data-key="{escape(card_id)}" data-source="{escape(source)}" href="{url}"><span class="collection-image"{tile_style}>{image_tag}</span><span class="collection-caption"><span class="collection-title" data-en="{escape(en)}" data-zh="{escape(zh)}">{escape(en)}</span><span class="collection-open" aria-hidden="true">↗</span></span></a>')
+        url = '?view=figure&amp;lang=en#' + quote(key, safe='')
+        image = f'<img src="{escape(preview)}" width="{width}" height="{height}" alt="" decoding="async" data-wait {priority}>' if preview else ''
+        cards.append(f'<a class="collection-card" data-key="{escape(key)}" data-source="{escape(source)}" data-original="{escape(original)}" data-display="{escape(display)}" href="{url}"><span class="collection-image">{image}</span><span class="collection-caption"><span class="collection-title" data-en="{escape(en)}" data-zh="{escape(zh)}">{escape(en)}</span><span class="collection-open" aria-hidden="true">↗</span></span></a>')
     page = here / 'index.html'
     before, after = page.read_text().split(START, 1)
     _, after = after.split(END, 1)
-    page.write_text(before + START + '\n' + '\n'.join(cards) + '\n' + END + after)
+    markup = before + START + '\n' + '\n'.join(cards) + '\n' + END + after
+    for file in ('viewer.js', 'viewer.css'):
+        fingerprint = hashlib.sha256((here / file).read_bytes()).hexdigest()[:12]
+        markup = re.sub(re.escape(file) + r'\?v=[a-f0-9]+', file+'?v='+fingerprint, markup)
+    page.write_text(markup)
     print(f'Prepared {len(cards)} editable gallery cards.')
 
 

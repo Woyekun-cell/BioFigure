@@ -65,11 +65,11 @@ const search=$("search"), grid=$("grid"), detail=$("detail"), empty=$("empty"), 
 const reduce=matchMedia("(prefers-reduced-motion: reduce)");
 const hoverable=matchMedia("(hover: hover)");
 const pageSize=24;
-let layoutMotion, largeLayout=false;
+let largeLayout=false;
 let sky;
 let filteredRows=[], detailRows=[], detailIndex=0;
 let lang="en", atlas, categories, featured=[], plates=[], current=0, currentFigure, category="all", limit=pageSize;
-let play=!reduce.matches, onScreen=false, timer, animation, meterAnimation, startPoint, lastSwipe=-Infinity;
+let play=!reduce.matches, onScreen=false, timer, meterAnimation, startPoint, lastSwipe=-Infinity;
 try { if (localStorage.getItem("biofigure-atlas-lang")==="zh") lang="zh"; } catch {}
 const linkedLanguage=new URLSearchParams(location.search).get("lang");
 if(linkedLanguage==="en"||linkedLanguage==="zh")lang=linkedLanguage;
@@ -88,57 +88,19 @@ function icon(name) {
   use.setAttribute("href","#i-"+name);el.append(use);
   return el;
 }
-// Keep the card, its detail view and the featured strip on the same cached preview.
-const fullPreviewIndex = window.biofigureCardPreviewsReady;
-let previewIndexSettled = !fullPreviewIndex;
-if (fullPreviewIndex) {
-  const finish = () => { previewIndexSettled = true; };
-  fullPreviewIndex.then(finish, finish);
-}
-function setPreviewImage(image, row) {
+function setPreviewImage(image, row, large = false) {
   const source = row.thumbnail || row.image;
   if (!source) return;
   image.dataset.figure = row.id;
   image.dataset.thumbnail = source;
-  image.decoding = "async";
-  const commit = () => {
-    if (image.dataset.figure !== row.id || image.dataset.thumbnail !== source) return;
-    const record = window.biofigureCardPreviews?.figures?.[row.id];
-    const preview = record?.[0] === source ? record : null;
-    const size = preview ? preview.slice(2,4) : row.size;
-    if (size?.[0] > 0 && size?.[1] > 0) {
-      image.width = size[0];
-      image.height = size[1];
-    }
-    const miniature = preview?.[4] ? "data:image/webp;base64," + preview[4] : "";
-    image.style.backgroundImage = miniature ? 'url("' + miniature + '")' : "";
-    image.classList.toggle("atlas-preview", Boolean(miniature));
-    const url = preview ? "card-previews/" + preview[1] : source;
-    image.onerror = () => {
-      // A new or interrupted preview may be unavailable. Keep the real miniature
-      // visible and avoid silently fetching the full-resolution scientific figure.
-      if (image.getAttribute("src") === url && source !== url &&
-          source !== row.image && source !== row.editable?.original) {
-        image.src = source;
-      } else {
-        image.onerror = null;
-        if (miniature) image.src = miniature;
-      }
-    };
-    if (image.getAttribute("src") !== url) image.src = url;
-  };
-  const known = window.biofigureCardPreviews?.figures?.[row.id];
-  if (known?.[0] === source || previewIndexSettled) {
-    commit();
-    if (!known?.[4] && !previewIndexSettled) {
-      fullPreviewIndex.then(() => {
-        if (image.isConnected && !image.complete && window.biofigureCardPreviews?.figures?.[row.id]?.[4]) commit();
-      });
-    }
-  } else {
-    fullPreviewIndex.then(() => { if (image.isConnected) commit(); },
-                          () => { if (image.isConnected) commit(); });
-  }
+  const record = window.biofigureCardPreviews?.figures?.[row.id];
+  const generated = record && record[0] === source;
+  const offset = large && generated && record[4] ? 4 : 1;
+  const url = generated ? "card-previews/" + record[offset] : source;
+  const backup = generated && source !== row.image && source !== row.editable?.original ? source : null;
+  const width = generated ? record[offset+1] : row.size?.[0];
+  const height = generated ? record[offset+2] : row.size?.[1];
+  window.biofigurePaintPreview(image,url,backup,width,height);
 }
 function setLanguage() {
   document.documentElement.lang=lang==="en"?"en":"zh-CN";
@@ -180,7 +142,7 @@ function setLanguage() {
   categoryNav();render();showGuide(guideStep,false);
   if(detail.open && currentFigure)fillDetail(currentFigure);
 }
-function show(index,direction) {
+function show(index) {
   current=(index+featured.length)%featured.length;
   const row=featured[current];
   const previous=$("featured-image");
@@ -191,28 +153,15 @@ function show(index,direction) {
   for(const button of $("thumbs").children)
     button.setAttribute("aria-current",String(Number(button.dataset.index)===current));
   if(previous?.dataset.figure===row.id && previous.dataset.thumbnail===(row.thumbnail||row.image))return;
-  animation?.cancel();
   const stage=$("featured");
-  stage.querySelector(".stage-outgoing")?.remove();
   const image=node("img");
   image.id="featured-image";image.alt="";
   if(!previous)image.fetchPriority="high";
-  setPreviewImage(image,row);
+  setPreviewImage(image,row,true);
   if(previous)previous.replaceWith(image);
   else stage.prepend(image);
   showcase.style.setProperty("--position",(current+1)/featured.length);
-  if(direction&&!reduce.matches&&previous?.complete&&previous.naturalWidth){
-    previous.id="";
-    previous.className="stage-outgoing";
-    stage.prepend(previous);
-    image.decode().then(()=>{
-      if(!image.isConnected||image.id!=="featured-image")return;
-      previous.animate([{opacity:1},{opacity:0}],{duration:320,fill:"forwards"});
-      animation=image.animate([{opacity:.18,transform:`translateX(${direction*24}px)`},{opacity:1,transform:"none"}],
-        {duration:420,easing:"cubic-bezier(.16,1,.3,1)"});
-      animation.finished.catch(()=>{}).then(()=>previous.remove());
-    }).catch(()=>previous.remove());
-  }
+
 }
 
 function updatePlayback() {
@@ -302,7 +251,7 @@ function card(row, source, eager=false) {
   const button=node("button","card action");button.type="button";
   const media=node("span","card-media");
   if(row.thumbnail||row.image){
-    const image=node("img");image.alt="";image.loading=eager?"eager":"lazy";setPreviewImage(image,row);
+    const image=node("img");image.alt="";image.loading=eager?"eager":"lazy";setPreviewImage(image,row,largeLayout && !source);
     media.append(image);
   }else{
     media.append(node("span","publisher-note",row.intro[lang]));
@@ -335,12 +284,6 @@ function render({append=false,motion=false}={}) {
   const entering=location.hash==="#catalog"||(gridTop>=0&&gridTop<innerHeight);
   const next=rows.slice(append?grid.children.length:0,limit).map((row,i)=>card(row,null,entering&&i<3));
   if(append)grid.append(...next);else grid.replaceChildren(...next);
-  if((motion||append)&&!reduce.matches){
-    next.slice(0,8).forEach((entry,index)=>entry.animate(
-      [{opacity:.25,transform:"translateY(12px)"},{opacity:1,transform:"none"}],
-      {duration:310,delay:index*28,fill:"backwards",easing:"cubic-bezier(.16,1,.3,1)"}
-    ));
-  }
   $("catalog-title").textContent=label(category);
   $("result-count").textContent=text().count(rows.length);
   empty.hidden=Boolean(rows.length);empty.textContent=text().empty;
@@ -417,7 +360,7 @@ function appendEditableLinks(source,row,vector) {
 function fillDetail(row) {
   const ref=row.reference;
   const imageLabel=ref?.version==="author-manuscript"?(lang==="zh"?"查看作者稿原图":"View author manuscript image"):text().publisherImage;
-  const currentImage=$("detail-image");
+  const currentImage=$("detail-image") || $("detail-initial-image");
   const figure=$("detail-figure");
   const zoom=$("detail-zoom");
   const thumbnail=row.thumbnail||row.image;
@@ -439,11 +382,14 @@ function fillDetail(row) {
             currentImage.dataset.originalUrl===(originalUrl||"")) {
     currentImage.alt=row.chart[lang];
   } else {
-    const preview=node("img");
+    // Keep the already displayed shared-link image when the catalog becomes available.
+    const reuse=currentImage?.id==="detail-initial-image" && currentImage.dataset.figure===row.id &&
+      currentImage.dataset.thumbnail===thumbnail;
+    const preview=reuse ? currentImage : node("img");
     preview.id="detail-image";preview.alt=row.chart[lang];
     preview.dataset.originalUrl=originalUrl||"";
     preview.fetchPriority="high";
-    setPreviewImage(preview,row);
+    setPreviewImage(preview,row,true);
     figure.classList.remove("actual-size");
     figure.removeAttribute("tabindex");
     figure.scrollTo(0,0);
@@ -451,8 +397,7 @@ function fillDetail(row) {
     zoom.querySelector("span").textContent=text().zoom;
     zoom.removeAttribute("aria-busy");
     zoom.setAttribute("aria-pressed","false");
-    figure.replaceChildren(preview);
-
+    if(!reuse)figure.replaceChildren(preview);
   }
   $("detail-title").textContent=row.chart[lang];
   $("detail-packages").replaceChildren(...packageTags(row.packages));
@@ -503,10 +448,7 @@ function showDetail(index) {
   $("detail-position").textContent=(detailIndex+1)+" / "+detailRows.length;
   $("detail-prev").disabled=$("detail-next").disabled=detailRows.length<2;
   fillDetail(currentFigure);
-  if(detail.open&&!reduce.matches){
-    $("detail-image")?.animate([{opacity:.4,transform:"translateY(8px)"},{opacity:1,transform:"none"}],
-      {duration:250,easing:"cubic-bezier(.16,1,.3,1)"});
-  }
+
 }
 function openDetail(row, source) {
   detailRows=source;
@@ -532,32 +474,13 @@ $("resource-filter").addEventListener("change",()=>{limit=pageSize;if(atlas)rend
 function setGalleryLayout(large) {
   if(largeLayout===large)return;
   largeLayout=large;
-  const update=()=>{
-    if(largeLayout!==large)return;
-    grid.classList.toggle("large-grid",large);
-    $("layout-grid").setAttribute("aria-pressed",String(!large));
-    $("layout-large").setAttribute("aria-pressed",String(large));
-  };
-  layoutMotion?.skipTransition();
-  if(reduce.matches||!document.startViewTransition) {
-    update();
-    return;
+  grid.classList.toggle("large-grid",large);
+  $("layout-grid").setAttribute("aria-pressed",String(!large));
+  $("layout-large").setAttribute("aria-pressed",String(large));
+  for (const [index,entry] of Array.from(grid.children).entries()) {
+    const image=entry.querySelector("img"), row=filteredRows[index];
+    if (image && row && entry.dataset.figureId===row.id) setPreviewImage(image,row,large);
   }
-  const root=document.documentElement;
-  root.classList.add("gallery-transition");
-  const cards=[...grid.children].filter(card=>{
-    const rect=card.getBoundingClientRect();
-    return rect.bottom>0&&rect.top<innerHeight;
-  });
-  for(const card of cards)card.style.viewTransitionName="figure-"+card.dataset.figureId;
-  const transition=document.startViewTransition(update);
-  layoutMotion=transition;
-  transition.finished.catch(()=>{}).finally(()=>{
-    if(layoutMotion!==transition)return;
-    root.classList.remove("gallery-transition");
-    for(const card of grid.children)card.style.removeProperty("view-transition-name");
-    layoutMotion=undefined;
-  });
 }
 $("layout-grid").addEventListener("click",()=>setGalleryLayout(false));
 $("layout-large").addEventListener("click",()=>setGalleryLayout(true));
@@ -614,6 +537,7 @@ $("detail-zoom").addEventListener("click",async()=>{
     full.id=preview.id;full.dataset.figure=preview.dataset.figure;full.dataset.original="true";full.alt=preview.alt;
     full.dataset.originalUrl=preview.dataset.originalUrl;
     full.dataset.thumbnail=preview.dataset.thumbnail;
+    figure.querySelector(".retry-preview")?.remove();
     preview.replaceWith(full);
     zoom.removeAttribute("aria-busy");
   }
@@ -677,7 +601,6 @@ reduce.addEventListener("change",()=>{
     play=false;
     heroSurface.classList.remove("is-lit");
     document.getAnimations().forEach(animation=>animation.cancel());
-    document.querySelector(".stage-outgoing")?.remove();
   }
   updatePlayback();
 });
@@ -741,8 +664,7 @@ function mountCatalog(data) {
       const {createTimeline,stagger}=window.anime;
       const entrance=createTimeline()
         .add(".hero-line", {y:[24,0],opacity:[.15,1],duration:660,delay:stagger(105)},0)
-        .add(".hero-intro, .hero-actions, .inventory",{y:[12,0],opacity:[.5,1],duration:430,delay:stagger(60)},225)
-        .add(showcase,{y:[18,0],opacity:[.5,1],duration:570},140);
+        .add(".hero-intro, .hero-actions, .inventory",{y:[12,0],opacity:[.5,1],duration:430,delay:stagger(60)},225);
       reduce.addEventListener("change",()=>{if(reduce.matches)entrance.revert();});
     }
 }

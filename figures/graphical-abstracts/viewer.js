@@ -7,9 +7,13 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
   const menu = byId('case'), layers = byId('layers'), host = byId('right');
   const collection = document.documentElement.classList.contains('collection-view');
   const initialCards = new Map([...byId('collection-seed').content.children].map(card=>[card.dataset.key,card]));
-  function previewSource(row) {
+  function previewSource(row, board=false) {
     const card = initialCards.get(row.id), source = card?.dataset.source;
     if (source && new URL(source, new URL('../../',location.href)).href === row.thumbnail) {
+      const original = card.dataset.original;
+      if (board && original && new URL(original,new URL('../../',location.href)).href === row.original && card.dataset.display) {
+        return new URL(card.dataset.display, location.href).href;
+      }
       const preview = card.querySelector('img')?.getAttribute('src');
       if (preview) return new URL(preview,location.href).href;
     }
@@ -85,8 +89,8 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
       let img=frame.querySelector('img');
       if(src){
         if(!img){img=new Image();img.alt='';img.loading=i<4?'eager':'lazy';img.decoding='async';frame.append(img);}
-        if(img.src!==src){frame.style.backgroundImage='';img.src=src;}
-      }else{frame.replaceChildren();frame.style.backgroundImage='';}
+        setEditableArtwork(img, src);
+      }else{frame.replaceChildren();}
       return card;
     });
     if(nodes.length!==grid.childElementCount || nodes.some((n,i)=>n!==grid.children[i])){
@@ -167,9 +171,9 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
         thumbs[i].title = title(row);
       }
     });
-    if (!state) return;
-    const row = rows[shown], manuscript = row.version === 'author-manuscript';
-    const raster = row.raster ?? state.svg.querySelectorAll('image').length;
+    const row = rows[requested];
+    if (!row) return;
+    const manuscript = row.version === 'author-manuscript';
     const original = manuscript ? word('Author manuscript original', '作者稿原图') : row.version === 'published' ? word('Published original', '出版原图') : word('Original figure', '原图');
     document.querySelector('.pair section:first-child h2').textContent = original;
     byId('src').alt = original + ' · ' + title(row);
@@ -182,12 +186,14 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     }
     if (byId('case-title')) byId('case-title').textContent = title(row);
     if (byId('case-id')) byId('case-id').textContent = row.id;
+    document.title = row.id + ' · ' + title(row) + ' · BioFigure';
+    if (!state) return;
+    const raster = row.raster ?? state.svg.querySelectorAll('image').length;
     layers.options[0].textContent = word('Choose an object group', '选择对象组');
     byId('facts').textContent = word(
       state.groups.length + ' named groups · ' + state.textCount + ' text objects · ' + raster + ' image objects',
       state.groups.length + ' 个具名组 · ' + state.textCount + ' 个文本对象 · ' + raster + ' 个图像对象'
     ) + (raster ? word('. Original image fields remain individually movable.', row.note ? '。' + row.note : '。图像对象可独立移动。') : '');
-    document.title = row.id + ' · ' + title(row) + ' · BioFigure';
   }
 
   function revealThumb(i) {
@@ -198,7 +204,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     if (delta) rail.scrollBy({left: delta, behavior: reduced.matches ? 'instant' : 'smooth'});
   }
 
-  function mount(i, animate) {
+  function mount(i) {
     const row = rows[i];
     shown = i;
     state = states.get(i);
@@ -210,12 +216,6 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     host.replaceChildren(state.svg, outline);
     layers.replaceChildren(option('', ''), ...state.groups.map(group => option(group.id, group.id)));
     choose(null);
-    byId('src').hidden = !row.original;
-    if(row.original) byId('src').src = previewSource(row) || row.original;
-    for (const [id, url] of [['paper',row.paper],['credits',row.attribution],['full-original',row.original]]) {
-      const a=byId(id); a.hidden=!url;
-      if(url) a.href=url; else a.removeAttribute('href');
-    }
     download.hidden = false;
     download.download = row.id + '.svg';
     const native = byId('native');
@@ -227,11 +227,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     localize();
     revealThumb(i);
     pair.removeAttribute('aria-busy');
-    pair.classList.remove('is-entering');
-    if (animate && !reduced.matches) {
-      void pair.offsetWidth;
-      pair.classList.add('is-entering');
-    }
+
   }
 
   async function show(i, push = false) {
@@ -243,25 +239,31 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     requested = i;
     inflight?.abort();
     if (i === shown && state) {pair.removeAttribute('aria-busy'); message.textContent='';return;}
-    const first = !state;
+    const row=rows[i];
+    shown=-1; state=null; drag=null; selected=null;
+    host.replaceChildren();
+    host.hidden=false;
+    revokeExport();
+    download.hidden=true; download.removeAttribute('href');
+    byId('native').hidden=true; byId('native').removeAttribute('href');
+    for(const id of ['undo','reset','layers']) byId(id).disabled=true;
+    layers.replaceChildren();byId('facts').textContent='';
     pair.setAttribute('aria-busy','true');
     byId('retry-load').hidden=true;
-    if (first) {
-      message.textContent=word('Loading figure…','正在加载图形…');
-      const row=rows[i], src=previewSource(row);
-      byId('figure-name').textContent=title(row);
-      if(src){
-        byId('src').src=src;byId('src').hidden=false;
-        const waiting=host.querySelector('.editor-preview img');
-        if(waiting && waiting.src!==src){waiting.parentElement.style.backgroundImage='';waiting.src=src;}
-      }
+    message.textContent=word('Loading figure…','正在加载图形…');
+    byId('count').textContent=(i+1)+' / '+rows.length;
+    setEditableArtwork(byId('src'), previewSource(row,true));
+    for (const [id, url] of [['paper',row.paper],['credits',row.attribution],['full-original',row.original]]) {
+      const a=byId(id); a.hidden=!url;
+      if(url) a.href=url; else a.removeAttribute('href');
     }
+    localize(); revealThumb(i);
     const controller=inflight=new AbortController();
     try {
       const incoming = states.get(i) || createState(await loadSvg(rows[i],host,controller.signal));
       if (ticket!==sequence) return;
       states.set(i,incoming);
-      mount(i,!first);
+      mount(i);
     } catch(error) {
       if (ticket!==sequence) return;
       failure(error,rows[i]);
@@ -275,7 +277,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     const button = document.createElement('button'), img = new Image(), label = document.createElement('span');
     button.type = 'button';
     button.className = 'case-thumb';
-    img.loading = 'lazy'; img.decoding = 'async'; img.alt = ''; if (row.thumbnail) img.src = previewSource(row);
+    img.loading = 'lazy'; img.decoding = 'async'; img.alt = ''; if (row.thumbnail) setEditableArtwork(img,previewSource(row));
     label.textContent = row.id;
     button.append(img, label);
     button.addEventListener('click', () => show(i, true));
@@ -320,7 +322,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
   }
 
   host.addEventListener('pointerdown', e => {
-    if (!e.isPrimary || e.button !== 0 || shown !== requested) return;
+    if (!state || !e.isPrimary || e.button !== 0 || shown !== requested) return;
     const group = selected?.contains(e.target) ? selected : e.target.closest('g[id]');
     if (!group || !state.svg.contains(group)) {choose(null); return;}
     choose(group);
@@ -370,7 +372,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
       if (previous===null) group.removeAttribute('transform');
       else group.setAttribute('transform',previous);
     }
-    mount(shown,false);
+    mount(shown);
   };
   download.addEventListener('click', () => {
     if (!state) return;
@@ -382,9 +384,10 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
   function failure(error,row) {
     state=null;shown=-1;selected=null;drag=null;
     pair.removeAttribute('aria-busy');
-    host.replaceChildren();host.hidden=true;
-    byId('src').removeAttribute('src');byId('src').hidden=true;
-    for(const id of ['download','native','paper','credits','full-original']) {byId(id).removeAttribute('href');byId(id).hidden=true;}
+    host.replaceChildren();host.hidden=false;
+    if (!row) setEditableArtwork(byId('src'), null);
+    const links=row?['download','native']:['download','native','paper','credits','full-original'];
+    for(const id of links) {byId(id).removeAttribute('href');byId(id).hidden=true;}
     for(const id of ['undo','reset','layers']) byId(id).disabled=true;
     layers.replaceChildren();byId('facts').textContent='';
     for(const id of ['figure-name','case-title']) byId(id).textContent=row?title(row):'';

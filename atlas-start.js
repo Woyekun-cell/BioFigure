@@ -10,10 +10,11 @@
   const selected = params.get('figure');
   const type = params.get('type');
   const grid = document.getElementById('grid');
-  // The small route table can resolve every known card even if the richer
-  // miniature index is late or unavailable. Validate the original path per row.
-  const known = Object.fromEntries(view.cards.map(row => [row[0], [row[5], row[1]]]));
-  window.biofigureCardPreviews = {version:1, figures:Object.assign(known,view.first)};
+  // The early route and the hydrated viewer use the same image URL and image node.
+  const known = Object.fromEntries(view.cards.map(row => [
+    row[0], [row[5], row[1], row[7], row[8], row[6], row[9], row[10]]
+  ]));
+  window.biofigureCardPreviews = {version:2, figures:known};
   const categoryGallery = document.getElementById('category-gallery');
   if (type === 'graphical-abstracts' && categoryGallery) {
     categoryGallery.hidden = false;
@@ -44,28 +45,65 @@
   window.biofigureCatalogReady = network ? readJSON(catalogSource).catch(() => null) : Promise.resolve(null);
   window.biofigureOfflineCatalog = async () => (await readOffline())?.catalog;
   window.biofigureCardPreviewsReady = (network ? readJSON('./card-previews/index.json') : readOffline().then(data=>data?.previews))
-    .then(data => { if (data?.version === 1 && data.figures) window.biofigureCardPreviews = data; })
+    .then(data => { if (data?.version === 2 && data.figures) window.biofigureCardPreviews = data; })
     .catch(() => {});
-  function makeImage(row, priority) {
+  function paintImage(image, url, backup, width, height) {
+    if (!url || image.dataset.previewUrl === url) return;
+    image.dataset.previewUrl = url;
+    image.dataset.previewState = 'loading';
+    image.decoding = 'async';
+    if (width && height) { image.width = width; image.height = height; }
+    const current = () => image.dataset.previewUrl === url;
+    image.onload = async () => {
+      const src = image.currentSrc;
+      try {
+        await image.decode();
+        if (current() && src === image.currentSrc) image.dataset.previewState = 'ready';
+      } catch {
+        if (current() && src === image.currentSrc) failed();
+      }
+    };
+    function failed() {
+      if (!current()) return;
+      if (backup && image.getAttribute('src') === url && backup !== url) {
+        image.src = backup;
+        return;
+      }
+      image.dataset.previewState = 'error';
+      const frame = image.parentElement;
+      if (frame?.id !== 'detail-figure' || frame.querySelector('.retry-preview')) return;
+      const retry = document.createElement('button');
+      retry.className = 'zoom retry-preview';
+      retry.type = 'button';
+      retry.textContent = document.documentElement.lang.startsWith('zh') ? '重新加载预览' : 'Retry preview';
+      retry.onclick = () => {
+        retry.remove();
+        delete image.dataset.previewUrl;
+        paintImage(image, url, backup, width, height);
+      };
+      frame.append(retry);
+    }
+    image.onerror = failed;
+    image.src = url;
+  }
+  window.biofigurePaintPreview = paintImage;
+  function makeImage(row, priority, large = false) {
     const image = new Image();
     image.alt = '';
-    image.decoding = 'async';
     image.loading = priority ? 'eager' : 'lazy';
     if (priority) image.fetchPriority = 'high';
-    const seed = view.first[row[0]];
-    if (seed) {
-      image.width = seed[2];
-      image.height = seed[3];
-      image.className = 'atlas-preview';
-      image.style.backgroundImage = 'url(data:image/webp;base64,' + seed[4] + ')';
-    }
-    image.src = 'card-previews/' + row[1];
+    const file = large && row[6] || row[1];
+    const width = large && row[9] || row[7];
+    const height = large && row[10] || row[8];
+    image.dataset.figure = row[0];
+    image.dataset.thumbnail = row[5];
+    paintImage(image, 'card-previews/' + file, null, width, height);
     return image;
   }
   const direct = selected && view.cards.find(row => row[0] === selected);
   if (direct) {
     const detail = document.getElementById('detail');
-    const preview = makeImage(direct, true);
+    const preview = makeImage(direct, true, true);
     preview.id = 'detail-initial-image';
     preview.alt = direct[chinese ? 3 : 2];
     document.getElementById('detail-title').textContent = preview.alt;

@@ -1,5 +1,6 @@
 """Refresh the public atlas's early image links and standalone-file fallback."""
 import hashlib
+import html
 import json
 import re
 
@@ -20,19 +21,30 @@ def refresh(site):
             continue
         label = row.get('chart') or row.get('title') or {}
         ready.append([row['id'], preview[1], label.get('en') or row['id'],
-                      label.get('zh') or label.get('en') or row['id'], row.get('categories') or [], preview[0]])
-    first = {row['id'] for row in rows[:12]} | set(catalog.get('featured', [])) | set(catalog.get('editorial', []))
-    seed = {k: v for k, v in previews['figures'].items() if k in first}
+                      label.get('zh') or label.get('en') or row['id'], row.get('categories') or [], preview[0],
+                      preview[4], preview[2], preview[3], preview[5], preview[6]])
     page = site / 'index.html'
     markup = page.read_text()
     # Strip stale inline data if an older publisher populated this slot.
     markup = re.sub(r'(<script type="application/json" id="atlas-data"[^>]*>).*?</script>',
                     lambda m: m[1] + '</script>', markup, count=1, flags=re.S)
     def insert(match):
-        return match[1] + compact({'cards': ready, 'first': seed}) + '</script>'
+        return match[1] + compact({'cards': ready}) + '</script>'
     markup, count = re.subn(r'(<script type="application/json" id="atlas-routes">).*?</script>', insert, markup, count=1, flags=re.S)
     if count != 1:
         raise ValueError('Missing atlas-routes in the homepage template')
+    # The six hero links are parser-discoverable and display their final image from the start.
+    def refresh_hero(match):
+        record = previews['figures'].get(match[2])
+        if not record:
+            return match[0]
+        tag = match[3]
+        for key,value in [('src','card-previews/' + record[1]),('width',str(record[2])),
+                          ('height',str(record[3])),('data-thumbnail',record[0])]:
+            tag = re.sub(r'(\s' + key + r'=)"[^"]*"', lambda m: m[1] + '"' + html.escape(value, quote=True) + '"', tag)
+        return match[1] + tag
+    markup = re.sub(r'(<a class="sky-model" data-figure="([^"]+)"[^>]*><span[^>]*><span[^>]*>)(<img[^>]+>)',
+                    refresh_hero, markup)
     for filename in ('atlas.css', 'atlas.js', 'atlas-start.js', 'sky.js'):
         version = hashlib.sha256((site / filename).read_bytes()).hexdigest()[:12]
         pattern = r'((?:src|href)="\./' + re.escape(filename) + r')(?:\?v=[^"]+)?"'
