@@ -117,7 +117,9 @@
     }, {once:true});
   }
   const initial = type ? view.cards.filter(row => row[4].includes(type)) : view.cards;
-  const items = initial.slice(0, 12).map((row, i) => {
+  const {start,end} = galleryPages.range(initial.length);
+  const seeded = params.get('q') || params.get('files') ? [] : initial.slice(start,end);
+  const items = seeded.map((row, i) => {
     const entry = document.createElement('article');
     entry.className = 'figure-entry';
     entry.dataset.figureId = row[0];

@@ -64,11 +64,11 @@ const text=()=>copy[lang];
 const search=$("search"), grid=$("grid"), detail=$("detail"), empty=$("empty"), showcase=$("showcase");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)");
 const hoverable=matchMedia("(hover: hover)");
-const pageSize=24;
+const pager=$("gallery-pages");
 let largeLayout=false;
 let sky;
 let filteredRows=[], detailRows=[], detailIndex=0;
-let lang="en", atlas, categories, featured=[], plates=[], current=0, currentFigure, category="all", limit=pageSize;
+let lang="en", atlas, categories, featured=[], plates=[], current=0, currentFigure, category="all";
 let play=!reduce.matches, onScreen=false, timer, meterAnimation, startPoint, lastSwipe=-Infinity;
 try { if (localStorage.getItem("biofigure-atlas-lang")==="zh") lang="zh"; } catch {}
 const linkedLanguage=new URLSearchParams(location.search).get("lang");
@@ -195,8 +195,9 @@ function categoryNav() {
   $("category-mobile").replaceChildren(...choices.map(id=>new Option(label(id),id,false,id===category)));
 }
 function chooseCategory(id) {
-  category=id;limit=pageSize;
+  category=id;
   if(id==="graphical-abstracts")$("resource-filter").selectedIndex=0;
+  resetCatalogPage();
   $("category-mobile").value=id;
   for(const button of $("category-nav").querySelectorAll("button"))
     button.setAttribute("aria-pressed",String(button.dataset.category===id));
@@ -265,7 +266,26 @@ function card(row, source, eager=false) {
   entry.append(button);
   return entry;
 }
-function render({append=false,motion=false}={}) {
+function catalogURL(page) {
+  const url=galleryPages.pageURL(page);
+  for(const [key,value] of [["type",category==="all"?"":category],["q",search.value.trim()],["files",$("resource-filter").value==="all"?"":$("resource-filter").value]]){
+    if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);
+  }
+  url.searchParams.delete("figure");
+  url.hash="catalog";
+  return url;
+}
+function resetCatalogPage(){
+  const url=catalogURL(1);
+  history.replaceState(history.state,"",url);
+}
+function readCatalogFilters(){
+  const params=new URLSearchParams(location.search);
+  search.value=params.get("q")||"";
+  const select=$("resource-filter"), value=params.get("files");
+  select.value=Array.from(select.options).some(option=>option.value===value)?value:"all";
+}
+function render() {
   $("category-gallery").hidden=category!=="graphical-abstracts";
   const words=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const fileFilter=$("resource-filter").value;
@@ -282,13 +302,13 @@ function render({append=false,motion=false}={}) {
   });
   const gridTop=grid.getBoundingClientRect().top;
   const entering=location.hash==="#catalog"||(gridTop>=0&&gridTop<innerHeight);
-  const next=rows.slice(append?grid.children.length:0,limit).map((row,i)=>card(row,null,entering&&i<3));
-  if(append)grid.append(...next);else grid.replaceChildren(...next);
+  const {start,end}=galleryPages.range(rows.length);
+  const next=rows.slice(start,end).map((row,i)=>card(row,null,entering&&i<3));
+  grid.replaceChildren(...next);
   $("catalog-title").textContent=label(category);
   $("result-count").textContent=text().count(rows.length);
   empty.hidden=Boolean(rows.length);empty.textContent=text().empty;
-  $("more").hidden=limit>=rows.length;
-  if(append&&next.length)next[0].querySelector(".card").focus();
+  galleryPages.draw(pager,rows.length,lang,catalogURL);
 }
 function resources(kind,items) {
   const target=$("detail-"+kind);
@@ -470,7 +490,7 @@ $("category-nav").addEventListener("click",event=>{
   const button=event.target.closest("button[data-category]");if(button)chooseCategory(button.dataset.category);
 });
 $("category-mobile").addEventListener("change",event=>chooseCategory(event.target.value));
-$("resource-filter").addEventListener("change",()=>{limit=pageSize;if(atlas)render({motion:true});});
+$("resource-filter").addEventListener("change",()=>{if(atlas){resetCatalogPage();render();}});
 function setGalleryLayout(large) {
   if(largeLayout===large)return;
   largeLayout=large;
@@ -478,15 +498,21 @@ function setGalleryLayout(large) {
   $("layout-grid").setAttribute("aria-pressed",String(!large));
   $("layout-large").setAttribute("aria-pressed",String(large));
   for (const [index,entry] of Array.from(grid.children).entries()) {
-    const image=entry.querySelector("img"), row=filteredRows[index];
+    const image=entry.querySelector("img"), row=filteredRows[galleryPages.range(filteredRows.length).start+index];
     if (image && row && entry.dataset.figureId===row.id) setPreviewImage(image,row,large);
   }
 }
 $("layout-grid").addEventListener("click",()=>setGalleryLayout(false));
 $("layout-large").addEventListener("click",()=>setGalleryLayout(true));
 
-search.addEventListener("input",()=>{if(atlas){limit=pageSize;render({motion:true});}});
-$("more").addEventListener("click",()=>{limit+=pageSize;render({append:true});});
+search.addEventListener("input",()=>{if(atlas){resetCatalogPage();render();}});
+galleryPages.navigate(pager,$("catalog-title"),render);
+window.addEventListener("popstate",()=>{
+  if(!atlas)return;
+  const type=new URLSearchParams(location.search).get("type");
+  category=categories.has(type)?type:"all";
+  readCatalogFilters();categoryNav();render();
+});
 $("close").addEventListener("click",()=>detail.close());
 // Older browsers retain light dismissal when the gesture starts on the backdrop.
 if (!("closedBy" in HTMLDialogElement.prototype)) {
@@ -638,6 +664,7 @@ function mountCatalog(data) {
     current=featured.length?current%featured.length:0;
     if(window.biofigureDismissedFigure===pendingFigure)pendingFigure=null;
     const directFigure=byId.get(pendingFigure), requestedType=initialParams.get("type");
+    if(initial)readCatalogFilters();
     if(initial&&categories.has(requestedType))category=requestedType;
     else if(directFigure)category=directFigure.category;
     else if(!categories.has(category))category="all";

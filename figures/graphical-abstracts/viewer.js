@@ -66,15 +66,19 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
   function galleryURL() {
     const url=new URL('./',location.href);
     url.searchParams.set('view','gallery');
+    const page=galleryPages.pageForIndex(requested);
+    if(page>1)url.searchParams.set('page',page);
     url.searchParams.set('lang',locale);
     return url.href;
   }
 
+  let collectionReady=false;
   function renderCollection() {
     const grid=byId('collection-grid');
     const existing=new Map([...grid.children].map(card=>[card.dataset.key,card]));
     const active=grid.contains(document.activeElement) ? document.activeElement.dataset.key : null;
-    const nodes=rows.map((row,i)=>{
+    const {start,end}=galleryPages.range(rows.length);
+    const nodes=rows.slice(start,end).map((row,i)=>{
       let card=existing.get(row.id);
       if(!card){
         card=document.createElement('a');
@@ -151,6 +155,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     toggle.lang = word('zh-CN', 'en');
     toggle.setAttribute('aria-label', word('切换到中文', 'Switch to English'));
     if(collection){
+      galleryPages.draw(byId('gallery-pages'),collectionReady?rows.length:initialCards.size,locale,galleryPages.pageURL);
       for(const card of byId('collection-grid').children){
         const url=new URL('./',location.href);
         url.searchParams.set('view','figure');url.searchParams.set('lang',locale);
@@ -304,11 +309,16 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
   function restoreLocation() {
     locale = readLocale();
     localize();
-    if(collection)return;
+    if(collection){refreshCollectionPage();return;}
     const next=currentCase();
     if(next<0){++sequence;inflight?.abort();requested=-1;failure(new Error('Unknown case / 未找到该案例：'+location.hash.slice(1)));return;}
     if (requested !== next) show(next);
   }
+  function refreshCollectionPage(){
+    if(collectionReady)renderCollection();else renderSeedPage(locale);
+    localize();
+  }
+  if(collection)galleryPages.navigate(byId('gallery-pages'),byId('collection-heading'),refreshCollectionPage);
   window.addEventListener('popstate', restoreLocation);
   window.addEventListener('hashchange', restoreLocation);
 
@@ -409,7 +419,7 @@ import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
     try {
       rows=await fetchRows();
       if(collection){
-        renderCollection();localize();
+        collectionReady=true;renderCollection();localize();
         byId('collection-status').textContent=rows.length?'':word('No editable figures yet.','暂时没有可编辑图。');
         byId('collection-retry').hidden=true;
         return;

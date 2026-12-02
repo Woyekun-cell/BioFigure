@@ -4,14 +4,15 @@
 <script>const view = new URLSearchParams(location.search).get('view');
 if(view==='figure') document.documentElement.classList.add('single-figure');
 if(view==='gallery') document.documentElement.classList.add('collection-view');</script>
-<link rel="stylesheet" href="viewer.css?v=107a8e8780ff"></head><body>
+<link rel="stylesheet" href="viewer.css?v=107a8e8780ff"><link rel="stylesheet" href="../../gallery-pages.css?v=448306f6b073">
+</head><body>
 <header class="mast"><div class="wrap nav">
 <a id="back-gallery" class="brand" href="../../"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BioFigure</a>
 <nav><a id="gallery-link" href="../../" data-en="Gallery" data-zh="图廊">Gallery</a><a id="to-about" href="../../about/" data-en="About" data-zh="介绍">About</a><button type="button" id="toggle-language">中文</button></nav>
 </div></header>
 <main id="collection" class="wrap" aria-labelledby="collection-heading">
-<div class="collection-heading"><h1 id="collection-heading" data-en="Editable gallery" data-zh="可编辑画廊">Editable gallery</h1><span id="collection-count"></span></div>
-<div id="collection-grid"></div><p id="collection-status" role="status"></p>
+<div class="collection-heading"><h1 id="collection-heading" tabindex="-1" data-en="Editable gallery" data-zh="可编辑画廊">Editable gallery</h1><span id="collection-count"></span></div>
+<div id="collection-grid"></div><nav class="gallery-pages" id="gallery-pages" aria-label="Gallery pages" hidden></nav><p id="collection-status" role="status"></p>
 <button type="button" id="collection-retry" hidden data-en="Retry" data-zh="重试">Retry</button>
 </main>
 <template id="collection-seed"><!-- generated editable collection -->
@@ -77,6 +78,7 @@ if(view==='gallery') document.documentElement.classList.add('collection-view');<
 <div class="inspector"><div class="layer-field"><label for="layers" data-en="Object group" data-zh="对象组">Object group</label><select id="layers" disabled></select></div><div class="history"><button id="undo" disabled type="button" data-en="Undo move" data-zh="撤销移动">Undo move</button><button id="reset" disabled type="button" data-en="Reset figure" data-zh="复位图形">Reset figure</button></div></div>
 <p class="help" id="how" data-en="Drag a group to move it. Use the arrow keys to nudge, or hold Shift for larger steps." data-zh="拖动对象组可移动位置。用方向键微调，按住 Shift 可加大步幅。">Drag a group to move it. Use the arrow keys to nudge, or hold Shift for larger steps.</p><p id="facts"></p>
 </main>
+<script src="../../gallery-pages.js?v=ab738e59ae67"></script>
 <script>
 // Keep each image's area reserved until its chosen, full preview is decoded.
 function setEditableArtwork(img, path) {
@@ -104,12 +106,23 @@ const initialLanguage = (() => {
   try {return localStorage.getItem('biofigure-atlas-lang') || localStorage.getItem('biofigure-review-lang') || 'en';}
   catch {return 'en';}
 })();
+function renderSeedPage(language){
+  const {start,end}=galleryPages.range(seed.childElementCount);
+  const grid=document.getElementById('collection-grid');
+  const cards=Array.from(seed.children).slice(start,end).map(source=>{
+    const card=source.cloneNode(true), img=card.querySelector('img');
+    if(img)setEditableArtwork(img,img.getAttribute('src'));
+    const title=card.querySelector('.collection-title');
+    title.textContent=title.dataset[language];
+    const url=new URL(card.getAttribute('href'),location.href);url.searchParams.set('lang',language);card.href=url;
+    return card;
+  });
+  grid.replaceChildren(...cards);
+  galleryPages.draw(document.getElementById('gallery-pages'),seed.childElementCount,language,galleryPages.pageURL);
+}
 if(view==='gallery'){
   // Only gallery visitors activate the grid images, before any catalog request.
-  const grid=document.getElementById('collection-grid');
-  const cards = seed.cloneNode(true);
-  for (const img of cards.querySelectorAll('img')) setEditableArtwork(img, img.getAttribute('src'));
-  grid.append(cards);
+  renderSeedPage(initialLanguage==='zh'?'zh':'en');
   document.getElementById('collection-count').textContent = seed.childElementCount;
   if(initialLanguage==='zh'){
     document.documentElement.lang='zh-CN';
@@ -128,7 +141,7 @@ if(view==='gallery'){
   }
 }
 </script>
-<script type="module" src="viewer.js?v=e98d43ec103e"></script>
+<script type="module" src="viewer.js?v=19b9973f4c4a"></script>
 <script>
 const workspace=document.getElementById('workspace');
 const modes=[...workspace.querySelectorAll('[data-mode]')];
