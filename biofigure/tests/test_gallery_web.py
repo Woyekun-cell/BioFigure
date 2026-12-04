@@ -184,6 +184,17 @@ class LocalGalleryWebTests(unittest.TestCase):
             self.assertEqual(server.host_file.read_bytes(),before)
             self.assertEqual(server.host_name,"codex")
 
+    def test_local_pagination_uses_bundled_assets(self):
+        for name in ("gallery-pages.js", "gallery-pages.css"):
+            with self.subTest(name=name):
+                handler = object.__new__(gallery_web.GalleryHandler)
+                handler.wfile = io.BytesIO()
+                handler.send_response = lambda status: self.assertEqual(status, 200)
+                handler.send_header = lambda *args: None
+                handler.end_headers = lambda: None
+                self.assertTrue(handler.send_local_ui(gallery_web.PREFIX + name))
+                self.assertEqual(handler.wfile.getvalue(), (gallery_web.WEB / name).read_bytes())
+
     def test_local_template_uses_current_catalog_and_escapes_html(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)

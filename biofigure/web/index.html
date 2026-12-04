@@ -8,9 +8,11 @@
 <title>BioFigure · Figure Atlas</title>
 <link rel="stylesheet" href="./atlas.css?v=ga-20261123">
 <link rel="stylesheet" href="./sky.css">
+<link rel="stylesheet" href="./gallery-pages.css">
 <script src="./vendor/anime.umd.min.js" defer></script>
 <script src="./sky.js" defer></script>
 <script src="./showcase.js" defer></script>
+<script src="./gallery-pages.js" defer></script>
 <script src="./atlas.js?v=7a1e714dcaca" defer></script>
 
 </head>
@@ -115,7 +117,7 @@
     </aside>
     <div class="collection">
       <div class="collection-toolbar">
-        <div class="results"><h3 id="catalog-title">All figures</h3><span id="result-count" role="status"></span></div>
+        <div class="results"><h3 id="catalog-title" tabindex="-1">All figures</h3><span id="result-count" role="status"></span></div>
       </div>
       <div class="gallery-tools">
         <select id="category-mobile" aria-label="Chart types"></select>
@@ -153,7 +155,7 @@
       </div>
       <div class="grid" id="grid"></div>
       <p class="empty" id="empty" hidden></p>
-      <button class="more action" type="button" id="more" data-copy="more" hidden>Show more</button>
+      <nav class="gallery-pages" id="gallery-pages" aria-label="Gallery pages" hidden></nav>
       <noscript><p>Enable JavaScript to browse the atlas.</p></noscript>
     </div>
   </section>

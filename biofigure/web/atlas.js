@@ -19,7 +19,7 @@ const copy = {
       ["Inspect the figure","Read the figure at full size","Check the labels, scales, and panel alignment. Open a published example and switch to its original dimensions."],
       ["Reuse the materials","Work from the available files","Open the plotting script and input tables where provided. Check whether the example uses simulated data before adapting it."]
     ],
-    browse:"Explore the atlas", compare:"Compare", uncompare:"Remove from comparison", compareOpen:"Compare figures", compareClear:"Clear comparison", compareClose:"Close comparison", compareCount:n=>n===1?"One figure selected. Add another.":"Two figures selected.", categories:"Chart types", all:"All figures", more:"Show more", download:"Download figure", close:"Close figure",
+    browse:"Explore the atlas", compare:"Compare", uncompare:"Remove from comparison", compareOpen:"Compare figures", compareClear:"Clear comparison", compareClose:"Close comparison", compareCount:n=>n===1?"One figure selected. Add another.":"Two figures selected.", categories:"Chart types", all:"All figures", download:"Download figure", close:"Close figure",
     search:"Search figures or packages", empty:"No matching figures.", error:"The atlas could not load. Refresh to try again.",
     editorial:"Multi-panel figures", editorialIntro:"See how aligned tracks, annotations, and panels work together.",
     showcase:"Featured figures", prev:"Previous figure", next:"Next figure", pause:"Pause slideshow", play:"Play slideshow",
@@ -47,7 +47,7 @@ const copy = {
       ["看细节","用原始尺寸查看","核对标注、刻度和面板对齐。打开图例，可以切换到原始尺寸。"],
       ["取文件","查看公开文件","打开可用的绘图脚本和输入表。改用自己的数据前，留意示例是否使用模拟数据。"]
     ],
-    browse:"浏览图库", compare:"加入对照", uncompare:"移出对照", compareOpen:"图型对照", compareClear:"清空对比选择", compareClose:"关闭对照", compareCount:n=>n===1?"已选 1 张，再选 1 张即可对照。":"已选 2 张图。", categories:"图型", all:"全部图例", more:"显示更多", download:"下载成图", close:"关闭图例",
+    browse:"浏览图库", compare:"加入对照", uncompare:"移出对照", compareOpen:"图型对照", compareClear:"清空对比选择", compareClose:"关闭对照", compareCount:n=>n===1?"已选 1 张，再选 1 张即可对照。":"已选 2 张图。", categories:"图型", all:"全部图例", download:"下载成图", close:"关闭图例",
     search:"搜索图型或绘图包", empty:"没有匹配的图例。", error:"图库加载失败，请刷新重试。",
     editorial:"多面板组图", editorialIntro:"对齐的基因组轨道、多层注释和共享坐标的组图。",
     showcase:"精选图例", prev:"上一张", next:"下一张", pause:"暂停轮播", play:"播放轮播",
@@ -98,7 +98,8 @@ const text=()=>copy[lang];
 const search=$("search"), grid=$("grid"), detail=$("detail"), empty=$("empty"), showcase=$("showcase");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)");
 const hoverable=matchMedia("(hover: hover)");
-const pageSize=24;
+const pager=$("gallery-pages");
+const galleryPages=window.galleryPages;
 let layoutMotion, largeLayout=false;
 let sky;
 let filteredRows=[], detailRows=[], detailIndex=0;
@@ -118,7 +119,7 @@ const skillSeenKey="biofigure-skill-release-seen";
 const galleryViewKey="biofigure-atlas-view";
 try { stars=new Set(JSON.parse(localStorage.getItem(browserStarsKey)||"[]")); } catch {}
 
-let lang="en", atlas, categories, featured=[], plates=[], current=0, currentFigure, category="all", limit=pageSize;
+let lang="en", atlas, categories, featured=[], plates=[], current=0, currentFigure, category="all";
 let play=!reduce.matches, onScreen=false, timer, animation, meterAnimation, startPoint, lastSwipe=-Infinity;
 try { if (localStorage.getItem("biofigure-atlas-lang")==="zh") lang="zh"; } catch {}
 let guideStep=0;
@@ -253,11 +254,12 @@ function categoryNav() {
   $("category-mobile").replaceChildren(...choices.map(id=>new Option(label(id),id,false,id===category)));
 }
 function chooseCategory(id) {
-  category=id;limit=pageSize;
+  category=id;
   if(id==="graphical-abstracts")$("resource-filter").selectedIndex=0;
   $("category-mobile").value=id;
   for(const button of $("category-nav").querySelectorAll("button"))
     button.setAttribute("aria-pressed",String(button.dataset.category===id));
+  resetCatalogPage();
   render({motion:true});
   if($("catalog").getBoundingClientRect().top<0)$("catalog").scrollIntoView();
 }
@@ -373,7 +375,34 @@ document.addEventListener("pointerup",event=>{
 document.addEventListener("pointercancel",event=>{
   if(event.pointerType==="touch"&&event.isPrimary)clearTouchCard();
 });
-function render({append=false,motion=false}={}) {
+function catalogURL(page) {
+  const url=galleryPages.pageURL(page);
+  const files=$("resource-filter").value;
+  for(const [key,value] of [
+    ["type",category==="all"?"":category],["q",search.value.trim()],
+    ["files",files==="all"?"":files],["starred",starredOnly?"1":""],
+  ]){
+    if(value)url.searchParams.set(key,value);
+    else url.searchParams.delete(key);
+  }
+  url.searchParams.delete("figure");
+  url.hash="catalog";
+  return url;
+}
+function resetCatalogPage() {
+  history.replaceState(history.state,"",catalogURL(1));
+}
+function readCatalogFilters() {
+  const params=new URLSearchParams(location.search);
+  const type=params.get("type");
+  category=categories.has(type)?type:"all";
+  search.value=params.get("q")||"";
+  const files=$("resource-filter");
+  const value=params.get("files");
+  files.value=Array.from(files.options).some(option=>option.value===value)?value:"all";
+  starredOnly=localAtlas&&params.get("starred")==="1";
+}
+function render({motion=false}={}) {
   const words=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const fileFilter=$("resource-filter").value;
   const rows=filteredRows=[...rowsById().values()].filter(row=>{
@@ -385,13 +414,14 @@ function render({append=false,motion=false}={}) {
     if(!words.length)return true;
     const ref=row.reference;
     const metadata=ref?[ref.doi,ref.credit,String(ref.year),...ref.tags]:[];
-    const terms=[row.title.en,row.title.zh,row.chart.en,row.chart.zh,...row.packages,...metadata,
+    const terms=[row.id,row.title.en,row.title.zh,row.chart.en,row.chart.zh,...row.packages,...metadata,
       ...row.categories.flatMap(id=>Object.values(categories.get(id)))].join(" ").toLowerCase();
     return words.every(word=>terms.includes(word));
   });
-  const next=rows.slice(append?grid.children.length:0,limit).map(row=>card(row));
-  if(append)grid.append(...next);else grid.replaceChildren(...next);
-  if((motion||append)&&!reduce.matches){
+  const {start,end}=galleryPages.range(rows.length);
+  const next=rows.slice(start,end).map(row=>card(row));
+  grid.replaceChildren(...next);
+  if(motion&&!reduce.matches){
     next.slice(0,8).forEach((entry,index)=>entry.animate(
       [{opacity:.25,transform:"translateY(12px)"},{opacity:1,transform:"none"}],
       {duration:310,delay:index*28,fill:"backwards",easing:"cubic-bezier(.16,1,.3,1)"}
@@ -400,9 +430,8 @@ function render({append=false,motion=false}={}) {
   $("catalog-title").textContent=label(category);
   $("result-count").textContent=text().count(rows.length);
   empty.hidden=Boolean(rows.length);empty.textContent=text().empty;
-  $("more").hidden=limit>=rows.length;
+  galleryPages.draw(pager,rows.length,lang,catalogURL);
   updateComparison();
-  if(append&&next.length)next[0].querySelector(".card").focus();
 }
 function resources(kind,items) {
   const target=$("detail-"+kind);
@@ -582,13 +611,16 @@ function openDetail(row, source) {
 }
 $("language").addEventListener("click",()=>{
   lang=lang==="en"?"zh":"en";try{localStorage.setItem("biofigure-atlas-lang",lang);}catch{}
+  const url=new URL(location.href);
+  url.searchParams.set("lang",lang);
+  history.replaceState(history.state,"",url);
   setLanguage();
 });
 $("category-nav").addEventListener("click",event=>{
   const button=event.target.closest("button[data-category]");if(button)chooseCategory(button.dataset.category);
 });
 $("category-mobile").addEventListener("change",event=>chooseCategory(event.target.value));
-$("resource-filter").addEventListener("change",()=>{limit=pageSize;render({motion:true});});
+$("resource-filter").addEventListener("change",()=>{resetCatalogPage();render({motion:true});});
 function setGalleryLayout(large) {
   if(largeLayout===large)return;
   largeLayout=large;
@@ -622,8 +654,18 @@ function setGalleryLayout(large) {
 $("layout-grid").addEventListener("click",()=>setGalleryLayout(false));
 $("layout-large").addEventListener("click",()=>setGalleryLayout(true));
 
-search.addEventListener("input",()=>{if(atlas){limit=pageSize;render({motion:true});}});
-$("more").addEventListener("click",()=>{limit+=pageSize;render({append:true});});
+search.addEventListener("input",()=>{if(atlas){resetCatalogPage();render({motion:true});}});
+galleryPages.navigate(pager,$("catalog-title"),render);
+window.addEventListener("popstate",()=>{
+  if(!atlas)return;
+  readCatalogFilters();
+  const requestedLang=new URLSearchParams(location.search).get("lang");
+  if((requestedLang==="zh"||requestedLang==="en")&&requestedLang!==lang){
+    lang=requestedLang;setLanguage();
+  }else{
+    categoryNav();render();updateStars();
+  }
+});
 $("close").addEventListener("click",()=>detail.close());
 // Older browsers retain light dismissal when the gesture starts on the backdrop.
 if (!("closedBy" in HTMLDialogElement.prototype)) {
@@ -762,10 +804,11 @@ try {
   showcase.hidden=false;
   $("editorial").hidden=false;
   const params=new URLSearchParams(location.search);
-  const requestedType=params.get("type");
   const directFigure=byId.get(params.get("figure"));
-  if(categories.has(requestedType))category=requestedType;
-  else if(directFigure)category=directFigure.category;
+  readCatalogFilters();
+  const requestedLang=params.get("lang");
+  if(requestedLang==="zh"||requestedLang==="en")lang=requestedLang;
+  if(!categories.has(params.get("type"))&&directFigure)category=directFigure.category;
   restoreGalleryView();
   setLanguage();
   if(directFigure){
@@ -833,9 +876,12 @@ async function setStar(id,marked) {
 }
 $("filter-stars").addEventListener("click",()=>{
   starredOnly=!starredOnly;
-  limit=pageSize;
-  if(starredOnly){search.value="";$("resource-filter").value="all";chooseCategory("all");}
-  updateStars();render();
+  if(starredOnly){
+    search.value="";$("resource-filter").value="all";chooseCategory("all");
+  }else{
+    resetCatalogPage();render();
+  }
+  updateStars();
 });
 function currentAskIds() {
   const mode=$("ask-source").value;

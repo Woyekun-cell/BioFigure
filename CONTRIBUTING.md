@@ -41,3 +41,21 @@ The [editable gallery](https://woyekun-cell.github.io/BioFigure/figures/graphica
 整座公开图库的卡片共用轻量预览。更新图卡或替换图片后，在 `gh-pages` 站点根目录运行 `python3 tools/build_card_previews.py .`（Pillow），把新预览、索引、离线快照及更新后的首页一起发布。此命令一次处理整个目录。进入「图形摘要」时，文件筛选器右侧的「可编辑画廊」可直接打开可编辑集合。
 
 After adding or replacing artwork, run `python3 tools/build_card_previews.py .` with Pillow from the `gh-pages` site root. Commit the new previews, indexes, offline snapshot and updated homepage together. This refreshes the entire atlas. In the Graphical abstracts category, **Editable gallery** sits beside the file filter.
+
+## 公开版与本机图库 / Public and local galleries
+
+- 更新官方图名时，在上游图录按稳定图卡 ID 审校中英文短图型名，发布到 `gh-pages` 的 `gallery.json`。本机从同一图录同步并显示 `chart`。保留用户本机保存的个人图和图卡编辑。
+- 分页、筛选或图库导航有变更时，同一批核对公开图谱与本机入口。本机的 `biofigure/web/gallery-pages.js` 和 `gallery-pages.css` 与站点根目录共享同一实现。改动这两个文件时，两处同步，随本机客户端发行。发布前从待上线的 `gh-pages` 提交逐字节核对。
+
+```sh
+git fetch --no-tags origin gh-pages
+for file in gallery-pages.js gallery-pages.css
+do
+  git show "FETCH_HEAD:$file" | cmp - "biofigure/web/$file" || exit 1
+done
+```
+
+- 分别打开公开站和本机图库，用同一批稳定 ID 核对双语图名。在桌面和窄屏验证每页 12 张、直达页码、返回和关闭详情、筛选回首页及末页。用干净临时档案验证官网同步，保留本机收藏、个人图与编辑能力。
+- 本机运行文件变更随稳定版发布。验收时用上一个稳定版运行 `biofigure update`，确认能发现更新。已有安装按原方式升级。
+
+Use the published `gallery.json` as the shared name feed. Review bilingual chart-type labels by stable ID and preserve personal edits. Keep the two pagination files identical on Pages and in the installed runtime. Verify the titles, 12-card pages, direct page links, browser Back, modal return, filter reset and the final page on desktop and mobile. Ship local runtime changes in a stable release and verify that the previous stable version sees the update.

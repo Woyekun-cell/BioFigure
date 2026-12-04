@@ -375,7 +375,7 @@ class GalleryHandler(SimpleHTTPRequestHandler):
     def send_local_ui(self, path, *, head=False):
         relative = path.removeprefix(PREFIX) if path.startswith(PREFIX) else path.lstrip("/")
         name = relative or "index.html"
-        if name not in ("index.html","atlas.js","atlas.css") or not (WEB/name).is_file():
+        if name not in ("index.html", "atlas.js", "atlas.css", "gallery-pages.js", "gallery-pages.css") or not (WEB/name).is_file():
             return False
         data = (WEB/name).read_bytes()
         if name == "index.html":

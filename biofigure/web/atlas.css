@@ -142,8 +142,6 @@ img { display: block; max-width: 100%; }
 .compare-dock button:disabled { opacity: .58; }
 body:has(.compare-dock:not([hidden])) .site-footer { padding-bottom: 70px; }
 .empty { margin: 9px 0 0; padding: 14px 0; border-top: 1px solid var(--line); color: var(--muted); }
-.more { display: block; margin: 21px auto 0; min-height: 42px; padding: 6px 14px; border: 1px solid #b9cde9; border-radius: 7px; background: #fff; }
-.more:hover { background: var(--surface); }
 
 .collections-band { border-block: 1px solid #d9e4f5; background: #edf4ff; }
 .editorial { padding-block: 53px 57px; }
