@@ -118,16 +118,39 @@ img[data-preview-state="loading"],img[data-preview-state="error"] { visibility: 
 #result-count { color: var(--muted); text-align: right; font-size: 13px; white-space: nowrap; }
 #category-mobile { display: none; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,245px),1fr)); gap: 14px; }
-.figure-entry { min-width: 0; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 9px; background: #fff; }
-.figure-entry:focus-within { border-color: #5885c8; }
-.card { flex: 1; display: flex; flex-direction: column; width: 100%; padding: 7px; border: none; border-radius: 8px; background: transparent; text-align: left; }
+.figure-entry { min-width: 0; display: flex; flex-direction: column; border-radius: 9px; }
+.card { position: relative; flex: 1; display: flex; flex-direction: column; width: 100%; padding: 7px; border: 1px solid var(--line); border-radius: inherit; background: #fff; text-align: left; }
+.figure-entry:focus-within > .card, .figure-entry > .card:is(:active, .is-touch-pressed) { border-color: #5885c8; }
+.figure-entry > .card:is(:focus-visible, :active, .is-touch-pressed) { background: #f3f8ff; }
+.figure-entry > .card:active { transform: none; }
 .card-media { display: grid; place-items: center; aspect-ratio: 1.59; width: 100%; padding: 5px; border: 1px solid #e3ebf7; background: #fff; border-radius: 5px; overflow: hidden; }
 .card-media img { width: 100%; height: 100%; min-height: 0; min-width: 0; object-fit: contain; }
 .card strong { display: block; margin: 7px 3px 5px; font: 660 16px/1.25 var(--display); overflow-wrap: anywhere; }
 @media (hover: hover) and (pointer: fine) {
-  .figure-entry:hover { border-color: #89a9d6; background: #f3f8ff; }
+  .figure-entry:hover > .card { border-color: #89a9d6; background: #f3f8ff; }
   .card:hover strong { color: var(--blue); }
   .thumb:hover { border-color: #6b93cc; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .figure-entry > .card { translate: 0 0; transition: translate .2s var(--ease); }
+  .figure-entry > .card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 9px 20px #18335a26, 0 2px 6px #18335a12;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .2s var(--ease);
+  }
+  .figure-entry > .card:is(:focus-visible, :active, .is-touch-pressed) { translate: 0 -6px; }
+  .figure-entry > .card:is(:focus-visible, :active, .is-touch-pressed)::before { opacity: 1; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .figure-entry:hover > .card { translate: 0 -6px; }
+  .figure-entry:hover > .card::before { opacity: 1; }
+  /* Keep the original lower edge clickable while the card is raised. */
+  .figure-entry:hover > .card::after { content: ""; position: absolute; inset: 100% 0 -7px; }
 }
 .package-list { display: flex; flex-wrap: wrap; gap: 4px; margin-inline: 3px; }
 .package { display: inline-block; max-width: 100%; padding: 1px 6px; border: 1px solid #cfddf0; border-radius: 4px; color: #385984; background: #f2f7ff; font-size: 11px; font-weight: 650; overflow-wrap: anywhere; }

@@ -266,6 +266,20 @@ function card(row, source, eager=false) {
   entry.append(button);
   return entry;
 }
+let touchCard;
+document.addEventListener("pointerdown",event=>{
+  if(event.pointerType!=="touch"||!event.isPrimary)return;
+  touchCard=event.target.closest(".figure-entry > .card");
+  touchCard?.classList.add("is-touch-pressed");
+});
+function clearTouchCard(event) {
+  if(event.pointerType!=="touch"||!event.isPrimary)return;
+  touchCard?.classList.remove("is-touch-pressed");
+  touchCard=undefined;
+}
+document.addEventListener("pointerup",clearTouchCard);
+document.addEventListener("pointercancel",clearTouchCard);
+
 function catalogURL(page) {
   const url=galleryPages.pageURL(page);
   for(const [key,value] of [["type",category==="all"?"":category],["q",search.value.trim()],["files",$("resource-filter").value==="all"?"":$("resource-filter").value]]){
