@@ -10,11 +10,46 @@ English · [中文](README.zh-CN.md)
 
 Give BioFigure your data and research question. It helps your agent choose a plot, write the plotting script, assemble panels, and check the export.
 
-[**Browse the online gallery →**](https://woyekun-cell.github.io/BioFigure/)
+[**BioFigure website ↗**](https://woyekun-cell.github.io/BioFigure/) · [**See examples**](#example-figures) · [**Install with an agent**](#agent-install)
 
 [**Install on macOS**](#macos) · [**Install on Windows**](#windows)
 
 </div>
+
+## Example figures
+
+Open any figure to inspect it at full size and find its available code, data, and sources.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://woyekun-cell.github.io/BioFigure/?figure=d96cc2d033bcdecba061"><img src="https://woyekun-cell.github.io/BioFigure/assets/d96cc2d033bcdecba061-preview.webp" width="355" alt="Circular chromosome tracks"></a><br>
+      <a href="https://woyekun-cell.github.io/BioFigure/?figure=d96cc2d033bcdecba061"><strong>Circular chromosome tracks</strong></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://woyekun-cell.github.io/BioFigure/?figure=5168e2eca7143685a182"><img src="https://woyekun-cell.github.io/BioFigure/assets/5168e2eca7143685a182-preview.webp" width="355" alt="Triangular correlation heatmap"></a><br>
+      <a href="https://woyekun-cell.github.io/BioFigure/?figure=5168e2eca7143685a182"><strong>Triangular correlation heatmap</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://woyekun-cell.github.io/BioFigure/?figure=25d5ec6cc226f381e5d2"><img src="https://woyekun-cell.github.io/BioFigure/assets/25d5ec6cc226f381e5d2-preview.webp" width="355" alt="RNA velocity and cell fate"></a><br>
+      <a href="https://woyekun-cell.github.io/BioFigure/?figure=25d5ec6cc226f381e5d2"><strong>RNA velocity and cell fate</strong></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://woyekun-cell.github.io/BioFigure/?figure=52648a7f149f858bb4c1"><img src="https://woyekun-cell.github.io/BioFigure/assets/52648a7f149f858bb4c1-preview.webp" width="355" alt="Faceted box plots with observations"></a><br>
+      <a href="https://woyekun-cell.github.io/BioFigure/?figure=52648a7f149f858bb4c1"><strong>Faceted box plots with observations</strong></a>
+    </td>
+  </tr>
+</table>
+
+[Browse the full atlas](https://woyekun-cell.github.io/BioFigure/#catalog)
+
+## BioFigure website
+
+[<img src="docs/assets/biofigure-homepage.webp" width="740" alt="Preview of BioFigure’s blue starfield homepage">](https://woyekun-cell.github.io/BioFigure/)
+
+[Open the BioFigure homepage ↗](https://woyekun-cell.github.io/BioFigure/)
 
 ## What BioFigure can do
 
@@ -64,7 +99,15 @@ Run in PowerShell. The installer reuses Git if available and installs it through
 
 **Open it again** from the Desktop `BioFigure` folder. Double-click `Open BioFigure.command` on macOS or `Open BioFigure.cmd` on Windows. [Update an existing installation](docs/FIGURE-GUIDE.en.md#updating-biofigure)
 
+<a id="agent-install"></a>
+
 ## Use it with an agent
+
+**Copy this line into your agent chat.**
+
+```text
+Read the installation guide at https://github.com/Woyekun-cell/BioFigure/blob/main/docs/FIGURE-GUIDE.en.md#installation-and-use. Download the complete biofigure/ folder from Woyekun-cell/BioFigure, install it in this host’s Skill directory, check that SKILL.md, scripts, and configuration are present, and tell me the installation path.
+```
 
 Install the complete `biofigure/` folder in your host’s Skill directory, start a new session, and ask it to use BioFigure. You can also open Ask BioFigure in the local gallery and connect a supported local CLI or model API. Agents on the same machine can share gallery records and preferences when they use the same profile. [Agent setup and dependencies](docs/FIGURE-GUIDE.en.md#installation-and-use) · [Personal gallery guide](biofigure/references/personal-gallery.md)
 
