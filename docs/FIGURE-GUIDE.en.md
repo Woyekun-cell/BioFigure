@@ -4,13 +4,13 @@
 
 ## How BioFigure works
 
-![BioFigure workflow overview](assets/biofigure-workflow-imagegen.png)
+[BioFigure workflow overview](assets/biofigure-workflow-imagegen.png)
 
-![BioFigure drawing workflow, from input and CP0–CP4 checks to delivery](assets/biofigure-workflow-main-v2.png)
+[BioFigure drawing workflow, from input and CP0–CP4 checks to delivery](assets/biofigure-workflow-main-v2.png)
 
 Drawing starts with the research question, data and reference search. After the design is locked, the code and current inputs are bound to a one-time authorization before rendering. If CP3 or CP4 fails, revise, authorize and render again, then review the new output. Delivery follows verification of the checkpoints and evidence. CP4 covers scientific, visual, publication and anti-AI review.
 
-![Independent statistical and source choices, current-output validation and gallery admission](assets/biofigure-workflow-gallery-v2.png)
+[Independent statistical and source choices, current-output validation and gallery admission](assets/biofigure-workflow-gallery-v2.png)
 
 Statistical paths and source modes are chosen independently. Gallery admission separately checks the case evidence, final size and hash, and excludes withdrawn or duplicate entries. A gallery entry does not replace validation of the current figure.
 
@@ -54,19 +54,19 @@ Official figures refresh separately. While open, the local gallery checks every 
 
 Genomic annotation tracks and links bring aligned regions and local detail into one view.
 
-![Multitrack synteny with a detailed view](../gallery/assets/cfee44dad91e33156eb1.webp)
+[Multitrack synteny with a detailed view](../gallery/assets/cfee44dad91e33156eb1.webp)
 
 ### Semi-circular multitrack heatmap
 
 Sample features, changes and scores share a compact, layered layout.
 
-![Semi-circular multitrack heatmap](../gallery/assets/2f5e88faafd10e05a255.webp)
+[Semi-circular multitrack heatmap](../gallery/assets/2f5e88faafd10e05a255.webp)
 
 ### Hi-C contact map and multi-omics tracks
 
 A contact matrix, genomic coordinates, signal tracks and gene annotations share a common coordinate system.
 
-![Hi-C contact map and multi-omics tracks](../gallery/assets/5733d1858b9d509cb309.webp)
+[Hi-C contact map and multi-omics tracks](../gallery/assets/5733d1858b9d509cb309.webp)
 
 [Explore more figures online](https://woyekun-cell.github.io/BioFigure/) · [Browse the curated index](GALLERY.md)
 

@@ -4,13 +4,13 @@
 
 ## 工作流程
 
-![BioFigure 绘图流程总览](assets/biofigure-workflow-imagegen.png)
+[BioFigure 绘图流程总览](assets/biofigure-workflow-imagegen.png)
 
-![绘图主线：从任务和数据到 CP0–CP4 检查与交付](assets/biofigure-workflow-main-v2.png)
+[绘图主线：从任务和数据到 CP0–CP4 检查与交付](assets/biofigure-workflow-main-v2.png)
 
 绘图从科学问题、数据和参考检索开始，锁定设计后编写代码，绑定当前输入与脚本进行一次性授权，再渲染并检查当前成图。CP3 或 CP4 未通过时，修改后重新授权、渲染和检查；所有检查及证据核验通过后交付。
 
-![统计分支、来源模式与独立图廊入库流程](assets/biofigure-workflow-gallery-v2.png)
+[统计分支、来源模式与独立图廊入库流程](assets/biofigure-workflow-gallery-v2.png)
 
 统计分支与来源模式分别选择。图廊入库独立核对案例证据、终尺寸和哈希，并排除撤回及重复案例；缺少证据时不入库。图廊入库不能代替当前绘图的验证。
 
@@ -56,37 +56,37 @@ git -C (Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'BioFigure'
 
 沿基因组坐标对齐注释轨道，用连线呈现区域对应关系，再放大局部细节。
 
-![多轨共线性与局部放大](../gallery/assets/cfee44dad91e33156eb1.webp)
+[多轨共线性与局部放大](../gallery/assets/cfee44dad91e33156eb1.webp)
 
 ### 半环多轨热图
 
 把样本特征、变化量和多组评分放在同一半环中，层次清楚，适合同时比较多类信息。
 
-![半环多轨热图](../gallery/assets/2f5e88faafd10e05a255.webp)
+[半环多轨热图](../gallery/assets/2f5e88faafd10e05a255.webp)
 
 ### 系统树与多层注释
 
 以系统树为中心，对齐分类、连续数值和功能组成等多层轨道。图中使用模拟数据。
 
-![系统树与多层注释](../gallery/assets/59edd9b1c3c082e87eff.webp)
+[系统树与多层注释](../gallery/assets/59edd9b1c3c082e87eff.webp)
 
 ### 细胞状态、邻域网络与表达热图
 
 将细胞分布、邻域关系、分组比较和表达模式组合成一张多面板图。图中使用模拟数据。
 
-![细胞状态、邻域网络与表达热图](../gallery/assets/1d218a6b46265af176fb.webp)
+[细胞状态、邻域网络与表达热图](../gallery/assets/1d218a6b46265af176fb.webp)
 
 ### Hi-C 接触矩阵与多组学轨道
 
 将接触矩阵、染色体位置、信号轨道与基因注释放在同一坐标体系中。
 
-![Hi-C 接触矩阵与多组学轨道](../gallery/assets/5733d1858b9d509cb309.webp)
+[Hi-C 接触矩阵与多组学轨道](../gallery/assets/5733d1858b9d509cb309.webp)
 
 ### 轨迹热图与三角关联矩阵
 
 左侧展示细胞状态随拟时序的变化，右侧并排呈现动态相似度与相关性。
 
-![轨迹热图与三角关联矩阵](../gallery/assets/cc93616437c3e7145a41.webp)
+[轨迹热图与三角关联矩阵](../gallery/assets/cc93616437c3e7145a41.webp)
 
 [浏览图画廊文件](../gallery/) · [分类图廊](GALLERY.md)
 
