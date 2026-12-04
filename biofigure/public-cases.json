@@ -36,7 +36,7 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "05d91b86c8477f7cc168e4e77423f2485960ab89871b3f8a14c45983ec4fec15",
+      "sha256": "37024089f8b6d731d7fd6b885d7035fb3d13099b5f710feddfa3a54a9d26dfdb",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -932,7 +932,7 @@
     },
     {
       "path": "manifest.yaml",
-      "sha256": "c9dad8f2d5d30f8e397e3b872fc9355f79411e377bfbf586d070084737ace3fa",
+      "sha256": "3204633f8836ccbae40d4291334d76d52fbca8f54d040882e873f27b8f1a7712",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
