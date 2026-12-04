@@ -48,10 +48,10 @@ After adding or replacing artwork, run `python3 tools/build_card_previews.py .` 
 - 分页、筛选或图库导航有变更时，同一批核对公开图谱与本机入口。本机的 `biofigure/web/gallery-pages.js` 和 `gallery-pages.css` 与站点根目录共享同一实现。改动这两个文件时，两处同步，随本机客户端发行。发布前从待上线的 `gh-pages` 提交逐字节核对。
 
 ```sh
-git fetch --no-tags origin gh-pages
+site_root=/path/to/gh-pages-checkout
 for file in gallery-pages.js gallery-pages.css
 do
-  git show "FETCH_HEAD:$file" | cmp - "biofigure/web/$file" || exit 1
+  cmp "$site_root/$file" "biofigure/web/$file" || exit 1
 done
 ```
 
