@@ -6,7 +6,7 @@
 
 **Reference-guided design and quality control for biological figures**
 
-[![BioFigure](https://img.shields.io/badge/BioFigure-3.9.2-28527A)](biofigure/SKILL.md)
+[![BioFigure](https://img.shields.io/badge/BioFigure-3.9.4-28527A)](biofigure/SKILL.md)
 [![R first](https://img.shields.io/badge/backend-R%20first-4F8F8A)](biofigure/renderer-registry.yaml)
 [![Python compatible](https://img.shields.io/badge/Python-compatible-7D719B)](biofigure/renderer-registry.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-C97864)](LICENSE)
@@ -291,7 +291,7 @@ The Skill supplies methods and checks. It does not change model parameters or gu
 ## Versions and history
 
 - [Releases: download named versions](https://github.com/Woyekun-cell/BioFigure/releases)
-- [Current 3.9.2 code and public cases](https://github.com/Woyekun-cell/BioFigure/tree/main)
+- [Current 3.9.4 code and public cases](https://github.com/Woyekun-cell/BioFigure/tree/main)
 - [v3.7.1 historical update](https://github.com/Woyekun-cell/BioFigure/tree/v3.7.1) · [Pre-refresh snapshot](https://github.com/Woyekun-cell/BioFigure/tree/snapshot-20261011-pre-gallery-refresh)
 - [v3.5.1 release notes](docs/RELEASE-NOTES-3.5.1.md) · [v3.5.0 release notes](docs/RELEASE-NOTES-3.5.0.md)
 - [Complete commit history](https://github.com/Woyekun-cell/BioFigure/commits/main/): inspect each change and its contemporary files.

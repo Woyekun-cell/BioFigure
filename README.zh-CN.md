@@ -6,7 +6,7 @@
 
 **参考引导的生物科研图设计与质控 Skill**
 
-[![BioFigure](https://img.shields.io/badge/BioFigure-3.9.2-28527A)](biofigure/SKILL.md)
+[![BioFigure](https://img.shields.io/badge/BioFigure-3.9.4-28527A)](biofigure/SKILL.md)
 [![R first](https://img.shields.io/badge/backend-R%20first-4F8F8A)](biofigure/renderer-registry.yaml)
 [![Python compatible](https://img.shields.io/badge/Python-compatible-7D719B)](biofigure/renderer-registry.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-C97864)](LICENSE)
@@ -378,7 +378,7 @@ Skill 提供方法与检查流程，不改变模型参数，也不保证不同�
 ## 版本与历史
 
 - [Releases：下载已命名版本](https://github.com/Woyekun-cell/BioFigure/releases)
-- [当前 3.9.2 代码与公开案例](https://github.com/Woyekun-cell/BioFigure/tree/main)
+- [当前 3.9.4 代码与公开案例](https://github.com/Woyekun-cell/BioFigure/tree/main)
 - [v3.7.1：历史更新](https://github.com/Woyekun-cell/BioFigure/tree/v3.7.1) · [更新前快照](https://github.com/Woyekun-cell/BioFigure/tree/snapshot-20261011-pre-gallery-refresh)
 - [v3.5.1 更新记录](docs/RELEASE-NOTES-3.5.1.md) · [v3.5.0 更新记录](docs/RELEASE-NOTES-3.5.0.md)
 - [完整提交历史](https://github.com/Woyekun-cell/BioFigure/commits/main/)：查看每次修改和当时的文件。

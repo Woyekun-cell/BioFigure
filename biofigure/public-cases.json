@@ -36,7 +36,7 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "37024089f8b6d731d7fd6b885d7035fb3d13099b5f710feddfa3a54a9d26dfdb",
+      "sha256": "b59f5b67b43590c162f3bcaf41a6157eeabf084e5588b3029a82173d43f6a170",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -932,7 +932,7 @@
     },
     {
       "path": "manifest.yaml",
-      "sha256": "3204633f8836ccbae40d4291334d76d52fbca8f54d040882e873f27b8f1a7712",
+      "sha256": "73fe72b526e68e18e486bb6ab75f851c873337f654a2ea63435271c89de19389",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2304,7 +2304,7 @@
     },
     {
       "path": "scripts/gallery_web.py",
-      "sha256": "5a910d1960c82eb2a7da1ed8d4062a58ae73b8432199a69613f469ed27f3f968",
+      "sha256": "b9d04693d60ca35452b959c9ecbb8d50944100e19cefbe02d6980f94988f2a6f",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2640,21 +2640,35 @@
     },
     {
       "path": "web/atlas.css",
-      "sha256": "c94cff9717199a254520ee652365e6307f22142edfd62742114493e85e35edbe",
+      "sha256": "c615d4bb0482324db85076c6537f461359fbed0706f09a3f49827f1653db814f",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
     },
     {
       "path": "web/atlas.js",
-      "sha256": "d5ca1ef5318d2aea80918d70d2b8cbd53845d3466fcfc1249b51f6e49a33fcb2",
+      "sha256": "c5aead388f93c6151605fb72485ba2a93d203534e7d0566ef8fb94c6d515e163",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
     },
     {
+      "path": "web/gallery-pages.css",
+      "sha256": "448306f6b073f860d794912a456c6591a6e23d8a7eca280bdbb306deaeb11372",
+      "role": "config",
+      "license": "MIT",
+      "origin": "BioFigure-owned pagination shared with the published Atlas and editable gallery"
+    },
+    {
+      "path": "web/gallery-pages.js",
+      "sha256": "ab738e59ae6760843310fc4242d260538118cda45448cf960b1a5117f6527ede",
+      "role": "config",
+      "license": "MIT",
+      "origin": "BioFigure-owned pagination shared with the published Atlas and editable gallery"
+    },
+    {
       "path": "web/index.html",
-      "sha256": "903bcd9a5aec8e18e2352d143d8f5f6871dad66efdb3257fbb0e87b7965ecb08",
+      "sha256": "96971ed63629345709282987cc177b8ce5bd4170e0687df16b8f097efbc15dc3",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"

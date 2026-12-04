@@ -3,7 +3,7 @@ name: biofigure
 description: Use when choosing a suitable chart from biological data, designing, drawing, reproducing, reviewing, or revising research figures; 根据生物数据判断适合的图型、按数据选图、设计、绘制、复现、审查或修订科研图。
 ---
 
-# BioFigure 3.9.2
+# BioFigure 3.9.4
 
 每个新会话首次运行 `biofigure update --notice`。有通知就转述变化和升级入口，继续任务。未入 PATH 用 `bin/biofigure`，Windows 可用 `python <Skill根>/bin/biofigure`。
 
