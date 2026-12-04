@@ -204,6 +204,32 @@ class OnlineGalleryTests(unittest.TestCase):
             self.gallery.ensure_figures(["a", "unknown"])
         self.assertEqual(len(self.calls), before)
 
+    def test_external_catalog_syncs_and_reloads_from_cache(self):
+        self.payloads["index.html"] = (
+            '<link rel="stylesheet" href="./atlas.css"><script src="./atlas.js"></script>'
+            '<script id="atlas-data" type="application/json" data-catalog-src="gallery.json">\n</script>'
+        ).encode()
+        self.gallery.prepare()
+        self.assertEqual(self.gallery.catalog()["figures"], self.catalog["figures"])
+        restarted = gallery_cache.OnlineGallery(self.gallery.cache)
+        self.assertEqual(restarted.load(), self.gallery.cache)
+        self.assertEqual(restarted.catalog()["figures"], self.catalog["figures"])
+        self.assertEqual(restarted.ensure("assets/a-preview.webp").read_bytes(), b"thumbnail")
+
+    def test_external_catalog_requires_the_explicit_public_gallery_file(self):
+        tag = '<script id="atlas-data" type="application/json"{}>{}</script>'
+        for attribute, contents in [
+            ('', ''),
+            (' data-catalog-src="https://other.test/gallery.json"', ''),
+            (' data-catalog-src="../gallery.json"', ''),
+            (' data-catalog-src="gallery.json"', json.dumps(self.catalog)),
+        ]:
+            with self.subTest(attribute=attribute, contents=contents):
+                self.payloads["index.html"] = tag.format(attribute, contents).encode()
+                with self.assertRaisesRegex(ValueError, "index and gallery.json differ"):
+                    self.gallery.prepare()
+                self.assertFalse((self.gallery.cache / "gallery.json").exists())
+
     def test_inconsistent_embedded_catalog_keeps_the_previously_usable_ui(self):
         self.gallery.prepare()
         previous = {name: (self.gallery.cache / name).read_bytes()

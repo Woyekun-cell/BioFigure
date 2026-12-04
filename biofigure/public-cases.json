@@ -2269,7 +2269,7 @@
     },
     {
       "path": "scripts/gallery_cache.py",
-      "sha256": "dfde5686c730fc331d844f60ec74825fe474c72355f2a930edf943e437d61f4e",
+      "sha256": "5d62727ad365493fb93d2cd73cbc5f0216d1d3592f15dec2ef170832fcf90c24",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2647,14 +2647,14 @@
     },
     {
       "path": "web/atlas.js",
-      "sha256": "27e02d4bf403231de37e008416bc7e498879fd302bed47b73a376506c5e359fa",
+      "sha256": "d5ca1ef5318d2aea80918d70d2b8cbd53845d3466fcfc1249b51f6e49a33fcb2",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
     },
     {
       "path": "web/index.html",
-      "sha256": "e2aba97bfa24212199e14214e7273e68e0e7b8b405f2dc9d5035a34af2c09323",
+      "sha256": "903bcd9a5aec8e18e2352d143d8f5f6871dad66efdb3257fbb0e87b7965ecb08",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"

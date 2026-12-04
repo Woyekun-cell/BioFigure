@@ -33,6 +33,7 @@ class _Index(HTMLParser):
         self.references = set()
         self.capture = False
         self.seen_catalog = False
+        self.catalog_source = None
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -40,6 +41,7 @@ class _Index(HTMLParser):
             if self.seen_catalog:
                 raise ValueError("The published index contains duplicate gallery data")
             self.seen_catalog = True
+            self.catalog_source = attrs.get("data-catalog-src")
             self.capture = True
         value = None
         if tag == "script":
@@ -181,9 +183,14 @@ class OnlineGallery:
         catalog = json.loads((folder / "gallery.json").read_text(encoding="utf-8"))
         index = _Index()
         index.feed((folder / "index.html").read_text(encoding="utf-8"))
-        if not index.embedded or json.loads("".join(index.embedded)) != catalog:
+        embedded = "".join(index.embedded).strip()
+        if index.catalog_source is None:
+            matches_catalog = bool(embedded) and json.loads(embedded) == catalog
+        else:
+            matches_catalog = index.catalog_source == "gallery.json" and not embedded
+        if not matches_catalog:
             raise ValueError("The published gallery index and gallery.json differ. Retry after deployment completes.")
-        rows = catalog.get("figures")
+        rows = catalog.get("figures") if isinstance(catalog, dict) else None
         if not isinstance(rows, list) or any(not isinstance(row, dict) or not isinstance(row.get("id"), str)
                                              or row["id"].startswith("image-") for row in rows):
             raise ValueError("The published gallery contains invalid figure records")

@@ -19,7 +19,7 @@ const copy = {
       ["Inspect the figure","Read the figure at full size","Check the labels, scales, and panel alignment. Open a published example and switch to its original dimensions."],
       ["Reuse the materials","Work from the available files","Open the plotting script and input tables where provided. Check whether the example uses simulated data before adapting it."]
     ],
-    browse:"Explore the atlas", compare:"Compare", uncompare:"Remove from comparison", compareOpen:"Compare figures", compareClear:"Clear", compareClose:"Close comparison", compareCount:n=>n===1?"One figure selected. Add another.":"Two figures selected.", categories:"Chart types", all:"All figures", more:"Show more", download:"Download figure", close:"Close figure",
+    browse:"Explore the atlas", compare:"Compare", uncompare:"Remove from comparison", compareOpen:"Compare figures", compareClear:"Clear comparison", compareClose:"Close comparison", compareCount:n=>n===1?"One figure selected. Add another.":"Two figures selected.", categories:"Chart types", all:"All figures", more:"Show more", download:"Download figure", close:"Close figure",
     search:"Search figures or packages", empty:"No matching figures.", error:"The atlas could not load. Refresh to try again.",
     editorial:"Multi-panel figures", editorialIntro:"See how aligned tracks, annotations, and panels work together.",
     showcase:"Featured figures", prev:"Previous figure", next:"Next figure", pause:"Pause slideshow", play:"Play slideshow",
@@ -47,7 +47,7 @@ const copy = {
       ["看细节","用原始尺寸查看","核对标注、刻度和面板对齐。打开图例，可以切换到原始尺寸。"],
       ["取文件","查看公开文件","打开可用的绘图脚本和输入表。改用自己的数据前，留意示例是否使用模拟数据。"]
     ],
-    browse:"浏览图库", compare:"加入对照", uncompare:"移出对照", compareOpen:"图型对照", compareClear:"清空", compareClose:"关闭对照", compareCount:n=>n===1?"已选 1 张，再选 1 张即可对照。":"已选 2 张图。", categories:"图型", all:"全部图例", more:"显示更多", download:"下载成图", close:"关闭图例",
+    browse:"浏览图库", compare:"加入对照", uncompare:"移出对照", compareOpen:"图型对照", compareClear:"清空对比选择", compareClose:"关闭对照", compareCount:n=>n===1?"已选 1 张，再选 1 张即可对照。":"已选 2 张图。", categories:"图型", all:"全部图例", more:"显示更多", download:"下载成图", close:"关闭图例",
     search:"搜索图型或绘图包", empty:"没有匹配的图例。", error:"图库加载失败，请刷新重试。",
     editorial:"多面板组图", editorialIntro:"对齐的基因组轨道、多层注释和共享坐标的组图。",
     showcase:"精选图例", prev:"上一张", next:"下一张", pause:"暂停轮播", play:"播放轮播",
@@ -1427,6 +1427,7 @@ function catalogBusy() {
   return asking||rendering||Boolean(renderPoll)||hostSaving||managing;
 }
 function updateCatalogActions() {
+  $("manage-open").disabled=Boolean(catalogAction);
   for(const id of ["personal-import","catalog-sync"]){
     $(id).hidden=!localAtlas||!libraryConnected;
     $(id).disabled=Boolean(catalogAction)||catalogBusy();
