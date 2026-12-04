@@ -11,7 +11,9 @@
 [![Python compatible](https://img.shields.io/badge/Python-compatible-7D719B)](biofigure/renderer-registry.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-C97864)](LICENSE)
 
-[快速开始](#快速开始) · [开发版个人助手](#开发版里的个人绘图助手) · [中文手册](docs/HANDBOOK.zh-CN.md) · [设计来源](docs/DESIGN-SOURCES.md) · [在线图廊](https://woyekun-cell.github.io/BioFigure/) · [安装本机图库](#安装本机图库) · [精选图廊](docs/GALLERY.md) · [版本下载](https://github.com/Woyekun-cell/BioFigure/releases) · [社区](https://github.com/Woyekun-cell/BioFigure/discussions)
+[快速开始](#快速开始) · [开发版个人助手](#开发版里的个人绘图助手) · [中文手册](docs/HANDBOOK.zh-CN.md) · [设计来源](docs/DESIGN-SOURCES.md) · [在线图廊](https://woyekun-cell.github.io/BioFigure/) · [精选图廊](docs/GALLERY.md) · [版本下载](https://github.com/Woyekun-cell/BioFigure/releases) · [社区](https://github.com/Woyekun-cell/BioFigure/discussions)
+
+**本机图库安装** · [**macOS 安装**](#macos) · [**Windows 安装**](#windows)
 
 </div>
 
@@ -43,13 +45,19 @@
 
 本机图库可以并排比较图、收藏、导入自己的图片，也可以用 Ask BioFigure 提问。
 
-**macOS** 安装 Git 和 Python 3.10+ 后，把下面一行粘贴到「终端」。
+#### macOS
+
+安装 Git 和 Python 3.10+ 后，把下面一行粘贴到「终端」。
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git "$HOME/Desktop/BioFigure" && git -C "$HOME/Desktop/BioFigure" sparse-checkout set biofigure && "$HOME/Desktop/BioFigure/Open BioFigure.command"
 ```
 
-**Windows** 先准备 Python 3.10+，再把下面整段粘贴到 PowerShell。已有 Git 直接复用。缺 Git 时由 WinGet 自动安装，随后在同一窗口继续下载并打开本机图库。WinGet 由 Microsoft App Installer 提供。
+以后打开图库时，双击桌面 `BioFigure` 文件夹里的 `Open BioFigure.command`。
+
+#### Windows
+
+先准备 Python 3.10+，再把下面整段粘贴到 PowerShell。已有 Git 直接复用。缺 Git 时由 WinGet 自动安装，随后在同一窗口继续下载并打开本机图库。WinGet 由 Microsoft App Installer 提供。
 
 ```powershell
 & {
@@ -95,7 +103,9 @@ git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/
 }
 ```
 
-命令会下载到桌面的 `BioFigure` 文件夹，并在默认浏览器打开图库。以后打开时，Mac 双击 `Open BioFigure.command`，Windows 双击 `Open BioFigure.cmd`。本机地址为 `http://127.0.0.1:18807/BioFigure/`。
+以后打开图库时，双击桌面 `BioFigure` 文件夹里的 `Open BioFigure.cmd`。
+
+本机图库会在默认浏览器打开，地址为 `http://127.0.0.1:18807/BioFigure/`。
 
 <a id="updating-biofigure"></a>
 

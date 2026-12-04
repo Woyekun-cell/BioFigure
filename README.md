@@ -11,7 +11,9 @@
 [![Python compatible](https://img.shields.io/badge/Python-compatible-7D719B)](biofigure/renderer-registry.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-C97864)](LICENSE)
 
-[Quick start](#quick-start) · [Personal drawing tools](#personal-drawing-tools-in-development) · [English handbook](docs/HANDBOOK.en.md) · [Design sources](docs/DESIGN-SOURCES.md) · [Online gallery](https://woyekun-cell.github.io/BioFigure/) · [Local gallery setup](#install-the-local-gallery) · [Gallery](docs/GALLERY.md) · [Releases](https://github.com/Woyekun-cell/BioFigure/releases) · [Community](https://github.com/Woyekun-cell/BioFigure/discussions)
+[Quick start](#quick-start) · [Personal drawing tools](#personal-drawing-tools-in-development) · [English handbook](docs/HANDBOOK.en.md) · [Design sources](docs/DESIGN-SOURCES.md) · [Online gallery](https://woyekun-cell.github.io/BioFigure/) · [Gallery](docs/GALLERY.md) · [Releases](https://github.com/Woyekun-cell/BioFigure/releases) · [Community](https://github.com/Woyekun-cell/BioFigure/discussions)
+
+**Local gallery setup** · [**macOS**](#macos) · [**Windows**](#windows)
 
 </div>
 
@@ -41,13 +43,19 @@ Search by plot type or plotting package and inspect figures at their original si
 
 The local gallery lets you compare figures, save favorites, import your own images, and use Ask BioFigure.
 
-**macOS.** Install Git and Python 3.10+, then paste this line into Terminal.
+#### macOS
+
+Install Git and Python 3.10+, then paste this line into Terminal.
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/BioFigure.git "$HOME/Desktop/BioFigure" && git -C "$HOME/Desktop/BioFigure" sparse-checkout set biofigure && "$HOME/Desktop/BioFigure/Open BioFigure.command"
 ```
 
-**Windows.** Have Python 3.10+ ready, then paste the full block into PowerShell. It reuses Git if it is already installed. Otherwise, WinGet installs Git and the same window continues to download and open the local gallery. Microsoft App Installer provides WinGet.
+To reopen on macOS, double-click `Open BioFigure.command` in the Desktop `BioFigure` folder.
+
+#### Windows
+
+Have Python 3.10+ ready, then paste the full block into PowerShell. It reuses Git if it is already installed. Otherwise, WinGet installs Git and the same window continues to download and open the local gallery. Microsoft App Installer provides WinGet.
 
 ```powershell
 & {
@@ -93,7 +101,9 @@ git clone --depth 1 --filter=blob:none --sparse https://github.com/Woyekun-cell/
 }
 ```
 
-The command downloads BioFigure to your Desktop and opens the gallery in your default browser. To reopen it, double-click `Open BioFigure.command` on Mac or `Open BioFigure.cmd` on Windows in the Desktop `BioFigure` folder. The gallery runs at `http://127.0.0.1:18807/BioFigure/`.
+To reopen on Windows, double-click `Open BioFigure.cmd` in the Desktop `BioFigure` folder.
+
+The local gallery opens in your default browser at `http://127.0.0.1:18807/BioFigure/`.
 
 <a id="updating-biofigure"></a>
 
