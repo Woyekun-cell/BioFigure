@@ -36,7 +36,7 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "be6ebcf5f56a94dc9eecf5cfd94b57e4fcc2b13b11523f2a66612fc8171ff261",
+      "sha256": "37024089f8b6d731d7fd6b885d7035fb3d13099b5f710feddfa3a54a9d26dfdb",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -932,7 +932,7 @@
     },
     {
       "path": "manifest.yaml",
-      "sha256": "77628a565ef5b2d3d34cf8c6c3ad173be89ccc45731d7e1ba75cc11cec4087c2",
+      "sha256": "3204633f8836ccbae40d4291334d76d52fbca8f54d040882e873f27b8f1a7712",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2640,14 +2640,14 @@
     },
     {
       "path": "web/atlas.css",
-      "sha256": "f7b4c17721f3a4b79c18bf85d54e4c16d166f6bb3e47cdf2f7bb5d94cffa10de",
+      "sha256": "fd65e559176ec629467456a374c480b0fd9d804e83e28baab4d25de3486adfb7",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
     },
     {
       "path": "web/atlas.js",
-      "sha256": "7a1e714dcaca4e3dbc4135f4137cc1777acae91fe56ab69fceb487d0757f4978",
+      "sha256": "9387998308f79b8df160a83931bc77641eaa353669b63b3156abbe003c7222ec",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"

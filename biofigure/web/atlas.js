@@ -352,6 +352,27 @@ function card(row, source) {
   if(localAtlas)controls.append(star);entry.append(controls);
   return entry;
 }
+let touchCard, touchReleaseFrame;
+document.addEventListener("pointerdown",event=>{
+  if(event.pointerType!=="touch"||!event.isPrimary)return;
+  cancelAnimationFrame(touchReleaseFrame);
+  clearTouchCard();
+  touchCard=event.target.closest(".figure-entry > .card");
+  touchCard?.classList.add("is-touch-pressed");
+});
+function clearTouchCard() {
+  touchCard?.classList.remove("is-touch-pressed");
+  touchCard=undefined;
+}
+document.addEventListener("pointerup",event=>{
+  if(event.pointerType==="touch"&&event.isPrimary&&touchCard){
+    // Keep the original hit area until the browser dispatches the tap's click.
+    touchReleaseFrame=requestAnimationFrame(clearTouchCard);
+  }
+});
+document.addEventListener("pointercancel",event=>{
+  if(event.pointerType==="touch"&&event.isPrimary)clearTouchCard();
+});
 function render({append=false,motion=false}={}) {
   const words=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const fileFilter=$("resource-filter").value;
