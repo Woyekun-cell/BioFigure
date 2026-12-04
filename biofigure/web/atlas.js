@@ -486,26 +486,38 @@ function fillDetail(row) {
     original.className="secondary action";
     original.append(icon("link"));
     figure.replaceChildren(original);
-  } else if(currentImage?.dataset.figure===row.id) {
+  } else if(detail.open&&currentImage?.dataset.figure===row.id) {
     currentImage.alt=row.chart[lang];
   } else {
     const preview=node("img");
     preview.id="detail-image";preview.dataset.figure=row.id;
-    preview.alt=row.chart[lang];preview.src=row.thumbnail;
+    preview.alt=row.chart[lang];
+    preview.fetchPriority="high";
     figure.classList.remove("actual-size");
     figure.removeAttribute("tabindex");
     figure.scrollTo(0,0);
-    $("detail-zoom").disabled=true;
-    $("detail-zoom").setAttribute("aria-pressed","false");
+    zoom.disabled=true;
+    zoom.setAttribute("aria-pressed","false");
+    const isActive=()=>preview.isConnected&&detail.open;
+    if(row.thumbnail===row.image){
+      preview.addEventListener("load",()=>{if(isActive())zoom.disabled=false;},{once:true});
+    }else if(row.image){
+      // Give the selected preview a paint opportunity before starting its full-size image.
+      requestAnimationFrame(()=>requestAnimationFrame(()=>{
+        if(!isActive())return;
+        const full=new Image();
+        full.fetchPriority="low";
+        full.src=row.image;
+        full.decode().then(()=>{
+          if(!isActive())return;
+          full.id=preview.id;full.dataset.figure=row.id;full.alt=preview.alt;
+          preview.replaceWith(full);
+          zoom.disabled=false;
+        }).catch(()=>{ /* Keep the current preview if the full-size image fails. */ });
+      }));
+    }
+    preview.src=row.thumbnail;
     figure.replaceChildren(preview);
-    const full=new Image();
-    full.src=row.image;
-    full.decode().then(()=>{
-      if(!preview.isConnected||!detail.open)return;
-      full.id=preview.id;full.dataset.figure=row.id;full.alt=preview.alt;
-      preview.replaceWith(full);
-      $("detail-zoom").disabled=false;
-    }).catch(()=>{ /* Keep the current preview if the full-size image fails. */ });
   }
   $("detail-title").textContent=row.chart[lang];
   $("detail-packages").replaceChildren(...packageTags(row.packages));
@@ -557,8 +569,8 @@ function showDetail(index) {
   $("detail-prev").disabled=$("detail-next").disabled=detailRows.length<2;
   fillDetail(currentFigure);
   if(detail.open&&!reduce.matches){
-    $("detail-image")?.animate([{opacity:.4,transform:"translateY(8px)"},{opacity:1,transform:"none"}],
-      {duration:250,easing:"cubic-bezier(.16,1,.3,1)"});
+    $("detail-image")?.animate([{transform:"translateY(4px)"},{transform:"none"}],
+      {duration:150,easing:"cubic-bezier(.16,1,.3,1)"});
   }
 }
 function openDetail(row, source) {

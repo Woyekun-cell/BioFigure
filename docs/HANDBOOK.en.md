@@ -1,4 +1,4 @@
-# BioFigure 3.9.2 Full Handbook
+# BioFigure 3.9.3 Full Handbook
 
 [Update an existing installation, manage notices and search offline](../README.en.md#updating-biofigure)
 

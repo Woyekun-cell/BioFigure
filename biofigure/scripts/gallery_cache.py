@@ -14,6 +14,7 @@ import time
 from urllib.error import HTTPError
 from urllib.parse import quote, unquote, urlsplit
 from urllib.request import Request, urlopen
+from weakref import WeakValueDictionary
 
 
 DEFAULT_BASE = "https://woyekun-cell.github.io/BioFigure/"
@@ -83,6 +84,7 @@ class OnlineGallery:
         self.warnings = []
         self._hashes = {}
         self._lock = threading.RLock()
+        self._downloads = WeakValueDictionary()
         self.revision = None
         self._revision_time = 0
 
@@ -345,36 +347,65 @@ class OnlineGallery:
             raise
 
     def ensure(self, path, *, allow_stale=False, download=True, timeout=30) -> Path:
-        with self._snapshot_lock():
-            self._adopt_published()
-            return self._ensure(path, allow_stale, download, timeout)
-
-    def _ensure(self, path, allow_stale, download, timeout):
         relative = _relative(path)
-        if relative not in self.allowed:
-            raise FileNotFoundError("The file is not in the current public gallery")
-        target = self._local(relative)
-        expected = self._hashes.get(relative)
-        if target.is_file():
-            if not expected and (relative in ("gallery.json", "index.html", *UI_FILES)
-                                 or target.stat().st_mtime_ns >= self._revision_time):
-                return target
-            if expected:
-                with target.open("rb") as source:
-                    digest = hashlib.sha256()
-                    while chunk := source.read(1024 * 1024):
-                        digest.update(chunk)
-                    if digest.hexdigest() == expected:
+        with self._lock:
+            file_lock = self._downloads.get(relative)
+            if file_lock is None:
+                file_lock = self._downloads[relative] = threading.Lock()
+        with file_lock:
+            return self._ensure(relative, allow_stale, download, timeout)
+
+    def _cached_file_is_current(self, relative, target, expected):
+        if not target.is_file():
+            return False
+        if not expected:
+            return (relative in ("gallery.json", "index.html", *UI_FILES)
+                    or target.stat().st_mtime_ns >= self._revision_time)
+        with target.open("rb") as source:
+            digest = hashlib.sha256()
+            while chunk := source.read(1024 * 1024):
+                digest.update(chunk)
+            return digest.hexdigest() == expected
+
+    def _ensure(self, relative, allow_stale, download, timeout):
+        for _ in range(2):
+            with self._snapshot_lock():
+                self._adopt_published()
+                if relative not in self.allowed:
+                    raise FileNotFoundError("The file is not in the current public gallery")
+                revision = self.revision
+                target = self._local(relative)
+                expected = self._hashes.get(relative)
+                if self._cached_file_is_current(relative, target, expected):
+                    return target
+                if not download:
+                    raise FileNotFoundError("No current local copy of the requested gallery file")
+
+            # Network I/O for one asset must not block other files or a catalogue refresh.
+            with tempfile.TemporaryDirectory(prefix=".asset-", dir=self.cache) as staging:
+                staged = Path(staging) / "asset"
+                failure = None
+                try:
+                    self._download(relative, staged, expected, timeout=timeout)
+                except (OSError, ValueError, HTTPException) as error:
+                    failure = error
+                with self._snapshot_lock():
+                    self._adopt_published()
+                    if self.revision != revision or self._hashes.get(relative) != expected:
+                        continue
+                    if relative not in self.allowed:
+                        raise FileNotFoundError("The file is not in the current public gallery")
+                    target = self._local(relative)
+                    if self._cached_file_is_current(relative, target, expected):
                         return target
-        if not download:
-            raise FileNotFoundError("No current local copy of the requested gallery file")
-        try:
-            self._download(relative, target, expected, timeout=timeout)
-        except OSError:
-            if allow_stale and target.is_file() and not expected:
-                return target
-            raise
-        return target
+                    if failure is not None:
+                        if allow_stale and isinstance(failure, OSError) and not expected and target.is_file():
+                            return target
+                        raise failure
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    staged.replace(target)
+                    return target
+        raise OSError("The gallery changed while the file was downloading. Retry the request.")
 
     def ensure_figures(self, ids):
         if not isinstance(ids, list) or any(not isinstance(key, str) or key not in self.rows for key in ids):

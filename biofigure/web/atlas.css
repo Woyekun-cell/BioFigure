@@ -179,6 +179,8 @@ dialog { padding: 0; width: min(1200px, calc(100% - 28px)); max-width: none; max
 dialog::backdrop { background: #12294dbd; }
 dialog[open] { animation: inspect-in .36s var(--ease) both; }
 @keyframes inspect-in { from { opacity: 0; transform: translateY(20px) scale(.97); } to { opacity: 1; transform: none; } }
+#detail[open] { animation: detail-in .16s var(--ease) both; }
+@keyframes detail-in { from { opacity: .85; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .detail { display: grid; grid-template-columns: minmax(0,1fr) minmax(280px,.45fr); }
 .detail-plate { min-width: 0; }
 .detail-bar { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 8px 11px; border-bottom: 1px solid var(--line); background: #eaf2ff; }

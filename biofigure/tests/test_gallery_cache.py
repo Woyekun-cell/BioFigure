@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import sys
 import tempfile
+import threading
 import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
@@ -233,6 +234,39 @@ class OnlineGalleryTests(unittest.TestCase):
         self.calls.clear()
         self.gallery.prepare(only_if_changed=True)
         self.assertEqual(self.calls, ["gallery.json", "index.html"])
+
+    def test_slow_original_does_not_block_preview_or_publish_stale_bytes(self):
+        original = "assets/a.webp"
+        preview = "assets/a-preview.webp"
+        self.gallery.prepare()
+        self.gallery.ensure(preview)
+        download_started = threading.Event()
+        release_download = threading.Event()
+
+        def slow_original(request, timeout):
+            response = self.open(request, timeout)
+            if request.full_url.endswith("/" + original) and not download_started.is_set():
+                download_started.set()
+                if not release_download.wait(timeout=5):
+                    raise TimeoutError("Original download was not released")
+            return response
+
+        with patch.object(gallery_cache, "urlopen", side_effect=slow_original):
+            with ThreadPoolExecutor(max_workers=2) as pool:
+                pending = pool.submit(self.gallery.ensure, original)
+                try:
+                    self.assertTrue(download_started.wait(timeout=2))
+                    shown = pool.submit(self.gallery.ensure, preview)
+                    self.assertEqual(shown.result(timeout=2).read_bytes(), b"thumbnail")
+                    self.payloads[original] = b"new image"
+                    self.catalog["figures"][0]["image_sha256"] = hashlib.sha256(b"new image").hexdigest()
+                    self.update_metadata()
+                    publisher = gallery_cache.OnlineGallery(self.gallery.cache)
+                    pool.submit(publisher.prepare).result(timeout=2)
+                finally:
+                    release_download.set()
+                self.assertEqual(pending.result(timeout=2).read_bytes(), b"new image")
+        self.assertEqual(self.calls.count(original), 2)
 
     def test_interrupted_publication_restores_the_prior_snapshot(self):
         self.gallery.prepare()
