@@ -5,3 +5,4 @@ Original published figure: https://ars.els-cdn.com/content/image/1-s2.0-S0092867
 © 2023 The Authors. Published by Elsevier Inc.
 License: Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
 Adaptation by BioFigure: the published graphical abstract was reconstructed as editable SVG groups and PowerPoint shapes with re-created labels. The reference JPEG is the unmodified publisher image; the SVG and PowerPoint are derivative educational versions. The authors did not endorse this adaptation.
+New artwork: the plant treatments, recording microphones, emitted sounds and classification model were rebuilt as individually editable vector groups.
