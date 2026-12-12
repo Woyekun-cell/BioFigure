@@ -1,0 +1,7 @@
+Original graphical abstract: Sounds emitted by plants under stress are airborne and informative.
+Authors: Itzhak Khait, Ohad Lewin-Epstein, Raz Sharon, Kfir Saban, Revital Goldstein, Yehuda Anikster, Yarden Zeron, Chen Agassy, Shaked Nizan, Gayl Sharabi, Ran Perelman, Arjan Boonman, Nir Sade, Yossi Yovel, Lilach Hadany.
+Cell (2023), https://doi.org/10.1016/j.cell.2023.03.009.
+Original published figure: https://ars.els-cdn.com/content/image/1-s2.0-S0092867423002623-fx1_lrg.jpg
+© 2023 The Authors. Published by Elsevier Inc.
+License: Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
+Adaptation by BioFigure: the published graphical abstract was reconstructed as editable SVG groups and PowerPoint shapes with re-created labels. The reference JPEG is the unmodified publisher image; the SVG and PowerPoint are derivative educational versions. The authors did not endorse this adaptation.

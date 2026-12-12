@@ -1,0 +1,7 @@
+Original graphical abstract: Inheritance of acquired adaptive cold tolerance in rice through DNA methylation.
+Authors: Xianwei Song, Shanjie Tang, Hui Liu, Ying Meng, Haofei Luo, Bao Wang, Xiu-Li Hou, Bin Yan, Chao Yang, Zhenhua Guo, Lizhi Wang, Shukun Jiang, Xian Deng, Xiaofeng Cao.
+Cell (2025), https://doi.org/10.1016/j.cell.2025.04.036.
+Original published figure: https://ars.els-cdn.com/content/image/1-s2.0-S0092867425005069-fx1_lrg.jpg
+© 2025 The Authors. Published by Elsevier Inc.
+License: Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
+Adaptation by BioFigure: the published graphical abstract was reconstructed as editable SVG groups and PowerPoint shapes with re-created labels. The reference JPEG is the unmodified publisher image; the SVG and PowerPoint are derivative educational versions. The authors did not endorse this adaptation.
