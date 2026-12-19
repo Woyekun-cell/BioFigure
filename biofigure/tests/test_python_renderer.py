@@ -123,9 +123,26 @@ class PythonRendererTests(unittest.TestCase):
         return self.renderer.bf_render(fig or self.figure(), self.png, design_spec=self.design,
             authorization=self.authorization, source_files=self.sources, **kwargs)
 
+    def test_readout_hints_exclude_ticks_and_isolated_statistics(self):
+        ax = self.figure().axes[0]
+        check = self.renderer.bf_readout_issues
+        ax.text(0, 0, 'P = 0.01')
+        self.assertEqual(check(ax), [])
+        ax.spines['bottom'].set_visible(False)
+        self.assertTrue(any('x axis' in issue for issue in check(ax)))
+        for i in range(4):
+            ax.text(i, 0, str(i))
+        self.assertTrue(any('numeric' in issue for issue in check(ax)))
+
     def test_actual_png_pdf_svg_pass_public_receipt_validation(self):
         self.authorize()
-        receipt = self.render()
+        fig = self.figure()
+        ax = fig.axes[0]
+        self.assertEqual(ax.xaxis.label.get_fontweight(), 'bold')
+        self.assertEqual(ax.spines['bottom'].get_linewidth(), 1.0)
+        self.assertEqual(ax.collections[0].get_sizes().tolist(), [12])
+        self.assertEqual(matplotlib.colors.to_hex(ax.collections[0].get_facecolors()[0]), '#599ec2')
+        receipt = self.render(fig)
         self.assertEqual(validate_render_receipt(str(self.receipt), self.png, self.design, self.preparation), [])
         self.assertEqual(receipt['renderer_entrypoint'], 'biofigure-matplotlib-v1')
         self.assertEqual(receipt['runtime']['matplotlib'], matplotlib.__version__)

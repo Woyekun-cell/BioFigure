@@ -355,6 +355,9 @@ def main() -> int:
         'code_gate': result.get('code_gate', 'BLOCKED'),
         'output': str(args.output),
     }
+    if summary['status'] == 'PREFLIGHT_COMPLETE':
+        summary['readout_default'] = 'Show both axes, ticks, variable names and applicable units on Cartesian plots. Encode comparisons visually, including side panels. Keep exact values in data files. Respect shared axes and exact replays.'
+        summary['outline_default'] = 'Check each layer in every panel, inset, marginal plot and annotation track. Choose fine edges from the actual palette and background, matching legend glyphs. Use subtler heatmap cell outlines. Choose only black, gray or off-white for decorative edges and review contrast. Preserve semantic edges, dense views and exact replays. See references/mark-opacity.md.'
     if result.get('gallery_selection'):
         summary['gallery_reference_id'] = result['gallery_selection']['gallery_id']
     print(json.dumps(summary, ensure_ascii=False))

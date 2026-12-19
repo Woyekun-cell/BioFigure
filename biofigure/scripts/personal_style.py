@@ -35,6 +35,9 @@ def connect(path):
       CREATE TABLE IF NOT EXISTS figures (
         id TEXT PRIMARY KEY,title TEXT NOT NULL,image TEXT NOT NULL,family TEXT,
         starred INTEGER NOT NULL DEFAULT 0,hint TEXT);
+      CREATE TABLE IF NOT EXISTS rejected_refs (
+        id TEXT PRIMARY KEY, reason TEXT NOT NULL DEFAULT '',
+        recorded_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')));
       CREATE TABLE IF NOT EXISTS taste_events (
         seq INTEGER PRIMARY KEY,family TEXT NOT NULL,feature TEXT NOT NULL,
         task TEXT NOT NULL,value TEXT NOT NULL,source TEXT NOT NULL,
@@ -86,8 +89,11 @@ def preferences(db, family):
 
 
 def favorites(db, family):
+    rejected = ("NOT EXISTS (SELECT 1 FROM rejected_refs r WHERE r.id=f.id)"
+                if db.execute("SELECT 1 FROM sqlite_master WHERE name='rejected_refs'").fetchone() else "1=1")
     rows = db.execute("""SELECT f.id,f.title,f.image,n.tags FROM figures f LEFT JOIN reference_notes n USING(id)
-        WHERE f.starred=1 AND (f.family=? OR f.family IS NULL) ORDER BY f.rowid DESC LIMIT 3""", (family,))
+        WHERE f.starred=1 AND """ + rejected + """
+          AND (f.family=? OR f.family IS NULL) ORDER BY f.rowid DESC LIMIT 3""", (family,))
     return [dict(id=r["id"],title=r["title"],image=r["image"],tags=json.loads(r["tags"] or "[]")) for r in rows]
 
 
@@ -117,6 +123,8 @@ def list_references(path):
             return []
         notes = ("n.tags FROM figures f LEFT JOIN reference_notes n USING(id)"
                  if "reference_notes" in tables else "NULL AS tags FROM figures f")
+        notes = (("EXISTS(SELECT 1 FROM rejected_refs r WHERE r.id=f.id) AS rejected,"
+                  if "rejected_refs" in tables else "0 AS rejected,") + notes)
         rows = db.execute("SELECT f.id,f.title,f.image,f.family,f.starred,"+notes+" ORDER BY f.rowid DESC")
         return [dict(dict(r),tags=json.loads(r["tags"] or "[]")) for r in rows]
     finally:
@@ -163,6 +171,8 @@ def collect(db, image, *, title=None, family=None, tags=(), starred=False, origi
                       ON CONFLICT(id) DO UPDATE SET origin=excluded.origin
                       WHERE excluded.origin='preview-time' OR (excluded.origin='saved' AND reference_notes.origin='import')""",(key,origin))
         add_tags(db,key,tags)
+        if starred:
+            db.execute("DELETE FROM rejected_refs WHERE id=?", (key,))
         if starred and not (prior and prior["starred"]):
             record_gallery_event(db, "star", [{"id": key, "title": title or image.stem,
                                                "family": family, "source": origin}])
@@ -239,9 +249,29 @@ def mark(db, key, enabled, tags=()):
                        (key, public["title"], public["image"], public["family"]))
         elif stored["starred"] != int(enabled):
             db.execute("UPDATE figures SET starred=? WHERE id=?", (int(enabled), key))
+        if enabled:
+            db.execute("DELETE FROM rejected_refs WHERE id=?", (key,))
         add_tags(db,key,tags)
         if bool(stored and stored["starred"]) != enabled:
             record_gallery_event(db, "star" if enabled else "unstar", [gallery_reference(key, public, stored)])
+
+
+def reject(db, key, reason=""):
+    """Record an explicit refusal so the reference stops being offered."""
+    from personal_references import public_reference
+    public = public_reference(key) if not key.startswith("image-") else None
+    with db:
+        db.execute("BEGIN IMMEDIATE")
+        stored = db.execute("SELECT title,family FROM figures WHERE id=?", (key,)).fetchone()
+        if not stored and not public:
+            raise ValueError("Unknown reference ID")
+        if stored:
+            db.execute("UPDATE figures SET starred=0 WHERE id=?", (key,))
+        else:
+            db.execute("INSERT INTO figures(id,title,image,family,starred) VALUES(?,?,?,?,0)",
+                       (key, public["title"], public["image"], public["family"]))
+        db.execute("INSERT OR REPLACE INTO rejected_refs(id,reason) VALUES(?,?)", (key, reason.strip()))
+        return record_gallery_event(db, "reject", [gallery_reference(key, public, stored)], reason.strip())
 
 
 def pick(db):
@@ -289,6 +319,9 @@ def main():
         m = sub.add_parser(cmd)
         m.add_argument("id")
         m.add_argument("--tag",action="append",default=[])
+    rej = sub.add_parser("reject", help="refuse a reference so it is not offered again")
+    rej.add_argument("id")
+    rej.add_argument("--reason", default="")
     args = p.parse_args()
     if args.cmd == "list":
         print(json.dumps(list_references(args.gallery),ensure_ascii=False))
@@ -326,6 +359,8 @@ def main():
             print(collect(db,image,title=args.file.name,family=family,origin=origin))
         elif args.cmd == "import":
             print(collect(db,args.file,family=args.family,tags=args.tag,starred=args.star))
+        elif args.cmd == "reject":
+            print(json.dumps({"seq": reject(db, args.id, args.reason)}))
         else:
             mark(db,args.id,args.cmd=="star",args.tag)
 

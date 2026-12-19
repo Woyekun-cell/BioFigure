@@ -2,6 +2,7 @@ schema_version: "1.0"
 selection_rule: match data semantics first; palette name never overrides scientific meaning
 runtime_policy: read_only; user colors override library; run actual-figure CVD diagnostics before publication
 sources:
+  colorspace_custom: {url: "https://colorspace.r-forge.r-project.org/", scope: "BioFigure custom HCL palettes"}
   ggsci: {url: "https://nanx.me/ggsci/articles/ggsci.html", scope: "journal-inspired, not official journal standards", version: "5.2.0"}
   colorbrewer: {url: "https://colorbrewer2.org/learnmore/schemes.html", scope: "qualitative, sequential and diverging semantics"}
   okabe_ito: {url: "https://jfly.uni-koeln.de/color/", scope: "color universal design qualitative palette"}
@@ -173,4 +174,56 @@ palettes:
     source: biofigure_custom
     colors: ["#132C47", "#285777", "#4D88A0", "#9CC1C9", "#F7F7F3", "#F3B5A9", "#E47767", "#B63D42", "#761E2A"]
     recommended_for: [expression heatmaps, correlations]
-
+  - id: biofigure-aqua-blue
+    label: BioFigure Aqua–Blue
+    kind: sequential
+    cvd_status: diagnostic_required
+    source: colorspace_custom
+    colors: ['#E6EDE1', '#CFE1CE', '#B3D6C1', '#93CBB9', '#73C0B6', '#52B2B7', '#39A3BA', '#4092BA', '#5F7DAD']
+    colors_role: preview_only_use_full_lookup_table
+    lookup_table:
+      path: palettes/contrast-luts.csv
+      sha256: 5a293b171ec4c72a38d67e7ccaffbf0e29deeb0635d39e8503572024d12c736c
+      rows: 256
+    recommended_for: [white-background sequential scales and filled marks]
+    source_parameters:
+      kind: sequential
+      engine: colorspace::sequential_hcl
+      parameters: {n: 256, h: [110, 250], c: [9, 54, 46], l: [93, 52], power: [1, 1], fixup: false}
+      gamut: all source samples within sRGB without fixup
+  - id: biofigure-blue-coral
+    label: BioFigure Blue–Coral
+    kind: diverging
+    cvd_status: diagnostic_required
+    source: colorspace_custom
+    colors: ['#6182B6', '#899FC6', '#AEBCD7', '#D4DAE8', '#F9F9F9', '#EAD5D5', '#D9B2B1', '#C7908D', '#B46E6A']
+    colors_role: preview_only_use_full_lookup_table
+    lookup_table:
+      path: palettes/contrast-luts.csv
+      sha256: 5a293b171ec4c72a38d67e7ccaffbf0e29deeb0635d39e8503572024d12c736c
+      rows: 257
+    recommended_for: [signed values with a declared center]
+    source_parameters:
+      kind: diverging
+      engine: colorspace::diverging_hcl
+      parameters: {n: 257, h: [250, 15], c: 50, l: [54, 98], power: 1, fixup: false}
+      gamut: all source samples within sRGB without fixup
+    center_semantics: declared_zero_or_reference
+  - id: biofigure-contrast-8
+    label: BioFigure Contrast
+    kind: categorical
+    max_categories: 8
+    cvd_status: diagnostic_required
+    source: colorspace_custom
+    colors: ['#599EC2', '#CA8386', '#11A7A2', '#9E8DC9', '#B5905B', '#C480B4', '#52A676', '#8C9D53']
+    recommended_for: [named groups on white with labels or shape cues]
+    source_parameters:
+      kind: categorical
+      engine: colorspace::qualitative_hcl
+      parameters: {n: 8, h: [10, 320], c: 48, l: 62, fixup: false}
+      order: [6, 1, 5, 7, 2, 8, 4, 3]
+      scope: balanced lightness with white-background contrast; use non-color cues where needed
+default_palettes:
+  categorical: biofigure-contrast-8
+  sequential: biofigure-aqua-blue
+  diverging: biofigure-blue-coral

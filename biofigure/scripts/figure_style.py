@@ -49,8 +49,32 @@ def bf_font(family='Arial'):
         raise ValueError(f'requested font is unavailable or substituted: {family}') from exc
 
 
+def bf_outline(mark, palette=None, background="white", edge=None):
+    """Matplotlib artist properties in points. Use pie properties as wedgeprops."""
+    widths = {'bar': .45, 'pie': .34, 'violin': .43, 'box': .40, 'polygon': .34,
+              'legend': .34, 'point': .32, 'bubble': .30, 'node': .28, 'heatmap': .21}
+    if mark not in widths:
+        raise ValueError('unknown outline mark')
+    if edge is None:
+        colors = palette.values() if isinstance(palette, dict) else palette
+        if isinstance(colors, str):
+            colors = [colors]
+        hues = {mpl.colors.to_rgb(c) for c in colors} if colors is not None else set()
+        rgb = [255 * sum(ch) / len(hues) for ch in zip(*hues)] if hues else [128]*3
+        weights = (.299, .587, .114)
+        bg = 255 * sum(v*w for v, w in zip(mpl.colors.to_rgb(background), weights))
+        tone = sum(v*w for v, w in zip(rgb, weights)) if hues else 160
+        if tone < 96 or (bg < 128 and tone < 192):
+            edge = '#F5F5F5'
+        elif tone >= 210 and mark != 'heatmap':
+            edge = '#000000'
+        else:
+            edge = '#808080'
+    return {'edgecolor': edge, 'linewidth': widths[mark]}
+
+
 def bf_style(font=None, size=7):
-    """Return an rc_context for creating a Figure with verified font and white space."""
+    """Return a scoped publication style for creating a Figure."""
     font = bf_font() if font is None else font
     if font.get('family') not in {'Arial', 'Helvetica'} or _bound(font['path'])['sha256'] != font.get('sha256'):
         raise ValueError('font metadata missing or changed')
@@ -58,12 +82,43 @@ def bf_style(font=None, size=7):
         raise ValueError('font fallback detected')
     if type(size) not in (int, float) or not math.isfinite(size) or size < 5:
         raise ValueError('font size must be finite and at least 5 pt')
+    library = yaml.safe_load((ROOT / 'palettes/palette-library.yaml').read_text(encoding='utf-8'))
+    palette_id = library['default_palettes']['categorical']
+    palette = next(item for item in library['palettes'] if item['id'] == palette_id)
     return mpl.rc_context({'font.family': [font['family']], 'font.sans-serif': [font['family']],
         'font.size': size, 'axes.labelsize': size, 'axes.titlesize': size, 'xtick.labelsize': size,
         'ytick.labelsize': size, 'legend.fontsize': size, 'legend.title_fontsize': size,
-        'figure.facecolor': 'white', 'axes.facecolor': 'white', 'savefig.facecolor': 'white',
+        'text.color': 'black', 'axes.labelcolor': 'black', 'axes.labelweight': 'bold',
+        'axes.titleweight': 'bold', 'axes.edgecolor': '#111111', 'axes.linewidth': 1.0,
+        'axes.spines.left': True, 'axes.spines.bottom': True,
+        'axes.spines.top': False, 'axes.spines.right': False,
+        'xtick.bottom': True, 'ytick.left': True, 'xtick.labelbottom': True, 'ytick.labelleft': True,
+        'xtick.color': '#111111', 'ytick.color': '#111111',
+        'xtick.major.width': 1.0, 'ytick.major.width': 1.0, 'lines.linewidth': 1.7,
+        'axes.prop_cycle': mpl.cycler(color=palette['colors']),
+        'figure.facecolor': 'white', 'axes.facecolor': 'white', 'axes.grid': False, 'savefig.facecolor': 'white',
         'savefig.edgecolor': 'white', 'savefig.transparent': False, 'savefig.bbox': None,
         'pdf.fonttype': 42, 'pdf.use14corefonts': False, 'svg.fonttype': 'none', 'text.usetex': False})
+
+
+def bf_readout_issues(ax):
+    """Review hints only. Exclude axis ticks, legends and colorbars from value counts."""
+    if not ax.get_visible() or ax.get_label() == '<colorbar>':
+        return []
+    issues = []
+    values = [item for item in ax.texts if item.get_visible()
+              and re.fullmatch(r'[+−-]?[0-9][0-9.,eE+−-]*%?', item.get_text().strip())]
+    if len(values) >= 4 or any(table.get_visible() for table in ax.tables):
+        issues.append('Check repeated numeric labels or table: encode comparisons with marks')
+    if ax.name == 'rectilinear' and ax.has_data() and not ax.images and not any(
+            type(mark).__name__ in {'Wedge', 'QuadMesh'} for mark in [*ax.patches, *ax.collections]):
+        for name, axis, sides in [('x', ax.xaxis, ('bottom','top')), ('y', ax.yaxis, ('left','right'))]:
+            if not (ax.axison and ax.get_frame_on() and axis.get_visible()
+                    and any(ax.spines[side].get_visible() for side in sides)
+                    and axis.get_ticklabels() and any(t.get_visible() and t.get_markersize() > 0
+                                                      for t in axis.get_ticklines())):
+                issues.append(f'Check {name} axis line, ticks and labels or confirm a shared/specialist axis')
+    return issues
 
 
 def _boxes_check(boxes, width, height, allowed_pairs):
@@ -241,6 +296,8 @@ def bf_render(fig, png_path, *, design_spec, authorization, source_files, dpi=30
         for index, ax in enumerate(fig.axes):
             if not ax.get_visible():
                 continue
+            for issue in bf_readout_issues(ax):
+                warnings.warn(f'Panel {index + 1}: {issue}', stacklevel=2)
             bbox = ax.get_window_extent(renderer)
             artist_boxes.append({'id': ax.get_gid() or f'axes-{index}', 'x': bbox.x0 * 25.4 / dpi,
                 'y': bbox.y0 * 25.4 / dpi, 'w': bbox.width * 25.4 / dpi, 'h': bbox.height * 25.4 / dpi})

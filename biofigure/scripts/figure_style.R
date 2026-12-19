@@ -20,6 +20,110 @@ bf_resolve_skill_root <- function(skill_root=NULL) {
   if(valid(bf_skill_root)) return(normalizePath(bf_skill_root,mustWork=TRUE))
   stop('set BIOFIGURE_SKILL_ROOT or pass skill_root to the installed BioFigure Skill root')
 }
+bf_palette <- function(palette_id=NULL,kind=NULL,n=NULL,levels=NULL,direction=1,skill_root=NULL) {
+  root <- bf_resolve_skill_root(skill_root)
+  library <- yaml::read_yaml(file.path(root,'palettes/palette-library.yaml'))
+  if(!is.null(kind) && (!is.character(kind)||length(kind)!=1||is.na(kind)||
+      !kind %in% c('categorical','sequential','diverging'))) stop('unknown palette kind')
+  if(is.null(palette_id)) {
+    if(is.null(kind)) stop('declare palette kind or palette_id')
+    palette_id <- library$default_palettes[[kind]]
+  }
+  if(!is.character(palette_id)||length(palette_id)!=1||is.na(palette_id)) stop('invalid palette_id')
+  found <- Filter(function(p) identical(p$id,palette_id),library$palettes)
+  if(length(found)!=1) stop('unknown palette: ',palette_id)
+  palette <- found[[1]]
+  if(!is.null(kind) && !identical(kind,palette$kind)) stop('palette kind mismatch')
+  kind <- palette$kind
+  if(!is.numeric(direction)||length(direction)!=1||is.na(direction)||!direction %in% c(-1,1))
+    stop('direction must be 1 or -1')
+  if(!is.null(levels)) {
+    if(kind!='categorical') stop('levels are only for categorical palettes')
+    if(!is.character(levels)||!length(levels)||anyNA(levels)||any(!nzchar(trimws(levels)))||anyDuplicated(levels))
+      stop('levels must be unique non-empty category labels')
+    if(!is.null(n) && (!is.numeric(n)||length(n)!=1||is.na(n)||n!=length(levels))) stop('n must equal length(levels)')
+    n <- length(levels)
+  }
+  colors <- unlist(palette$colors,use.names=FALSE)
+  if(!is.null(palette$lookup_table)) {
+    path <- normalizePath(file.path(root,palette$lookup_table$path),mustWork=TRUE)
+    if(!startsWith(path,paste0(normalizePath(file.path(root,'palettes')),.Platform$file.sep)))
+      stop('lookup table must be inside palettes/')
+    if(digest::digest(file=path,algo='sha256')!=palette$lookup_table$sha256) stop('palette lookup hash mismatch')
+    data <- utils::read.csv(path,stringsAsFactors=FALSE)
+    data <- data[data$palette_id==palette_id,,drop=FALSE]
+    if(nrow(data)!=palette$lookup_table$rows || any(!is.finite(data$position))||
+       !isTRUE(all.equal(data$position,seq(0,1,length.out=nrow(data)),tolerance=1e-12))||
+       any(!grepl('^#[0-9A-F]{6}$',data$hex))) stop('invalid palette lookup data')
+    colors <- data$hex
+  }
+  if(is.null(n)) n <- length(colors)
+  if(!is.numeric(n)||length(n)!=1||!is.finite(n)||n<1||n>4096||n!=as.integer(n))
+    stop('n must be one finite integer from 1 to 4096')
+  if(kind=='categorical') {
+    if(n>length(colors)) stop('requested colors exceed category capacity; use another named palette or facet')
+    colors <- colors[seq_len(n)]
+  } else {
+    if(n<3) stop('continuous palettes require at least 3 colors')
+    if(n!=length(colors)) colors <- grDevices::rgb(
+      grDevices::colorRamp(colors,space='Lab')(seq(0,1,length.out=n)),maxColorValue=255)
+  }
+  if(direction==-1) colors <- rev(colors)
+  if(!is.null(levels)) names(colors) <- levels
+  colors
+}
+.bf_colour_mapping <- function(kind,palette_id,limits,center,direction,skill_root) {
+  if(!kind %in% c('sequential','diverging')) stop('continuous mapping requires sequential or diverging kind')
+  if(!is.numeric(limits)||length(limits)!=2||any(!is.finite(limits))||limits[1]>=limits[2]||!is.finite(diff(limits)))
+    stop('continuous colors require finite increasing limits')
+  if(kind=='diverging') {
+    if(!is.numeric(center)||length(center)!=1||!is.finite(center)||center<=limits[1]||center>=limits[2])
+      stop('diverging colors require an explicit interior center')
+  } else if(!is.null(center)) stop('center is only for diverging colors')
+  colors <- bf_palette(palette_id,kind=kind,n=if(kind=='diverging')257 else 256,
+                       direction=direction,skill_root=skill_root)
+  positions <- seq(0,1,length.out=length(colors))
+  if(kind=='diverging') {
+    fraction <- (center-limits[1])/diff(limits)
+    positions <- ifelse(positions<=.5,2*positions*fraction,
+                        fraction+2*(positions-.5)*(1-fraction))
+  }
+  list(colors=colors,positions=positions,breaks=limits[1]+positions*diff(limits))
+}
+.bf_colour_scale <- function(aesthetics,kind,palette_id,levels,limits,center,direction,na.value,skill_root,...) {
+  if(kind=='categorical') {
+    if(is.null(levels)) stop('categorical scale requires explicit named levels')
+    if(!is.null(limits)||!is.null(center)) stop('numeric limits and center are only for continuous scales')
+    return(ggplot2::scale_discrete_manual(aesthetics,
+      values=bf_palette(palette_id,kind,levels=levels,direction=direction,skill_root=skill_root),
+      limits=levels,drop=FALSE,na.value=na.value,...))
+  }
+  mapping <- .bf_colour_mapping(kind,palette_id,limits,center,direction,skill_root)
+  ggplot2::scale_colour_gradientn(colours=mapping$colors,values=mapping$positions,
+    limits=limits,na.value=na.value,aesthetics=aesthetics,...)
+}
+bf_scale_colour <- function(kind,palette_id=NULL,levels=NULL,limits=NULL,center=NULL,
+                            direction=1,na.value='#D9DDE2',skill_root=NULL,...) {
+  .bf_colour_scale('colour',kind,palette_id,levels,limits,center,direction,na.value,skill_root,...)
+}
+bf_scale_fill <- function(kind,palette_id=NULL,levels=NULL,limits=NULL,center=NULL,
+                          direction=1,na.value='#D9DDE2',skill_root=NULL,...) {
+  .bf_colour_scale('fill',kind,palette_id,levels,limits,center,direction,na.value,skill_root,...)
+}
+bf_colour_function <- function(kind,palette_id=NULL,limits=NULL,center=NULL,direction=1,skill_root=NULL) {
+  mapping <- .bf_colour_mapping(kind,palette_id,limits,center,direction,skill_root)
+  ramp <- circlize::colorRamp2(mapping$breaks,mapping$colors,space='LAB')
+  # Match ggplot2 censoring; clipping must be a declared data transformation.
+  fun <- function(x,return_rgb=FALSE,max_value=1) {
+    result <- ramp(x,return_rgb=return_rgb,max_value=max_value)
+    outside <- !is.na(x) & (x<limits[1] | x>limits[2])
+    if(return_rgb && is.matrix(result)) result[outside[!is.na(x)],] <- NA_real_
+    else result[outside] <- NA_character_
+    result
+  }
+  attributes(fun) <- attributes(ramp)
+  fun
+}
 bf_font <- function(family='Arial') {
   if (!family %in% c('Arial','Helvetica')) stop('font must be Arial or Helvetica; document scientific glyph exceptions separately')
   fonts <- systemfonts::system_fonts()
@@ -53,33 +157,55 @@ bf_theme <- function(font, size=7) {
   ggplot2::theme_classic(base_size=size,base_family=font$family) +
     ggplot2::theme(text=ggplot2::element_text(family=font$family,colour='black',face='plain'),
       axis.text=ggplot2::element_text(size=size,colour='black'),
-      axis.title=ggplot2::element_text(size=size),
-      axis.line=ggplot2::element_line(linewidth=.3),
-      axis.ticks=ggplot2::element_line(linewidth=.3),
+      axis.title=ggplot2::element_text(size=size,face='bold'),
+      axis.line=ggplot2::element_line(colour='#111111',linewidth=.35),
+      axis.ticks=ggplot2::element_line(colour='#111111',linewidth=.35),
       axis.ticks.length=grid::unit(1,'mm'),
+      panel.grid=ggplot2::element_blank(),
       panel.background=ggplot2::element_rect(fill='white',colour=NA),
       plot.background=ggplot2::element_rect(fill='white',colour=NA),
       legend.background=ggplot2::element_rect(fill='white',colour=NA),
       legend.key=ggplot2::element_rect(fill='white',colour=NA),
+      legend.box.spacing=grid::unit(2,'mm'),panel.spacing=grid::unit(3,'mm'),
       legend.position='right',legend.text=ggplot2::element_text(size=size),
-      legend.title=ggplot2::element_text(size=size,face='plain'),
+      legend.title=ggplot2::element_text(size=size,face='bold'),
       legend.key.size=grid::unit(3,'mm'),
+      legend.key.width=grid::unit(3,'mm'),legend.key.height=grid::unit(3,'mm'),
       strip.background=ggplot2::element_blank(),
-      strip.text=ggplot2::element_text(size=size,face='plain'),
+      strip.text=ggplot2::element_text(size=size,face='bold'),
       plot.margin=ggplot2::margin(3,3,3,3,unit='mm'))
 }
 # Role-specific starting values, not journal mandates or global geom defaults.
-bf_mark_style <- function(role) {
+# Layer parameters for filled marks. Keep the legend glyph tied to its layer.
+bf_outline <- function(mark, palette=NULL, background='white', edge=NULL) {
+  widths <- c(bar=.21, pie=.16, violin=.20, box=.19, polygon=.16, legend=.16,
+              point=.18, bubble=.16, node=.15, heatmap=.10)
+  if(!is.character(mark) || length(mark)!=1L || !mark %in% names(widths))
+    stop('unknown outline mark')
+  width <- widths[[mark]]
+  if(is.null(edge)) {
+    weights <- c(.299,.587,.114)
+    bg <- sum(grDevices::col2rgb(background)[,1]*weights)
+    tone <- if(length(palette)) sum(rowMeans(grDevices::col2rgb(unique(palette)))*weights) else 160
+    edge <- if(tone < 96 || (bg < 128 && tone < 192)) '#F5F5F5' else
+      if(tone >= 210 && mark!='heatmap') '#000000' else '#808080'
+  }
+  if(mark %in% c('point','bubble','node'))
+    return(list(colour=edge, stroke=width))
+  list(colour=edge, linewidth=width)
+}
+bf_mark_style <- function(role, palette=NULL, background="white", edge=NULL) {
+  outline <- function(mark) bf_outline(mark,palette,background,edge)
   styles <- list(
-    'replicate-point'=list(shape=21,fill_alpha=.70,edge_alpha=1,colour='#30343B',stroke=.25,size=2),
-    'hollow-point'=list(shape=21,fill_alpha=0,edge_alpha=1,colour='#30343B',stroke=.25,size=2),
+    'replicate-point'=c(list(shape=21,fill_alpha=.77,edge_alpha=1,size=2),outline('point')),
+    'hollow-point'=c(list(shape=21,fill_alpha=0,edge_alpha=1,size=2),outline('point')),
     'dense-point'=list(shape=16,alpha=.30,size=.65,stroke=0),
-    'individual-line'=list(alpha=.25,linewidth=.25),
-    'summary-line'=list(alpha=1,linewidth=.60),
+    'individual-line'=list(alpha=.28,linewidth=.28),
+    'summary-line'=list(alpha=1,linewidth=.68),
     'uncertainty-band'=list(alpha=.18,colour=NA_character_),
-    'distribution-fill'=list(fill_alpha=.32,edge_alpha=1,linewidth=.30),
-    'continuous-bubble'=list(shape=21,fill_alpha=1,edge_alpha=1,colour='#1A1A1A',stroke=.25),
-    'bar-fill'=list(fill_alpha=.82,edge_alpha=1,colour='#30343B',linewidth=.35))
+    'distribution-fill'=c(list(fill_alpha=.38,edge_alpha=1),outline('violin')),
+    'continuous-bubble'=c(list(shape=21,fill_alpha=1,edge_alpha=1),outline('bubble')),
+    'bar-fill'=c(list(fill_alpha=.87,edge_alpha=1),outline('bar')))
   if(!is.character(role)||length(role)!=1||is.na(role)||!role %in% names(styles))
     stop('unknown mark role')
   styles[[role]]
@@ -383,6 +509,34 @@ bf_assert_scientific_grob_text <- function(grob) {
   visit(grob)
   invisible(TRUE)
 }
+# Advisory only: shared axes, exact replays and specialist panels need visual review.
+bf_readout_issues <- function(built, g) {
+  issues <- character()
+  labels <- unlist(lapply(built$data,function(d) as.character(d$label)),use.names=FALSE)
+  numeric_label <- grepl('^[[:space:]]*[+−-]?[0-9][0-9.,eE+−-]*%?[[:space:]]*$',labels)
+  if(sum(numeric_label)>=4L)
+    issues <- c(issues,'Repeated numeric labels: encode values with marks and move exact values to the data table')
+  geoms <- vapply(built$plot$layers,function(layer) class(layer$geom)[1],character(1))
+  if(inherits(built$layout$coord,'CoordCartesian') &&
+     any(geoms %in% c('GeomPoint','GeomCol','GeomBar','GeomBoxplot','GeomViolin','GeomLine','GeomPath','GeomArea','GeomHistogram','GeomDensity','GeomPointrange')) &&
+     !any(geoms %in% c('GeomTile','GeomRaster'))) {
+    for (axis in c('x','y')) {
+      sides <- if(axis=='x') '^axis-[bt]' else '^axis-[lr]'
+      parts <- g$grobs[grepl(sides,g$layout$name)]
+      has_axis <- function(part) {
+        if(!inherits(part,'absoluteGrob')) return(FALSE)
+        marks <- part$children$axis$grobs
+        any(vapply(part$children,inherits,logical(1),'polyline')) &&
+          any(vapply(marks,inherits,logical(1),'polyline')) &&
+          any(vapply(marks,inherits,logical(1),'titleGrob'))
+      }
+      if(!any(vapply(parts,has_axis,logical(1))))
+        issues <- c(issues,paste('Check',axis,'axis line, ticks and labels or confirm a shared/specialist axis'))
+    }
+  }
+  issues
+}
+
 bf_prepare <- function(plot,font,allowed_text,allow_headings=FALSE,width_mm=90,height_mm=75,dpi=300,
                        heatmap_required=FALSE,cell_mode='square',cell_tolerance=.01,annotation_layers=list()) {
   bf_assert_scientific_text(allowed_text,'allowed_text')
@@ -401,6 +555,7 @@ bf_prepare <- function(plot,font,allowed_text,allow_headings=FALSE,width_mm=90,h
   }
   g<-withCallingHandlers(ggplot2::ggplot_gtable(built),warning=function(w) stop(conditionMessage(w),call.=FALSE))
   bf_assert_no_footer_grob(g)
+  for(issue in bf_readout_issues(built,g)) warning(issue,call.=FALSE)
   labels<-character(); families<-character(); sizes<-numeric()
   visit<-function(x,inherited=grid::gpar()) {
     gp<-inherited
@@ -414,6 +569,13 @@ bf_prepare <- function(plot,font,allowed_text,allow_headings=FALSE,width_mm=90,h
     }
     if(length(x$grobs)) for(child in x$grobs) visit(child,gp)
     if(length(x$children)) for(child in x$children) visit(child,gp)
+  }
+  # Repelled text is created by grid's makeContent when the device resolves
+  # the panel viewport. Inspect the resulting text children at the export size.
+  uses_repel <- any(vapply(plot$layers, function(layer)
+    inherits(layer$geom, c('GeomTextRepel', 'GeomLabelRepel')), logical(1)))
+  if (uses_repel) {
+    g <- grid::grid.force(g)
   }
   visit(g)
   unexpected<-setdiff(labels[nzchar(labels)],allowed_text)

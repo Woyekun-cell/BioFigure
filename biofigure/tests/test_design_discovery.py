@@ -72,6 +72,16 @@ class DesignDiscoveryTests(unittest.TestCase):
                     'code_observation': 'Protocol fixture with reference renderer and one plotted value.',
                     'data_compatibility': 'The fixture identifies a value column that aligns to a declared sample.',
                     'design_reason': 'The fixture records individual observations and keeps group choices explicit.'}
+                if decision in ('reuse', 'adapt'):
+                    reference['gallery_review']['source_line'] = 'plot(999)'
+                    self.assertTrue(any('source_line' in e for e in self.binding_errors(receipt, spec)))
+                    reference['gallery_review']['source_line'] = 'plot(1)'
+                if decision == 'adapt':
+                    self.assertTrue(any('field_mapping' in e for e in self.binding_errors(receipt, spec)))
+                    reference['gallery_review']['field_mapping'] = 'measurement -> x, matched by sample'
+                if decision == 'independent':
+                    self.assertTrue(any('independent_reason' in e for e in self.binding_errors(receipt, spec)))
+                    reference['gallery_review']['independent_reason'] = 'User requested a separate design.'
                 self.assertEqual(self.binding_errors(receipt, spec), [])
         reference['gallery_review']['gallery_id'] = 'wrong'
         self.assertTrue(any('must match' in error for error in self.binding_errors(receipt, spec)))

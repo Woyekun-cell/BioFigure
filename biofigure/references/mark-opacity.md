@@ -1,10 +1,12 @@
 # 点线与填充的视觉层级
 
+[Mark and legend edges](outline.md)
+
 首版采用柔和填充、清晰边缘和明确主次。下列alpha是BioFigure起始建议，按终尺寸、重叠和来源调整；不是期刊统一参数。证据见[十篇记录](../atlas/mark-opacity-study-20261013.json)。淡色不能证明透明度。
 
 | 图层角色 | 起始alpha | 处理 |
 |---|---:|---|
-| replicate-point | fill .70，edge 1 | 少量样本shape21，stroke .25；每点可数 |
+| replicate-point | fill .70，edge 1 | 少量样本shape21，stroke .18；每点可数 |
 | hollow-point | fill 0，edge 1 | 来源/语义适合时保留清晰外圈 |
 | dense-point | .30 | 重叠点起步 .12–.55，缩小点径；密集UMAP不全加黑环 |
 | individual-line | .25 | 个体轨迹用细线，避免色墙 |

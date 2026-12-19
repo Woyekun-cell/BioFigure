@@ -115,4 +115,4 @@ sh "$setup"
 
 ## 手册与版本
 
-[中文手册](docs/HANDBOOK.zh-CN.md) · [公开案例与验证](docs/FIGURE-GUIDE.zh-CN.md#验证与适用边界) · [设计来源](docs/DESIGN-SOURCES.md) · [BioFigure-3.9.4](https://github.com/Woyekun-cell/BioFigure/releases)
+[中文手册](docs/HANDBOOK.zh-CN.md) · [公开案例与验证](docs/FIGURE-GUIDE.zh-CN.md#验证与适用边界) · [设计来源](docs/DESIGN-SOURCES.md) · [BioFigure-3.9.5](https://github.com/Woyekun-cell/BioFigure/releases)

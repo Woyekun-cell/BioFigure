@@ -27,6 +27,8 @@
 
 ## 图库参考交接
 
+选定后执行 `biofigure find --cards --case-id ID --handoff --reuse-dir 新目录`。先读原脚本和输入，核字段与连接键，优先让新表适配原绘图层。CP2 在 gallery_review 内给 reuse 和 adapt 填写脚本中真实的绘图行 source_line。adapt 另填 field_mapping。已有代码却选 independent 时写 independent_reason。禁止用缩略图代替已登记的代码。
+
 CP0 默认从 Gallery 找最贴合当前数据的案例，记录图卡 ID 和理由。用户指定图卡或原图时优先使用。需求存在会改变结果的分歧、用户要求自己选或核心材料缺失时，发会话通知。先评估当前数据的字段、尺度和分组是否适用。
 
 在绘图请求中写 `gallery_reference_id` 和 `gallery_handoff`。后者含 `catalog`（本地 gallery.json）、`figure`（该目录中图卡登记的成图或缩略图）、`code` 和 `data`（本地文件绝对路径列表）。用 `biofigure find --cards --case-id <ID> --handoff` 输出已缓存的交接字段，按同一 ID 补齐未缓存的资源。资料未取得时在 CP2 写明缺项与原因。任务本身使用的数据仍在当前渲染凭据单独绑定。
