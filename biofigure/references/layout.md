@@ -1,5 +1,9 @@
 # 排版与信息层次
 
+## 坐标与数值表达
+
+保留横纵轴与刻度，用图形表达比较，避免把数值排成表。[详细规则](readout.md)
+
 先确定目标宽高mm，再分配五个 bbox：data、annotation、legend、labels、outer margin。每个 bbox 记录位置、物理尺寸和最长内容；热图树高、分片gap、色条长度、图例行列数都进入计算。
 
 首轮布局顺序：测最长文本 → 预留标签 → 放数据区 → 放注释 → 在数据区外放图例 → 检查余白。不要先画满画布再靠 tight_layout、patchwork spacer 或缩小字体抢救。

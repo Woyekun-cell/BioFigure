@@ -115,4 +115,4 @@ Install the complete `biofigure/` folder in your host’s Skill directory, start
 
 ## Handbook and releases
 
-[English handbook](docs/HANDBOOK.en.md) · [Public cases and validation](docs/FIGURE-GUIDE.en.md#validation-and-scope) · [Design sources](docs/DESIGN-SOURCES.md) · [BioFigure-3.9.4](https://github.com/Woyekun-cell/BioFigure/releases)
+[English handbook](docs/HANDBOOK.en.md) · [Public cases and validation](docs/FIGURE-GUIDE.en.md#validation-and-scope) · [Design sources](docs/DESIGN-SOURCES.md) · [BioFigure-3.9.5](https://github.com/Woyekun-cell/BioFigure/releases)

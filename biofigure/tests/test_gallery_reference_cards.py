@@ -49,6 +49,20 @@ class GalleryReferenceCardsTests(unittest.TestCase):
     def save(self):
         (self.site / "gallery.json").write_text(json.dumps({"figures": self.rows}), encoding="utf-8")
 
+    def test_rejected_reference_is_not_recommended_but_explicit_id_opens(self):
+        import personal_style
+        self.add("keep", "相关性热图", "red")
+        self.add("refused", "相关性气泡热图", "green")
+        self.save()
+        db = personal_style.connect(self.profile)
+        personal_style.reject(db, "refused", "不要这种")
+        db.close()
+        cards = self.m.gallery_cards("相关性热图", directory=self.site)["results"]
+        self.assertNotIn("refused", [card["gallery_id"] for card in cards])
+        opened = self.m.gallery_cards("相关性气泡热图", case_id="refused", directory=self.site)["results"]
+        self.assertEqual(opened[0]["gallery_id"], "refused")
+        self.assertTrue(opened[0]["rejected"])
+
     def test_only_previewable_distinct_gallery_structures_are_choices(self):
         self.add("plain", "相关性热图", "red")
         self.add("recolored", "相关性热图", "blue")
@@ -68,7 +82,7 @@ class GalleryReferenceCardsTests(unittest.TestCase):
         self.assertEqual(len({card["preview_sha256"] for card in cards}), 3)
         self.assertFalse({"missing", "unsafe", "unrelated"} & {c["gallery_id"] for c in cards})
         self.assertTrue(all(Path(c["preview"]).is_file() for c in cards))
-        self.assertEqual(result["next_action"], "review-gallery-candidates")
+        self.assertEqual(result["next_action"], "await-user-selection")
         self.assertEqual(before, {p: p.read_bytes() for p in self.site.rglob("*") if p.is_file()})
         self.assertFalse(self.profile.exists())
 
@@ -88,6 +102,45 @@ class GalleryReferenceCardsTests(unittest.TestCase):
         self.save()
         result = self.m.gallery_cards("相关性热图", directory=self.site)
         self.assertEqual(result["results"][0]["gallery_id"], "matrix")
+
+    def test_temporal_correlation_prioritizes_combined_geometry(self):
+        mixed = self.add("combined", "三角矩阵与轨迹热图", "red")
+        mixed["intro"] = {"zh": "左侧拟合轨迹，右侧上下三角展示不同关联指标",
+                          "en": "Upper triangle shows Spearman correlation"}
+        self.add("association-only", "双分组相关热图", "blue")
+        self.add("time-only", "时序热图", "green")
+        self.save()
+        for query in ("时序相关性热图", "time course correlation heatmap"):
+            with self.subTest(query=query):
+                result = self.m.gallery_cards(query, directory=self.site)["results"]
+                self.assertEqual(result[0]["gallery_id"], "combined")
+                self.assertTrue(any("访视" in value for value in result[0]["required_inputs"]))
+
+    def test_sankey_stacked_bar_matches_alluvial_composition(self):
+        row = self.add("composition", "流向与堆积组成图", "blue")
+        row["chart"]["en"] = "Alluvial composition plot"
+        self.add("plain", "多组学桑基图", "green")
+        self.save()
+        for query in ("sankey 堆叠柱状图", "Sankey stacked bar"):
+            results = self.m.gallery_cards(query, directory=self.site)["results"]
+            self.assertEqual([c["gallery_id"] for c in results], ["composition"])
+
+    def test_current_profile_star_breaks_comparable_matches_without_importing_unrelated_figures(self):
+        from personal_style import connect
+        self.add("a-catalog", "相关性热图", "red")
+        self.add("z-star", "相关性热图", "blue")
+        self.add("volcano-star", "火山图", "green")
+        self.save()
+        with closing(connect(self.profile)) as db, db:
+            for ident in ("z-star", "volcano-star"):
+                db.execute("INSERT INTO figures(id,title,image,family,starred) VALUES(?,?,?,?,1)",
+                           (ident, ident, str(self.site / f"assets/{ident}.png"), "matrix"))
+        result = self.m.gallery_cards("相关性热图")
+        self.assertEqual([card["gallery_id"] for card in result["results"]], ["z-star"])
+        self.assertIn("（已星标）（推荐）", self.m.format_gallery_cards(result))
+        isolated = self.m.gallery_cards("相关性热图", directory=self.site)
+        self.assertEqual([card["gallery_id"] for card in isolated["results"]], ["a-catalog"])
+        self.assertFalse(isolated["results"][0]["starred"])
 
     def test_explicit_directory_never_falls_back_and_type_filter_stays_honest(self):
         self.add("chosen", "相关性热图", "red")
@@ -148,6 +201,29 @@ class GalleryReferenceCardsTests(unittest.TestCase):
         self.assertIsNone(selected["source"])
         with self.assertRaisesRegex(ValueError, "unknown gallery"):
             self.m.gallery_cards("", directory=self.site, case_id="SCICASE-024")
+
+    def test_reuse_dir_pairs_only_selected_code_and_tables_without_execution(self):
+        row = self.add("picked", "配对点图", "blue")
+        self.add("other", "散点图", "red")
+        for kind, name, contents in [("code", "draw.R", "stop('never run')"), ("data", "pairs.csv", "id,x\na,2\n")]:
+            (self.site / name).write_text(contents)
+            row["resources"][kind].append({"url": name})
+        self.save()
+        cmd = [str(ROOT / "bin/biofigure"), "find", "--cards", "--case-id", "picked",
+               "--handoff", "--reuse-dir", "copy"]
+        def run():
+            return subprocess.run(cmd, cwd=self.base, text=True, capture_output=True)
+        first = run()
+        self.assertEqual(first.returncode, 0, first.stderr)
+        self.assertEqual(json.loads(first.stdout)["gallery_reference_id"], "picked")
+        self.assertEqual(json.loads(first.stderr)["example_headers"]["pairs.csv"], ["id", "x"])
+        self.assertEqual((self.base / "copy/draw.R").read_bytes(), (self.site / "draw.R").read_bytes())
+        self.assertNotEqual(run().returncode, 0)
+        row["resources"]["data"].append({"url": "missing.csv"})
+        self.save()
+        cmd[-1] = "partial"
+        self.assertNotEqual(run().returncode, 0)
+        self.assertFalse((self.base / "partial").exists())
 
     def test_selected_official_card_distinguishes_uncached_resource_from_missing_file(self):
         from gallery_cache import DEFAULT_BASE

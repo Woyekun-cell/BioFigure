@@ -7,8 +7,29 @@ expect_error <- function(expr, pattern) {
   stopifnot(grepl(pattern, msg, fixed=TRUE))
 }
 rgba <- function(x) as.numeric(grDevices::col2rgb(x, alpha=TRUE)[4,])/255
+for (mark in c('bar','pie','violin','box','polygon','legend','point','bubble','node')) {
+  edge <- bf_outline(mark)
+  key <- if (mark %in% c('point','bubble','node')) 'stroke' else 'linewidth'
+  stopifnot(edge$colour == '#808080', isTRUE(edge[[key]] > 0), edge[[key]] <= .21)
+}
+stopifnot(identical(bf_outline('heatmap'),list(colour='#808080',linewidth=.10)))
+cool <- c('#317AAD','#76C3DC')
+warm <- c('#D77643','#F4BC86')
+for (mark in c('bar','heatmap','bubble')) {
+  cold <- bf_outline(mark,cool)$colour
+  stopifnot(cold == bf_outline(mark,warm)$colour,
+            bf_outline(mark,'#192A39')$colour == '#F5F5F5',
+            bf_outline(mark,'#FAEEDD')$colour == (if(mark=='heatmap') '#808080' else '#000000'),
+            cold == bf_outline(mark,rev(cool))$colour,
+            bf_outline(mark,cool,'black')$colour != cold,
+            bf_outline(mark,cool,edge='black')$colour == 'black')
+}
+stopifnot(bf_mark_style('bar-fill',cool)$colour == bf_outline('legend',cool)$colour)
+expect_error(bf_outline('unknown'), 'unknown outline mark')
 style <- bf_mark_style('replicate-point')
-stopifnot(style$fill_alpha < 1, style$edge_alpha == 1, style$shape == 21)
+stopifnot(style$fill_alpha == .77, style$edge_alpha == 1, style$shape == 21,
+          is.null(bf_mark_style('continuous-bubble')$size),
+          bf_mark_style('continuous-bubble')$stroke == .16)
 expect_error(bf_mark_style('unknown'), 'unknown mark role')
 expect_error(bf_fill_alpha('#28527A', 1.5), 'alpha must')
 expect_error(bf_fill_alpha('#28527A', NA_real_), 'alpha must')
@@ -65,4 +86,18 @@ hidden_box <- ggplot(d,aes(group,y))+geom_boxplot(
 expect_error(bf_check_mark_layers(hidden_box,list(list(layer=1,role='distribution-fill',fill_alpha=.32,edge_alpha=1))),'boxplot sub-mark')
 invisible(bf_mark_style('dense-point'))
 stopifnot(identical(defaults_before,ggplot2::GeomPoint$default_aes))
+
+# Axis ticks must not be counted as pasted numeric values.
+check_readout <- function(p) {
+  b <- ggplot_build(p)
+  bf_readout_issues(b,ggplot_gtable(b))
+}
+pdf(NULL)
+panel <- ggplot(d,aes(x,y))+geom_point()+theme_classic()
+stopifnot(!length(check_readout(panel)),
+          length(check_readout(panel+theme_void()))==2L,
+          length(check_readout(panel+theme(axis.ticks.y=element_blank())))==1L,
+          length(check_readout(panel+geom_text(aes(label=y))))==1L,
+          !length(check_readout(panel+annotate("text",x=1,y=2,label="P = 0.01"))))
+invisible(dev.off())
 cat('MARK_STYLE_TESTS_OK\n')

@@ -74,25 +74,38 @@ mean_lines <- summary[ave(seq_along(run), run, FUN = length) > 1, ]
 
 ink <- "#20333E"
 light <- "#DFE6E8"
-axis_x <- scale_x_continuous(breaks = visits, limits = range(visits),
+# Closely spaced visits in the narrow detail facets share an elapsed-time axis;
+# keep the observations at their exact coordinates and thin only the tick labels.
+breaks <- visits
+if (min(diff(visits)) / diff(range(visits)) < .08 || length(visits) > 8L) {
+  breaks <- pretty(range(visits), n = 5)
+}
+axis_x <- scale_x_continuous(breaks = breaks, limits = range(visits),
                              expand = expansion(mult = c(.065, .065)))
 axis_y <- scale_y_continuous(limits = range(data$value), expand = expansion(mult = c(.10, .12)))
-frame <- theme_minimal(base_size = 11) +
+frame <- theme_classic(base_size = 11, base_family = 'Arial') +
   theme(text = element_text(colour = ink), panel.grid.minor = element_blank(),
-        panel.grid.major.x = element_blank(), panel.grid.major.y = element_line(colour = light, linewidth = .30),
+        panel.grid.major.x = element_blank(), panel.grid.major.y = element_blank(),
+        axis.line = element_line(colour = ink, linewidth = .32),
+        axis.ticks = element_line(colour = ink, linewidth = .28),
+        axis.ticks.length = grid::unit(1, "mm"),
         axis.title = element_text(size = 10), axis.text = element_text(colour = ink),
         plot.title = element_text(size = 13, face = "bold", margin = margin(b = 5)),
         legend.position = if (is.null(design$legend_position)) "top" else design$legend_position, legend.title = element_blank(),
         legend.key.width = grid::unit(14, "mm"), legend.margin = margin(0, 0, 2, 0),
-        strip.text = element_text(face = "bold", colour = ink, hjust = 0),
+        strip.background = element_blank(), strip.text = element_text(face = "bold", colour = ink, hjust = 0),
         panel.spacing.x = grid::unit(8, "mm"), plot.margin = margin(5, 9, 5, 7))
-if (identical(design$grid, "none")) frame <- frame + theme(panel.grid.major.y = element_blank())
+if (identical(design$grid, "light")) frame <- frame + theme(panel.grid.major.y = element_line(colour = light, linewidth = .30))
+# Match the white-background neutral outline defaults in figure_style.R.
+tone <- sum(rowMeans(col2rgb(unique(palette[groups])))*c(.299,.587,.114))
+point_edge <- if(tone < 96) '#F5F5F5' else if(tone >= 210) '#000000' else '#808080'
 mean_view <- ggplot(summary, aes(time, mean, colour = group, shape = group)) +
   geom_line(data = mean_lines, aes(group = interaction(group, run), linetype = group), linewidth = .9) +
-  geom_point(size = 2.8) +
-  scale_colour_manual(values = palette) + scale_shape_manual(values = setNames(c(16, 17), groups)) +
+  geom_point(aes(fill = group), colour = point_edge, stroke = .18, size = 2.8) +
+  scale_fill_manual(values = palette) +
+  scale_colour_manual(values = palette) + scale_shape_manual(values = setNames(c(21, 24), groups)) +
   scale_linetype_manual(values = setNames(c("solid", "longdash"), groups)) +
-  axis_x + axis_y + frame + labs(title = "Condition means", x = NULL, y = design$value_label)
+  axis_x + axis_y + frame + labs(x = design$time_label, y = design$value_label)
 detail <- ggplot(data, aes(time, value)) +
   geom_linerange(data = summary[summary$n >= 2, ], aes(x = time, ymin = low, ymax = high, colour = group),
                  inherit.aes = FALSE, linewidth = 3.2, alpha = .38, lineend = "butt")
@@ -103,27 +116,34 @@ if (nrow(edges)) {
   detail <- detail + geom_segment(data = edges, aes(x = x, xend = xend, y = y, yend = yend),
                                   inherit.aes = FALSE, colour = "#576A73", alpha = line_alpha, linewidth = .34)
 }
-detail <- detail + geom_point(aes(colour = group), size = point_size, alpha = .82) +
+detail <- detail + geom_point(aes(fill = group), shape = 21, colour = point_edge, stroke = .18, size = point_size) +
+  scale_fill_manual(values = setNames(grDevices::adjustcolor(palette, alpha.f = .82), names(palette)), guide = "none") +
   facet_wrap(vars(group), nrow = 1) + scale_colour_manual(values = palette, guide = "none") +
   axis_x + axis_y + frame +
-  labs(title = "Observations and middle 50%", x = design$time_label, y = design$value_label)
-caption <- if (repeated) "Thin lines join consecutive visits of the same individual." else
-  "Each point represents a different individual."
-caption <- paste("Bars span the 25th to 75th percentiles.", caption)
-if (identical(design$source, "synthetic")) caption <- paste(caption, "Simulated data.")
-figure <- (mean_view / detail) + plot_layout(heights = c(1, 1.08)) +
-  plot_annotation(caption = caption, theme = theme(
-    plot.caption = element_text(size = 8, colour = "#465D69", hjust = 0, margin = margin(t = 6)),
-    plot.margin = margin(10, 12, 9, 12)))
+  labs(x = design$time_label, y = design$value_label)
+figure <- (mean_view / detail) + plot_layout(heights = c(1, 1.08))
 
 out <- args[3]
 dir.create(out, recursive = TRUE, showWarnings = FALSE)
 pdf_path <- file.path(out, "preview.pdf")
-ggsave(pdf_path, figure, device = grDevices::pdf, width = 8.6, height = 5.7, bg = "white", useDingbats = FALSE)
+script <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value=TRUE)[1])
+source(file.path(dirname(normalizePath(script)), "..", "..", "scripts", "figure_style.R"))
+font <- bf_font("Arial")
+bf_pdf_open(pdf_path, 8.6*25.4, 5.7*25.4, font)
+print(figure)
+invisible(dev.off())
+invisible(bf_pdf_finalize(pdf_path, font, 8.6*25.4, 5.7*25.4))
 rasterizer <- Sys.which("pdftoppm")
-check(nzchar(rasterizer), "pdftoppm is required to rasterize the verified PDF")
-status <- system2(rasterizer, c("-r", "145", "-png", "-singlefile",
-                                shQuote(pdf_path), shQuote(file.path(out, "preview"))))
+if (nzchar(rasterizer)) {
+  status <- system2(rasterizer, c("-r", "145", "-png", "-singlefile",
+                                  shQuote(pdf_path), shQuote(file.path(out, "preview"))))
+} else {
+  gs <- Sys.which("gs")
+  check(nzchar(gs), "Install pdftoppm or Ghostscript to rasterize the verified PDF")
+  status <- system2(gs, c("-q", "-dSAFER", "-dBATCH", "-dNOPAUSE", "-sDEVICE=png16m",
+                          "-dTextAlphaBits=4", "-dGraphicsAlphaBits=4", "-r145",
+                          shQuote(paste0("-sOutputFile=", file.path(out, "preview.png"))), shQuote(pdf_path)))
+}
 check(status == 0L, "PDF rasterization failed")
 write.csv(summary[c("group", "time", "n", "mean", "low", "high")], file.path(out, "summary.csv"), row.names = FALSE)
 write.csv(edges[c("from_id", "to_id")], file.path(out, "links.csv"), row.names = FALSE)

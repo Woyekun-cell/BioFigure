@@ -287,7 +287,7 @@ The Skill supplies methods and checks. It does not change model parameters or gu
 ## Versions and history
 
 - [Releases: download named versions](https://github.com/Woyekun-cell/BioFigure/releases)
-- [Current 3.9.4 code and public cases](https://github.com/Woyekun-cell/BioFigure/tree/main)
+- [Current 3.9.5 code and public cases](https://github.com/Woyekun-cell/BioFigure/tree/main)
 - [v3.7.1 historical update](https://github.com/Woyekun-cell/BioFigure/tree/v3.7.1) · [Pre-refresh snapshot](https://github.com/Woyekun-cell/BioFigure/tree/snapshot-20261011-pre-gallery-refresh)
 - [v3.5.1 release notes](RELEASE-NOTES-3.5.1.md) · [v3.5.0 release notes](RELEASE-NOTES-3.5.0.md)
 - [Complete commit history](https://github.com/Woyekun-cell/BioFigure/commits/main/): inspect each change and its contemporary files.

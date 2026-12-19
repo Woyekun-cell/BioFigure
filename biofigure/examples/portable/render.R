@@ -46,28 +46,28 @@ make_ggplot<-function(a) {
     d$Soft<-bf_fill_alpha(colours[as.character(d$Group)],.32)
     d$Point<-bf_fill_alpha(colours[as.character(d$Group)],.70)
     p<-ggplot(d,aes(Group,Expression))+
-      geom_boxplot(aes(fill=Soft),width=.38,linewidth=.30,colour='#30343B',outlier.shape=NA,staplewidth=.35)+
-      geom_point(aes(fill=Point),position=position_jitter(width=.085,height=0,seed=326),shape=21,size=1.65,stroke=.25,colour='#30343B')+
+      geom_boxplot(aes(fill=Soft),width=.38,linewidth=.19,colour=bf_outline('box',colours)$colour,outlier.shape=NA,staplewidth=.35)+
+      geom_point(aes(fill=Point),position=position_jitter(width=.085,height=0,seed=326),shape=21,size=1.65,stroke=.18,colour=bf_outline('point',colours)$colour)+
       scale_fill_identity()+
       scale_y_continuous(breaks=unlist(a$ticks),labels=unlist(a$tick_labels),limits=unlist(a$ylim),expand=expansion(0))+
       scale_x_discrete(expand=expansion(add=.55))+
       annotate('segment',x=1,xend=2,y=a$bracket_y,yend=a$bracket_y,linewidth=.25,alpha=1)+
       annotate('segment',x=c(1,2),xend=c(1,2),y=a$bracket_y,yend=a$bracket_y-a$bracket_tip,linewidth=.25,alpha=1)+
       annotate('text',x=1.5,y=a$p_y,label=a$p_label,family=font$family,size=7/ggplot2::.pt)+
-      labs(x=NULL,y=a$y_label)+base+theme(legend.position='none')
+      labs(x='Group',y=a$y_label)+base+theme(legend.position='none')
     # Every actual point/line/fill data layer has a role and independently checked alpha.
     contracts<-list(list(layer=1,role='distribution-fill',fill_alpha=.32,edge_alpha=1),
       list(layer=2,role='replicate-point',fill_alpha=.70,edge_alpha=1),
       list(layer=3,role='summary-line',alpha=1),list(layer=4,role='summary-line',alpha=1))
   } else if(case=='bubble') {
     d$Group<-factor(d$Group,levels=unlist(a$groups));d$Gene<-factor(d$Gene,levels=rev(unlist(a$genes)))
-    p<-ggplot(d,aes(Group,Gene))+geom_point(aes(size=Fraction,fill=Average),shape=21,colour='#20242A',stroke=.25)+
+    p<-ggplot(d,aes(Group,Gene))+geom_point(aes(size=Fraction,fill=Average),shape=21,colour=bf_outline('bubble',palette5)$colour,stroke=.16)+
       scale_size_area(name='Expressing (%)',limits=c(0,100),breaks=c(25,50,75,100),max_size=3.5)+
       scale_fill_gradientn(name='Mean expression',colours=palette5,limits=c(-2,2),breaks=c(-2,0,2))+
       scale_x_discrete(expand=expansion(add=.5))+scale_y_discrete(expand=expansion(add=.5))+
       guides(fill=guide_colourbar(order=1,barheight=grid::unit(15,'mm'),barwidth=grid::unit(2,'mm')),
         size=guide_legend(order=2,override.aes=list(fill='#FFFFFF')))+
-      labs(x=NULL,y=NULL)+base+theme(axis.line=element_blank(),axis.ticks=element_blank(),
+      labs(x='Group',y='Gene')+base+theme(
         legend.box.spacing=unit(3,'mm'),legend.spacing.y=unit(3,'mm'),legend.key.height=unit(4,'mm'))
     contracts<-list(list(layer=1,role='continuous-bubble',fill_alpha=1,edge_alpha=1))
   } else if(case=='volcano') {
@@ -113,10 +113,11 @@ make_ggplot<-function(a) {
     }))
     tips<-data.frame(x=dep[seq_len(n)],y=ypos[seq_len(n)],label=tr$tip.label,
       clade=ifelse(seq_len(n)<=n/2,'Clade I','Clade II'))
+    clade_cols<-c('Clade I'='#487B8D','Clade II'='#AF859C')
     p<-ggplot()+geom_segment(data=rbind(horizontal,vertical),aes(x=x,xend=xend,y=y,yend=yend),linewidth=.30,colour='#545B63',alpha=1)+
-      geom_point(data=tips,aes(x,y,fill=clade),shape=21,size=1.45,stroke=.2,colour='#30343B')+
+      geom_point(data=tips,aes(x,y,fill=clade),shape=21,size=1.45,stroke=.15,colour=bf_outline('node',clade_cols)$colour)+
       geom_text(data=tips,aes(x=a$label_x,y=y,label=label),hjust=0,family=font$family,size=7/ggplot2::.pt)+
-      scale_fill_manual(values=c('Clade I'='#487B8D','Clade II'='#AF859C'),name=NULL)+
+      scale_fill_manual(values=clade_cols,name=NULL)+
       scale_x_continuous(limits=c(0,a$xmax),breaks=unlist(a$x_ticks),labels=unlist(a$x_labels),expand=expansion(0))+
       scale_y_continuous(limits=c(.4,n+.6),expand=expansion(0))+labs(x='Branch length (a.u.)',y=NULL)+base+
       theme(axis.text.y=element_blank(),axis.ticks.y=element_blank(),axis.line.y=element_blank(),
@@ -153,7 +154,7 @@ if(phase=='analyze') {
     a$bracket_y<-rr[2]+.14*span;a$bracket_tip<-.035*span;a$p_y<-rr[2]+.24*span
     a$p_label<-if(test$p.value<.001)'P < 0.001' else sprintf('P = %.3f',test$p.value)
     a$statistics<-c(bound(file.path(audit,'statistics.csv')),list(method=stats$method,comparison=stats$comparison,p_semantics='raw'))
-    a$allowed_text<-unique(c(groups,a$y_label,a$tick_labels,a$p_label))
+    a$allowed_text<-unique(c('Group',groups,a$y_label,a$tick_labels,a$p_label))
   } else if(case %in% c('heatmap','dense-heatmap')) {
     m<-as.matrix(d[,-1,drop=FALSE]);rownames(m)<-d$Gene;stopifnot(all(is.finite(m)),!anyDuplicated(d$Gene))
     z<-t(scale(t(m)));stopifnot(all(is.finite(z)))
@@ -173,7 +174,7 @@ if(phase=='analyze') {
     stopifnot(all(is.finite(d$Average)),all(d$Average>=-2&d$Average<=2),all(d$Fraction>=0&d$Fraction<=100))
     a$height_mm<-92;a$groups<-unique(d$Group);a$genes<-unique(d$Gene)
     a$semantic_colors<-as.list(setNames(palette5,c('expression=-2','expression=-1','expression=0','expression=1','expression=2')))
-    a$allowed_text<-c(a$groups,a$genes,'Expressing (%)','Mean expression','25','50','75','100','-2','0','2')
+    a$allowed_text<-c('Group','Gene',a$groups,a$genes,'Expressing (%)','Mean expression','25','50','75','100','-2','0','2')
   } else if(case=='volcano') {
     stopifnot(!anyDuplicated(d$Gene),all(is.finite(d$log2FC)),all(is.finite(d$SE)),all(d$SE>0))
     d$P<-2*pnorm(-abs(d$log2FC/d$SE));d$FDR<-p.adjust(d$P,'BH');d$NegLog10FDR<--log10(pmax(d$FDR,.Machine$double.xmin))
@@ -260,8 +261,8 @@ if(a$renderer=='ggplot2') {
     m<-as.matrix(d[,-1,drop=FALSE]);rownames(m)<-d$Gene;z<-t(scale(t(m)))
     dense<-case=='dense-heatmap'
     groups<-factor(unlist(a$sample_groups),levels=unlist(a$groups)); gc<-c(Control='#6C8DA5',Low='#BDCFD9',High='#A58BB8',Recovery='#D4B6A6')
-    top<-ComplexHeatmap::HeatmapAnnotation(Group=groups,col=list(Group=gc),show_annotation_name=FALSE,
-      simple_anno_size=grid::unit(2,'mm'),annotation_legend_param=list(Group=list(title_gp=grid::gpar(fontfamily=font$family,fontsize=7,fontface='plain'),
+    top<-ComplexHeatmap::HeatmapAnnotation(Group=groups,col=list(Group=gc),border=FALSE,show_annotation_name=FALSE,
+      simple_anno_size=grid::unit(2,'mm'),annotation_legend_param=list(Group=list(border=bf_outline('legend',gc)$colour,legend_gp=grid::gpar(lwd=.45),title_gp=grid::gpar(fontfamily=font$family,fontsize=7,fontface='plain'),
         labels_gp=grid::gpar(fontfamily=font$family,fontsize=7),ncol=1)))
     ht<-ComplexHeatmap::Heatmap(z,name='Row Z-score',col=circlize::colorRamp2(c(-2,-1,0,1,2),palette5),
       width=grid::unit(a$heatmap_cells$body_width_mm,'mm'),height=grid::unit(a$heatmap_cells$body_height_mm,'mm'),
@@ -270,12 +271,15 @@ if(a$renderer=='ggplot2') {
       show_row_dend=!dense,row_dend_width=grid::unit(5,'mm'),column_gap=grid::unit(1.5,'mm'),top_annotation=top,
       show_row_names=!dense,show_column_names=!dense,column_names_rot=90,
       row_names_gp=grid::gpar(fontfamily=font$family,fontsize=6),column_names_gp=grid::gpar(fontfamily=font$family,fontsize=6),
-      rect_gp=grid::gpar(col=if(dense)NA else '#FFFFFF',lwd=.25),border=FALSE,
+      rect_gp=grid::gpar(col=bf_outline('heatmap',palette5)$colour,lwd=if(dense).12 else .28),border=FALSE,
       use_raster=dense,raster_device='agg_png',raster_quality=2,raster_resize_mat=FALSE,
       heatmap_legend_param=list(at=c(-2,0,2),title_position='topleft',legend_height=grid::unit(18,'mm'),
         title_gp=grid::gpar(fontfamily=font$family,fontsize=7,fontface='plain'),labels_gp=grid::gpar(fontfamily=font$family,fontsize=7)))
     drawn<-ComplexHeatmap::draw(ht,heatmap_legend_side='right',annotation_legend_side='right',merge_legends=TRUE,
       padding=grid::unit(c(4,3,3,3),'mm'))
+    for(i in seq_along(levels(groups))) ComplexHeatmap::decorate_annotation('Group', {
+      grid::grid.rect(gp=grid::gpar(fill=NA,col=bf_outline('legend',gc)$colour,lwd=.45))
+    },slice=i)
     cells<<-bf_complexheatmap_cell_metrics(drawn,'Row Z-score',cell_mode=a$heatmap_cells$mode)
     # grid.grab() clears/replays the display list and creates a second PDF page.
     # Read the actual forced display-list objects without clearing or redrawing.
@@ -314,7 +318,7 @@ if(a$renderer=='ggplot2') {
       chr<-get.cell.meta.data('sector.index');xl<-get.cell.meta.data('xlim')
       circos.text(mean(xl),.60,chr,facing='outside',niceFacing=TRUE,cex=1,adj=c(.5,.5))
     })
-    circos.trackPlotRegion(ylim=c(0,1),track.height=.055,bg.col=cols,bg.border=NA)
+    circos.trackPlotRegion(ylim=c(0,1),track.height=.055,bg.col=cols,bg.border=bf_outline('pie',cols)$colour,bg.lwd=.42)
     circos.trackPlotRegion(ylim=c(0,1),track.height=.14,bg.col=NA,bg.border=NA,panel.fun=function(x,y) {
       circos.axis(h='top',major.at=c(0,5e7),labels=c('0','50 Mb'),labels.cex=1,
         direction='inside',major.tick.length=.06,minor.ticks=0,lwd=.35,

@@ -10,8 +10,10 @@ ROOT = Path(__file__).resolve().parents[1]
 COMMANDS = {
     "update": ("skill_update.py", "Check the latest stable Skill release and read what changed"),
     "profile": ("profile_figure_data.py", "Inspect input tables and check explicit annotation keys"),
-    "find": ("find_figure_reference.py", "Look up scientific figure references"),
+    "find": ("find_figure_reference.py", "Select --cards then --case-id ID --handoff --reuse-dir DIR for code and data"),
     "prepare": ("prepare_figure.py", "Prepare a figure request and its evidence receipt"),
+    "batch": ("batch_render.py", "Render independent figures with bounded concurrency and per-job checks"),
+    "replay-gallery": ("replay_gallery_reference.py", "Re-render a supported local gallery case with its locked code and original inputs"),
     "check": ("validate_checkpoints.py", "Validate a figure checkpoint ledger"),
     "gallery": ("personal_style.py", "Manage personal references, briefs and scoped visual preferences"),
     "gallery-web": ("gallery_web.py", "Serve the local gallery with private favorites and model connections"),
