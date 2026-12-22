@@ -1,0 +1,14 @@
+GA-073 · Cell II · 03/10
+
+Ugne Klibaite, Tianqing Li, Diego Aldarondo, Jumana F. Akoad, Bence P. Ölveczky, Timothy W. Dunn. [Graphical abstract · Mapping the landscape of social behavior](https://doi.org/10.1016/j.cell.2025.01.044). Cell 188(8), 2249–2266.e23 (2025). © 2025 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S0092867425001540
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S0092867425001540-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  研究者用多机位追踪大鼠和小鼠的三维姿态，把单只动物的动作、两只动物的互动及身体接触分开描述，再比较不同条件下的行为表型。
+绘图方法  上半部把动物、骨架和时间曲线一一连起来。下半部保留同样的骨架符号，用淡蓝、淡粉、淡绿区分单体行为、互动和表型比较。
+解读边界  每个姿势和曲线颜色对应。无原始轨迹时不得把线形复原当作实验曲线数据。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx

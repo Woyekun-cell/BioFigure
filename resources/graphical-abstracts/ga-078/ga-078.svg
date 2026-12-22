@@ -1,0 +1,911 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="996" viewBox="0 0 996 996">
+  <title>The microbiome diversifies long- to short-chain fatty acid-derived N-acyl lipids.</title>
+  <desc>Helena Mannochio-Russo, Vincent Charron-Lamoureux, Martijn van Faassen, Santosh Lamichhane, Wilhan D. Gonçalves Nunes, Victoria Deleray, Adriana V. Ayala, Yuichiro Tanaka, Abubaker Patan, Kyle Vittali, Prajit Rajkumar, Yasin El Abiead, Haoqi Nina Zhao, Paulo Wender Portal Gomes, Ipsita Mohanty, Carlynda Lee, Aidan Sund, Meera Sharma, Yuanhao Liu, David Pattynama, Gregory T. Walker, Grant J. Norton, Lora Khatib, Mohammadsobhan S. Andalibi, Crystal X. Wang, Ronald J. Ellis, David J. Moore, Jennifer E. Iudicello, Donald Franklin Jr., Scott Letendre, Loryn Chin, Corinn Walker, Simone Renwick, Jasmine Zemlin, Michael J. Meehan, Xinyang Song, Dennis Kasper, Zachary Burcham, Jane J. Kim, Sejal Kadakia, Manuela Raffatellu, Lars Bode, Hiutung Chu, Karsten Zengler, Mingxun Wang, Dionicio Siegel, Rob Knight, Pieter C. Dorrestein. [Graphical abstract · The microbiome diversifies long- to short-chain fatty acid-derived N-acyl lipids](https://doi.org/10.1016/j.cell.2025.05.015). Cell 188(15), 4154–4169.e19 (2025). © 2025 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。 中心是数据资源，外围是应用范围。辐射线不能读作疾病因果证据。背景分子式按可见结构绘制，遮挡和小型纹理作示意。化学结构请以论文为准。</desc>
+  <defs/>
+  <rect id="paper" x="0" y="0" width="996" height="996" fill="#FFFFFF"/>
+  <g id="molecule-1" transform="translate(170.7 109)">
+    <text id="molecule-1-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-1-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-1-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-1-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-1-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-1-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-1-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-2" transform="translate(365.7 82)">
+    <text id="molecule-2-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-2-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-2-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-2-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-2-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-2-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-2-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-3" transform="translate(677.6 90)">
+    <text id="molecule-3-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-3-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-3-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-3-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-3-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95 82.92 16.0 96.74 23.95 110.56 16.0 124.38 23.95 138.2 16.0 152.02 23.95 165.84 16.0 179.66 23.95 193.48 16.0 207.3 23.95 221.12 16.0 234.94 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-3-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-4" transform="translate(325.8 147.8)">
+    <text id="molecule-4-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-4-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-4-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-4-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-4-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95 82.92 16.0 96.74 23.95 110.56 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-4-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-5" transform="translate(711.5 149.6)">
+    <text id="molecule-5-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-5-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-5-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-5-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-5-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-5-imidazole" d="M-19 21 L-27.7 16 L-41.5 24 L-55.3 16.1 L-69.7 22.4 L-75.4 15.5 M-74.9 5.5 L-70.2 -3 L-61.3 -1.2 M-69.3 .2 L-62.7 1.5 M-56.3 6 L-55.3 16 M-58 14.5 L-68.4 19" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-5-ring-n" x="-60.864" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-5-ring-nh" x="-91.727" y="14.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-6" transform="translate(893 149.6)">
+    <text id="molecule-6-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-6-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-6-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-6-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-6-tail" d="M0 16 L13.82 23.95 27.64 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-6-imidazole" d="M-19 21 L-27.7 16 L-41.5 24 L-55.3 16.1 L-69.7 22.4 L-75.4 15.5 M-74.9 5.5 L-70.2 -3 L-61.3 -1.2 M-69.3 .2 L-62.7 1.5 M-56.3 6 L-55.3 16 M-58 14.5 L-68.4 19" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-6-ring-n" x="-60.864" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-6-ring-nh" x="-91.727" y="14.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-7" transform="translate(126.5 191.4)">
+    <text id="molecule-7-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-7-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-7-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-7-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-7-tail" d="M0 16 L13.82 23.95 27.64 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-7-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-8" transform="translate(250.9 182.4)">
+    <text id="molecule-8-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-8-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-8-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-8-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-8-tail" d="M0 16 L13.82 23.95 27.64 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-8-imidazole" d="M-19 21 L-27.7 16 L-41.5 24 L-55.3 16.1 L-69.7 22.4 L-75.4 15.5 M-74.9 5.5 L-70.2 -3 L-61.3 -1.2 M-69.3 .2 L-62.7 1.5 M-56.3 6 L-55.3 16 M-58 14.5 L-68.4 19" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-8-ring-n" x="-60.864" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-8-ring-nh" x="-91.727" y="14.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-9" transform="translate(936.8 199.9)">
+    <text id="molecule-9-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-9-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-9-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-9-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-9-tail" d="M0 16 L13.82 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-9-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-9-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-10" transform="translate(129.8 279.6)">
+    <text id="molecule-10-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-10-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-10-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-10-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-10-tail" d="M0 16 L13.82 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-10-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-11" transform="translate(602 272)">
+    <text id="molecule-11-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-11-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-11-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-11-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-11-tail" d="M0 16 L13.82 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-11-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-11-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-12" transform="translate(120.7 361.9)">
+    <text id="molecule-12-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-12-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-12-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-12-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-12-tail" d="M0 16 L13.82 23.95 27.64 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-12-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-12-bridge" d="M-83 0 L-91 -4.7" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-12-phenol" x="-108.725" y="-4.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HO</text>
+  </g>
+  <g id="molecule-13" transform="translate(903 329.5)">
+    <text id="molecule-13-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-13-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-13-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-13-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-13-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-13-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-14" transform="translate(390.4 377.9)">
+    <text id="molecule-14-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-14-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-14-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-14-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-14-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95 82.92 16.0 96.74 23.95 110.56 16.0 124.38 23.95 138.2 16.0 152.02 23.95 165.84 16.0 179.66 23.95 193.48 16.0 207.3 23.95 221.12 16.0 234.94 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-14-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-15" transform="translate(936.6 410.2)">
+    <text id="molecule-15-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-15-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-15-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-15-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-15-tail" d="M0 16 L13.82 23.95 27.64 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-15-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-16" transform="translate(347.6 464.6)">
+    <text id="molecule-16-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-16-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-16-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-16-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-16-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95 82.92 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-16-imidazole" d="M-19 21 L-27.7 16 L-41.5 24 L-55.3 16.1 L-69.7 22.4 L-75.4 15.5 M-74.9 5.5 L-70.2 -3 L-61.3 -1.2 M-69.3 .2 L-62.7 1.5 M-56.3 6 L-55.3 16 M-58 14.5 L-68.4 19" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-16-ring-n" x="-60.864" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-16-ring-nh" x="-91.727" y="14.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-17" transform="translate(382.8 524.8)">
+    <text id="molecule-17-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-17-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-17-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-17-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-17-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-17-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-17-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-18" transform="translate(937.3 510.5)">
+    <text id="molecule-18-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-18-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-18-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-18-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-18-tail" d="M0 16 L13.82 23.95 27.64 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-18-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-18-bridge" d="M-83 0 L-91 -4.7" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-18-phenol" x="-108.725" y="-4.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HO</text>
+  </g>
+  <g id="molecule-19" transform="translate(930.6 563.7)">
+    <text id="molecule-19-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-19-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-19-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-19-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-19-tail" d="M0 16 L13.82 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-19-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-20" transform="translate(311.1 628.5)">
+    <text id="molecule-20-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-20-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-20-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-20-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-20-tail" d="M0 16 L13.82 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-20-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-20-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-21" transform="translate(427.8 603.3)">
+    <text id="molecule-21-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-21-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-21-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-21-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-21-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-21-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-22" transform="translate(585.1 626.7)">
+    <text id="molecule-22-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-22-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-22-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-22-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-22-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-22-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-22-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-23" transform="translate(920.2 636.2)">
+    <text id="molecule-23-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-23-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-23-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-23-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-23-tail" d="M0 16 L13.82 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-23-imidazole" d="M-19 21 L-27.7 16 L-41.5 24 L-55.3 16.1 L-69.7 22.4 L-75.4 15.5 M-74.9 5.5 L-70.2 -3 L-61.3 -1.2 M-69.3 .2 L-62.7 1.5 M-56.3 6 L-55.3 16 M-58 14.5 L-68.4 19" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-23-ring-n" x="-60.864" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-23-ring-nh" x="-91.727" y="14.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-24" transform="translate(531.3 689.3)">
+    <text id="molecule-24-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-24-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-24-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-24-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-24-tail" d="M0 16 L13.82 23.95 27.64 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-24-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-24-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-25" transform="translate(846.5 708.3)">
+    <text id="molecule-25-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-25-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-25-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-25-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-25-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95 82.92 16.0 96.74 23.95 110.56 16.0 124.38 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-25-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-25-bridge" d="M-83 0 L-91 -4.7" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-25-phenol" x="-108.725" y="-4.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HO</text>
+  </g>
+  <g id="molecule-26" transform="translate(155.9 773.1)">
+    <text id="molecule-26-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-26-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-26-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-26-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-26-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95 82.92 16.0 96.74 23.95 110.56 16.0 124.38 23.95 138.2 16.0 152.02 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-26-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-26-bridge" d="M-83 0 L-91 -4.7" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-26-phenol" x="-108.725" y="-4.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HO</text>
+  </g>
+  <g id="molecule-27" transform="translate(874.1 761.8)">
+    <text id="molecule-27-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-27-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-27-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-27-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-27-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-27-imidazole" d="M-19 21 L-27.7 16 L-41.5 24 L-55.3 16.1 L-69.7 22.4 L-75.4 15.5 M-74.9 5.5 L-70.2 -3 L-61.3 -1.2 M-69.3 .2 L-62.7 1.5 M-56.3 6 L-55.3 16 M-58 14.5 L-68.4 19" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-27-ring-n" x="-60.864" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-27-ring-nh" x="-91.727" y="14.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-28" transform="translate(846.1 814.5)">
+    <text id="molecule-28-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-28-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-28-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-28-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-28-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-28-phenethyl" d="M-19 21 L-27.7 16 L-41.4 24 L-55.3 16 L-55.3 0 L-69.2 -8 L-83 0 V16 L-69.2 24 L-55.3 16 M-80.1 1.9 L-69.2 -4.4 M-58.1 2 L-58.1 14 M-80.1 14.5 L-69.2 20.6" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-28-bridge" d="M-83 0 L-91 -4.7" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-28-phenol" x="-108.725" y="-4.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HO</text>
+  </g>
+  <g id="molecule-29" transform="translate(160.4 834.1)">
+    <text id="molecule-29-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-29-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-29-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-29-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-29-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95 82.92 16.0 96.74 23.95 110.56 16.0 124.38 23.95 138.2 16.0 152.02 23.95 165.84 16.0 179.66 23.95 193.48 16.0 207.3 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-29-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-29-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-30" transform="translate(692.9 852.9)">
+    <text id="molecule-30-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-30-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-30-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-30-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-30-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0 69.1 23.95 82.92 16.0 96.74 23.95 110.56 16.0 124.38 23.95 138.2 16.0 152.02 23.95 165.84 16.0 179.66 23.95 193.48 16.0 207.3 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-30-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-30-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-31" transform="translate(182.1 899.8)">
+    <text id="molecule-31-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-31-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-31-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-31-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-31-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-31-imidazole" d="M-19 21 L-27.7 16 L-41.5 24 L-55.3 16.1 L-69.7 22.4 L-75.4 15.5 M-74.9 5.5 L-70.2 -3 L-61.3 -1.2 M-69.3 .2 L-62.7 1.5 M-56.3 6 L-55.3 16 M-58 14.5 L-68.4 19" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-31-ring-n" x="-60.864" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-31-ring-nh" x="-91.727" y="14.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-32" transform="translate(320.8 879.6)">
+    <text id="molecule-32-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-32-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-32-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-32-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-32-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-32-imidazole" d="M-19 21 L-27.7 16 L-41.5 24 L-55.3 16.1 L-69.7 22.4 L-75.4 15.5 M-74.9 5.5 L-70.2 -3 L-61.3 -1.2 M-69.3 .2 L-62.7 1.5 M-56.3 6 L-55.3 16 M-58 14.5 L-68.4 19" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-32-ring-n" x="-60.864" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-32-ring-nh" x="-91.727" y="14.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-33" transform="translate(523 896.6)">
+    <text id="molecule-33-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-33-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-33-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-33-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-33-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-33-head" d="M-19 21 L-27.7 16 L-41.4 24 L-55.2 16 L-69.1 24 L-82.8 16 L-91.4 21" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-33-amine" x="-114.74" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H₂N</text>
+  </g>
+  <g id="molecule-34" transform="translate(770.5 908)">
+    <text id="molecule-34-oxygen" x="-4.161" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-34-amide" x="-17.664" y="27.6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-34-hydrogen" x="-17.664" y="37" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <path id="molecule-34-carbonyl" d="M-1.35 6 L-1.35 16.7 M1.35 6 V16.7 M-8.8 21.2 L0 16" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-34-tail" d="M0 16 L13.82 23.95 27.64 16.0 41.46 23.95 55.28 16.0" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-34-imidazole" d="M-19 21 L-27.7 16 L-41.5 24 L-55.3 16.1 L-69.7 22.4 L-75.4 15.5 M-74.9 5.5 L-70.2 -3 L-61.3 -1.2 M-69.3 .2 L-62.7 1.5 M-56.3 6 L-55.3 16 M-58 14.5 L-68.4 19" fill="none" stroke="#BBBBBC" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-34-ring-n" x="-60.864" y="4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-34-ring-nh" x="-91.727" y="14.4" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-35" transform="translate(214 268)">
+    <path id="molecule-35-carboxyl" d="M0 0 L7 -14 L1 -22 M7 -15 L16 -16 M6 -12 L16 -13 M0 0 L8 13.5 L2 27 L-13 30 L-14 41 M-10 32 L0 30 M-2 51 L10 41 L2 27 M10 41 L26 44 L32 59 L21 71 L6 68 L2 53 L10 41 M12 44 L24 46 M28 59 L20 68 M8 65 L5 54 M-10 50 L2 53 M0 0 H-10 M-22 -5 L-28 -12 L-44 -10 L-53 -23" fill="none" stroke="#BBBBBC" stroke-width="0.61" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-35-double" d="M-29 -13 L-26 -21 M-26 -12 L-23 -21" fill="none" stroke="#BBBBBC" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-35-o-1" x="17.839" y="-12" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-35-o-2" x="-6.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-35-o-3" x="-23.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-35-h" x="-14.464" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <text id="molecule-35-terminal" x="-26.727" y="6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <text id="molecule-35-ring" x="-25.727" y="50" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-36" transform="translate(783 237)">
+    <path id="molecule-36-carboxyl" d="M0 0 L7 -14 L1 -22 M7 -15 L16 -16 M6 -12 L16 -13 M0 0 L8 13.5 L2 27 L-13 30 L-14 41 M-10 32 L0 30 M-2 51 L10 41 L2 27 M10 41 L26 44 L32 59 L21 71 L6 68 L2 53 L10 41 M12 44 L24 46 M28 59 L20 68 M8 65 L5 54 M-10 50 L2 53 M0 0 H-10 M-22 -5 L-28 -12 L-44 -10 L-53 -23" fill="none" stroke="#BBBBBC" stroke-width="0.61" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-36-double" d="M-29 -13 L-26 -21 M-26 -12 L-23 -21" fill="none" stroke="#BBBBBC" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-36-o-1" x="17.839" y="-12" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-36-o-2" x="-6.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-36-o-3" x="-23.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-36-h" x="-14.464" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <text id="molecule-36-terminal" x="-26.727" y="6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <text id="molecule-36-ring" x="-25.727" y="50" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-37" transform="translate(88.5 485.5)">
+    <path id="molecule-37-carboxyl" d="M0 0 L7 -14 L1 -22 M7 -15 L16 -16 M6 -12 L16 -13 M0 0 L8 13.5 L2 27 L-13 30 L-14 41 M-10 32 L0 30 M-2 51 L10 41 L2 27 M10 41 L26 44 L32 59 L21 71 L6 68 L2 53 L10 41 M12 44 L24 46 M28 59 L20 68 M8 65 L5 54 M-10 50 L2 53 M0 0 H-10 M-22 -5 L-28 -12 L-44 -10 L-53 -23" fill="none" stroke="#BBBBBC" stroke-width="0.61" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-37-double" d="M-29 -13 L-26 -21 M-26 -12 L-23 -21" fill="none" stroke="#BBBBBC" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-37-o-1" x="17.839" y="-12" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-37-o-2" x="-6.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-37-o-3" x="-23.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-37-h" x="-14.464" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <text id="molecule-37-terminal" x="-26.727" y="6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <text id="molecule-37-ring" x="-25.727" y="50" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-38" transform="translate(647.5 451.4)">
+    <path id="molecule-38-carboxyl" d="M0 0 L7 -14 L1 -22 M7 -15 L16 -16 M6 -12 L16 -13 M0 0 L8 13.5 L2 27 L-13 30 L-14 41 M-10 32 L0 30 M-2 51 L10 41 L2 27 M10 41 L26 44 L32 59 L21 71 L6 68 L2 53 L10 41 M12 44 L24 46 M28 59 L20 68 M8 65 L5 54 M-10 50 L2 53 M0 0 H-10 M-22 -5 L-28 -12 L-44 -10 L-53 -23" fill="none" stroke="#BBBBBC" stroke-width="0.61" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-38-double" d="M-29 -13 L-26 -21 M-26 -12 L-23 -21" fill="none" stroke="#BBBBBC" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-38-o-1" x="17.839" y="-12" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-38-o-2" x="-6.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-38-o-3" x="-23.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-38-h" x="-14.464" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <text id="molecule-38-terminal" x="-26.727" y="6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <text id="molecule-38-ring" x="-25.727" y="50" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+  </g>
+  <g id="molecule-39" transform="translate(111 658)">
+    <path id="molecule-39-carboxyl" d="M0 0 L7 -14 L1 -22 M7 -15 L16 -16 M6 -12 L16 -13 M0 0 L8 13.5 L2 27 L-13 30 L-14 41 M-10 32 L0 30 M-2 51 L10 41 L2 27 M10 41 L26 44 L32 59 L21 71 L6 68 L2 53 L10 41 M12 44 L24 46 M28 59 L20 68 M8 65 L5 54 M-10 50 L2 53 M0 0 H-10 M-22 -5 L-28 -12 L-44 -10 L-53 -23" fill="none" stroke="#BBBBBC" stroke-width="0.61" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-39-double" d="M-29 -13 L-26 -21 M-26 -12 L-23 -21" fill="none" stroke="#BBBBBC" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-39-o-1" x="17.839" y="-12" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-39-o-2" x="-6.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-39-o-3" x="-23.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-39-h" x="-14.464" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <text id="molecule-39-terminal" x="-26.727" y="6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <text id="molecule-39-ring" x="-25.727" y="50" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <path id="molecule-39-chain" d="M-53 -23 L-68 -21" fill="none" stroke="#BBBBBC" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-40" transform="translate(650.3 570)">
+    <path id="molecule-40-carboxyl" d="M0 0 L7 -14 L1 -22 M7 -15 L16 -16 M6 -12 L16 -13 M0 0 L8 13.5 L2 27 L-13 30 L-14 41 M-10 32 L0 30 M-2 51 L10 41 L2 27 M10 41 L26 44 L32 59 L21 71 L6 68 L2 53 L10 41 M12 44 L24 46 M28 59 L20 68 M8 65 L5 54 M-10 50 L2 53 M0 0 H-10 M-22 -5 L-28 -12 L-44 -10 L-53 -23" fill="none" stroke="#BBBBBC" stroke-width="0.61" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="molecule-40-double" d="M-29 -13 L-26 -21 M-26 -12 L-23 -21" fill="none" stroke="#BBBBBC" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-40-o-1" x="17.839" y="-12" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-40-o-2" x="-6.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-40-o-3" x="-23.161" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+    <text id="molecule-40-h" x="-14.464" y="-23" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <text id="molecule-40-terminal" x="-26.727" y="6" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <text id="molecule-40-ring" x="-25.727" y="50" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <path id="molecule-40-chain" d="M-53 -23 L-68 -21" fill="none" stroke="#BBBBBC" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="molecule-41" transform="translate(889 267)">
+    <path id="molecule-41-hydroxyindole" d="M-9 21 L0 16 V0 L13.8 -8 L27.6 0 V16 L13.8 24 L0 16 M3 2 L3 14 M3 16 L14 21 M16 -4 L25 1 M28 0 L36 -3 M44 -2 L50 7 L41 20 L28 16 M47 8 L40 17 M41 20 L47 37 L62 40 L66 47 M76 56 L84 58 L89 51 M86 60 L91 53 M84 58 L89 74" fill="none" stroke="#BBBBBC" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-41-atom-0" x="-26.025" y="28" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HO</text>
+    <text id="molecule-41-atom-1" x="38.136" y="-11" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <text id="molecule-41-atom-2" x="38.136" y="-2" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-41-atom-3" x="56.273" y="59" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <text id="molecule-41-atom-4" x="89.839" y="50" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+  </g>
+  <g id="molecule-42" transform="translate(394 300)">
+    <path id="molecule-42-indole" d="M-8 22 L0 16 V0 L14 -8 L28 0 V16 L14 24 L0 16 M3 2 L3 14 M3 16 L14 21 M16 -4 L25 1 M28 0 L36 -3 M44 -2 L50 7 L41 20 L28 16 M47 8 L40 17 M41 20 L47 37 L62 40 L66 47 M76 56 L84 58 L89 51 M86 60 L91 53 M84 58 L89 74" fill="none" stroke="#BBBBBC" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-42-atom-0" x="-26.025" y="28" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HO</text>
+    <text id="molecule-42-atom-1" x="38.136" y="-11" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">H</text>
+    <text id="molecule-42-atom-2" x="38.136" y="-2" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+    <text id="molecule-42-atom-3" x="56.273" y="59" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <text id="molecule-42-atom-4" x="89.839" y="50" font-size="10.7" font-family="Arial" font-weight="normal" fill="#BBBBBC">O</text>
+  </g>
+  <g id="molecule-43" transform="translate(302 703)">
+    <path id="molecule-43-ring" d="M-59 22 L-70 16 L-62 -5 L-55 -4 M-59 -2 L-54 -1 M-49 3 L-48 15 L-59 22 M-56 18 L-48 14 L-29 25 L-15 16" fill="none" stroke="#BBBBBC" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="molecule-43-amide" x="-92.799" y="12.8" font-size="10.8" font-family="Arial" font-weight="normal" fill="#BBBBBC">HN</text>
+    <text id="molecule-43-nitrogen" x="-52.9" y="-1" font-size="10.8" font-family="Arial" font-weight="normal" fill="#BBBBBC">N</text>
+  </g>
+  <ellipse id="scope-Antibiotics" cx="323" cy="262.5" rx="65.8" ry="65.8" fill="#DFD2E4" stroke="#131313" stroke-width="1.3"/>
+  <path id="link-Antibiotics" d="M497.242 503.206 368.502 326.225 364.41 329.202 362.178 316.358 373.71 322.437 369.618 325.414 498.358 502.394 Z" fill="#006A30" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="label-Antibiotics" x="252.444" y="351.2" font-size="22.9" font-family="Arial" font-weight="bold" fill="#131313">Antibiotics</text>
+  <ellipse id="scope-Diabetes" cx="672.6" cy="261.7" rx="65.8" ry="65.8" fill="#CBDDF1" stroke="#131313" stroke-width="1.3"/>
+  <path id="link-Diabetes" d="M497.241 502.395 626.081 324.687 621.985 321.717 633.508 315.62 631.295 328.467 627.199 325.497 498.359 503.205 Z" fill="#006A30" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="label-Diabetes" x="640.071" y="348" font-size="22.9" font-family="Arial" font-weight="bold" fill="#131313">Diabetes</text>
+  <ellipse id="scope-Decomposition" cx="781" cy="411" rx="65.8" ry="65.8" fill="#D0E6E3" stroke="#131313" stroke-width="1.3"/>
+  <path id="link-Decomposition" d="M497.587 502.144 706.303 434.488 704.742 429.675 717.645 431.537 708.289 440.614 706.728 435.801 498.013 503.456 Z" fill="#006A30" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="label-Decomposition" x="698.301" y="497" font-size="22.9" font-family="Arial" font-weight="bold" fill="#131313">Decomposition</text>
+  <ellipse id="scope-Neurocognition" cx="783" cy="593.2" rx="65.8" ry="65.8" fill="#D9E7CE" stroke="#131313" stroke-width="1.3"/>
+  <path id="link-Neurocognition" d="M498.008 502.142 708.568 568.884 710.097 564.06 719.513 573.076 706.622 575.023 708.151 570.199 497.592 503.458 Z" fill="#006A30" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="label-Neurocognition" x="706.405" y="680.7" font-size="22.9" font-family="Arial" font-weight="bold" fill="#131313">Neurocognition</text>
+  <ellipse id="scope-Cultures" cx="672.5" cy="743.1" rx="65.8" ry="65.8" fill="#F7F4BF" stroke="#131313" stroke-width="1.3"/>
+  <path id="link-Cultures" d="M498.358 502.394 627.015 679.362 631.108 676.387 633.337 689.231 621.806 683.149 625.899 680.174 497.242 503.206 Z" fill="#006A30" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="label-Cultures" x="631.757" y="832.5" font-size="22.9" font-family="Arial" font-weight="bold" fill="#131313">Cultures</text>
+  <ellipse id="scope-Differentiation" cx="497.8" cy="799.5" rx="65.8" ry="65.8" fill="#ECEFC0" stroke="#131313" stroke-width="1.3"/>
+  <path id="link-Differentiation" d="M498.49 502.8 498.49 721.2 503.55 721.2 497.8 732.9 492.05 721.2 497.11 721.2 497.11 502.8 Z" fill="#006A30" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="label-Differentiation" x="416.494" y="890.1" font-size="22.9" font-family="Arial" font-weight="bold" fill="#131313">Differentiation</text>
+  <ellipse id="scope-Distribution" cx="323.1" cy="743.3" rx="65.8" ry="65.8" fill="#F6F6D4" stroke="#131313" stroke-width="1.3"/>
+  <path id="link-Distribution" d="M498.358 503.206 369.676 680.355 373.77 683.329 362.242 689.416 364.466 676.57 368.56 679.544 497.242 502.394 Z" fill="#006A30" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="label-Distribution" x="251.361" y="832.6" font-size="22.9" font-family="Arial" font-weight="bold" fill="#131313">Distribution</text>
+  <ellipse id="scope-Colonization" cx="214.8" cy="594.8" rx="65.8" ry="65.8" fill="#FAECEC" stroke="#131313" stroke-width="1.3"/>
+  <path id="link-Colonization" d="M498.013 503.456 289.477 571.249 291.042 576.061 278.137 574.21 287.486 565.124 289.051 569.936 497.587 502.144 Z" fill="#006A30" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="label-Colonization" x="147.611" y="685.3" font-size="22.9" font-family="Arial" font-weight="bold" fill="#131313">Colonization</text>
+  <ellipse id="scope-Diet" cx="214.9" cy="410.8" rx="65.8" ry="65.8" fill="#F2D2D7" stroke="#131313" stroke-width="1.3"/>
+  <path id="link-Diet" d="M497.587 503.456 289.148 435.671 287.583 440.483 278.235 431.397 291.14 429.547 289.575 434.359 498.013 502.144 Z" fill="#006A30" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="label-Diet" x="199.269" y="502.7" font-size="22.9" font-family="Arial" font-weight="bold" fill="#131313">Diet</text>
+  <g id="display">
+    <path id="display-stand" d="M462 256.7 H533 Q539 256 539 270 Q539 274 535 274 H460 Q454 274 457 264 Q457 257 462 256.7Z" fill="#303030" stroke="#262626" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect id="display-stem" x="488" y="246.4" width="19.5" height="16.2" fill="#5B5B5B" stroke="#131313" stroke-width="0.6"/>
+    <rect id="display-frame" x="401" y="119" width="193.6" height="128.8" fill="#303030" stroke="#747474" stroke-width="0.85" rx="1.2" ry="1.2"/>
+    <rect id="display-screen" x="406.6" y="124.7" width="182.7" height="117.5" fill="#070708" stroke="#737373" stroke-width="1"/>
+    <g id="display-pixels">
+      <text id="display-pixels-binary-0" x="406.869" y="141.0" font-size="16.35" font-family="Arial" font-weight="normal" fill="#8AD413">01000111100100110101</text>
+      <text id="display-pixels-binary-1" x="406.869" y="160.6" font-size="16.35" font-family="Arial" font-weight="normal" fill="#8AD413">00110001111001010101</text>
+      <text id="display-pixels-binary-2" x="411.416" y="180.2" font-size="16.35" font-family="Arial" font-weight="normal" fill="#8AD413">0101011101000101010</text>
+      <text id="display-pixels-binary-3" x="406.869" y="199.8" font-size="16.35" font-family="Arial" font-weight="normal" fill="#8AD413">11001110011010100100</text>
+      <text id="display-pixels-binary-4" x="411.416" y="219.4" font-size="16.35" font-family="Arial" font-weight="normal" fill="#8AD413">0001110010101010100</text>
+      <text id="display-pixels-binary-5" x="411.416" y="239.0" font-size="16.35" font-family="Arial" font-weight="normal" fill="#8AD413">0100110010101010001</text>
+    </g>
+  </g>
+  <text id="data-1" x="473.524" y="79.0" font-size="22.4" font-family="Arial" font-weight="bold" fill="#131313">Data</text>
+  <text id="data-2" x="455.461" y="106.8" font-size="22.4" font-family="Arial" font-weight="bold" fill="#131313">Science</text>
+  <path id="query-arrow" d="M498.33 274.7 498.33 410.7 503.1 410.7 497.7 422.9 492.3 410.7 497.07 410.7 497.07 274.7 Z" fill="#D00016" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="massql">
+    <g id="massql-logo">
+      <path id="massql-logo-brand" d="M503 301 Q499 287 509 278 Q508 282 516 284 Q522 286 521 298 Q517 284 514 290 Q510 286 509 293 Q507 300 503 301Z" fill="#005884" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse id="massql-logo-earth" cx="511.5" cy="305" rx="7.7" ry="8" fill="#FFFFFF" stroke="#005884" stroke-width="0.8"/>
+      <path id="massql-logo-land" d="M505 302 L508 299 L511 301 L509 305 L513 308 L511 312 L508 305 L505 305Z M514 300 L519 305 L514 308 L516 304Z" fill="#005884" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text id="massql-letter-1" x="503.037" y="331" font-size="20.8" font-family="Arial" font-weight="bold" fill="#005884">M</text>
+    <text id="massql-letter-2" x="505.916" y="346.5" font-size="20.8" font-family="Arial" font-weight="bold" fill="#005884">a</text>
+    <text id="massql-letter-3" x="505.916" y="363" font-size="20.8" font-family="Arial" font-weight="bold" fill="#005884">s</text>
+    <text id="massql-letter-4" x="505.916" y="379" font-size="20.8" font-family="Arial" font-weight="bold" fill="#005884">s</text>
+    <text id="massql-letter-5" x="503.611" y="396.5" font-size="20.8" font-family="Arial" font-weight="bold" fill="#005884">Q</text>
+    <text id="massql-letter-6" x="505.347" y="413" font-size="20.8" font-family="Arial" font-weight="bold" fill="#005884">L</text>
+  </g>
+  <g id="library">
+    <rect id="library-card" x="417.8" y="422.8" width="159.7" height="160" fill="#ECECEC" stroke="#131313" stroke-width="1.3" rx="10" ry="10"/>
+    <path id="library-chain" d="M435.4 488 L457.4 475.4 L479.8 488 L500.6 475.6 M469 477 Q462 484 468 494 M490 477 Q496 485 490 494 M533 482 L538 479.6" fill="none" stroke="#005884" stroke-width="1.38" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="library-double" d="M498.7 459.6 V476.4 M502.5 459.6 V476.4 M500.6 475.6 L515.1 483" fill="none" stroke="#E60016" stroke-width="1.46" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="library-atom-0" x="492.649" y="455.3" font-size="18.9" font-family="Arial" font-weight="normal" fill="#E60016">O</text>
+    <text id="library-atom-1" x="515.676" y="493.9" font-size="18.9" font-family="Arial" font-weight="normal" fill="#E60016">N</text>
+    <text id="library-atom-2" x="515.676" y="508.6" font-size="18.9" font-family="Arial" font-weight="normal" fill="#E60016">H</text>
+    <text id="library-atom-3" x="537.676" y="481" font-size="18.9" font-family="Arial" font-weight="normal" fill="#005884">R</text>
+    <text id="library-atom-4" x="493.557" y="497" font-size="13.1" font-family="Arial" font-weight="normal" fill="#005884">n</text>
+    <text id="library-label-1" x="430.087" y="533.6" font-size="23.3" font-family="Arial" font-weight="bold" font-style="italic" fill="#131313">N</text>
+    <text id="library-label-2" x="446.7" y="533.6" font-size="23.25" font-family="Arial" font-weight="bold" fill="#131313">-acyl lipids</text>
+    <text id="library-label-3" x="461.214" y="560.8" font-size="23.15" font-family="Arial" font-weight="bold" fill="#131313">library</text>
+  </g>
+  <g id="mouse-1" transform="translate(264.5 255.5)">
+    <path id="mouse-1-tail" d="M28 -1 C40 -3 65 1 49 10 M29 -1 C38 -3 53 0 54 4" fill="none" stroke="#414143" stroke-width="1.02" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-1-body" d="M0 0 Q1 -3 4 -8 Q7 -12 14 -12 C23 -17 29 -12 32 -2 Q33 1 29 1 Q26 1 23 3 L20 3 L18 5 L12 5 L16 2 Q11 0 10 3 L6 3 L9 1 L4 0 Q1 2 0 0Z" fill="#414143" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-1-ear" d="M6 -9 C5 -16 11 -15 10 -9 Q9 -6 6 -9Z" fill="#3D3E40" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="mouse-1-eye" cx="4.5" cy="-4.4" rx="0.67" ry="0.63" fill="#CAC9C8"/>
+  </g>
+  <g id="mouse-2" transform="translate(330.5 254.5)">
+    <path id="mouse-2-tail" d="M28 -1 C40 -3 65 1 49 10 M29 -1 C38 -3 53 0 54 4" fill="none" stroke="#414143" stroke-width="1.02" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-2-body" d="M0 0 Q1 -3 4 -8 Q7 -12 14 -12 C23 -17 29 -12 32 -2 Q33 1 29 1 Q26 1 23 3 L20 3 L18 5 L12 5 L16 2 Q11 0 10 3 L6 3 L9 1 L4 0 Q1 2 0 0Z" fill="#414143" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-2-ear" d="M6 -9 C5 -16 11 -15 10 -9 Q9 -6 6 -9Z" fill="#3D3E40" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="mouse-2-eye" cx="4.5" cy="-4.4" rx="0.67" ry="0.63" fill="#CAC9C8"/>
+  </g>
+  <g id="mouse-3" transform="translate(154.7 404.6)">
+    <path id="mouse-3-tail" d="M28 -1 C40 -3 65 1 49 10 M29 -1 C38 -3 53 0 54 4" fill="none" stroke="#414143" stroke-width="1.02" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-3-body" d="M0 0 Q1 -3 4 -8 Q7 -12 14 -12 C23 -17 29 -12 32 -2 Q33 1 29 1 Q26 1 23 3 L20 3 L18 5 L12 5 L16 2 Q11 0 10 3 L6 3 L9 1 L4 0 Q1 2 0 0Z" fill="#414143" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-3-ear" d="M6 -9 C5 -16 11 -15 10 -9 Q9 -6 6 -9Z" fill="#3D3E40" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="mouse-3-eye" cx="4.5" cy="-4.4" rx="0.67" ry="0.63" fill="#CAC9C8"/>
+  </g>
+  <g id="mouse-4" transform="translate(220.7 403.6)">
+    <path id="mouse-4-tail" d="M28 -1 C40 -3 65 1 49 10 M29 -1 C38 -3 53 0 54 4" fill="none" stroke="#414143" stroke-width="1.02" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-4-body" d="M0 0 Q1 -3 4 -8 Q7 -12 14 -12 C23 -17 29 -12 32 -2 Q33 1 29 1 Q26 1 23 3 L20 3 L18 5 L12 5 L16 2 Q11 0 10 3 L6 3 L9 1 L4 0 Q1 2 0 0Z" fill="#414143" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-4-ear" d="M6 -9 C5 -16 11 -15 10 -9 Q9 -6 6 -9Z" fill="#3D3E40" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="mouse-4-eye" cx="4.5" cy="-4.4" rx="0.67" ry="0.63" fill="#CAC9C8"/>
+  </g>
+  <g id="mouse-5" transform="translate(189.5 567.5)">
+    <path id="mouse-5-tail" d="M28 -1 C40 -3 65 1 49 10 M29 -1 C38 -3 53 0 54 4" fill="none" stroke="#414143" stroke-width="1.02" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-5-body" d="M0 0 Q1 -3 4 -8 Q7 -12 14 -12 C23 -17 29 -12 32 -2 Q33 1 29 1 Q26 1 23 3 L20 3 L18 5 L12 5 L16 2 Q11 0 10 3 L6 3 L9 1 L4 0 Q1 2 0 0Z" fill="#414143" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-5-ear" d="M6 -9 C5 -16 11 -15 10 -9 Q9 -6 6 -9Z" fill="#3D3E40" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="mouse-5-eye" cx="4.5" cy="-4.4" rx="0.67" ry="0.63" fill="#CAC9C8"/>
+  </g>
+  <g id="mouse-6" transform="translate(156 600.5)">
+    <path id="mouse-6-tail" d="M28 -1 C40 -3 65 1 49 10 M29 -1 C38 -3 53 0 54 4" fill="none" stroke="#414143" stroke-width="1.02" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-6-body" d="M0 0 Q1 -3 4 -8 Q7 -12 14 -12 C23 -17 29 -12 32 -2 Q33 1 29 1 Q26 1 23 3 L20 3 L18 5 L12 5 L16 2 Q11 0 10 3 L6 3 L9 1 L4 0 Q1 2 0 0Z" fill="#414143" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-6-ear" d="M6 -9 C5 -16 11 -15 10 -9 Q9 -6 6 -9Z" fill="#3D3E40" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="mouse-6-eye" cx="4.5" cy="-4.4" rx="0.67" ry="0.63" fill="#CAC9C8"/>
+  </g>
+  <g id="mouse-7" transform="translate(222 599.7)">
+    <path id="mouse-7-tail" d="M28 -1 C40 -3 65 1 49 10 M29 -1 C38 -3 53 0 54 4" fill="none" stroke="#414143" stroke-width="1.02" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-7-body" d="M0 0 Q1 -3 4 -8 Q7 -12 14 -12 C23 -17 29 -12 32 -2 Q33 1 29 1 Q26 1 23 3 L20 3 L18 5 L12 5 L16 2 Q11 0 10 3 L6 3 L9 1 L4 0 Q1 2 0 0Z" fill="#414143" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="mouse-7-ear" d="M6 -9 C5 -16 11 -15 10 -9 Q9 -6 6 -9Z" fill="#3D3E40" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="mouse-7-eye" cx="4.5" cy="-4.4" rx="0.67" ry="0.63" fill="#CAC9C8"/>
+  </g>
+  <g id="pills">
+    <g id="pills-tube-1" transform="translate(290.4 279.4) rotate(-36)">
+      <rect id="pills-tube-1-tube" x="-17" y="-5.1" width="34" height="10.2" fill="#969696" stroke="#414143" stroke-width="0.46" rx="4.6" ry="4.6"/>
+      <rect id="pills-tube-1-label" x="-7.3" y="-5.6" width="12.4" height="11.2" fill="#EDEEEF" stroke="#414143" stroke-width="0.4" rx="3.8" ry="3.8"/>
+      <ellipse id="pills-tube-1-cap" cx="4" cy="-0.5" rx="2.2" ry="5.1" fill="#DADBDB" stroke="#414143" stroke-width="0.45"/>
+      <ellipse id="pills-tube-1-top" cx="0" cy="-4.1" rx="6.7" ry="4.2" fill="#F3F4F5" stroke="#414143" stroke-width="0.4"/>
+    </g>
+    <g id="pills-tube-2" transform="translate(287.9 288.9) rotate(17)">
+      <rect id="pills-tube-2-tube" x="-17" y="-5.1" width="34" height="10.2" fill="#969696" stroke="#414143" stroke-width="0.46" rx="4.6" ry="4.6"/>
+      <rect id="pills-tube-2-label" x="-7.3" y="-5.6" width="12.4" height="11.2" fill="#EDEEEF" stroke="#414143" stroke-width="0.4" rx="3.8" ry="3.8"/>
+      <ellipse id="pills-tube-2-cap" cx="4" cy="-0.5" rx="2.2" ry="5.1" fill="#DADBDB" stroke="#414143" stroke-width="0.45"/>
+      <ellipse id="pills-tube-2-top" cx="0" cy="-4.1" rx="6.7" ry="4.2" fill="#F3F4F5" stroke="#414143" stroke-width="0.4"/>
+    </g>
+  </g>
+  <g id="diet-1" transform="translate(180 435.3)">
+    <path id="diet-1-bowl" d="M-18 -6 L-21 4 Q0 13 21 4 L18 -6Z" fill="#D4D4D5" stroke="#414143" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="diet-1-top" cx="0" cy="-6" rx="18.2" ry="2.8" fill="#A2A3A4" stroke="#414143" stroke-width="0.65"/>
+    <text id="diet-1-label" x="-5.549" y="4.3" font-size="5.4" font-family="Arial" font-weight="bold" fill="#414143">HFD</text>
+  </g>
+  <g id="diet-2" transform="translate(245 435.3)">
+    <path id="diet-2-bowl" d="M-18 -6 L-21 4 Q0 13 21 4 L18 -6Z" fill="#D4D4D5" stroke="#414143" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="diet-2-top" cx="0" cy="-6" rx="18.2" ry="2.8" fill="#A2A3A4" stroke="#414143" stroke-width="0.65"/>
+    <text id="diet-2-label" x="-3.9" y="4.3" font-size="5.4" font-family="Arial" font-weight="bold" fill="#414143">NC</text>
+  </g>
+  <g id="person-1" transform="translate(638.6 219.5)">
+    <path id="person-1-body" d="M11 10 L16 10 Q17 12 22.5 14.2 C26 15 24 22 25 26 L27 40 L29 46 L27 45 Q28 50 25 47 L23 44 L23 39 L20 27 L19 33 L21 47 Q21 57 18.8 65 L18 76 L22 81 Q19 85 15 81 L12 79 L13 76 Q12 60 13.6 53 L12.7 45 L10.8 55 L8.6 72 L9.6 79 Q14 82 12 85 Q7 86 7 82 L5.4 77 Q3 71 6.4 60 L5.6 49 Q5 42 7 34 L6 26 Q4 31 4 42 Q6 47 3.6 51 Q0 51 1 44 L1 40 Q-1 30 1.3 25 L1.4 17 Q1.4 14 9 13Z" fill="#3D3D3F" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="person-1-head" cx="13.7" cy="6.4" rx="4.5" ry="6.5" fill="#48494A"/>
+    <path id="person-1-leg" d="M11 44 L9 55 L8 69" fill="none" stroke="#4D4D4E" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="person-2" transform="translate(737.3 370.5)">
+    <path id="person-2-body" d="M11 10 L16 10 Q17 12 22.5 14.2 C26 15 24 22 25 26 L27 40 L29 46 L27 45 Q28 50 25 47 L23 44 L23 39 L20 27 L19 33 L21 47 Q21 57 18.8 65 L18 76 L22 81 Q19 85 15 81 L12 79 L13 76 Q12 60 13.6 53 L12.7 45 L10.8 55 L8.6 72 L9.6 79 Q14 82 12 85 Q7 86 7 82 L5.4 77 Q3 71 6.4 60 L5.6 49 Q5 42 7 34 L6 26 Q4 31 4 42 Q6 47 3.6 51 Q0 51 1 44 L1 40 Q-1 30 1.3 25 L1.4 17 Q1.4 14 9 13Z" fill="#3D3D3F" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="person-2-head" cx="13.7" cy="6.4" rx="4.5" ry="6.5" fill="#48494A"/>
+    <path id="person-2-leg" d="M11 44 L9 55 L8 69" fill="none" stroke="#4D4D4E" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="person-3" transform="translate(738.3 555.3)">
+    <path id="person-3-body" d="M11 10 L16 10 Q17 12 22.5 14.2 C26 15 24 22 25 26 L27 40 L29 46 L27 45 Q28 50 25 47 L23 44 L23 39 L20 27 L19 33 L21 47 Q21 57 18.8 65 L18 76 L22 81 Q19 85 15 81 L12 79 L13 76 Q12 60 13.6 53 L12.7 45 L10.8 55 L8.6 72 L9.6 79 Q14 82 12 85 Q7 86 7 82 L5.4 77 Q3 71 6.4 60 L5.6 49 Q5 42 7 34 L6 26 Q4 31 4 42 Q6 47 3.6 51 Q0 51 1 44 L1 40 Q-1 30 1.3 25 L1.4 17 Q1.4 14 9 13Z" fill="#3D3D3F" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="person-3-head" cx="13.7" cy="6.4" rx="4.5" ry="6.5" fill="#48494A"/>
+    <path id="person-3-leg" d="M11 44 L9 55 L8 69" fill="none" stroke="#4D4D4E" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="pen" transform="translate(704 246.5) rotate(-45)">
+    <rect id="pen-barrel" x="-13.8" y="-2.74" width="31" height="5.48" fill="#090909" rx="0.9" ry="0.9"/>
+    <rect id="pen-ring" x="9" y="-2.8" width="1.6" height="5.6" fill="#F4F4F4"/>
+    <rect id="pen-button" x="12" y="-1.7" width="3.8" height="3.4" fill="#EBE9E6"/>
+    <rect id="pen-tip" x="-17" y="-1.4" width="4.5" height="2.8" fill="#131313"/>
+  </g>
+  <g id="urine-1" transform="translate(696.8 279.5)">
+    <path id="urine-1-container" d="M-8.5 3 H8.5 L7.4 25 H-7.4Z" fill="#F3F4F7" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect id="urine-1-cap" x="-9.6" y="0" width="19.2" height="4.25" fill="#626675"/>
+    <path id="urine-1-fluid" d="M-6.8 9 C-2.1 9 1 18 6.8 13 L6.3 23.7 L-6.2 23.7Z" fill="#FFEB00" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="urine-2" transform="translate(293.6 757.1)">
+    <path id="urine-2-container" d="M-8.5 3 H8.5 L7.4 25 H-7.4Z" fill="#F3F4F7" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect id="urine-2-cap" x="-9.6" y="0" width="19.2" height="4.25" fill="#626675"/>
+    <path id="urine-2-fluid" d="M-6.8 9 C-2.1 9 1 18 6.8 13 L6.3 23.7 L-6.2 23.7Z" fill="#FFEB00" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="swab">
+    <path id="swab-shaft" d="M786 402 L820.5 369" fill="none" stroke="#91898A" stroke-width="0.76" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="swab-tip" d="M781.7 406.6 L787.2 401.7" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="skull" transform="translate(803 443)">
+    <path id="skull-bones" d="M-11 -9 C-17 -9 -14 -14 -12 -12 C-11 -17 -7 -12 -9 -10 L10 9 Q16 9 14 12 Q11 12 11 14 Q7 16 8 11Z M-10 9 Q-16 8 -14 12 Q-11 12 -11 14 Q-8 16 -8 11 L11 -9 Q17 -9 14 -12 Q12 -12 11 -14 Q7 -15 9 -10Z" fill="#494849" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="skull-head" d="M-6 5 C-14 -1 -8 -11 0 -10 C8 -11 14 -2 6 6 L4 10 H-4Z" fill="#333437" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="skull-orbit-0" cx="-3.8" cy="0" rx="2" ry="2.4" fill="#F5F5F5"/>
+    <ellipse id="skull-orbit-1" cx="3.8" cy="0" rx="2" ry="2.4" fill="#F5F5F5"/>
+    <path id="skull-nose" d="M0 1.2 -1.6 4 1.6 4 Z" fill="#F5F5F5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="memory">
+    <path id="memory-head" d="M804 583.7 L789 583.7 L789 580 Q778 582 781 575 L781 570 Q776 571 781 565 Q781 553 795 552 Q810 557 804 571 Q802 578 804 583.7Z" fill="#414143" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="memory-dots">
+      <ellipse id="memory-dots-fragment-0" cx="825.03" cy="561.488" rx="0.896" ry="0.354" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-1" cx="793.312" cy="556.889" rx="1.019" ry="1.014" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-2" cx="798.326" cy="569.266" rx="0.721" ry="0.562" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-3" cx="790.808" cy="562.59" rx="0.7" ry="1.092" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-4" cx="803.457" cy="556.28" rx="0.611" ry="1.105" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-5" cx="805.222" cy="548.124" rx="0.838" ry="0.881" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-6" cx="811.517" cy="566.666" rx="0.554" ry="0.492" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-7" cx="802.385" cy="556.549" rx="0.478" ry="0.901" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-8" cx="813.955" cy="554.24" rx="0.997" ry="0.998" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-9" cx="816.525" cy="570.009" rx="0.469" ry="0.713" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-10" cx="810.134" cy="561.163" rx="0.851" ry="1.004" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-11" cx="814.02" cy="564.191" rx="0.811" ry="0.809" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-12" cx="816.272" cy="567.958" rx="0.421" ry="1.077" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-13" cx="794.661" cy="549.121" rx="1.051" ry="0.526" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-14" cx="809.54" cy="569.554" rx="1.029" ry="1.076" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-15" cx="808.977" cy="548.567" rx="0.617" ry="0.962" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-16" cx="789.827" cy="549.116" rx="0.922" ry="0.728" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-17" cx="797.743" cy="553.964" rx="0.558" ry="0.944" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-18" cx="802.932" cy="556.761" rx="0.498" ry="0.671" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-19" cx="791.715" cy="555.4" rx="0.628" ry="1.087" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-20" cx="792.432" cy="565.124" rx="1.063" ry="0.598" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-21" cx="794.724" cy="557.996" rx="0.994" ry="0.99" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-22" cx="805.434" cy="570.029" rx="0.526" ry="1.002" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-23" cx="791.713" cy="559.221" rx="1.088" ry="0.722" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-24" cx="783.18" cy="553.65" rx="0.565" ry="0.698" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-25" cx="815.435" cy="554.377" rx="0.999" ry="0.83" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-26" cx="820.806" cy="555.907" rx="1.024" ry="0.725" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-27" cx="806.195" cy="567.127" rx="0.718" ry="0.826" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-28" cx="790.617" cy="561.204" rx="0.545" ry="0.742" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-29" cx="797.201" cy="548.625" rx="0.367" ry="0.543" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-30" cx="796.79" cy="550.275" rx="0.564" ry="0.803" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-31" cx="819.795" cy="561.662" rx="1.062" ry="0.62" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-32" cx="814.674" cy="568.609" rx="0.806" ry="0.602" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-33" cx="804.025" cy="559.747" rx="0.416" ry="0.968" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-34" cx="785.747" cy="565.607" rx="1.086" ry="0.923" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-35" cx="799.217" cy="562.726" rx="1.04" ry="0.474" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-36" cx="813.451" cy="566.024" rx="0.549" ry="0.56" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-37" cx="806.4" cy="561.843" rx="0.361" ry="1.073" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-38" cx="816.329" cy="564.232" rx="0.834" ry="0.789" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-39" cx="819.739" cy="549.173" rx="0.806" ry="0.68" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-40" cx="795.064" cy="552.665" rx="0.476" ry="0.721" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-41" cx="792.67" cy="558.699" rx="0.689" ry="0.634" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-42" cx="823.892" cy="565.477" rx="0.749" ry="0.788" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-43" cx="814.993" cy="562.947" rx="0.374" ry="1.034" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-44" cx="793.953" cy="551.191" rx="0.876" ry="0.686" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-45" cx="781.218" cy="557.299" rx="0.425" ry="0.871" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-46" cx="795.348" cy="562.202" rx="0.47" ry="0.797" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-47" cx="821.956" cy="565.324" rx="0.662" ry="0.58" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-48" cx="790.5" cy="562.6" rx="0.682" ry="0.581" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-49" cx="794.302" cy="563.014" rx="0.919" ry="0.804" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-50" cx="795.794" cy="565.375" rx="0.602" ry="1.106" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-51" cx="792.971" cy="547.226" rx="1.026" ry="0.912" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-52" cx="794.106" cy="553.705" rx="0.806" ry="0.429" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-53" cx="785.039" cy="561.033" rx="0.73" ry="0.734" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-54" cx="794.161" cy="550.118" rx="0.773" ry="0.787" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-55" cx="790.859" cy="565.603" rx="0.34" ry="0.822" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-56" cx="807.07" cy="570.261" rx="0.394" ry="0.77" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-57" cx="799.226" cy="568.157" rx="0.99" ry="0.915" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-58" cx="812.963" cy="549.928" rx="1.017" ry="1.12" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-59" cx="811.562" cy="554.327" rx="0.435" ry="0.6" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-60" cx="793.633" cy="556.818" rx="1.105" ry="0.748" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-61" cx="812.071" cy="557.949" rx="0.352" ry="0.745" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-62" cx="808.793" cy="552.103" rx="1.085" ry="0.434" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-63" cx="824.881" cy="553.194" rx="0.897" ry="0.861" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-64" cx="797.796" cy="552.88" rx="0.348" ry="0.87" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-65" cx="802.723" cy="550.581" rx="0.622" ry="0.408" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-66" cx="822.409" cy="564.076" rx="0.65" ry="0.909" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-67" cx="806.923" cy="557.422" rx="0.355" ry="1.069" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-68" cx="806.142" cy="565.14" rx="0.727" ry="0.925" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-69" cx="784.974" cy="553.333" rx="1.091" ry="0.398" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-70" cx="798.028" cy="552.644" rx="0.927" ry="0.925" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-71" cx="818.964" cy="554.845" rx="0.535" ry="0.976" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-72" cx="823.475" cy="558.321" rx="0.831" ry="0.771" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-73" cx="795.154" cy="548.364" rx="0.844" ry="0.541" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-74" cx="788.118" cy="560.089" rx="0.532" ry="0.853" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-75" cx="788.887" cy="549.434" rx="0.702" ry="0.878" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-76" cx="820.451" cy="552.119" rx="0.885" ry="0.777" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-77" cx="810.387" cy="561.106" rx="0.681" ry="0.728" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-78" cx="820.292" cy="561.448" rx="0.387" ry="0.578" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-79" cx="798.801" cy="566.427" rx="0.384" ry="0.441" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-80" cx="809.984" cy="552.073" rx="0.76" ry="0.537" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-81" cx="811.425" cy="564.472" rx="0.378" ry="0.471" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-82" cx="806.966" cy="563.124" rx="0.895" ry="1.017" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-83" cx="799.906" cy="564.429" rx="0.492" ry="0.736" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-84" cx="801.57" cy="571.695" rx="0.502" ry="0.669" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-85" cx="809.555" cy="560.142" rx="0.855" ry="0.399" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-86" cx="802.222" cy="560.382" rx="0.512" ry="1.065" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-87" cx="813.289" cy="556.399" rx="0.99" ry="1.093" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-88" cx="788.616" cy="558.867" rx="1.011" ry="0.467" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-89" cx="811.57" cy="568.226" rx="0.71" ry="0.724" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-90" cx="823.591" cy="555.913" rx="0.348" ry="0.929" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-91" cx="805.096" cy="563.337" rx="0.595" ry="0.756" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-92" cx="794.676" cy="566.798" rx="1.022" ry="0.621" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-93" cx="818.004" cy="554.951" rx="1.009" ry="0.719" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-94" cx="794.183" cy="562.853" rx="0.624" ry="1.06" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-95" cx="795.432" cy="570.361" rx="0.896" ry="0.37" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-96" cx="794.51" cy="554.037" rx="0.36" ry="0.98" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-97" cx="800.876" cy="560.656" rx="0.585" ry="0.588" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-98" cx="803.845" cy="564.675" rx="0.726" ry="0.947" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-99" cx="798.884" cy="566.116" rx="1.093" ry="0.77" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-100" cx="808.092" cy="565.762" rx="0.845" ry="0.656" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-101" cx="785.437" cy="560.098" rx="0.831" ry="0.649" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-102" cx="803.66" cy="561.129" rx="0.452" ry="0.541" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-103" cx="807.189" cy="547.59" rx="0.723" ry="0.367" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-104" cx="809.211" cy="555.945" rx="0.943" ry="0.842" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-105" cx="786.783" cy="553.741" rx="0.724" ry="0.445" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-106" cx="789.8" cy="551.159" rx="0.517" ry="0.374" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-107" cx="809.025" cy="547.169" rx="0.762" ry="0.933" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-108" cx="785.544" cy="565.953" rx="0.938" ry="0.909" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-109" cx="816.47" cy="561.463" rx="0.798" ry="0.537" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-110" cx="795.509" cy="558.707" rx="0.816" ry="1.074" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-111" cx="796.972" cy="552.477" rx="1.01" ry="0.921" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-112" cx="809.24" cy="565.37" rx="0.972" ry="0.468" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-113" cx="797.132" cy="557.517" rx="0.969" ry="0.829" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-114" cx="823.505" cy="560.827" rx="0.727" ry="0.788" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-115" cx="789.853" cy="568.964" rx="1.001" ry="1.072" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-116" cx="796.552" cy="550.982" rx="0.457" ry="0.806" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-117" cx="819.615" cy="553.9" rx="0.696" ry="1.101" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-118" cx="816.888" cy="553.619" rx="0.353" ry="1.009" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-119" cx="792.099" cy="564.763" rx="1.074" ry="1.121" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-120" cx="812.781" cy="557.821" rx="0.76" ry="0.815" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-121" cx="801.252" cy="559.886" rx="1.035" ry="0.928" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-122" cx="790.009" cy="553.931" rx="0.359" ry="0.699" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-123" cx="808.794" cy="548.894" rx="1.022" ry="0.691" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-124" cx="803.491" cy="554.6" rx="0.586" ry="0.436" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-125" cx="809.853" cy="548.391" rx="0.549" ry="0.358" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-126" cx="781.946" cy="556.415" rx="0.638" ry="0.666" fill="#E7E6CD"/>
+      <ellipse id="memory-dots-fragment-127" cx="811.728" cy="563.17" rx="0.911" ry="0.455" fill="#414143"/>
+      <ellipse id="memory-dots-fragment-128" cx="815.412" cy="557.382" rx="1.023" ry="0.891" fill="#414143"/>
+    </g>
+  </g>
+  <g id="virus">
+    <ellipse id="virus-core" cx="799.7" cy="613" rx="13.6" ry="13.6" fill="#FDDE79" stroke="#FCF5CC" stroke-width="1.3"/>
+    <g id="virus-spikes">
+      <ellipse id="virus-spikes-dot-0-0" cx="813.1" cy="613.0" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(10.0 813.1 613.0)"/>
+      <ellipse id="virus-spikes-dot-0-1" cx="812.292" cy="617.583" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(30.0 812.2918811185313 617.583069920564)"/>
+      <ellipse id="virus-spikes-dot-0-2" cx="809.965" cy="621.613" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(50.0 809.9649955377944 621.6133539697996)"/>
+      <ellipse id="virus-spikes-dot-0-3" cx="806.4" cy="624.605" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(70.0 806.4000000000001 624.6047404107114)"/>
+      <ellipse id="virus-spikes-dot-0-4" cx="802.027" cy="626.196" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(90.0 802.0268855807369 626.1964238903636)"/>
+      <ellipse id="virus-spikes-dot-0-5" cx="797.373" cy="626.196" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(110.0 797.3731144192632 626.1964238903636)"/>
+      <ellipse id="virus-spikes-dot-0-6" cx="793.0" cy="624.605" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(130.0 793.0 624.6047404107114)"/>
+      <ellipse id="virus-spikes-dot-0-7" cx="789.435" cy="621.613" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(150.0 789.4350044622057 621.6133539697996)"/>
+      <ellipse id="virus-spikes-dot-0-8" cx="787.108" cy="617.583" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(170.0 787.1081188814688 617.583069920564)"/>
+      <ellipse id="virus-spikes-dot-0-9" cx="786.3" cy="613.0" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(190.0 786.3000000000001 613.0)"/>
+      <ellipse id="virus-spikes-dot-0-10" cx="787.108" cy="608.417" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(210.0 787.1081188814688 608.416930079436)"/>
+      <ellipse id="virus-spikes-dot-0-11" cx="789.435" cy="604.387" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(229.99999999999997 789.4350044622057 604.3866460302004)"/>
+      <ellipse id="virus-spikes-dot-0-12" cx="793.0" cy="601.395" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(249.99999999999997 793.0 601.3952595892886)"/>
+      <ellipse id="virus-spikes-dot-0-13" cx="797.373" cy="599.804" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(270.0 797.3731144192632 599.8035761096364)"/>
+      <ellipse id="virus-spikes-dot-0-14" cx="802.027" cy="599.804" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(290.0 802.0268855807369 599.8035761096364)"/>
+      <ellipse id="virus-spikes-dot-0-15" cx="806.4" cy="601.395" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(309.99999999999994 806.4000000000001 601.3952595892886)"/>
+      <ellipse id="virus-spikes-dot-0-16" cx="809.965" cy="604.387" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(330.0 809.9649955377944 604.3866460302004)"/>
+      <ellipse id="virus-spikes-dot-0-17" cx="812.292" cy="608.417" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(350.0 812.2918811185313 608.416930079436)"/>
+      <ellipse id="virus-spikes-dot-1-0" cx="809.744" cy="614.776" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(20.02857142857143 809.7441545897995 614.7762203062154)"/>
+      <ellipse id="virus-spikes-dot-1-1" cx="807.979" cy="618.958" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(45.74285714285714 807.9787974818512 618.9583145481331)"/>
+      <ellipse id="virus-spikes-dot-1-2" cx="804.574" cy="621.96" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(71.45714285714286 804.5737229998343 621.9602915198606)"/>
+      <ellipse id="virus-spikes-dot-1-3" cx="800.203" cy="623.188" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(97.17142857142858 800.2033479054103 623.1875728653158)"/>
+      <ellipse id="virus-spikes-dot-1-4" cx="795.733" cy="622.397" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(122.88571428571427 795.7332785851628 622.3970804624134)"/>
+      <ellipse id="virus-spikes-dot-1-5" cx="792.049" cy="619.745" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(148.59999999999997 792.0488670897694 619.7453810263013)"/>
+      <ellipse id="virus-spikes-dot-1-6" cx="789.88" cy="615.758" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(174.3142857142857 789.8798563022343 615.7576761512609)"/>
+      <ellipse id="virus-spikes-dot-1-7" cx="789.656" cy="611.224" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(200.0285714285714 789.6558454102006 611.2237796937846)"/>
+      <ellipse id="virus-spikes-dot-1-8" cx="791.421" cy="607.042" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(225.74285714285713 791.4212025181489 607.0416854518669)"/>
+      <ellipse id="virus-spikes-dot-1-9" cx="794.826" cy="604.04" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(251.45714285714288 794.8262770001658 604.0397084801394)"/>
+      <ellipse id="virus-spikes-dot-1-10" cx="799.197" cy="602.812" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(277.1714285714286 799.1966520945898 602.8124271346842)"/>
+      <ellipse id="virus-spikes-dot-1-11" cx="803.667" cy="603.603" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(302.8857142857143 803.6667214148373 603.6029195375866)"/>
+      <ellipse id="virus-spikes-dot-1-12" cx="807.351" cy="606.255" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(328.59999999999997 807.3511329102307 606.2546189736987)"/>
+      <ellipse id="virus-spikes-dot-1-13" cx="809.52" cy="610.242" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(354.31428571428575 809.5201436977658 610.2423238487391)"/>
+      <ellipse id="virus-spikes-dot-2-0" cx="805.347" cy="616.013" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(38.08 805.3466638491838 616.0125051658581)"/>
+      <ellipse id="virus-spikes-dot-2-1" cx="802.498" cy="618.756" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(74.08000000000001 802.497540906566 618.7561936100248)"/>
+      <ellipse id="virus-spikes-dot-2-2" cx="798.58" cy="619.301" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(110.08000000000001 798.5798524225582 619.3012117409869)"/>
+      <ellipse id="virus-spikes-dot-2-3" cx="795.09" cy="617.439" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(146.08 795.0900222407174 617.439381157202)"/>
+      <ellipse id="virus-spikes-dot-2-4" cx="793.361" cy="613.882" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(182.08 793.3610468755414 613.8818578603817)"/>
+      <ellipse id="virus-spikes-dot-2-5" cx="794.053" cy="609.987" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(218.08 794.0533361508163 609.9874948341419)"/>
+      <ellipse id="virus-spikes-dot-2-6" cx="796.902" cy="607.244" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(254.07999999999998 796.9024590934341 607.2438063899752)"/>
+      <ellipse id="virus-spikes-dot-2-7" cx="800.82" cy="606.699" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(290.08 800.8201475774418 606.6987882590131)"/>
+      <ellipse id="virus-spikes-dot-2-8" cx="804.31" cy="608.561" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(326.08 804.3099777592827 608.560618842798)"/>
+      <ellipse id="virus-spikes-dot-2-9" cx="806.039" cy="612.118" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(362.08 806.0389531244587 612.1181421396183)"/>
+      <ellipse id="virus-spikes-dot-3-0" cx="800.001" cy="615.985" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(94.24 800.0010851445537 615.9848530509439)"/>
+      <ellipse id="virus-spikes-dot-3-1" cx="796.954" cy="614.209" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(166.24 796.9542764821373 614.208719307141)"/>
+      <ellipse id="virus-spikes-dot-3-2" cx="797.702" cy="610.762" rx="0.99" ry="1.6" fill="#F68862" transform="rotate(238.24 797.7019643976973 610.7621765637275)"/>
+      <ellipse id="virus-spikes-dot-3-3" cx="801.211" cy="610.408" rx="0.99" ry="1.6" fill="#C50665" transform="rotate(310.24 801.2108696049073 610.4082297484215)"/>
+      <ellipse id="virus-spikes-dot-3-4" cx="802.632" cy="613.636" rx="0.99" ry="1.6" fill="#834A98" transform="rotate(382.23999999999995 802.6318043707046 613.6360213297662)"/>
+    </g>
+  </g>
+  <text id="hiv-label" x="788.331" y="642.1" font-size="12.8" font-family="Arial" font-weight="bold" fill="#131313">HIV</text>
+  <g id="brain" transform="translate(329 701)">
+    <path id="brain-cortex" d="M-14 4 Q-20 -4 -11 -9 C-2 -15 9 -11 14 -6 Q20 4 11 7 L4 9 Q-1 11 -1 20 L-3 20 Q-5 10 -9 9 Q-16 8 -14 4Z" fill="#F1C096" stroke="#BC7756" stroke-width="0.64" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-folds" d="M-10 6 Q-14 -4 -9 -4 Q-6 -7 -10 -8 M-13 0 Q-8 -2 -6 3 L-5 5 M-9 0 L-9 -3 M-5 -10 Q-2 -9 -5 -4 Q-9 -4 -6 -1 M-2 -9 Q3 -7 -1 -5 Q-3 -4 -2 2 M4 -8 Q3 -5 9 -5 L12 -3 M7 -6 L8 -8 M1 -3 Q7 -5 7 1 Q8 4 12 2 M9 -3 Q13 -2 11 0 M0 3 Q-3 -2 2 -1 Q6 -3 4 1 M-12 5 Q-4 3 1 5 L9 5 M-6 7 Q-1 5 -2 12 M5 5 L1 12 M-3 -3 L0 1" fill="none" stroke="#FFFEDE" stroke-width="1.44" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-stem" d="M-2 19 Q-2 10 -4 8 L-10 6 M0 11 L6 7 L10 7 M-2 10 L2 6 L-5 5" fill="none" stroke="#AC6C49" stroke-width="0.64" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="liver" transform="translate(294 737)">
+    <path id="liver-left" d="M-21 17 C-21 3 -26 -12 -10 -12 Q-1 -13 5 -12 Q-2 -6 3 6 L-15 13 Q-15 16 -21 17Z" fill="#AF6652" stroke="#96574B" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="liver-right" d="M5 -12 Q22 -15 19 -10 C14 -6 19 -2 3 3 Q-2 -7 5 -12Z" fill="#AA644F" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="liver-duct" d="M4 9 L1 -6 Q3 -12 5 -12 M-19 5 Q-20 -10 -10 -10" fill="none" stroke="#DF9B7E" stroke-width="0.77" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="intestine" transform="translate(358 749)">
+    <path id="intestine-colon" d="M-15 12 Q-19 6 -17 -17 Q-15 -26 -8 -20 Q3 -14 10 -24 Q15 -31 17 -19 L19 3 Q19 19 6 16 L3 27 L-2 23 L-3 12 Q-10 10 -15 12Z" fill="#FADBCC" stroke="#B38D86" stroke-width="0.56" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="intestine-border" d="M-13 11 Q-17 7 -14 -18 Q5 -10 12 -23 Q18 -7 15 5 Q14 15 5 12 L0 11 V24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.1 1.75"/>
+    <path id="intestine-small" d="M-11 9 Q-14 3 -12 -14 Q-3 -9 10 -14 Q17 13 4 9 L-10 8 M-10 -11 Q-11 -2 -6 -7 T4 -6 C4 -12 12 -13 9 -2 Q4 0 4 -4 Q-3 -3 3 3 C10 7 9 1 11 1 M-10 -4 C-14 6 -4 7 -5 0 C-2 -2 -3 7 4 7 M-7 4 Q-11 3 -8 -1 L-5 -3" fill="none" stroke="#B67E79" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="intestine-lumen" d="M-11 9 Q-14 3 -12 -14 Q-3 -9 10 -14 Q17 13 4 9 L-10 8 M-10 -11 Q-11 -2 -6 -7 T4 -6 C4 -12 12 -13 9 -2 Q4 0 4 -4 Q-3 -3 3 3 C10 7 9 1 11 1 M-10 -4 C-14 6 -4 7 -5 0 C-2 -2 -3 7 4 7 M-7 4 Q-11 3 -8 -1 L-5 -3" fill="none" stroke="#FFFFFF" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="stool">
+    <path id="stool-pile" d="M318 794 C312 793 314 786 318 786 Q315 779 323 779 Q321 772 328 771 C327 784 338 775 337 786 Q345 789 339 794Z" fill="#7E440C" stroke="#131313" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="stool-base" d="M313 794 H343 M318 786 H330 M323 779 L328 780" fill="none" stroke="#131313" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="t-cell-1">
+    <ellipse id="t-cell-1-membrane" cx="467" cy="784.7" rx="25.6" ry="25.6" fill="#FAD4A7" stroke="#653B29" stroke-width="1.34"/>
+    <ellipse id="t-cell-1-nucleus" cx="466.8" cy="784.7" rx="19.2" ry="19.3" fill="#E3AF84"/>
+    <text id="t-cell-1-label" x="456.308" y="787.6" font-size="10.4" font-family="Arial" font-weight="normal" fill="#131313">Treg</text>
+  </g>
+  <g id="t-cell-2">
+    <ellipse id="t-cell-2-membrane" cx="525.8" cy="784.5" rx="25.6" ry="25.6" fill="#F3D5A2" stroke="#653B29" stroke-width="1.34"/>
+    <ellipse id="t-cell-2-nucleus" cx="525.6" cy="784.5" rx="19.2" ry="19.3" fill="#CDAB71"/>
+    <text id="t-cell-2-label" x="516.84" y="787.4" font-size="10.4" font-family="Arial" font-weight="normal" fill="#131313">Th1</text>
+  </g>
+  <g id="t-cell-3">
+    <ellipse id="t-cell-3-membrane" cx="496.3" cy="832" rx="25.6" ry="25.6" fill="#FAD8CA" stroke="#653B29" stroke-width="1.34"/>
+    <ellipse id="t-cell-3-nucleus" cx="496.1" cy="832" rx="19.2" ry="19.3" fill="#F1AD86"/>
+    <text id="t-cell-3-label" x="484.448" y="834.9" font-size="10.4" font-family="Arial" font-weight="normal" fill="#131313">Th17</text>
+  </g>
+  <g id="microbe-1" transform="translate(180.4 622.7) rotate(30)">
+    <path id="microbe-1-body" d="M-11 -1 C-12 -9 -4 -11 -4 -4 C-4 1 1 1 6 0 C12 -1 13 6 7 8 C-4 11 -11 7 -11 -1Z" fill="#163571" stroke="#221F20" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-detail" d="M-8 -4 Q-10 5 7 4" fill="none" stroke="#FBE6BA" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.32 2.15"/>
+    <path id="microbe-1-cilia-0" d="M5.090414157503712 -4.025194189027605 L6.312113555304603 -5.2730043876261625" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-1" d="M8.15127795728554 -2.054968206398753 L10.10758466703407 -2.692008350382366" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-2" d="M9.802711746217218 0.6163986173461158 L12.15536256530935 0.8074821887234117" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-3" d="M9.759167619387474 3.527002689775797 L12.101367848040468 4.620373523606294" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-4" d="M8.028174751911147 6.173574124759309 L9.954936692369822 8.087382103434695" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-5" d="M4.909037536151411 8.098496677841325 L6.087206544827749 10.609030647972137" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-6" d="M0.941083133185145 8.96893375222156 L1.16694308514958 11.749303215410244" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-7" d="M-3.189593092980699 4.6343788700671 L-3.9550954352960668 6.071036319787901" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-8" d="M-6.768759696826606 3.152679609838141 L-8.393262024064992 4.130010288887965" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-9" d="M-9.17754625683981 0.7800352344434676 L-11.380157358481364 1.0218461571209425" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-10" d="M-9.999451693655121 -2.0733024888137153 L-12.39932010013235 -2.7160262603459673" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-11" d="M-9.092361090470689 -4.913965545822801 L-11.274527752183655 -6.43729486502787" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-12" d="M-6.613118653236523 -7.250777487413215 L-8.200267130013287 -9.498518508511312" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-13" d="M-2.990407922560866 -8.679682299613939 L-3.708105823975474 -11.37038381249426" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-1-cilia-14" d="M1.1493715049286637 -4.953609359202775 L1.425220666111543 -6.4892282605556355" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-2" transform="translate(246.7 625.5)">
+    <rect id="microbe-2-body" x="-11" y="-4.5" width="24.2" height="9.1" fill="#234880" stroke="#282127" stroke-width="0.84" rx="4.36" ry="4.36"/>
+    <path id="microbe-2-detail" d="M-10 0 Q-17 1 -18 -2 Q-22 -5 -26 -4 M-14 0 Q-19 -1 -20 2 Q-22 4 -26 3" fill="none" stroke="#131313" stroke-width="1.22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-3" transform="translate(645.8 700.6) rotate(-31)">
+    <rect id="microbe-3-body" x="-10" y="-2.7" width="19.5" height="5.2" fill="#A60962" stroke="#92602E" stroke-width="0.42" rx="2.6" ry="2.6"/>
+    <path id="microbe-3-detail" d="M-9 -1.5 Q-2 -2 8 -1.4" fill="none" stroke="#FFDEB1" stroke-width="0.73" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-3-threads" d="M-8 0 Q-15 -3 -20 0 M-7 2 Q-18 0 -19 3 M-6 -2 Q-13 -6 -18 -4" fill="none" stroke="#8C6934" stroke-width="0.64" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-4" transform="translate(696.6 709.8) rotate(-140) scale(1.02)">
+    <rect id="microbe-4-body" x="-11" y="-4.5" width="24.2" height="9.1" fill="#1A3D72" stroke="#282127" stroke-width="0.84" rx="4.36" ry="4.36"/>
+    <path id="microbe-4-detail" d="M-10 0 Q-17 1 -18 -2 Q-22 -5 -26 -4 M-14 0 Q-19 -1 -20 2 Q-22 4 -26 3" fill="none" stroke="#131313" stroke-width="1.22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-5" transform="translate(628.8 726) rotate(16)">
+    <rect id="microbe-5-body" x="-10" y="-2.7" width="19.5" height="5.2" fill="#FF8208" stroke="#92602E" stroke-width="0.42" rx="2.6" ry="2.6"/>
+    <path id="microbe-5-detail" d="M-9 -1.5 Q-2 -2 8 -1.4" fill="none" stroke="#FFDEB1" stroke-width="0.73" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-6" transform="translate(668.6 727.4) rotate(32)">
+    <path id="microbe-6-body" d="M-11 -1 C-12 -9 -4 -11 -4 -4 C-4 1 1 1 6 0 C12 -1 13 6 7 8 C-4 11 -11 7 -11 -1Z" fill="#88552D" stroke="#221F20" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-detail" d="M-8 -4 Q-10 5 7 4" fill="none" stroke="#FBE6BA" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.32 2.15"/>
+    <path id="microbe-6-cilia-0" d="M5.090414157503712 -4.025194189027605 L6.312113555304603 -5.2730043876261625" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-1" d="M8.15127795728554 -2.054968206398753 L10.10758466703407 -2.692008350382366" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-2" d="M9.802711746217218 0.6163986173461158 L12.15536256530935 0.8074821887234117" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-3" d="M9.759167619387474 3.527002689775797 L12.101367848040468 4.620373523606294" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-4" d="M8.028174751911147 6.173574124759309 L9.954936692369822 8.087382103434695" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-5" d="M4.909037536151411 8.098496677841325 L6.087206544827749 10.609030647972137" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-6" d="M0.941083133185145 8.96893375222156 L1.16694308514958 11.749303215410244" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-7" d="M-3.189593092980699 4.6343788700671 L-3.9550954352960668 6.071036319787901" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-8" d="M-6.768759696826606 3.152679609838141 L-8.393262024064992 4.130010288887965" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-9" d="M-9.17754625683981 0.7800352344434676 L-11.380157358481364 1.0218461571209425" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-10" d="M-9.999451693655121 -2.0733024888137153 L-12.39932010013235 -2.7160262603459673" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-11" d="M-9.092361090470689 -4.913965545822801 L-11.274527752183655 -6.43729486502787" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-12" d="M-6.613118653236523 -7.250777487413215 L-8.200267130013287 -9.498518508511312" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-13" d="M-2.990407922560866 -8.679682299613939 L-3.708105823975474 -11.37038381249426" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-6-cilia-14" d="M1.1493715049286637 -4.953609359202775 L1.425220666111543 -6.4892282605556355" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-7" transform="translate(702.4 742.4) rotate(-151)">
+    <path id="microbe-7-body" d="M-11 -1 C-12 -9 -4 -11 -4 -4 C-4 1 1 1 6 0 C12 -1 13 6 7 8 C-4 11 -11 7 -11 -1Z" fill="#0F6383" stroke="#221F20" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-detail" d="M-8 -4 Q-10 5 7 4" fill="none" stroke="#FBE6BA" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.32 2.15"/>
+    <path id="microbe-7-cilia-0" d="M5.090414157503712 -4.025194189027605 L6.312113555304603 -5.2730043876261625" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-1" d="M8.15127795728554 -2.054968206398753 L10.10758466703407 -2.692008350382366" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-2" d="M9.802711746217218 0.6163986173461158 L12.15536256530935 0.8074821887234117" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-3" d="M9.759167619387474 3.527002689775797 L12.101367848040468 4.620373523606294" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-4" d="M8.028174751911147 6.173574124759309 L9.954936692369822 8.087382103434695" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-5" d="M4.909037536151411 8.098496677841325 L6.087206544827749 10.609030647972137" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-6" d="M0.941083133185145 8.96893375222156 L1.16694308514958 11.749303215410244" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-7" d="M-3.189593092980699 4.6343788700671 L-3.9550954352960668 6.071036319787901" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-8" d="M-6.768759696826606 3.152679609838141 L-8.393262024064992 4.130010288887965" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-9" d="M-9.17754625683981 0.7800352344434676 L-11.380157358481364 1.0218461571209425" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-10" d="M-9.999451693655121 -2.0733024888137153 L-12.39932010013235 -2.7160262603459673" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-11" d="M-9.092361090470689 -4.913965545822801 L-11.274527752183655 -6.43729486502787" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-12" d="M-6.613118653236523 -7.250777487413215 L-8.200267130013287 -9.498518508511312" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-13" d="M-2.990407922560866 -8.679682299613939 L-3.708105823975474 -11.37038381249426" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-7-cilia-14" d="M1.1493715049286637 -4.953609359202775 L1.425220666111543 -6.4892282605556355" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-8" transform="translate(636.6 749.6) rotate(-35) scale(0.75)">
+    <rect id="microbe-8-body" x="-11" y="-4.5" width="24.2" height="9.1" fill="#D00014" stroke="#282127" stroke-width="0.84" rx="4.36" ry="4.36"/>
+    <path id="microbe-8-detail" d="M-10 0 Q-17 1 -18 -2 Q-22 -5 -26 -4 M-14 0 Q-19 -1 -20 2 Q-22 4 -26 3" fill="none" stroke="#131313" stroke-width="1.22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-9" transform="translate(681.3 762.7) rotate(-147)">
+    <rect id="microbe-9-body" x="-10" y="-2.7" width="19.5" height="5.2" fill="#AAA657" stroke="#92602E" stroke-width="0.42" rx="2.6" ry="2.6"/>
+    <path id="microbe-9-detail" d="M-9 -1.5 Q-2 -2 8 -1.4" fill="none" stroke="#FFDEB1" stroke-width="0.73" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-9-threads" d="M-8 0 Q-15 -3 -20 0 M-7 2 Q-18 0 -19 3 M-6 -2 Q-13 -6 -18 -4" fill="none" stroke="#8C6934" stroke-width="0.64" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-10" transform="translate(713.2 773.4) rotate(119)">
+    <rect id="microbe-10-body" x="-11" y="-4.5" width="24.2" height="9.1" fill="#785D4A" stroke="#282127" stroke-width="0.84" rx="4.36" ry="4.36"/>
+    <path id="microbe-10-detail" d="M-10 0 Q-17 1 -18 -2 Q-22 -5 -26 -4 M-14 0 Q-19 -1 -20 2 Q-22 4 -26 3" fill="none" stroke="#131313" stroke-width="1.22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-11" transform="translate(646.3 779.4) rotate(-28) scale(1.08)">
+    <rect id="microbe-11-body" x="-10" y="-2.7" width="19.5" height="5.2" fill="#A4D7E6" stroke="#92602E" stroke-width="0.42" rx="2.6" ry="2.6"/>
+    <path id="microbe-11-detail" d="M-9 -1.5 Q-2 -2 8 -1.4" fill="none" stroke="#E3F7F6" stroke-width="0.73" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="microbe-12" transform="translate(675.2 790.2) rotate(34)">
+    <path id="microbe-12-body" d="M-11 -1 C-12 -9 -4 -11 -4 -4 C-4 1 1 1 6 0 C12 -1 13 6 7 8 C-4 11 -11 7 -11 -1Z" fill="#132E58" stroke="#221F20" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-detail" d="M-8 -4 Q-10 5 7 4" fill="none" stroke="#FBE6BA" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.32 2.15"/>
+    <path id="microbe-12-cilia-0" d="M5.090414157503712 -4.025194189027605 L6.312113555304603 -5.2730043876261625" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-1" d="M8.15127795728554 -2.054968206398753 L10.10758466703407 -2.692008350382366" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-2" d="M9.802711746217218 0.6163986173461158 L12.15536256530935 0.8074821887234117" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-3" d="M9.759167619387474 3.527002689775797 L12.101367848040468 4.620373523606294" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-4" d="M8.028174751911147 6.173574124759309 L9.954936692369822 8.087382103434695" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-5" d="M4.909037536151411 8.098496677841325 L6.087206544827749 10.609030647972137" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-6" d="M0.941083133185145 8.96893375222156 L1.16694308514958 11.749303215410244" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-7" d="M-3.189593092980699 4.6343788700671 L-3.9550954352960668 6.071036319787901" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-8" d="M-6.768759696826606 3.152679609838141 L-8.393262024064992 4.130010288887965" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-9" d="M-9.17754625683981 0.7800352344434676 L-11.380157358481364 1.0218461571209425" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-10" d="M-9.999451693655121 -2.0733024888137153 L-12.39932010013235 -2.7160262603459673" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-11" d="M-9.092361090470689 -4.913965545822801 L-11.274527752183655 -6.43729486502787" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-12" d="M-6.613118653236523 -7.250777487413215 L-8.200267130013287 -9.498518508511312" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-13" d="M-2.990407922560866 -8.679682299613939 L-3.708105823975474 -11.37038381249426" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="microbe-12-cilia-14" d="M1.1493715049286637 -4.953609359202775 L1.425220666111543 -6.4892282605556355" fill="none" stroke="#131313" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,330 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="996" viewBox="0 0 996 996">
+  <title>Recycling of modified H2A-H2B provides short-term memory of chromatin states.</title>
+  <desc>Valentin Flury, Nazaret Reverón-Gómez, Nicolas Alcaraz, Kathleen R. Stewart-Morgan, Alice Wenger, Robert J. Klose, Anja Groth. [Graphical abstract · Recycling of modified H2A-H2B provides short-term memory of chromatin states](https://doi.org/10.1016/j.cell.2023.01.007). Cell 186(5), 1050–1065.e19 (2023). © 2023 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。 统一复制前后时间轴与组蛋白色码。保留未决步骤的问号，不补造机制。核小体为分层矢量绘制。旗标、问号和标记颜色按原图保留。峰形不提供可读回的测序信号。</desc>
+  <defs>
+    <linearGradient id="polymerase-grey" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#F9F9F9"/>
+      <stop offset="50.0%" stop-color="#C9C9CB"/>
+      <stop offset="100.0%" stop-color="#E4E3E3"/>
+    </linearGradient>
+    <linearGradient id="polymerase-tip" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#F0C033"/>
+      <stop offset="50.0%" stop-color="#D3D2D4"/>
+      <stop offset="100.0%" stop-color="#B5B5B6"/>
+    </linearGradient>
+    <linearGradient id="inherited" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#FDF784"/>
+      <stop offset="50.0%" stop-color="#F5DB58"/>
+      <stop offset="100.0%" stop-color="#D3831C"/>
+    </linearGradient>
+    <linearGradient id="opposite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#D77A19"/>
+      <stop offset="50.0%" stop-color="#F8D953"/>
+      <stop offset="100.0%" stop-color="#FFFF8D"/>
+    </linearGradient>
+    <linearGradient id="new-histones" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#84BAD7"/>
+      <stop offset="50.0%" stop-color="#397D83"/>
+      <stop offset="100.0%" stop-color="#2B7156"/>
+    </linearGradient>
+    <linearGradient id="light-complex" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#8D9095"/>
+      <stop offset="50.0%" stop-color="#D7DBDE"/>
+      <stop offset="100.0%" stop-color="#A3A8AC"/>
+    </linearGradient>
+    <linearGradient id="dark-complex" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#3E3D3E"/>
+      <stop offset="50.0%" stop-color="#94938F"/>
+      <stop offset="100.0%" stop-color="#393533"/>
+    </linearGradient>
+    <radialGradient id="parental-tetramer" cx="50%" cy="50%" r="50%">
+      <stop offset="0.0%" stop-color="#4C4847"/>
+      <stop offset="50.0%" stop-color="#C1BEBB"/>
+      <stop offset="100.0%" stop-color="#494646"/>
+    </radialGradient>
+    <linearGradient id="left-teal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#8DBAD2"/>
+      <stop offset="100.0%" stop-color="#367857"/>
+    </linearGradient>
+    <linearGradient id="left-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#FFFB83"/>
+      <stop offset="50.0%" stop-color="#EFBE45"/>
+      <stop offset="100.0%" stop-color="#DA8223"/>
+    </linearGradient>
+    <linearGradient id="bright-dimer" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#C87824"/>
+      <stop offset="50.0%" stop-color="#F8DB55"/>
+      <stop offset="100.0%" stop-color="#FDF785"/>
+    </linearGradient>
+    <radialGradient id="histone-key" cx="50%" cy="50%" r="50%">
+      <stop offset="0.0%" stop-color="#FFFFFF"/>
+      <stop offset="50.0%" stop-color="#969390"/>
+      <stop offset="100.0%" stop-color="#42403F"/>
+    </radialGradient>
+  </defs>
+  <rect id="sheet" x="0" y="0" width="996" height="996" fill="#FFFFFF"/>
+  <text id="phase-0" x="24.071" y="56" font-size="33.2" font-family="Arial" font-weight="normal" fill="#1A1716">Parental</text>
+  <text id="chromatin-0" x="12.716" y="95.5" font-size="33.2" font-family="Arial" font-weight="normal" fill="#1A1716">chromatin</text>
+  <text id="assay-0" x="27.282" y="125.9" font-size="25.2" font-family="Arial" font-weight="normal" fill="#1A1716">(ChIP-Seq)</text>
+  <text id="phase-1" x="452.304" y="56" font-size="33.2" font-family="Arial" font-weight="normal" fill="#1A1716">Nascent</text>
+  <text id="chromatin-1" x="439.916" y="95.7" font-size="33.2" font-family="Arial" font-weight="normal" fill="#1A1716">chromatin</text>
+  <text id="assay-1" x="409.179" y="125.8" font-size="25.2" font-family="Arial" font-weight="normal" fill="#1A1716">(SCAR/ChOR-Seq)</text>
+  <text id="phase-2" x="815.136" y="56" font-size="33.2" font-family="Arial" font-weight="normal" fill="#1A1716">Mature</text>
+  <text id="chromatin-2" x="792.816" y="98.2" font-size="33.2" font-family="Arial" font-weight="normal" fill="#1A1716">chromatin</text>
+  <text id="assay-2" x="762.779" y="128.2" font-size="25.2" font-family="Arial" font-weight="normal" fill="#1A1716">(SCAR/ChOR-Seq)</text>
+  <g id="parental" transform="translate(34 283)">
+    <path id="parental-profile" d="M4 0 C5 -29 10 -77 21 -75 Q37 -72 44 -52 Q48 -53 50 -77 C58 -61 62 -49 65 -52 C72 -56 70 -98 83 -89 C89 -69 94 -47 104 -13 Q107 -3 115 0Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.43" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect id="parental-baseline" x="0" y="-2.1" width="120.8" height="4.08" fill="#6C6B6A"/>
+  </g>
+  <g id="nascent" transform="translate(445.6 283)">
+    <path id="nascent-profile" d="M4 0 C19 -3 15 -39 40 -30 L50 -36 C56 -29 66 -26 71 -35 Q76 -49 83 -44 C91 -31 99 -5 110 0Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.43" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect id="nascent-baseline" x="0" y="-2.1" width="120.8" height="4.08" fill="#C7030F"/>
+  </g>
+  <g id="mature" transform="translate(832.6 283)">
+    <path id="mature-profile" d="M4 0 C5 -29 10 -77 21 -75 Q37 -72 44 -52 Q48 -53 50 -77 C58 -61 62 -49 65 -52 C72 -56 70 -98 83 -89 C89 -69 94 -47 104 -13 Q107 -3 115 0Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.43" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect id="mature-baseline" x="0" y="-2.1" width="120.8" height="4.08" fill="#C7030F"/>
+  </g>
+  <text id="parental-mark-1" x="10.196" y="317" font-size="29.05" font-family="Arial" font-weight="bold" fill="#CD5F22">H2AK119ub1</text>
+  <text id="parental-mark-2" x="10.196" y="351.7" font-size="29.05" font-family="Arial" font-weight="bold" fill="#CD5F22">H2BK120ub1</text>
+  <text id="parental-mark-3" x="57.835" y="386.5" font-size="29.05" font-family="Arial" font-weight="bold" fill="#CD5F22">H2A.Z</text>
+  <text id="replication-label-1" x="218.25" y="207.1" font-size="33.5" font-family="Arial" font-weight="bold" font-style="italic" fill="#1A1716">Chromatin</text>
+  <text id="replication-label-2" x="217.301" y="246.9" font-size="33.5" font-family="Arial" font-weight="bold" font-style="italic" fill="#1A1716">replication</text>
+  <path id="to-replication" d="M222.7 283.8 329.7 280.9 359.7 281.1 359.7 269.1 384.6 283.8 359.7 298.4 359.7 286.3 329.7 286.6 Z" fill="#080808" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="restoration-label-1" x="651.971" y="207.1" font-size="33.5" font-family="Arial" font-weight="bold" font-style="italic" fill="#1A1716">Rapid</text>
+  <text id="restoration-label-2" x="611.012" y="246.9" font-size="33.5" font-family="Arial" font-weight="bold" font-style="italic" fill="#1A1716">restoration</text>
+  <path id="to-restoration" d="M619.2 283.8 726.2 280.9 756.2 281.1 756.2 269.1 781.1 283.8 756.2 298.4 756.2 286.3 726.2 286.6 Z" fill="#080808" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="time-window" x="636.836" y="329.1" font-size="25.4" font-family="Arial" font-weight="normal" fill="#1A1716">(&lt; 2 hours)</text>
+  <text id="mechanism-1" x="219.6" y="406.8" font-size="33.4" font-family="Arial" font-weight="bold" font-style="italic" fill="#1A1716">Symmetric</text>
+  <text id="mechanism-2" x="232.622" y="446.6" font-size="33.4" font-family="Arial" font-weight="bold" font-style="italic" fill="#1A1716">H2A-H2B</text>
+  <text id="mechanism-3" x="231.668" y="486.4" font-size="33.4" font-family="Arial" font-weight="bold" font-style="italic" fill="#1A1716">recycling</text>
+  <text id="enzyme" x="222.88" y="543.3" font-size="33.2" font-family="Arial" font-weight="normal" fill="#1A1716">POLA1</text>
+  <text id="unknown" x="258.44" y="711.3" font-size="33.3" font-family="Arial" font-weight="normal" fill="#000000">?</text>
+  <text id="crosstalk-1" x="571.4" y="582.4" font-size="33.319" font-family="Arial" font-weight="normal" font-style="italic" fill="#1A1716">Inter- and Intra-nucleosomal</text>
+  <text id="interplay-0" x="588.6" y="622.3" font-size="33.1" font-family="Arial" font-weight="bold" font-style="italic" fill="#1A1716">crosstalk</text>
+  <text id="interplay-1" x="743.158" y="622.3" font-size="33.1" font-family="Arial" font-weight="normal" font-style="italic" fill="#1A1716">to</text>
+  <text id="interplay-2" x="779.959" y="622.3" font-size="33.1" font-family="Arial" font-weight="bold" font-style="italic" fill="#46969E">new</text>
+  <text id="interplay-3" x="853.529" y="622.3" font-size="33.1" font-family="Arial" font-weight="normal" font-style="italic" fill="#1A1716">histones</text>
+  <text id="new-a" x="780.139" y="676" font-size="29.1" font-family="Arial" font-weight="normal" fill="#46969E">H2AK119ub1</text>
+  <text id="new-b" x="619.157" y="702.6" font-size="29.2" font-family="Arial" font-weight="normal" fill="#46969E">H3K27me3</text>
+  <text id="old-a-1" x="630.9" y="917.7" font-size="29.2" font-family="Arial" font-weight="normal" fill="#CD5F22">Parental</text>
+  <text id="old-a-2" x="630.9" y="950.7" font-size="29.2" font-family="Arial" font-weight="normal" fill="#CD5F22">H2AK119ub1</text>
+  <text id="ptm-label" x="67.3" y="873.5" font-size="29.1" font-family="Arial" font-weight="normal" fill="#1A1716">PTM</text>
+  <text id="key-name-0-0" x="67.3" y="909.6" font-size="29.2" font-family="Arial" font-weight="normal" fill="#1A1716">H2A-H2B (</text>
+  <text id="key-name-0-1" x="208.467" y="909.6" font-size="29.2" font-family="Arial" font-weight="normal" fill="#E49E27">parental</text>
+  <text id="key-name-0-2" x="313.989" y="909.6" font-size="29.2" font-family="Arial" font-weight="normal" fill="#E49E27">/</text>
+  <text id="key-name-0-3" x="322.101" y="909.6" font-size="29.2" font-family="Arial" font-weight="normal" fill="#348E87">new</text>
+  <text id="key-name-0-4" x="375.668" y="909.6" font-size="29.2" font-family="Arial" font-weight="normal" fill="#1A1716">)</text>
+  <text id="key-name-1-0" x="67.3" y="950.7" font-size="29.2" font-family="Arial" font-weight="normal" fill="#1A1716">H3-H4 (</text>
+  <text id="key-name-1-1" x="169.514" y="950.7" font-size="29.2" font-family="Arial" font-weight="normal" fill="#454244">parental</text>
+  <text id="key-name-1-2" x="275.036" y="950.7" font-size="29.2" font-family="Arial" font-weight="normal" fill="#454244">/</text>
+  <text id="key-name-1-3" x="283.149" y="950.7" font-size="29.2" font-family="Arial" font-weight="normal" fill="#A3A3A3">new</text>
+  <text id="key-name-1-4" x="336.716" y="950.7" font-size="29.2" font-family="Arial" font-weight="normal" fill="#1A1716">)</text>
+  <g id="recycling-upper">
+    <path id="recycling-upper-shaft" d="M185 549 C257 577 330 566 384 524" fill="none" stroke="#E6A726" stroke-width="4" stroke-linejoin="round" stroke-linecap="butt"/>
+    <path id="recycling-upper-tip" d="M362 521 376 521 394 516 387 530 382 546 377 530 Z" fill="#E6A726" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="recycling-lower">
+    <path id="recycling-lower-shaft" d="M197.5 683 C253 667 317 681 355 720" fill="none" stroke="#E6A726" stroke-width="4" stroke-linejoin="round" stroke-linecap="butt"/>
+    <path id="recycling-lower-tip" d="M354 698 359 717 366 731 350 725 334 722 349 716 Z" fill="#E6A726" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path id="parental-link" d="M29.6 627 Q38 629 40 652 M95 631 C99 613 123 612 128 634 M99 636 C104 619 118 622 122 631 L129 651 M181 628 Q198 588 228 624 M187 632 Q198 598 222 632" fill="none" stroke="#454244" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="upper-parental-link" d="M300 599 C323 581 393 548 416 536 C452 512 376 515 452 469 C468 456 478 495 496 488 C511 480 478 460 529 433 C568 413 560 473 579 459 C586 453 575 427 593 407 Q618 387 630 404 C646 419 650 436 661 430" fill="none" stroke="#454244" stroke-width="3.53" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="upper-nascent-a" d="M350 583 Q380 566 404.8 550" fill="none" stroke="#C7030F" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="upper-tip" d="M411.8 545.1 407.9 556.5 405.4 550.4 399.6 548.3 Z" fill="#C7030F" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="upper-nascent-b" d="M417 542 C454 518 379 516 446 476 C463 461 479 501 497 494 C525 484 477 464 533 437 C556 427 562 477 582 467 C597 459 580 430 606 412 C635 391 637 441 662 438" fill="none" stroke="#C7030F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="lower-parental-link" d="M302 632 Q372 676 379 750 C391 779 424 765 440 751 Q446 745 455 751 C465 761 433 791 473 808 C501 819 499 801 518 808 Q529 810 518 839 C513 858 560 896 578 872 Q585 864 592 869" fill="none" stroke="#454244" stroke-width="3.45" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="lower-new-link" d="M313 630.5 C362 654 380 705 385 742 C390 772 425 764 438 747 C445 737 462 743 463 754 C458 776 449 794 482 809 C496 816 507 792 525 804 C542 814 520 827 525 848 Q544 893 579 863 Q584 858 595 864" fill="none" stroke="#C7030F" stroke-width="3.72" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="lower-tip" d="M307.3 627 321.7 628 315.4 632 316.4 637.4 Z" fill="#C7030F" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="replisome">
+    <path id="replisome-arm" d="M220 626 Q214 607 221 601 Q250 603 276 599 Q297 598 318 587 Q337 578 337 590 C284 633 345 625 368 593 Q380 557 338 556 Q315 558 302 580 Q304 591 331 581 Q340 588 330 596 L298 624 L257 643Z" fill="url(#polymerase-grey)" stroke="#1A1716" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="replisome-clamp" d="M302 582 C305 554 369 541 370 580 Q372 601 334 618 C313 626 311 613 325 601 L337 590 Q336 580 329 582 C321 581 303 593 302 582Z" fill="url(#polymerase-tip)" stroke="#1A1716" stroke-width="1.56" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="replisome-lobe-1" d="M223 610 Q199 608 191 579 C187 557 192 568 202 586 Q210 601 231 598 C236 587 255 593 265 592 C287 583 309 580 304 613 Q287 628 236 622 Q229 622 228 610Z" fill="url(#polymerase-grey)" stroke="#1A1716" stroke-width="1.61" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="replisome-lobe-2" d="M219 641 Q210 617 236 622 L288 623 Q306 628 306 644 Q306 661 284 658 C269 656 253 670 242 663 Q222 668 222 646Z" fill="url(#polymerase-grey)" stroke="#1A1716" stroke-width="1.62" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="replisome-lobe-3" d="M235 639 C226 629 225 609 245 612 Q262 617 276 610 Q303 600 304 623 C310 651 278 632 264 638 Q247 647 235 639Z" fill="url(#polymerase-grey)" stroke="#1A1716" stroke-width="1.54" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="replisome-fold" d="M224 650 Q221 635 231 633 M245 664 Q231 659 236 641" fill="none" stroke="#1A1716" stroke-width="1.62" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="parent-1">
+    <g id="parent-1-flag">
+      <path id="parent-1-flag-stem" d="M74 619 L78.2 573.7" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="parent-1-flag-pennant" d="M78.2 573.7 105 577.6 76.6 590.8 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="parent-1-other-flag">
+      <path id="parent-1-other-flag-stem" d="M69 676 L63 718.7" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="parent-1-other-flag-pennant" d="M63 718.7 36.5 714 65.5 701 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="parent-1-core" d="M42.493 666.985 C31.913 652.422 34.202 633.455 50.382 621.699 C67.371 609.356 85.751 610.835 97.507 627.015 C108.087 641.578 104.989 661.133 89.618 672.301 C73.438 684.056 53.661 682.356 42.493 666.985Z" fill="url(#parental-tetramer)" stroke="#1A1716" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="parent-1-old" d="M41.628 631.768 C56.626 631.995 80.656 656.563 74.911 679.278 C60.058 682.653 49.547 676.693 42.493 666.985 Q30.738 650.804 41.628 631.768Z" fill="url(#inherited)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="parent-1-new" d="M67.295 614.355 C78.546 611.126 91.041 618.116 97.507 627.015 C105.148 637.533 105.729 651.943 101.02 659.072 C100.515 639.662 84.423 619.216 67.295 614.355Z" fill="url(#opposite)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="parent-1-boundary" d="M42.493 666.985 C31.913 652.422 34.202 633.455 50.382 621.699 C67.371 609.356 85.751 610.835 97.507 627.015 C108.087 641.578 104.989 661.133 89.618 672.301 C73.438 684.056 53.661 682.356 42.493 666.985Z" fill="none" stroke="#1A1716" stroke-width="0.91" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="parent-1-wrap">
+      <path id="parent-1-wrap-parental" d="M36.546 650.292 C33.095 640.439 34.423 632.058 41.704 626.768 C59.502 613.837 98.448 657.233 87.191 674.064 C80.422 685.163 63.072 681.699 53.737 677.357" fill="none" stroke="#454244" stroke-width="3.56" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="parent-1-wrap-second" d="M40.819 632.355 C41.704 626.768 43.543 624.196 48.397 620.669 C66.196 607.738 109.553 650.401 94.472 668.774 C89.176 675.094 85.131 678.033 77.704 679.721" fill="none" stroke="#454244" stroke-width="3.37" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="parent-2">
+    <g id="parent-2-flag">
+      <path id="parent-2-flag-stem" d="M154.5 617 L159.5 574.5" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="parent-2-flag-pennant" d="M159.5 574.5 186.1 578.1 157.6 591.6 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="parent-2-other-flag">
+      <path id="parent-2-other-flag-stem" d="M158.2 671.7 L153.2 714.7" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="parent-2-other-flag-pennant" d="M153.2 714.7 126.5 710.6 155 697.8 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="parent-2-core" d="M130.368 664.285 C119.894 649.868 122.159 631.09 138.178 619.452 C154.997 607.232 173.193 608.697 184.832 624.715 C195.306 639.132 192.24 658.492 177.022 669.548 C161.003 681.186 141.425 679.502 130.368 664.285Z" fill="url(#parental-tetramer)" stroke="#1A1716" stroke-width="0.842" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="parent-2-old" d="M129.512 629.42 C144.36 629.645 168.149 653.967 162.461 676.455 C147.757 679.797 137.351 673.896 130.368 664.285 Q118.73 648.266 129.512 629.42Z" fill="url(#inherited)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="parent-2-new" d="M154.922 612.182 C166.06 608.984 178.431 615.905 184.832 624.715 C192.396 635.127 192.972 649.394 188.31 656.452 C187.81 637.236 171.879 616.994 154.922 612.182Z" fill="url(#opposite)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="parent-2-boundary" d="M130.368 664.285 C119.894 649.868 122.159 631.09 138.178 619.452 C154.997 607.232 173.193 608.697 184.832 624.715 C195.306 639.132 192.24 658.492 177.022 669.548 C161.003 681.186 141.425 679.502 130.368 664.285Z" fill="none" stroke="#1A1716" stroke-width="0.901" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="parent-2-wrap">
+      <path id="parent-2-wrap-parental" d="M124.481 647.76 C121.064 638.005 122.379 629.708 129.587 624.47 C147.207 611.668 185.763 654.631 174.619 671.293 C167.918 682.281 150.742 678.852 141.5 674.553" fill="none" stroke="#454244" stroke-width="3.524" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="parent-2-wrap-second" d="M128.711 630.002 C129.587 624.47 131.408 621.924 136.213 618.432 C153.834 605.63 196.757 647.867 181.828 666.056 C176.584 672.313 172.579 675.223 165.227 676.894" fill="none" stroke="#454244" stroke-width="3.336" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="upper-1">
+    <g id="upper-1-flag">
+      <path id="upper-1-flag-stem" d="M441.8 466.1 L451.2 425" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="upper-1-flag-pennant" d="M451.2 425 477.7 431.8 446.6 441.5 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="upper-1-core" d="M456.039 462.696 C472.559 468.063 481.531 484.169 475.567 502.525 C469.305 521.798 454.117 531.068 435.761 525.104 C419.241 519.737 410.567 502.713 416.233 485.275 C422.197 466.92 438.601 457.03 456.039 462.696Z" fill="url(#dark-complex)" stroke="#1A1716" stroke-width="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="upper-1-old" d="M476.69 489.699 C464.852 498.028 432.157 492.478 423.758 471.486 C433.439 460.426 445.026 459.117 456.039 462.696 Q474.394 468.66 476.69 489.699Z" fill="url(#opposite)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="upper-1-new" d="M466.528 517.852 C459.577 526.754 445.857 528.384 435.761 525.104 C423.83 521.228 415.203 510.307 414.835 502.07 C426.239 516.937 450.399 523.772 466.528 517.852Z" fill="#277351" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="upper-1-boundary" d="M456.039 462.696 C472.559 468.063 481.531 484.169 475.567 502.525 C469.305 521.798 454.117 531.068 435.761 525.104 C419.241 519.737 410.567 502.713 416.233 485.275 C422.197 466.92 438.601 457.03 456.039 462.696Z" fill="none" stroke="#1A1716" stroke-width="0.878" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="upper-1-wrap">
+      <path id="upper-1-wrap-parental" d="M470.15 472.354 C478.433 478.089 482.15 485.385 479.467 493.645 C472.906 513.836 417.886 502.047 417.128 482.522 C416.117 470.018 431.627 462.881 441.378 460.976" fill="none" stroke="#454244" stroke-width="3.435" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="upper-1-wrap-second" d="M476.988 488.781 C479.467 493.645 479.49 496.697 477.701 502.203 C471.14 522.394 413.092 513.68 414.444 490.782 C414.994 482.843 416.485 478.255 421.326 472.725" fill="none" stroke="#C7030F" stroke-width="3.252" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="upper-2">
+    <g id="upper-2-flag">
+      <path id="upper-2-flag-stem" d="M542 480.4 L531.5 525.8" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="upper-2-flag-pennant" d="M531.5 525.8 505.2 519.7 535.1 508.9 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="upper-2-core" d="M543.31 427.639 C558.219 435.903 563.846 453.098 554.664 469.663 C545.022 487.057 528.655 493.143 512.09 483.961 C497.181 475.697 492.013 457.674 500.736 441.937 C509.919 425.371 527.573 418.916 543.31 427.639Z" fill="url(#dark-complex)" stroke="#1A1716" stroke-width="0.805" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="upper-2-old" d="M558.147 457.519 C545.184 463.326 514.727 451.857 510.567 430.062 C521.964 421.221 533.371 422.13 543.31 427.639 Q559.875 436.821 558.147 457.519Z" fill="url(#new-histones)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="upper-2-new" d="M543.086 482.736 C534.723 490.01 521.201 489.011 512.09 483.961 C501.323 477.993 495.056 465.857 496.245 457.854 C504.446 474.31 526.44 485.419 543.086 482.736Z" fill="#D98821" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="upper-2-boundary" d="M543.31 427.639 C558.219 435.903 563.846 453.098 554.664 469.663 C545.022 487.057 528.655 493.143 512.09 483.961 C497.181 475.697 492.013 457.674 500.736 441.937 C509.919 425.371 527.573 418.916 543.31 427.639Z" fill="none" stroke="#1A1716" stroke-width="0.862" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="upper-2-wrap">
+      <path id="upper-2-wrap-parental" d="M555.095 439.585 C562.0 446.661 564.215 454.385 560.083 461.84 C549.982 480.062 499.188 458.403 502.114 439.452 C503.482 427.217 519.759 423.246 529.509 423.237" fill="none" stroke="#454244" stroke-width="3.371" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="upper-2-wrap-second" d="M558.606 456.69 C560.083 461.84 559.534 464.784 556.779 469.753 C546.679 487.975 492.392 468.711 497.982 446.906 C499.998 439.362 502.294 435.221 507.992 430.8" fill="none" stroke="#C7030F" stroke-width="3.191" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="upper-3">
+    <g id="upper-3-flag">
+      <path id="upper-3-flag-stem" d="M614.1 398 L629.5 358.4" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="upper-3-flag-pennant" d="M629.5 358.4 654.6 367.5 623.5 374.9 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="upper-3-core" d="M627.051 397.226 C642.548 404.453 649.383 421.267 641.353 438.487 C632.922 456.567 616.969 463.803 599.749 455.774 C584.252 448.547 577.818 430.872 585.447 414.513 C593.477 397.294 610.692 389.598 627.051 397.226Z" fill="url(#light-complex)" stroke="#1A1716" stroke-width="0.807" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="upper-3-old" d="M643.99 426.089 C631.423 432.808 600.142 423.462 594.454 401.942 C605.24 392.297 616.719 392.408 627.051 397.226 Q644.27 405.256 643.99 426.089Z" fill="url(#inherited)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="upper-3-new" d="M630.683 452.379 C622.822 460.243 609.22 460.19 599.749 455.774 C588.557 450.554 581.437 438.849 582.065 430.756 C591.425 446.651 614.212 456.229 630.683 452.379Z" fill="#327650" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="upper-3-boundary" d="M627.051 397.226 C642.548 404.453 649.383 421.267 641.353 438.487 C632.922 456.567 616.969 463.803 599.749 455.774 C584.252 448.547 577.818 430.872 585.447 414.513 C593.477 397.294 610.692 389.598 627.051 397.226Z" fill="none" stroke="#1A1716" stroke-width="0.864" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="upper-3-wrap">
+      <path id="upper-3-wrap-parental" d="M639.68 408.357 C647.085 414.954 649.842 422.529 646.229 430.278 C637.396 449.22 585.05 431.1 586.651 411.93 C587.164 399.591 603.175 394.479 612.931 393.787" fill="none" stroke="#454244" stroke-width="3.382" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="upper-3-wrap-second" d="M644.391 425.228 C646.229 430.278 645.886 433.263 643.477 438.429 C634.644 457.37 578.97 441.891 583.038 419.679 C584.528 411.988 586.535 407.683 591.929 402.861" fill="none" stroke="#C7030F" stroke-width="3.201" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="lower-1">
+    <g id="lower-1-flag">
+      <path id="lower-1-flag-stem" d="M381 757.7 L363.6 798.3" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="lower-1-flag-pennant" d="M363.6 798.3 339.1 787 370 782 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="lower-1-core" d="M369.478 735.957 C371.883 718.846 386.112 707.273 405.125 709.945 C425.089 712.751 436.794 726.029 434.122 745.043 C431.717 762.154 416.538 773.593 398.475 771.055 C379.462 768.383 366.939 754.02 369.478 735.957Z" fill="url(#light-complex)" stroke="#1A1716" stroke-width="0.816" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="lower-1-old" d="M392.365 711.06 C402.571 721.22 402.781 754.21 383.666 766.065 C371.158 758.491 367.874 747.365 369.478 735.957 Q372.15 716.944 392.365 711.06Z" fill="url(#inherited)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="lower-1-new" d="M421.702 716.153 C431.625 721.425 435.592 734.585 434.122 745.043 C432.385 757.401 423.177 767.74 415.171 769.523 C427.766 755.782 430.289 730.932 421.702 716.153Z" fill="#367152" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="lower-1-boundary" d="M369.478 735.957 C371.883 718.846 386.112 707.273 405.125 709.945 C425.089 712.751 436.794 726.029 434.122 745.043 C431.717 762.154 416.538 773.593 398.475 771.055 C379.462 768.383 366.939 754.02 369.478 735.957Z" fill="none" stroke="#1A1716" stroke-width="0.874" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="lower-1-wrap">
+      <path id="lower-1-wrap-parental" d="M376.502 720.464 C380.69 711.358 387.196 706.456 395.752 707.659 C416.666 710.598 414.621 766.538 395.623 770.654 C383.547 773.804 373.876 759.842 370.326 750.618" fill="none" stroke="#454244" stroke-width="3.418" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="lower-1-wrap-second" d="M391.415 710.927 C395.752 707.659 398.737 707.109 404.441 707.91 C425.356 710.85 426.846 769.225 404.179 771.856 C396.307 772.689 391.553 772.021 385.3 768.233" fill="none" stroke="#C7030F" stroke-width="3.235" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="lower-2">
+    <g id="lower-2-flag">
+      <path id="lower-2-flag-stem" d="M502 780.2 L529.5 744" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="lower-2-flag-pennant" d="M529.5 744 550.7 760.6 518.4 758 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="lower-2-core" d="M447.341 789.764 C449.425 772.791 463.304 761.095 482.162 763.411 C501.963 765.842 513.775 778.778 511.459 797.636 C509.375 814.609 494.554 826.189 476.638 823.989 C457.78 821.674 445.141 807.679 447.341 789.764Z" fill="url(#light-complex)" stroke="#1A1716" stroke-width="0.807" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="lower-2-old" d="M469.557 764.734 C479.83 774.61 480.608 807.248 461.899 819.308 C449.393 812.03 445.951 801.079 447.341 789.764 Q449.656 770.905 469.557 764.734Z" fill="url(#left-teal)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="lower-2-new" d="M498.671 769.266 C508.58 774.312 512.733 787.264 511.459 797.636 C509.954 809.894 501.021 820.283 493.131 822.186 C505.355 808.373 507.423 783.741 498.671 769.266Z" fill="#DB812D" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="lower-2-boundary" d="M447.341 789.764 C449.425 772.791 463.304 761.095 482.162 763.411 C501.963 765.842 513.775 778.778 511.459 797.636 C509.375 814.609 494.554 826.189 476.638 823.989 C457.78 821.674 445.141 807.679 447.341 789.764Z" fill="none" stroke="#1A1716" stroke-width="0.864" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="lower-2-wrap">
+      <path id="lower-2-wrap-parental" d="M454.024 774.313 C458.01 765.231 464.362 760.268 472.848 761.31 C493.593 763.857 492.535 819.241 473.809 823.642 C461.915 826.967 452.105 813.32 448.433 804.255" fill="none" stroke="#454244" stroke-width="3.382" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="lower-2-wrap-second" d="M468.614 764.619 C472.848 761.31 475.793 760.715 481.451 761.409 C502.195 763.956 504.677 821.689 482.296 824.684 C474.521 825.643 469.806 825.065 463.553 821.425" fill="none" stroke="#C7030F" stroke-width="3.201" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="lower-3">
+    <g id="lower-3-flag">
+      <path id="lower-3-flag-stem" d="M527 868 L497.8 904" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="lower-3-flag-pennant" d="M497.8 904 477.5 886.8 509.6 890 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="lower-3-core" d="M516.403 849.722 C518.509 832.571 532.534 820.752 551.591 823.092 C571.601 825.549 583.537 838.621 581.197 857.678 C579.091 874.829 564.113 886.531 546.009 884.308 C526.952 881.968 514.18 867.826 516.403 849.722Z" fill="url(#dark-complex)" stroke="#1A1716" stroke-width="0.816" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="lower-3-old" d="M538.853 824.43 C549.234 834.409 550.021 867.391 531.114 879.578 C518.477 872.223 514.999 861.156 516.403 849.722 Q518.743 830.665 538.853 824.43Z" fill="url(#left-amber)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="lower-3-new" d="M568.274 829.009 C578.288 834.108 582.484 847.197 581.197 857.678 C579.676 870.065 570.649 880.563 562.675 882.486 C575.029 868.527 577.118 843.636 568.274 829.009Z" fill="#347057" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="lower-3-boundary" d="M516.403 849.722 C518.509 832.571 532.534 820.752 551.591 823.092 C571.601 825.549 583.537 838.621 581.197 857.678 C579.091 874.829 564.113 886.531 546.009 884.308 C526.952 881.968 514.18 867.826 516.403 849.722Z" fill="none" stroke="#1A1716" stroke-width="0.874" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="lower-3-wrap">
+      <path id="lower-3-wrap-parental" d="M523.156 834.109 C527.185 824.931 533.604 819.916 542.18 820.969 C563.142 823.543 562.073 879.51 543.15 883.957 C531.131 887.317 521.218 873.526 517.507 864.366" fill="none" stroke="#454244" stroke-width="3.418" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="lower-3-wrap-second" d="M537.9 824.313 C542.18 820.969 545.155 820.367 550.872 821.069 C571.835 823.643 574.343 881.984 551.726 885.01 C543.869 885.98 539.105 885.395 532.786 881.717" fill="none" stroke="#C7030F" stroke-width="3.235" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="detail">
+    <g id="detail-flag">
+      <path id="detail-flag-stem" d="M833 765 L851.7 709.5" fill="none" stroke="#121312" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="detail-flag-pennant" d="M851.7 709.5 881 720.7 844.4 729.3 Z" fill="#EDBD28" stroke="#EDBD28" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="detail-other-flag">
+      <path id="detail-other-flag-stem" d="M786 834 L766.7 886" fill="none" stroke="#121312" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="detail-other-flag-pennant" d="M766.7 886 740 875.5 773 867.9 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="detail-lysine" d="M796 775 L746 730" fill="none" stroke="#1A1716" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="detail-modification" cx="745.1" cy="729.2" rx="12.7" ry="12.7" fill="#A25F61"/>
+    <path id="detail-core" d="M761.612 824.389 C750.288 797.712 760.747 768.786 790.388 756.205 C821.51 742.994 849.807 751.971 862.388 781.611 C873.712 808.288 861.771 837.843 833.612 849.795 C803.972 862.377 773.564 852.547 761.612 824.389Z" fill="url(#light-complex)" stroke="#1A1716" stroke-width="1.369" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="detail-old" d="M773.009 768.829 C796.454 774.618 825.253 821.861 808.013 855.415 C783.49 855.33 769.16 842.173 761.612 824.389 Q749.03 794.748 773.009 768.829Z" fill="url(#inherited)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="detail-new" d="M819.58 750.809 C838.399 749.818 855.469 765.309 862.388 781.611 C870.566 800.878 866.259 823.694 856.29 833.173 C862.527 802.541 844.689 764.638 819.58 750.809Z" fill="#347D69" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="detail-boundary" d="M761.612 824.389 C750.288 797.712 760.747 768.786 790.388 756.205 C821.51 742.994 849.807 751.971 862.388 781.611 C873.712 808.288 861.771 837.843 833.612 849.795 C803.972 862.377 773.564 852.547 761.612 824.389Z" fill="none" stroke="#1A1716" stroke-width="1.465" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="detail-wrap">
+      <path id="detail-wrap-parental" d="M758.327 796.049 C756.483 779.342 761.6 766.675 774.938 761.013 C807.543 747.174 852.921 829.356 829.166 851.683 C814.528 866.642 788.566 854.924 775.494 844.732" fill="none" stroke="#454244" stroke-width="5.732" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="detail-wrap-second" d="M771.527 769.458 C774.938 761.013 778.755 757.644 787.647 753.87 C820.252 740.03 872.816 822.66 842.505 846.021 C831.907 854.018 824.497 857.163 812.235 857.12" fill="none" stroke="#C7030F" stroke-width="5.426" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="detail-wrap-exit" d="M850 831 C866 824 868 788 876 789" fill="none" stroke="#C7030F" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="detail-wrap-link" d="M846 841 C870 833 865 806 876 801" fill="none" stroke="#454244" stroke-width="5.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="detail-wrap-leading" d="M761 764 L764 781" fill="none" stroke="#C7030F" stroke-width="5.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="detail-wrap-trailing" d="M754 782 Q755 806 763 819" fill="none" stroke="#454244" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="released-1">
+    <g id="released-1-flag">
+      <path id="released-1-flag-stem" d="M168.5 512.5 L172.5 471.5" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="released-1-flag-pennant" d="M172.5 471.5 199 474.9 170.5 488.9 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="released-1-dimer" d="M149 553.8 C140 532 154 510 181.4 510.2 C185.5 535 167 550.8 149 553.8Z" fill="url(#bright-dimer)" stroke="#C58442" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="released-2">
+    <g id="released-2-flag">
+      <path id="released-2-flag-stem" d="M189 725 L184 767" fill="none" stroke="#121312" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="released-2-flag-pennant" d="M184 767 157.9 762.6 186.1 749.3 Z" fill="#C0642E" stroke="#C0642E" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="released-2-dimer" d="M167.3 692 C183 686.6 211 701 205.5 731.3 C185 731.3 169.2 714.6 167.3 692Z" fill="url(#inherited)" stroke="#1A1716" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="key-ptm">
+    <path id="key-ptm-stem" d="M32.9 854.6 L32.9 883.4" fill="none" stroke="#1A1716" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="key-ptm-pennant" d="M32.7 854.8 50.4 854.8 32.7 866 Z" fill="#CD5F22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="key-dimer">
+    <path id="key-dimer-flag" d="M33.2 867 L33.2 884" fill="none" stroke="#1A1716" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="key-dimer-dimer" d="M23 911 Q16 885 41.9 881.4 Q46 902 23 911Z" fill="url(#bright-dimer)" stroke="#BD8129" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path id="key-tetramer" d="M32.9 961.8 L23.9 961.6 C11.5 954 12.6 919.6 30.8 921.9 C46 919.6 53 933.4 52.7 948 Q49.6 956.2 39.4 958.6 C38.9 947 33 934 29.3 936.4 Q25.8 946.1 32.9 961.8Z" fill="url(#histone-key)" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="small-window" d="M323.7 693.4 H441.8 V811.7 H323.7Z" fill="none" stroke="#1A1716" stroke-width="1.64" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="1.5 3.55"/>
+  <path id="zoom-window" d="M608 633.7 H960.9 V965.6 H608Z" fill="none" stroke="#1A1716" stroke-width="1.64" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="1.5 3.55"/>
+  <path id="upper-leader" d="M442 693.3 L608 633.7" fill="none" stroke="#1A1716" stroke-width="1.64" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="1.5 3.55"/>
+  <path id="lower-leader" d="M323.7 811.7 L608 965.6" fill="none" stroke="#1A1716" stroke-width="1.64" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="1.5 3.55"/>
+  <g id="across-nucleosomes">
+    <path id="across-nucleosomes-shaft" d="M352.6 815.6 C365 867 420 897 461 845" fill="none" stroke="#1A1716" stroke-width="4" stroke-linejoin="round" stroke-linecap="butt"/>
+    <path id="across-nucleosomes-tip" d="M469.9 832.8 466.7 844 468 857 457.5 847.8 446.8 844.9 457.7 841.2 Z" fill="#1A1716" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="new-h3">
+    <path id="new-h3-shaft" d="M723.7 869 C699 837 695 794 724.1 758" fill="none" stroke="#1A1716" stroke-width="4.26" stroke-linejoin="round" stroke-linecap="butt"/>
+    <path id="new-h3-tip" d="M732.7 749.7 728.2 762.3 727.9 773.8 719.1 763.5 709.5 758.7 721.7 756.1 Z" fill="#1A1716" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="new-h2">
+    <path id="new-h2-shaft" d="M815.7 906.3 Q932.4 863 880.8 751.6" fill="none" stroke="#1A1716" stroke-width="4.35" stroke-linejoin="round" stroke-linecap="butt"/>
+    <path id="new-h2-tip" d="M875.1 741 885.4 749.3 895.6 754.7 883.6 757.5 875.6 765.8 877 754.8 Z" fill="#1A1716" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

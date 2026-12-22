@@ -1,4 +1,4 @@
-import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=8b5e66e3a79e';
+import {fetchRows, loadSvg, exportSvg} from './catalog.js?v=39559f16f0ab';
 (() => {
   'use strict';
   const byId = id => document.getElementById(id);

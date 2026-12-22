@@ -30,15 +30,15 @@ export async function fetchRows() {
 
 const svgNS = 'http://www.w3.org/2000/svg';
 const xlink = 'http://www.w3.org/1999/xlink';
-const elements = new Set('svg g defs metadata title desc path rect line polyline polygon circle ellipse text tspan image linearGradient radialGradient stop clipPath marker mask pattern symbol use'.split(' '));
-const attributes = new Set(('id d x y z x1 x2 y1 y2 cx cy r rx ry fx fy width height points pathLength viewBox preserveAspectRatio '+
+const elements = new Set('svg g defs filter metadata title desc path rect line polyline polygon circle ellipse text tspan image linearGradient radialGradient stop clipPath marker mask pattern symbol use'.split(' '));
+const attributes = new Set(('id filter d x y z x1 x2 y1 y2 cx cy r rx ry fx fy width height points pathLength viewBox preserveAspectRatio '+
   'color fill fill-opacity fill-rule stroke stroke-width stroke-opacity stroke-dasharray stroke-dashoffset stroke-linecap stroke-linejoin stroke-miterlimit '+
   'opacity transform gradientTransform gradientUnits spreadMethod offset stop-color stop-opacity font-family font-size font-style font-weight text-anchor '+
   'dominant-baseline alignment-baseline baseline-shift dx dy rotate textLength lengthAdjust version role aria-label aria-labelledby aria-describedby '+
   'clip-path clip-rule clipPathUnits mask maskUnits maskContentUnits marker-start marker-mid marker-end markerWidth markerHeight markerUnits refX refY orient '+
   'patternUnits patternContentUnits patternTransform display visibility vector-effect').split(' '));
 const paint = new Set(['fill', 'stroke','color','stop-color']);
-const links = new Set(['clip-path','mask','marker-start','marker-mid','marker-end']);
+const links = new Set(['filter','clip-path','mask','marker-start','marker-mid','marker-end']);
 const utfID = /^[\p{L}\p{N}_:.-]+$/u;
 
 function inspect(root, host) {
@@ -52,6 +52,19 @@ function inspect(root, host) {
   }
   for (const node of nodes) {
     const tag=node.localName;
+    // Permit only the fixed, local soft shadow used in the editable brain diagram.
+    // No other filter primitives, attributes, children or external targets are allowed.
+    if (tag==='filter') {
+      const shadow=node.firstElementChild;
+      const exact=(el,spec)=>el?.namespaceURI===svgNS &&
+        el.attributes.length===Object.keys(spec).length &&
+        Object.entries(spec).every(([k,v])=>el.getAttribute(k)===v);
+      if(node.parentElement?.localName!=='defs' || node.children.length!==1 ||
+          !exact(node,{id:'soft-shadow',x:'-45%',y:'-55%',width:'190%',height:'225%'}) ||
+          shadow.localName!=='feDropShadow' || shadow.children.length ||
+          !exact(shadow,{dx:'-4',dy:'5',stdDeviation:'5.1','flood-color':'#121619','flood-opacity':'.48'})) reject(tag);
+    }
+    if(tag==='feDropShadow' && node.parentElement?.localName==='filter') continue;
     if (node.namespaceURI!==svgNS || !elements.has(tag)) reject(tag);
     if(node.hasAttribute('style')){
       const allowed = new Set(['fill','fill-opacity','fill-rule','stroke','stroke-width','stroke-opacity','stroke-linecap','stroke-linejoin','stroke-dasharray','opacity','clip-path','mask','color','stop-color','stop-opacity','font-size','font-family','font-style','font-weight','text-anchor','dominant-baseline','display','visibility']);
@@ -74,6 +87,8 @@ function inspect(root, host) {
         if (['linearGradient','radialGradient','pattern','use'].includes(tag)) {internal(v); continue;}
         reject('external or unsupported image/link');
       }
+      if (key==='filter' && (tag!=='path' || v!=='url(#soft-shadow)' ||
+          root.querySelector('filter[id="soft-shadow"]')===null)) reject(key);
       if (!attributes.has(key)) reject(attr.name);
       if (key==='id') {
         const other=document.getElementById(v);

@@ -1,0 +1,14 @@
+GA-071 · Cell II · 01/10
+
+Kavita J. Rangan, Samara L. Reck-Peterson. [Graphical abstract · RNA recoding in cephalopods tailors microtubule motor protein function](https://doi.org/10.1016/j.cell.2023.04.032). Cell 186(12), 2531–2543.e11 (2023). © 2023 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S009286742300466X
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S009286742300466X-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  鱿鱼会随海水温度变化而调整 RNA 编辑。低温下产生的部分驱动蛋白变体，在低温单分子实验中表现出更强的运动能力。
+绘图方法  从顶部的蓝橙温度条向两侧看。蓝色和橙色一路跟到编辑位点和微管上的马达，两个条件下的结构摆在同一高度，便于逐项比较。
+解读边界  两侧的颜色对应温度和马达变体，箭头长短无定量标尺。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx

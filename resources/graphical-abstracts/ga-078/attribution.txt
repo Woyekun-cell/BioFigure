@@ -1,0 +1,14 @@
+GA-078 · Cell II · 08/10
+
+Helena Mannochio-Russo, Vincent Charron-Lamoureux, Martijn van Faassen, Santosh Lamichhane, Wilhan D. Gonçalves Nunes, Victoria Deleray, Adriana V. Ayala, Yuichiro Tanaka, Abubaker Patan, Kyle Vittali, Prajit Rajkumar, Yasin El Abiead, Haoqi Nina Zhao, Paulo Wender Portal Gomes, Ipsita Mohanty, Carlynda Lee, Aidan Sund, Meera Sharma, Yuanhao Liu, David Pattynama, Gregory T. Walker, Grant J. Norton, Lora Khatib, Mohammadsobhan S. Andalibi, Crystal X. Wang, Ronald J. Ellis, David J. Moore, Jennifer E. Iudicello, Donald Franklin Jr., Scott Letendre, Loryn Chin, Corinn Walker, Simone Renwick, Jasmine Zemlin, Michael J. Meehan, Xinyang Song, Dennis Kasper, Zachary Burcham, Jane J. Kim, Sejal Kadakia, Manuela Raffatellu, Lars Bode, Hiutung Chu, Karsten Zengler, Mingxun Wang, Dionicio Siegel, Rob Knight, Pieter C. Dorrestein. [Graphical abstract · The microbiome diversifies long- to short-chain fatty acid-derived N-acyl lipids](https://doi.org/10.1016/j.cell.2025.05.015). Cell 188(15), 4154–4169.e19 (2025). © 2025 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S0092867425005653
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S0092867425005653-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  研究者挖掘串联质谱数据，建立 N-酰基脂质谱库，识别由短链脂肪酸衍生的多种脂质，并比较这些分子在不同样本中的分布。
+绘图方法  谱库在中心，数据分析入口在正上方，应用场景围成一圈。箭头从同一资源指向不同问题，适合展示多个并列用途，避免把它们误读成实验步骤。
+解读边界  中心是数据资源，外围是应用范围。辐射线不能读作疾病因果证据。背景分子式按可见结构绘制，遮挡和小型纹理作示意。化学结构请以论文为准。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx

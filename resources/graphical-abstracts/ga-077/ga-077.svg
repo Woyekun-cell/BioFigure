@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="996" viewBox="0 0 996 996">
+  <title>Quantifying the varying harvest of fermentation products from the human gut microbiota.</title>
+  <desc>Markus Arnoldini, Richa Sharma, Claudia Moresi, Griffin Chure, Julien Chabbey, Emma Slack, Jonas Cremer. [Graphical abstract · Quantifying the varying harvest of fermentation products from the human gut microbiota](https://doi.org/10.1016/j.cell.2025.07.005). Cell 188(19), 5332–5342.e16 (2025). © 2025 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。 从三个输入汇聚到发酵产物，再到人体去向。区分测量、估计和生理意义。色带、扇区和曲面均为摘要图示，不能从图上反推代谢通量或比例。</desc>
+  <defs/>
+  <rect id="ground" x="0" y="0" width="996" height="996" fill="#E8F5FB"/>
+  <rect id="inputs" x="0" y="0" width="397.8" height="995.4" fill="#9ECAE5"/>
+  <path id="culture-band" d="M0 283 198.5 322.5 397.7 283 496.8 513.2 397.7 744.2 198.5 704.4 0 744.2 Z" fill="#C2DDEE" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="metabolite-band" d="M397.8 283.2 554.4 283.2 657.2 513.1 554.2 744.2 397.8 744.2 496.9 513 Z" fill="#9ECAE5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="human">
+    <path id="human-body" d="M646 933 C633 875 622 787 635 727 C649 682 678 607 676 581 Q674 541 664 471 C649 484 650 566 632 622 L607 738 C607 762 624 796 625 826 Q622 830 605 810 Q594 800 601 823 L616 877 Q590 853 583 833 C572 794 581 780 583 722 C585 659 578 599 593 530 C605 453 606 434 605 387 C606 332 626 317 689 311 Q719 311 734 275 Q741 255 726 251 C699 243 688 218 693 167 C696 131 713 65 773 72 C837 78 845 104 840 155 C836 204 826 220 816 231 Q802 245 817 282 C829 318 890 316 908 324 Q945 340 943 419 C940 491 949 536 954 565 C960 605 966 710 971 787 C967 806 939 874 932 874 C926 871 945 823 939 808 Q934 796 929 817 Q920 837 922 815 Q926 793 941 758 C939 700 924 633 910 576 Q896 500 886 472 C878 460 865 541 868 586 C880 640 900 698 907 771 C912 841 911 893 892 937 L791 937 C779 905 783 835 784 802 Q771 791 756 802 C755 854 755 925 748 934 Q725 937 646 933Z" fill="#D8E0E3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="human-shading" d="M606 398 L657 513 L585 679 C582 620 585 558 594 524 Q607 441 606 398Z" fill="#BDCFDB" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path id="metabolite-lens" d="M606 398 Q611 445 592 529 Q580 580 585 679 L496 514Z" fill="#9ECAE5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="diet-label" x="107.4" y="48.5" font-size="34.505" font-family="Arial" font-weight="normal" fill="#231F20">diet profiles</text>
+  <text id="host-label" x="55.6" y="107.4" font-size="31.1" font-family="Arial" font-weight="normal" fill="#231F20">to host</text>
+  <text id="microbiota-1" x="240.8" y="107.3" font-size="30.5" font-family="Arial" font-weight="normal" fill="#231F20">to gut</text>
+  <text id="microbiota-2" x="240.8" y="145.0" font-size="30.5" font-family="Arial" font-weight="normal" fill="#231F20">microbiota</text>
+  <text id="protein-label" x="15.056" y="164" font-size="26.8" font-family="Arial" font-weight="normal" fill="#231F20">protein</text>
+  <text id="carbohydrate-label" x="37.42" y="198" font-size="26.8" font-family="Arial" font-weight="normal" fill="#231F20">carb.</text>
+  <text id="fat-label" x="67.203" y="230.5" font-size="26.8" font-family="Arial" font-weight="normal" fill="#231F20">fat</text>
+  <path id="protein" d="M104.5 154.3 H160 Q174 154 174 142 L181.6 128.8 L190 143 Q189 171 159 171 H104.5Z" fill="#A7A8AC" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="carbon">
+    <path id="carbon-host" d="M104.6 172 H157 C204 177 225 213 225 248 L206 280.8 L189 250 C189 231 176 209 156 208 H104.6Z" fill="#FBAF41" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="carbon-microbes" d="M104.5 172 260 172 275 180 260 189 104.5 189 Z" fill="#FBAF41" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path id="fat" d="M104.5 208 H160 Q197 208 205 246 V278 L189 250 Q187 225 161 224.5 H104.5Z" fill="#817F80" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="partition" d="M231 224 L231 79" fill="none" stroke="#231F20" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+  <path id="partition-tail" d="M231 230 L231 274" fill="none" stroke="#231F20" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+  <g id="scale-diet" transform="translate(318.2 199.3)">
+    <path id="scale-diet-beam" d="M0 -20 V0 M-36 0 H36" fill="none" stroke="#A7A8AC" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="scale-diet-pivot" cx="0" cy="0" rx="4" ry="4" fill="#A7A8AC"/>
+    <g id="scale-diet-left" transform="translate(-36 0)">
+      <path id="scale-diet-left-wires" d="M-30 43 L0 0 L30 43" fill="none" stroke="#989A9F" stroke-width="0.88" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="scale-diet-left-pan" d="M-30 43 H30 C25 59 -26 58 -30 43Z" fill="#A7A8AC" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="scale-diet-right" transform="translate(36 0)">
+      <path id="scale-diet-right-wires" d="M-30 43 L0 0 L30 43" fill="none" stroke="#989A9F" stroke-width="0.88" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="scale-diet-right-pan" d="M-30 43 H30 C25 59 -26 58 -30 43Z" fill="#A7A8AC" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="scale-diet-mass" d="M-45.5 43 V20 H-39 C-54 11 -20 10 -33 20 H-26.3 V43Z" fill="#56575A" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="scale-diet-sample">
+      <rect id="scale-diet-sample-glucose-0" x="25.5" y="22.5" width="5" height="5" fill="#FCC971" stroke="#FBAF41" stroke-width="1.15" transform="rotate(34 28 25)"/>
+      <rect id="scale-diet-sample-glucose-1" x="29.5" y="26.5" width="5" height="5" fill="#FCC971" stroke="#FBAF41" stroke-width="1.15" transform="rotate(34 32 29)"/>
+      <rect id="scale-diet-sample-glucose-2" x="33.5" y="29.5" width="5" height="5" fill="#FCC971" stroke="#FBAF41" stroke-width="1.15" transform="rotate(34 36 32)"/>
+      <rect id="scale-diet-sample-glucose-3" x="38.5" y="32.5" width="5" height="5" fill="#FCC971" stroke="#FBAF41" stroke-width="1.15" transform="rotate(34 41 35)"/>
+      <rect id="scale-diet-sample-glucose-4" x="42.5" y="35.5" width="5" height="5" fill="#FCC971" stroke="#FBAF41" stroke-width="1.15" transform="rotate(34 45 38)"/>
+    </g>
+  </g>
+  <g id="scale-stool" transform="translate(100.2 862)">
+    <path id="scale-stool-beam" d="M0 -20 V0 M-36 0 H36" fill="none" stroke="#A7A8AC" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="scale-stool-pivot" cx="0" cy="0" rx="4" ry="4" fill="#A7A8AC"/>
+    <g id="scale-stool-left" transform="translate(-36 0)">
+      <path id="scale-stool-left-wires" d="M-30 43 L0 0 L30 43" fill="none" stroke="#989A9F" stroke-width="0.88" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="scale-stool-left-pan" d="M-30 43 H30 C25 59 -26 58 -30 43Z" fill="#A7A8AC" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="scale-stool-right" transform="translate(36 0)">
+      <path id="scale-stool-right-wires" d="M-30 43 L0 0 L30 43" fill="none" stroke="#989A9F" stroke-width="0.88" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="scale-stool-right-pan" d="M-30 43 H30 C25 59 -26 58 -30 43Z" fill="#A7A8AC" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="scale-stool-mass" d="M-45.5 43 V20 H-39 C-54 11 -20 10 -33 20 H-26.3 V43Z" fill="#56575A" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="scale-stool-sample">
+      <path id="scale-stool-sample-pile" d="M20 42 Q16 37 24 34 Q20 30 27 28 Q24 25 32 22 Q38 21 36 15 Q45 16 45 22 Q50 24 47 28 Q52 31 50 35 Q57 39 52 42Z" fill="#A97B50" stroke="#483932" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="scale-stool-sample-layers" d="M25 34 Q38 32 50 35 M28 27 Q37 24 44 26 M33 22 L40 21" fill="none" stroke="#47362B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text id="biomass-label" x="24.6" y="782.7" font-size="33.99" font-family="Arial" font-weight="normal" fill="#231F20">fecal bacterial biomass</text>
+  <path id="biomass-to-share" d="M178.5 881.65 209.3 881.65 209.3 866.4 234.6 892.0 209.3 917.6 209.3 902.35 178.5 902.35 Z" fill="#A7A8AC" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="faecal">
+    <ellipse id="faecal-bulk" cx="318.4" cy="893.7" rx="68.9" ry="68.9" fill="#B1B2B4"/>
+    <path id="faecal-sector-1" d="M318.4 893.7 318.4 824.8 326.485 825.276 334.459 826.698 342.211 829.045 349.633 832.286 356.624 836.375 363.087 841.257 368.933 846.863 374.08 853.117 378.457 859.931 382.005 867.212 384.674 874.859 386.427 882.767 387.24 890.825 387.102 898.923 386.014 906.949 383.992 914.792 381.064 922.344 377.269 929.499 372.662 936.16 367.304 942.234 361.271 947.638 354.645 952.296 347.518 956.145 Z" fill="#D0D1D2" stroke="#D0D1D2" stroke-width="0.24" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="faecal-bacteria">
+      <rect id="faecal-bacteria-rod-0" x="326.5" y="840.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(6 335 843)"/>
+      <rect id="faecal-bacteria-rod-1" x="332.5" y="855.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(-20 341 858)"/>
+      <rect id="faecal-bacteria-rod-2" x="352.5" y="856.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(42 361 859)"/>
+      <rect id="faecal-bacteria-rod-3" x="344.5" y="861.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(16 353 864)"/>
+      <rect id="faecal-bacteria-rod-4" x="358.5" y="867.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(2 367 870)"/>
+      <rect id="faecal-bacteria-rod-5" x="333.5" y="866.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(4 342 869)"/>
+      <rect id="faecal-bacteria-rod-6" x="318.5" y="867.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(37 327 870)"/>
+      <rect id="faecal-bacteria-rod-7" x="339.5" y="878.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(55 348 881)"/>
+      <rect id="faecal-bacteria-rod-8" x="355.5" y="881.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(57 364 884)"/>
+      <rect id="faecal-bacteria-rod-9" x="338.5" y="894.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(32 347 897)"/>
+      <rect id="faecal-bacteria-rod-10" x="356.5" y="901.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(5 365 904)"/>
+      <rect id="faecal-bacteria-rod-11" x="335.5" y="907.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(-22 344 910)"/>
+      <rect id="faecal-bacteria-rod-12" x="347.5" y="918.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(40 356 921)"/>
+      <rect id="faecal-bacteria-rod-13" x="340.5" y="926.04" width="17" height="5.92" fill="#AADAA3" stroke="#70C070" stroke-width="0.82" rx="3" ry="3" transform="rotate(15 349 929)"/>
+    </g>
+    <path id="faecal-stool" d="M305 904 Q300 899 309 896 Q303 891 314 889 Q311 886 319 885 L319 881 Q325 882 326 888 Q333 889 329 895 Q337 898 334 904Z" fill="#997353" stroke="#4E4B49" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="faecal-stool-layers" d="M309 896 L330 895 M314 889 L327 888" fill="none" stroke="#4E4B49" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text id="composition-1" x="20.769" y="412.7" font-size="29.8" font-family="Arial" font-weight="normal" fill="#231F20">microbiota</text>
+  <text id="composition-2" x="9.995" y="449.7" font-size="29.8" font-family="Arial" font-weight="normal" fill="#231F20">composition</text>
+  <text id="culture-1" x="206.32" y="412.7" font-size="29.8" font-family="Arial" font-weight="normal" fill="#231F20">culture-based</text>
+  <text id="culture-2" x="240.274" y="449.7" font-size="29.8" font-family="Arial" font-weight="normal" fill="#231F20">flux data</text>
+  <g id="community">
+    <path id="community-sector-1" d="M86 535.6 86.0 486.4 91.925 486.758 97.764 487.827 103.431 489.591 108.845 492.025 113.926 495.094 118.601 498.751 122.801 502.946 126.466 507.615 129.541 512.692 131.983 518.102 133.756 523.767 134.833 529.604 135.2 535.528 134.851 541.454 133.79 547.294 132.034 552.964 129.608 558.381 126.547 563.467 122.896 568.147 118.708 572.354 114.044 576.025 108.972 579.108 103.565 581.558 97.903 583.339 Z" fill="#81807E" stroke="#81807E" stroke-width="0.24" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="community-sector-2" d="M86 535.6 97.903 583.339 93.697 584.194 89.432 584.68 Z" fill="#D9D9D9" stroke="#D9D9D9" stroke-width="0.24" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="community-sector-3" d="M86 535.6 89.432 584.68 85.141 584.793 80.857 584.53 76.612 583.896 Z" fill="#6D6D6F" stroke="#6D6D6F" stroke-width="0.24" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="community-sector-4" d="M86 535.6 76.612 583.896 71.342 582.566 66.25 580.662 61.4 578.208 Z" fill="#B9BABC" stroke="#B9BABC" stroke-width="0.24" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="community-sector-5" d="M86 535.6 61.4 578.208 56.62 575.064 52.237 571.387 48.311 567.225 Z" fill="#555658" stroke="#555658" stroke-width="0.24" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="community-sector-6" d="M86 535.6 48.311 567.225 45.02 562.827 42.241 558.089 40.007 553.071 38.346 547.836 37.279 542.447 Z" fill="#A8A9AC" stroke="#A8A9AC" stroke-width="0.24" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="community-sector-7" d="M86 535.6 37.279 542.447 36.822 537.072 36.957 531.679 37.681 526.333 38.986 521.098 40.856 516.038 43.269 511.213 46.196 506.681 Z" fill="#818286" stroke="#818286" stroke-width="0.24" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="community-sector-8" d="M86 535.6 46.196 506.681 49.871 502.203 54.047 498.188 58.666 494.692 63.664 491.762 68.971 489.441 74.514 487.759 80.217 486.741 86.0 486.4 Z" fill="#A9A9AB" stroke="#A9A9AB" stroke-width="0.24" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path id="to-products" d="M141.5 525.2 426.0 525.2 426.0 510.0 451.5 535.6 426.0 561.2 426.0 546.0 141.5 546.0 Z" fill="#A7A8AC" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="flux">
+    <rect id="flux-frame" x="247.5" y="488.3" width="101" height="86.1" fill="#C2DDEE" stroke="#231F20" stroke-width="2"/>
+    <path id="flux-horizontal" d="M254.8 574 V580 M284 574 V580 M313.3 574 V580 M342.7 574 V580" fill="none" stroke="#231F20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="flux-vertical" d="M241 491.4 H247 M241 518.1 H247 M241 544.6 H247 M241 571.3 H247" fill="none" stroke="#231F20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="flux-rising" d="M254 568.6 L340.9 494.6" fill="none" stroke="#4478AB" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="flux-slow" d="M254 568.6 L340.9 565" fill="none" stroke="#208F43" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="flux-medium" d="M254 568.6 L340.9 556.7" fill="none" stroke="#DAB827" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="flux-pink" d="M254 568.6 L340.9 521.6" fill="none" stroke="#FF626E" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="flux-falling" d="M254.8 503.2 L340.7 550.8" fill="none" stroke="#575859" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+  </g>
+  <text id="concentration" x="205.089" y="533" font-size="26.2" font-family="Arial" font-weight="normal" fill="#231F20" transform="rotate(-90 236.4 533)">conc.</text>
+  <text id="biomass" x="252.876" y="602" font-size="26.6" font-family="Arial" font-weight="normal" fill="#231F20">biomass</text>
+  <g id="products">
+    <path id="products-plane" d="M465 500 544 456 625 498.7 546.5 547.2 Z" fill="#929FA6" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="products-lactate">
+      <path id="products-lactate-base" d="M564 479 L602 504" fill="none" stroke="#DAB827" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="products-lactate-density" d="M564 479 C580 497 577 436 583 436 C589 436 589 496 602 504 Q592 491 564 479Z" fill="#DAB827" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="products-propionate">
+      <path id="products-propionate-base" d="M544 485 L576 507" fill="none" stroke="#208F43" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="products-propionate-density" d="M544 485 C557 503 554 427 560 427 C566 427 566 502 576 507 Q569 497 544 485Z" fill="#208F43" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="products-butyrate">
+      <path id="products-butyrate-base" d="M516 489 L554 514" fill="none" stroke="#F86676" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="products-butyrate-density" d="M516 489 C532 507 529 450 535 450 C541 450 541 506 554 514 Q544 501 516 489Z" fill="#F86676" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="products-acetate">
+      <path id="products-acetate-base" d="M493 494 L529 518" fill="none" stroke="#4478AB" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="products-acetate-density" d="M493 494 C508 512 505 444 511 444 C517 444 517 511 529 518 Q520 506 493 494Z" fill="#4478AB" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="products-axes">
+      <path id="products-axes-z" d="M464.201 501.273 461.803 442.463 456.507 442.679 463.1 430.1 470.695 442.1 465.4 442.316 467.799 501.127 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="products-axes-base" d="M465.126 498.098 545.545 544.592 548.322 539.787 555.7 552.6 540.915 552.6 543.693 547.795 463.274 501.302 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text id="name-acetate" x="474.4" y="579" font-size="26.45" font-family="Arial" font-weight="bold" fill="#4478AB">acetate</text>
+  <text id="name-butyrate" x="474.4" y="612" font-size="26.45" font-family="Arial" font-weight="bold" fill="#F86676">butyrate</text>
+  <text id="name-propionate" x="474.4" y="645" font-size="26.45" font-family="Arial" font-weight="bold" fill="#208F43">propionate</text>
+  <text id="name-lactate" x="474.4" y="678.5" font-size="26.45" font-family="Arial" font-weight="bold" fill="#DAB827">lactate</text>
+  <text id="etc" x="474.4" y="696" font-size="26.45" font-family="Arial" font-weight="bold" fill="#231F20">...</text>
+  <path id="fire" d="M672 389 C640 365 681 360 662 352 L673 350 Q664 330 690 332 C670 343 728 361 698 385 L693 388 Q702 375 694 370 L685 375 Q695 364 681 358 Q682 364 675 369 Q665 378 672 389Z" fill="#F57F56" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="signal">
+    <ellipse id="signal-circle" cx="854.6" cy="357.4" rx="27.8" ry="27.8" fill="#CADDEB" stroke="#4696D0" stroke-width="2.5"/>
+    <text id="signal-label" x="850.174" y="370.2" font-size="33.3" font-family="Arial" font-weight="bold" fill="#56575A">i</text>
+  </g>
+  <text id="energy" x="637.742" y="411.9" font-size="29.8" font-family="Arial" font-weight="normal" fill="#231F20">energy</text>
+  <text id="signals" x="808.519" y="411.9" font-size="29.8" font-family="Arial" font-weight="normal" fill="#231F20">signals</text>
+  <path id="to-energy" d="M739.22 495.543 707.908 452.925 699.406 459.172 696.3 431.3 721.97 442.593 713.468 448.84 744.78 491.457 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="to-signals" d="M791.327 491.547 823.068 448.677 814.589 442.399 840.3 431.2 837.092 459.06 828.613 452.783 796.873 495.653 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="fermentation-1" x="679.752" y="522.3" font-size="30.2" font-family="Arial" font-weight="bold" fill="#231F20">fermentation</text>
+  <text id="fermentation-2" x="706.605" y="559.7" font-size="30.2" font-family="Arial" font-weight="bold" fill="#231F20">products</text>
+  <path id="output-1" d="M724.2 606.6 724.2 580.9 718.8 580.9 727.7 572.6 736.6 580.9 731.2 580.9 731.2 606.6 Z" fill="#66A6D7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="output-2" d="M742.6 606.6 742.6 580.9 737.2 580.9 746.1 572.6 755.0 580.9 749.6 580.9 749.6 606.6 Z" fill="#66A6D7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="output-3" d="M761.0 606.6 761.0 580.9 755.6 580.9 764.5 572.6 773.4 580.9 768.0 580.9 768.0 606.6 Z" fill="#66A6D7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="output-4" d="M779.4 606.6 779.4 580.9 774.0 580.9 782.9 572.6 791.8 580.9 786.4 580.9 786.4 606.6 Z" fill="#66A6D7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="output-5" d="M797.8 606.6 797.8 580.9 792.4 580.9 801.3 572.6 810.2 580.9 804.8 580.9 804.8 606.6 Z" fill="#66A6D7" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="gut">
+    <g id="gut-small">
+      <path id="gut-small-loops" d="M700 624 Q751 638 822 612 Q844 679 812 721 L773 734 C734 717 706 720 700 624Z" fill="#D2D3D5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="gut-small-fold-1" d="M723 635 Q725 655 732 652 Q762 647 772 667 C781 676 783 667 774 652 Q774 643 793 641 C820 636 829 640 830 621" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="gut-small-fold-2" d="M710 651 C717 674 753 658 757 662 C762 664 755 678 769 687 Q783 701 789 670 Q791 660 785 655 Q807 656 819 643 L820 636" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="gut-small-fold-3" d="M712 675 Q726 683 744 672 Q751 666 757 668 M741 677 L738 692 Q754 720 768 691 M740 686 Q721 685 725 698 Q719 710 747 718 Q758 721 766 705 L763 698" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="gut-small-fold-4" d="M752 690 Q756 681 761 682 M773 691 Q785 717 797 712 L815 709 C825 705 811 686 801 687 Q790 698 795 697 M797 653 Q812 667 800 690 M804 677 Q816 677 825 687 M810 650 L816 662 Q826 658 832 665 M817 653 Q831 650 830 639 M761 711 L778 717" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="gut-rectum" d="M767 766 L769 796 L774 795 L775 766Z" fill="#F27579" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="gut-appendix" d="M710 715 Q731 729 722 746" fill="none" stroke="#F27579" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="gut-large" d="M693 617 C691 604 701 602 710 606 C737 615 798 630 829 589 C839 580 854 589 852 604 C858 610 856 615 853 616 Q862 624 853 631 Q862 640 854 649 Q862 658 853 665 Q862 674 852 681 Q858 689 849 696 Q856 705 845 711 Q851 729 831 732 Q827 743 814 739 Q808 746 799 742 Q794 751 785 746 C787 764 783 777 771 776 Q750 776 761 734 C768 700 815 720 824 709 C838 689 832 635 827 622 Q820 638 806 632 Q801 646 789 637 Q783 651 771 642 Q765 653 752 640 Q747 651 735 639 Q726 648 717 634 Q704 633 712 654 Q707 665 717 678 Q713 688 721 696 Q728 705 723 713 C731 726 708 733 701 713 Q686 714 692 694 Q678 690 688 674 Q677 665 685 655 Q675 645 686 635 Q677 622 693 617Z" fill="#F27579" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

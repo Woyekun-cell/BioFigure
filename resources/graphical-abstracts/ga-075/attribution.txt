@@ -1,0 +1,14 @@
+GA-075 · Cell II · 05/10
+
+Taylor Hart, Dominic D. Frank, Lindsey E. Lopes, Leonora Olivos-Cisneros, Kip D. Lacy, Waring Trible, Amelia Ritger, Stephany Valdés-Rodríguez, Daniel J.C. Kronauer. [Graphical abstract · Sparse and stereotyped encoding implicates a core glomerulus for ant alarm behavior](https://doi.org/10.1016/j.cell.2023.05.025). Cell 186(14), 3079–3094.e17 (2023). © 2023 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S0092867423005445
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S0092867423005445-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  在研究测试的四种警报信息素中，三种会引发惊慌行为。它们在蚂蚁触角叶内都激活了同一个嗅小球。
+绘图方法  从左上角蚁群看到右侧单只蚂蚁，再沿蓝色虚线进入触角叶。下方用绿色标出共同响应的嗅小球，读者能把群体行为追溯到一个具体位置。
+解读边界  框色标识放大层级。分清三种引起警报的刺激与第四种的响应。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx
