@@ -1,0 +1,111 @@
+"peak_overlap","caqtl","peak_gene_link","eqtl","qtl_mechanism_category","cell_type_specificity","count"
+"No overlap","For non-overlapping peak","For caQTL peak","For linked gene","Distal Cascade","Cross-lineage shared",61
+"No overlap","For non-overlapping peak","For caQTL peak","For linked gene","Distal Cascade","Likely shared but underpowered",121
+"No overlap","For non-overlapping peak","For caQTL peak","For linked gene","Distal Cascade","Lineage-specific",82
+"No overlap","For non-overlapping peak","For caQTL peak","For linked gene","Distal Cascade","Single cell-type",604
+"No overlap","For non-overlapping peak","For caQTL peak","For linked gene","Distal Cascade","T-cell-specific",80
+"No overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Cross-lineage shared",36
+"No overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Likely shared but underpowered",84
+"No overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Lineage-specific",57
+"No overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Single cell-type",275
+"No overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","T-cell-specific",63
+"No overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Cross-lineage shared",3141
+"No overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Likely shared but underpowered",6101
+"No overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Lineage-specific",2176
+"No overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Single cell-type",18454
+"No overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","T-cell-specific",2273
+"No overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Cross-lineage shared",2848
+"No overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Likely shared but underpowered",4003
+"No overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Lineage-specific",2768
+"No overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Single cell-type",19389
+"No overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","T-cell-specific",1460
+"No overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Cross-lineage shared",22
+"No overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Likely shared but underpowered",91
+"No overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Lineage-specific",44
+"No overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Single cell-type",407
+"No overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","T-cell-specific",34
+"No overlap","No detected caQTL","No link","eQTL","Only eQTL","Cross-lineage shared",1250
+"No overlap","No detected caQTL","No link","eQTL","Only eQTL","Likely shared but underpowered",657
+"No overlap","No detected caQTL","No link","eQTL","Only eQTL","Lineage-specific",956
+"No overlap","No detected caQTL","No link","eQTL","Only eQTL","Single cell-type",4531
+"No overlap","No detected caQTL","No link","eQTL","Only eQTL","T-cell-specific",551
+"Peak overlap","For non-overlapping peak","For caQTL peak","For linked gene","Positional Cascade","Cross-lineage shared",5
+"Peak overlap","For non-overlapping peak","For caQTL peak","For linked gene","Positional Cascade","Likely shared but underpowered",21
+"Peak overlap","For non-overlapping peak","For caQTL peak","For linked gene","Positional Cascade","Lineage-specific",7
+"Peak overlap","For non-overlapping peak","For caQTL peak","For linked gene","Positional Cascade","Single cell-type",100
+"Peak overlap","For non-overlapping peak","For caQTL peak","For linked gene","Positional Cascade","T-cell-specific",1
+"Peak overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Cross-lineage shared",4
+"Peak overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Likely shared but underpowered",5
+"Peak overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Lineage-specific",7
+"Peak overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Single cell-type",37
+"Peak overlap","For non-overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","T-cell-specific",7
+"Peak overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Cross-lineage shared",342
+"Peak overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Likely shared but underpowered",797
+"Peak overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Lineage-specific",252
+"Peak overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Single cell-type",2269
+"Peak overlap","For non-overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","T-cell-specific",274
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For linked gene","Positional Cascade","Cross-lineage shared",21
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For linked gene","Positional Cascade","Likely shared but underpowered",33
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For linked gene","Positional Cascade","Lineage-specific",20
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For linked gene","Positional Cascade","Single cell-type",116
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For linked gene","Positional Cascade","T-cell-specific",12
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For non-linked gene","caQTL + eQTL (No Link)","Cross-lineage shared",4
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For non-linked gene","caQTL + eQTL (No Link)","Likely shared but underpowered",16
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For non-linked gene","caQTL + eQTL (No Link)","Lineage-specific",9
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For non-linked gene","caQTL + eQTL (No Link)","Single cell-type",59
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","For non-linked gene","caQTL + eQTL (No Link)","T-cell-specific",7
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","No detected eQTL","Only caQTL (With Link)","Cross-lineage shared",484
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","No detected eQTL","Only caQTL (With Link)","Likely shared but underpowered",663
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","No detected eQTL","Only caQTL (With Link)","Lineage-specific",325
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","No detected eQTL","Only caQTL (With Link)","Single cell-type",1704
+"Peak overlap","For non-overlapping peak","For overlapping peak (link)","No detected eQTL","Only caQTL (With Link)","T-cell-specific",273
+"Peak overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Cross-lineage shared",337
+"Peak overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Likely shared but underpowered",457
+"Peak overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Lineage-specific",363
+"Peak overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Single cell-type",2064
+"Peak overlap","For non-overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","T-cell-specific",173
+"Peak overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Cross-lineage shared",3
+"Peak overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Likely shared but underpowered",20
+"Peak overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Lineage-specific",4
+"Peak overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Single cell-type",59
+"Peak overlap","For non-overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","T-cell-specific",4
+"Peak overlap","For overlapping peak","For caQTL peak","For linked gene","Local Cascade","Cross-lineage shared",102
+"Peak overlap","For overlapping peak","For caQTL peak","For linked gene","Local Cascade","Likely shared but underpowered",200
+"Peak overlap","For overlapping peak","For caQTL peak","For linked gene","Local Cascade","Lineage-specific",151
+"Peak overlap","For overlapping peak","For caQTL peak","For linked gene","Local Cascade","Single cell-type",832
+"Peak overlap","For overlapping peak","For caQTL peak","For linked gene","Local Cascade","T-cell-specific",125
+"Peak overlap","For overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Cross-lineage shared",53
+"Peak overlap","For overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Likely shared but underpowered",54
+"Peak overlap","For overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Lineage-specific",85
+"Peak overlap","For overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","Single cell-type",286
+"Peak overlap","For overlapping peak","For caQTL peak","For non-linked gene","caQTL + eQTL (No Link)","T-cell-specific",60
+"Peak overlap","For overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Cross-lineage shared",3570
+"Peak overlap","For overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Likely shared but underpowered",2915
+"Peak overlap","For overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Lineage-specific",2012
+"Peak overlap","For overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","Single cell-type",9048
+"Peak overlap","For overlapping peak","For caQTL peak","No detected eQTL","Only caQTL (With Link)","T-cell-specific",1766
+"Peak overlap","For overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Cross-lineage shared",1937
+"Peak overlap","For overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Likely shared but underpowered",1365
+"Peak overlap","For overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Lineage-specific",1772
+"Peak overlap","For overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","Single cell-type",5364
+"Peak overlap","For overlapping peak","No link","No detected eQTL","Only caQTL (No Link)","T-cell-specific",723
+"Peak overlap","For overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Cross-lineage shared",22
+"Peak overlap","For overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Likely shared but underpowered",35
+"Peak overlap","For overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Lineage-specific",54
+"Peak overlap","For overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","Single cell-type",386
+"Peak overlap","For overlapping peak","No link","eQTL","caQTL + eQTL (No Link)","T-cell-specific",37
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For linked gene","Positional Cascade","Cross-lineage shared",52
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For linked gene","Positional Cascade","Likely shared but underpowered",182
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For linked gene","Positional Cascade","Lineage-specific",50
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For linked gene","Positional Cascade","Single cell-type",468
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For linked gene","Positional Cascade","T-cell-specific",45
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For non-linked gene","Only eQTL","Cross-lineage shared",89
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For non-linked gene","Only eQTL","Likely shared but underpowered",41
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For non-linked gene","Only eQTL","Lineage-specific",60
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For non-linked gene","Only eQTL","Single cell-type",161
+"Peak overlap","No detected caQTL","For overlapping peak (link)","For non-linked gene","Only eQTL","T-cell-specific",35
+"Peak overlap","No detected caQTL","No link","eQTL","Only eQTL","Cross-lineage shared",153
+"Peak overlap","No detected caQTL","No link","eQTL","Only eQTL","Likely shared but underpowered",77
+"Peak overlap","No detected caQTL","No link","eQTL","Only eQTL","Lineage-specific",126
+"Peak overlap","No detected caQTL","No link","eQTL","Only eQTL","Single cell-type",566
+"Peak overlap","No detected caQTL","No link","eQTL","Only eQTL","T-cell-specific",58

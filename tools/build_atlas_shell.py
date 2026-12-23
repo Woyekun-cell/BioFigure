@@ -25,6 +25,10 @@ def refresh(site):
                       preview[4], preview[2], preview[3], preview[5], preview[6]])
     page = site / 'index.html'
     markup = page.read_text()
+    # Keep the catalog, preview index and file-mode backup on the same release.
+    stamp = hashlib.sha256((compact(catalog) + compact(previews)).encode('utf-8')).hexdigest()[:12]
+    markup = re.sub(r'(id="atlas-data")(?: data-version="[^"]*")?',
+                    lambda m: m[1] + ' data-version="' + stamp + '"', markup, count=1)
     # Strip stale inline data if an older publisher populated this slot.
     markup = re.sub(r'(<script type="application/json" id="atlas-data"[^>]*>).*?</script>',
                     lambda m: m[1] + '</script>', markup, count=1, flags=re.S)

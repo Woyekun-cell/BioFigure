@@ -1,0 +1,872 @@
+source_row,dataset,pathway,numOfTotalItemsInPathway,numOfItemsMeasured,numOfItemsUp,numOfItemsDown,DF,omics,studypway,score,dataset_order,pathway_order,pair_sign
+3,BRCA1,Primary bile acid biosynthesis,47,6,3,1,0.33333333333333298,Metabolite,BRCA1:Primary bile acid biosynthesis,-7,1,63,-1
+4,GBM,Primary bile acid biosynthesis,47,2,1,1,0,Metabolite,GBM:Primary bile acid biosynthesis,-7,3,63,-1
+5,COAD,Primary bile acid biosynthesis,47,2,1,0,0.5,Metabolite,COAD:Primary bile acid biosynthesis,-7,2,63,-1
+6,PDAC,Primary bile acid biosynthesis,47,7,1,0,0.14285714285714299,Metabolite,PDAC:Primary bile acid biosynthesis,-7,4,63,-1
+7,PRAD,Primary bile acid biosynthesis,47,4,0,2,-0.5,Metabolite,PRAD:Primary bile acid biosynthesis,-7,5,63,-1
+8,ccRCC3,Primary bile acid biosynthesis,47,8,5,0,0.625,Metabolite,ccRCC3:Primary bile acid biosynthesis,-7,6,63,-1
+9,ccRCC4,Primary bile acid biosynthesis,47,10,2,0,0.2,Metabolite,ccRCC4:Primary bile acid biosynthesis,-7,7,63,-1
+10,BRCA1,Porphyrin and chlorophyll metabolism,142,4,2,0,0.5,Metabolite,BRCA1:Porphyrin and chlorophyll metabolism,-7,1,62,-1
+11,GBM,Porphyrin and chlorophyll metabolism,142,3,1,1,0,Metabolite,GBM:Porphyrin and chlorophyll metabolism,-7,3,62,-1
+12,COAD,Porphyrin and chlorophyll metabolism,142,3,1,0,0.33333333333333298,Metabolite,COAD:Porphyrin and chlorophyll metabolism,-7,2,62,-1
+13,PDAC,Porphyrin and chlorophyll metabolism,142,4,0,0,0,Metabolite,PDAC:Porphyrin and chlorophyll metabolism,-7,4,62,-1
+14,PRAD,Porphyrin and chlorophyll metabolism,142,4,0,0,0,Metabolite,PRAD:Porphyrin and chlorophyll metabolism,-7,5,62,-1
+15,ccRCC3,Porphyrin and chlorophyll metabolism,142,6,3,1,0.33333333333333298,Metabolite,ccRCC3:Porphyrin and chlorophyll metabolism,-7,6,62,-1
+16,ccRCC4,Porphyrin and chlorophyll metabolism,142,7,0,0,0,Metabolite,ccRCC4:Porphyrin and chlorophyll metabolism,-7,7,62,-1
+17,BRCA1,Primary bile acid biosynthesis,17,14,2,7,-0.35714285714285698,Transcript,BRCA1:Primary bile acid biosynthesis,-7,1,63,-1
+18,GBM,Primary bile acid biosynthesis,17,17,4,3,5.8823529411764698E-2,Transcript,GBM:Primary bile acid biosynthesis,-7,3,63,-1
+19,COAD,Primary bile acid biosynthesis,17,16,3,5,-0.125,Transcript,COAD:Primary bile acid biosynthesis,-7,2,63,-1
+20,PDAC,Primary bile acid biosynthesis,17,17,2,5,-0.17647058823529399,Transcript,PDAC:Primary bile acid biosynthesis,-7,4,63,-1
+21,PRAD,Primary bile acid biosynthesis,17,17,4,2,0.11764705882352899,Transcript,PRAD:Primary bile acid biosynthesis,-7,5,63,-1
+22,ccRCC3,Primary bile acid biosynthesis,17,17,5,7,-0.11764705882352899,Transcript,ccRCC3:Primary bile acid biosynthesis,-7,6,63,-1
+23,ccRCC4,Primary bile acid biosynthesis,17,17,3,7,-0.23529411764705899,Transcript,ccRCC4:Primary bile acid biosynthesis,-7,7,63,-1
+24,BRCA1,Porphyrin and chlorophyll metabolism,42,27,5,5,0,Transcript,BRCA1:Porphyrin and chlorophyll metabolism,-7,1,62,-1
+25,GBM,Porphyrin and chlorophyll metabolism,42,40,5,6,-2.5000000000000001E-2,Transcript,GBM:Porphyrin and chlorophyll metabolism,-7,3,62,-1
+26,COAD,Porphyrin and chlorophyll metabolism,42,32,7,14,-0.21875,Transcript,COAD:Porphyrin and chlorophyll metabolism,-7,2,62,-1
+27,PDAC,Porphyrin and chlorophyll metabolism,42,28,8,6,7.1428571428571397E-2,Transcript,PDAC:Porphyrin and chlorophyll metabolism,-7,4,62,-1
+28,PRAD,Porphyrin and chlorophyll metabolism,42,29,6,2,0.13793103448275901,Transcript,PRAD:Porphyrin and chlorophyll metabolism,-7,5,62,-1
+29,ccRCC3,Porphyrin and chlorophyll metabolism,42,40,11,17,-0.15,Transcript,ccRCC3:Porphyrin and chlorophyll metabolism,-7,6,62,-1
+30,ccRCC4,Porphyrin and chlorophyll metabolism,42,40,8,12,-0.1,Transcript,ccRCC4:Porphyrin and chlorophyll metabolism,-7,7,62,-1
+31,BRCA1,Steroid biosynthesis,58,2,0,2,-1,Metabolite,BRCA1:Steroid biosynthesis,-6,1,61,-1
+32,GBM,Steroid biosynthesis,58,7,4,1,0.42857142857142899,Metabolite,GBM:Steroid biosynthesis,-6,3,61,-1
+33,PDAC,Steroid biosynthesis,58,2,0,0,0,Metabolite,PDAC:Steroid biosynthesis,-6,4,61,-1
+34,PRAD,Steroid biosynthesis,58,2,0,1,-0.5,Metabolite,PRAD:Steroid biosynthesis,-6,5,61,-1
+35,ccRCC3,Steroid biosynthesis,58,3,1,1,0,Metabolite,ccRCC3:Steroid biosynthesis,-6,6,61,-1
+36,ccRCC4,Steroid biosynthesis,58,1,1,0,1,Metabolite,ccRCC4:Steroid biosynthesis,-6,7,61,-1
+37,BRCA1,Tryptophan metabolism,83,2,1,0,0.5,Metabolite,BRCA1:Tryptophan metabolism,-6,1,60,-1
+38,COAD,Tryptophan metabolism,83,3,1,1,0,Metabolite,COAD:Tryptophan metabolism,-6,2,60,-1
+39,PDAC,Tryptophan metabolism,83,2,0,1,-0.5,Metabolite,PDAC:Tryptophan metabolism,-6,4,60,-1
+40,PRAD,Tryptophan metabolism,83,3,0,0,0,Metabolite,PRAD:Tryptophan metabolism,-6,5,60,-1
+41,ccRCC3,Tryptophan metabolism,83,5,2,2,0,Metabolite,ccRCC3:Tryptophan metabolism,-6,6,60,-1
+42,ccRCC4,Tryptophan metabolism,83,6,3,2,0.16666666666666699,Metabolite,ccRCC4:Tryptophan metabolism,-6,7,60,-1
+43,BRCA1,Steroid biosynthesis,20,20,9,3,0.3,Transcript,BRCA1:Steroid biosynthesis,-6,1,61,-1
+44,GBM,Steroid biosynthesis,20,20,4,5,-0.05,Transcript,GBM:Steroid biosynthesis,-6,3,61,-1
+45,COAD,Steroid biosynthesis,20,20,9,1,0.4,Transcript,COAD:Steroid biosynthesis,-6,2,61,NA
+46,PDAC,Steroid biosynthesis,20,20,9,4,0.25,Transcript,PDAC:Steroid biosynthesis,-6,4,61,-1
+47,PRAD,Steroid biosynthesis,20,20,2,2,0,Transcript,PRAD:Steroid biosynthesis,-6,5,61,-1
+48,ccRCC3,Steroid biosynthesis,20,20,5,12,-0.35,Transcript,ccRCC3:Steroid biosynthesis,-6,6,61,-1
+49,ccRCC4,Steroid biosynthesis,20,20,5,11,-0.3,Transcript,ccRCC4:Steroid biosynthesis,-6,7,61,-1
+50,BRCA1,Tryptophan metabolism,42,39,9,17,-0.20512820512820501,Transcript,BRCA1:Tryptophan metabolism,-6,1,60,-1
+51,GBM,Tryptophan metabolism,42,42,12,7,0.119047619047619,Transcript,GBM:Tryptophan metabolism,-6,3,60,NA
+52,COAD,Tryptophan metabolism,42,41,7,17,-0.24390243902438999,Transcript,COAD:Tryptophan metabolism,-6,2,60,-1
+53,PDAC,Tryptophan metabolism,42,39,11,10,2.5641025641025599E-2,Transcript,PDAC:Tryptophan metabolism,-6,4,60,-1
+54,PRAD,Tryptophan metabolism,42,41,8,6,4.8780487804878099E-2,Transcript,PRAD:Tryptophan metabolism,-6,5,60,-1
+55,ccRCC3,Tryptophan metabolism,42,42,5,32,-0.64285714285714302,Transcript,ccRCC3:Tryptophan metabolism,-6,6,60,-1
+56,ccRCC4,Tryptophan metabolism,42,42,5,24,-0.452380952380952,Transcript,ccRCC4:Tryptophan metabolism,-6,7,60,-1
+57,BRCA1,Glyoxylate and dicarboxylate metabolism,62,10,5,1,0.4,Metabolite,BRCA1:Glyoxylate and dicarboxylate metabolism,-5,1,59,-1
+58,GBM,Glyoxylate and dicarboxylate metabolism,62,8,2,2,0,Metabolite,GBM:Glyoxylate and dicarboxylate metabolism,-5,3,59,-1
+59,COAD,Glyoxylate and dicarboxylate metabolism,62,11,1,6,-0.45454545454545497,Metabolite,COAD:Glyoxylate and dicarboxylate metabolism,-5,2,59,1
+60,PDAC,Glyoxylate and dicarboxylate metabolism,62,12,2,0,0.16666666666666699,Metabolite,PDAC:Glyoxylate and dicarboxylate metabolism,-5,4,59,-1
+61,PRAD,Glyoxylate and dicarboxylate metabolism,62,12,0,1,-8.3333333333333301E-2,Metabolite,PRAD:Glyoxylate and dicarboxylate metabolism,-5,5,59,-1
+62,ccRCC3,Glyoxylate and dicarboxylate metabolism,62,11,7,3,0.36363636363636398,Metabolite,ccRCC3:Glyoxylate and dicarboxylate metabolism,-5,6,59,-1
+63,ccRCC4,Glyoxylate and dicarboxylate metabolism,62,12,2,2,0,Metabolite,ccRCC4:Glyoxylate and dicarboxylate metabolism,-5,7,59,-1
+64,BRCA1,Propanoate metabolism,48,5,2,0,0.4,Metabolite,BRCA1:Propanoate metabolism,-5,1,58,-1
+65,GBM,Propanoate metabolism,48,3,0,2,-0.66666666666666696,Metabolite,GBM:Propanoate metabolism,-5,3,58,1
+66,COAD,Propanoate metabolism,48,6,1,1,0,Metabolite,COAD:Propanoate metabolism,-5,2,58,-1
+67,PDAC,Propanoate metabolism,48,3,0,0,0,Metabolite,PDAC:Propanoate metabolism,-5,4,58,-1
+68,PRAD,Propanoate metabolism,48,5,0,0,0,Metabolite,PRAD:Propanoate metabolism,-5,5,58,-1
+69,ccRCC3,Propanoate metabolism,48,5,4,1,0.6,Metabolite,ccRCC3:Propanoate metabolism,-5,6,58,-1
+70,ccRCC4,Propanoate metabolism,48,5,3,1,0.4,Metabolite,ccRCC4:Propanoate metabolism,-5,7,58,-1
+71,BRCA1,Nitrogen metabolism,19,2,1,1,0,Metabolite,BRCA1:Nitrogen metabolism,-5,1,57,-1
+72,GBM,Nitrogen metabolism,19,1,0,1,-1,Metabolite,GBM:Nitrogen metabolism,-5,3,57,1
+73,COAD,Nitrogen metabolism,19,2,1,1,0,Metabolite,COAD:Nitrogen metabolism,-5,2,57,-1
+74,PDAC,Nitrogen metabolism,19,2,1,0,0.5,Metabolite,PDAC:Nitrogen metabolism,-5,4,57,-1
+75,PRAD,Nitrogen metabolism,19,2,0,1,-0.5,Metabolite,PRAD:Nitrogen metabolism,-5,5,57,-1
+76,ccRCC3,Nitrogen metabolism,19,2,2,0,1,Metabolite,ccRCC3:Nitrogen metabolism,-5,6,57,-1
+77,ccRCC4,Nitrogen metabolism,19,2,1,0,0.5,Metabolite,ccRCC4:Nitrogen metabolism,-5,7,57,-1
+78,BRCA1,Fatty acid degradation,50,2,1,0,0.5,Metabolite,BRCA1:Fatty acid degradation,-5,1,56,-1
+79,GBM,Fatty acid degradation,50,1,0,1,-1,Metabolite,GBM:Fatty acid degradation,-5,3,56,-1
+80,COAD,Fatty acid degradation,50,1,0,0,0,Metabolite,COAD:Fatty acid degradation,-5,2,56,-1
+81,PDAC,Fatty acid degradation,50,2,0,0,0,Metabolite,PDAC:Fatty acid degradation,-5,4,56,1
+82,PRAD,Fatty acid degradation,50,4,0,0,0,Metabolite,PRAD:Fatty acid degradation,-5,5,56,-1
+83,ccRCC3,Fatty acid degradation,50,3,2,0,0.66666666666666696,Metabolite,ccRCC3:Fatty acid degradation,-5,6,56,-1
+84,ccRCC4,Fatty acid degradation,50,4,0,0,0,Metabolite,ccRCC4:Fatty acid degradation,-5,7,56,-1
+85,BRCA1,Synthesis and degradation of ketone bodies,6,1,0,0,0,Metabolite,BRCA1:Synthesis and degradation of ketone bodies,-5,1,55,-1
+86,GBM,Synthesis and degradation of ketone bodies,6,1,0,0,0,Metabolite,GBM:Synthesis and degradation of ketone bodies,-5,3,55,-1
+87,COAD,Synthesis and degradation of ketone bodies,6,1,0,0,0,Metabolite,COAD:Synthesis and degradation of ketone bodies,-5,2,55,-1
+88,PDAC,Synthesis and degradation of ketone bodies,6,1,0,0,0,Metabolite,PDAC:Synthesis and degradation of ketone bodies,-5,4,55,-1
+89,PRAD,Synthesis and degradation of ketone bodies,6,1,0,0,0,Metabolite,PRAD:Synthesis and degradation of ketone bodies,-5,5,55,1
+90,ccRCC3,Synthesis and degradation of ketone bodies,6,1,0,0,0,Metabolite,ccRCC3:Synthesis and degradation of ketone bodies,-5,6,55,-1
+91,ccRCC4,Synthesis and degradation of ketone bodies,6,1,0,0,0,Metabolite,ccRCC4:Synthesis and degradation of ketone bodies,-5,7,55,-1
+92,BRCA1,Taurine and hypotaurine metabolism,22,6,3,0,0.5,Metabolite,BRCA1:Taurine and hypotaurine metabolism,-5,1,54,-1
+93,GBM,Taurine and hypotaurine metabolism,22,5,1,2,-0.2,Metabolite,GBM:Taurine and hypotaurine metabolism,-5,3,54,1
+94,COAD,Taurine and hypotaurine metabolism,22,4,3,0,0.75,Metabolite,COAD:Taurine and hypotaurine metabolism,-5,2,54,-1
+95,PDAC,Taurine and hypotaurine metabolism,22,7,1,0,0.14285714285714299,Metabolite,PDAC:Taurine and hypotaurine metabolism,-5,4,54,-1
+96,PRAD,Taurine and hypotaurine metabolism,22,6,1,1,0,Metabolite,PRAD:Taurine and hypotaurine metabolism,-5,5,54,-1
+97,ccRCC3,Taurine and hypotaurine metabolism,22,10,8,1,0.7,Metabolite,ccRCC3:Taurine and hypotaurine metabolism,-5,6,54,-1
+98,ccRCC4,Taurine and hypotaurine metabolism,22,12,2,2,0,Metabolite,ccRCC4:Taurine and hypotaurine metabolism,-5,7,54,-1
+99,BRCA1,Phosphonate and phosphinate metabolism,56,2,1,0,0.5,Metabolite,BRCA1:Phosphonate and phosphinate metabolism,-5,1,53,-1
+100,GBM,Phosphonate and phosphinate metabolism,56,4,1,0,0.25,Metabolite,GBM:Phosphonate and phosphinate metabolism,-5,3,53,-1
+101,COAD,Phosphonate and phosphinate metabolism,56,2,0,1,-0.5,Metabolite,COAD:Phosphonate and phosphinate metabolism,-5,2,53,-1
+102,PDAC,Phosphonate and phosphinate metabolism,56,3,0,0,0,Metabolite,PDAC:Phosphonate and phosphinate metabolism,-5,4,53,-1
+103,PRAD,Phosphonate and phosphinate metabolism,56,2,0,0,0,Metabolite,PRAD:Phosphonate and phosphinate metabolism,-5,5,53,-1
+104,ccRCC3,Phosphonate and phosphinate metabolism,56,4,2,0,0.5,Metabolite,ccRCC3:Phosphonate and phosphinate metabolism,-5,6,53,-1
+105,ccRCC4,Phosphonate and phosphinate metabolism,56,3,0,0,0,Metabolite,ccRCC4:Phosphonate and phosphinate metabolism,-5,7,53,1
+106,BRCA1,Selenocompound metabolism,27,1,0,0,0,Metabolite,BRCA1:Selenocompound metabolism,-5,1,52,-1
+107,GBM,Selenocompound metabolism,27,1,0,0,0,Metabolite,GBM:Selenocompound metabolism,-5,3,52,-1
+108,COAD,Selenocompound metabolism,27,1,0,0,0,Metabolite,COAD:Selenocompound metabolism,-5,2,52,-1
+109,PDAC,Selenocompound metabolism,27,1,0,0,0,Metabolite,PDAC:Selenocompound metabolism,-5,4,52,1
+110,PRAD,Selenocompound metabolism,27,1,0,0,0,Metabolite,PRAD:Selenocompound metabolism,-5,5,52,-1
+111,ccRCC3,Selenocompound metabolism,27,1,0,0,0,Metabolite,ccRCC3:Selenocompound metabolism,-5,6,52,-1
+112,ccRCC4,Selenocompound metabolism,27,1,0,0,0,Metabolite,ccRCC4:Selenocompound metabolism,-5,7,52,-1
+113,BRCA1,Glutathione metabolism,38,10,5,1,0.4,Metabolite,BRCA1:Glutathione metabolism,-5,1,51,-1
+114,GBM,Glutathione metabolism,38,5,2,2,0,Metabolite,GBM:Glutathione metabolism,-5,3,51,-1
+115,COAD,Glutathione metabolism,38,10,3,0,0.3,Metabolite,COAD:Glutathione metabolism,-5,2,51,1
+116,PDAC,Glutathione metabolism,38,9,0,1,-0.11111111111111099,Metabolite,PDAC:Glutathione metabolism,-5,4,51,-1
+117,PRAD,Glutathione metabolism,38,12,2,1,8.3333333333333301E-2,Metabolite,PRAD:Glutathione metabolism,-5,5,51,-1
+118,ccRCC3,Glutathione metabolism,38,9,3,3,0,Metabolite,ccRCC3:Glutathione metabolism,-5,6,51,-1
+119,ccRCC4,Glutathione metabolism,38,14,4,0,0.28571428571428598,Metabolite,ccRCC4:Glutathione metabolism,-5,7,51,-1
+120,BRCA1,Biotin metabolism,28,2,0,1,-0.5,Metabolite,BRCA1:Biotin metabolism,-5,1,50,-1
+121,GBM,Biotin metabolism,28,1,0,1,-1,Metabolite,GBM:Biotin metabolism,-5,3,50,-1
+122,COAD,Biotin metabolism,28,2,0,1,-0.5,Metabolite,COAD:Biotin metabolism,-5,2,50,-1
+123,PDAC,Biotin metabolism,28,2,0,1,-0.5,Metabolite,PDAC:Biotin metabolism,-5,4,50,-1
+124,PRAD,Biotin metabolism,28,2,0,0,0,Metabolite,PRAD:Biotin metabolism,-5,5,50,-1
+125,ccRCC3,Biotin metabolism,28,3,0,1,-0.33333333333333298,Metabolite,ccRCC3:Biotin metabolism,-5,6,50,1
+126,ccRCC4,Biotin metabolism,28,3,1,1,0,Metabolite,ccRCC4:Biotin metabolism,-5,7,50,-1
+127,BRCA1,Glyoxylate and dicarboxylate metabolism,30,29,4,16,-0.41379310344827602,Transcript,BRCA1:Glyoxylate and dicarboxylate metabolism,-5,1,59,-1
+128,GBM,Glyoxylate and dicarboxylate metabolism,30,30,9,7,6.6666666666666693E-2,Transcript,GBM:Glyoxylate and dicarboxylate metabolism,-5,3,59,-1
+129,COAD,Glyoxylate and dicarboxylate metabolism,30,30,6,11,-0.16666666666666699,Transcript,COAD:Glyoxylate and dicarboxylate metabolism,-5,2,59,1
+130,PDAC,Glyoxylate and dicarboxylate metabolism,30,29,4,7,-0.10344827586206901,Transcript,PDAC:Glyoxylate and dicarboxylate metabolism,-5,4,59,-1
+131,PRAD,Glyoxylate and dicarboxylate metabolism,30,30,9,4,0.16666666666666699,Transcript,PRAD:Glyoxylate and dicarboxylate metabolism,-5,5,59,-1
+132,ccRCC3,Glyoxylate and dicarboxylate metabolism,30,29,2,27,-0.86206896551724099,Transcript,ccRCC3:Glyoxylate and dicarboxylate metabolism,-5,6,59,-1
+133,ccRCC4,Glyoxylate and dicarboxylate metabolism,30,29,2,22,-0.68965517241379304,Transcript,ccRCC4:Glyoxylate and dicarboxylate metabolism,-5,7,59,-1
+134,BRCA1,Propanoate metabolism,34,33,2,20,-0.54545454545454497,Transcript,BRCA1:Propanoate metabolism,-5,1,58,-1
+135,GBM,Propanoate metabolism,34,34,4,11,-0.20588235294117599,Transcript,GBM:Propanoate metabolism,-5,3,58,1
+136,COAD,Propanoate metabolism,34,33,4,17,-0.39393939393939398,Transcript,COAD:Propanoate metabolism,-5,2,58,-1
+137,PDAC,Propanoate metabolism,34,32,9,4,0.15625,Transcript,PDAC:Propanoate metabolism,-5,4,58,-1
+138,PRAD,Propanoate metabolism,34,34,11,4,0.20588235294117599,Transcript,PRAD:Propanoate metabolism,-5,5,58,-1
+139,ccRCC3,Propanoate metabolism,34,34,2,28,-0.76470588235294101,Transcript,ccRCC3:Propanoate metabolism,-5,6,58,-1
+140,ccRCC4,Propanoate metabolism,34,34,1,23,-0.64705882352941202,Transcript,ccRCC4:Propanoate metabolism,-5,7,58,-1
+141,BRCA1,Nitrogen metabolism,17,16,2,5,-0.1875,Transcript,BRCA1:Nitrogen metabolism,-5,1,57,-1
+142,GBM,Nitrogen metabolism,17,17,3,4,-5.8823529411764698E-2,Transcript,GBM:Nitrogen metabolism,-5,3,57,1
+143,COAD,Nitrogen metabolism,17,17,1,9,-0.47058823529411797,Transcript,COAD:Nitrogen metabolism,-5,2,57,-1
+144,PDAC,Nitrogen metabolism,17,16,3,4,-6.25E-2,Transcript,PDAC:Nitrogen metabolism,-5,4,57,-1
+145,PRAD,Nitrogen metabolism,17,17,2,1,5.8823529411764698E-2,Transcript,PRAD:Nitrogen metabolism,-5,5,57,-1
+146,ccRCC3,Nitrogen metabolism,17,17,4,11,-0.41176470588235298,Transcript,ccRCC3:Nitrogen metabolism,-5,6,57,-1
+147,ccRCC4,Nitrogen metabolism,17,17,2,8,-0.35294117647058798,Transcript,ccRCC4:Nitrogen metabolism,-5,7,57,-1
+148,BRCA1,Fatty acid degradation,44,41,3,24,-0.51219512195121997,Transcript,BRCA1:Fatty acid degradation,-5,1,56,-1
+149,GBM,Fatty acid degradation,44,44,15,12,6.8181818181818205E-2,Transcript,GBM:Fatty acid degradation,-5,3,56,-1
+150,COAD,Fatty acid degradation,44,44,6,27,-0.47727272727272702,Transcript,COAD:Fatty acid degradation,-5,2,56,-1
+151,PDAC,Fatty acid degradation,44,41,8,8,0,Transcript,PDAC:Fatty acid degradation,-5,4,56,1
+152,PRAD,Fatty acid degradation,44,44,12,6,0.13636363636363599,Transcript,PRAD:Fatty acid degradation,-5,5,56,-1
+153,ccRCC3,Fatty acid degradation,44,44,2,37,-0.79545454545454497,Transcript,ccRCC3:Fatty acid degradation,-5,6,56,-1
+154,ccRCC4,Fatty acid degradation,44,44,2,30,-0.63636363636363602,Transcript,ccRCC4:Fatty acid degradation,-5,7,56,-1
+155,BRCA1,Synthesis and degradation of ketone bodies,10,9,2,3,-0.11111111111111099,Transcript,BRCA1:Synthesis and degradation of ketone bodies,-5,1,55,-1
+156,GBM,Synthesis and degradation of ketone bodies,10,10,1,5,-0.4,Transcript,GBM:Synthesis and degradation of ketone bodies,-5,3,55,-1
+157,COAD,Synthesis and degradation of ketone bodies,10,10,0,7,-0.7,Transcript,COAD:Synthesis and degradation of ketone bodies,-5,2,55,-1
+158,PDAC,Synthesis and degradation of ketone bodies,10,9,5,1,0.44444444444444398,Transcript,PDAC:Synthesis and degradation of ketone bodies,-5,4,55,-1
+159,PRAD,Synthesis and degradation of ketone bodies,10,10,2,2,0,Transcript,PRAD:Synthesis and degradation of ketone bodies,-5,5,55,1
+160,ccRCC3,Synthesis and degradation of ketone bodies,10,10,1,9,-0.8,Transcript,ccRCC3:Synthesis and degradation of ketone bodies,-5,6,55,-1
+161,ccRCC4,Synthesis and degradation of ketone bodies,10,10,1,7,-0.6,Transcript,ccRCC4:Synthesis and degradation of ketone bodies,-5,7,55,-1
+162,BRCA1,Taurine and hypotaurine metabolism,11,9,1,3,-0.22222222222222199,Transcript,BRCA1:Taurine and hypotaurine metabolism,-5,1,54,-1
+163,GBM,Taurine and hypotaurine metabolism,11,11,1,5,-0.36363636363636398,Transcript,GBM:Taurine and hypotaurine metabolism,-5,3,54,1
+164,COAD,Taurine and hypotaurine metabolism,11,10,2,4,-0.2,Transcript,COAD:Taurine and hypotaurine metabolism,-5,2,54,-1
+165,PDAC,Taurine and hypotaurine metabolism,11,10,1,2,-0.1,Transcript,PDAC:Taurine and hypotaurine metabolism,-5,4,54,-1
+166,PRAD,Taurine and hypotaurine metabolism,11,11,0,2,-0.18181818181818199,Transcript,PRAD:Taurine and hypotaurine metabolism,-5,5,54,-1
+167,ccRCC3,Taurine and hypotaurine metabolism,11,11,3,6,-0.27272727272727298,Transcript,ccRCC3:Taurine and hypotaurine metabolism,-5,6,54,-1
+168,ccRCC4,Taurine and hypotaurine metabolism,11,11,2,7,-0.45454545454545497,Transcript,ccRCC4:Taurine and hypotaurine metabolism,-5,7,54,-1
+169,BRCA1,Phosphonate and phosphinate metabolism,6,6,1,1,0,Transcript,BRCA1:Phosphonate and phosphinate metabolism,-5,1,53,-1
+170,GBM,Phosphonate and phosphinate metabolism,6,6,2,3,-0.16666666666666699,Transcript,GBM:Phosphonate and phosphinate metabolism,-5,3,53,-1
+171,COAD,Phosphonate and phosphinate metabolism,6,5,3,2,0.2,Transcript,COAD:Phosphonate and phosphinate metabolism,-5,2,53,-1
+172,PDAC,Phosphonate and phosphinate metabolism,6,6,4,1,0.5,Transcript,PDAC:Phosphonate and phosphinate metabolism,-5,4,53,-1
+173,PRAD,Phosphonate and phosphinate metabolism,6,6,1,0,0.16666666666666699,Transcript,PRAD:Phosphonate and phosphinate metabolism,-5,5,53,-1
+174,ccRCC3,Phosphonate and phosphinate metabolism,6,6,2,2,0,Transcript,ccRCC3:Phosphonate and phosphinate metabolism,-5,6,53,-1
+175,ccRCC4,Phosphonate and phosphinate metabolism,6,6,2,2,0,Transcript,ccRCC4:Phosphonate and phosphinate metabolism,-5,7,53,1
+176,BRCA1,Selenocompound metabolism,17,16,6,2,0.25,Transcript,BRCA1:Selenocompound metabolism,-5,1,52,-1
+177,GBM,Selenocompound metabolism,17,17,5,2,0.17647058823529399,Transcript,GBM:Selenocompound metabolism,-5,3,52,-1
+178,COAD,Selenocompound metabolism,17,17,9,4,0.29411764705882398,Transcript,COAD:Selenocompound metabolism,-5,2,52,-1
+179,PDAC,Selenocompound metabolism,17,16,5,5,0,Transcript,PDAC:Selenocompound metabolism,-5,4,52,1
+180,PRAD,Selenocompound metabolism,17,15,3,1,0.133333333333333,Transcript,PRAD:Selenocompound metabolism,-5,5,52,-1
+181,ccRCC3,Selenocompound metabolism,17,17,2,12,-0.58823529411764697,Transcript,ccRCC3:Selenocompound metabolism,-5,6,52,-1
+182,ccRCC4,Selenocompound metabolism,17,17,2,11,-0.52941176470588203,Transcript,ccRCC4:Selenocompound metabolism,-5,7,52,-1
+183,BRCA1,Glutathione metabolism,57,53,12,15,-5.6603773584905703E-2,Transcript,BRCA1:Glutathione metabolism,-5,1,51,-1
+184,GBM,Glutathione metabolism,57,55,17,8,0.163636363636364,Transcript,GBM:Glutathione metabolism,-5,3,51,-1
+185,COAD,Glutathione metabolism,57,56,18,17,1.7857142857142901E-2,Transcript,COAD:Glutathione metabolism,-5,2,51,1
+186,PDAC,Glutathione metabolism,57,54,20,12,0.148148148148148,Transcript,PDAC:Glutathione metabolism,-5,4,51,-1
+187,PRAD,Glutathione metabolism,57,57,8,13,-8.7719298245614002E-2,Transcript,PRAD:Glutathione metabolism,-5,5,51,-1
+188,ccRCC3,Glutathione metabolism,57,55,13,27,-0.25454545454545502,Transcript,ccRCC3:Glutathione metabolism,-5,6,51,-1
+189,ccRCC4,Glutathione metabolism,57,55,12,17,-9.0909090909090898E-2,Transcript,ccRCC4:Glutathione metabolism,-5,7,51,-1
+190,BRCA1,Biotin metabolism,3,3,1,1,0,Transcript,BRCA1:Biotin metabolism,-5,1,50,-1
+191,GBM,Biotin metabolism,3,3,1,0,0.33333333333333298,Transcript,GBM:Biotin metabolism,-5,3,50,-1
+192,COAD,Biotin metabolism,3,3,1,1,0,Transcript,COAD:Biotin metabolism,-5,2,50,-1
+193,PDAC,Biotin metabolism,3,3,0,0,0,Transcript,PDAC:Biotin metabolism,-5,4,50,-1
+194,PRAD,Biotin metabolism,3,3,3,0,1,Transcript,PRAD:Biotin metabolism,-5,5,50,-1
+195,ccRCC3,Biotin metabolism,3,3,0,2,-0.66666666666666696,Transcript,ccRCC3:Biotin metabolism,-5,6,50,1
+196,ccRCC4,Biotin metabolism,3,3,0,1,-0.33333333333333298,Transcript,ccRCC4:Biotin metabolism,-5,7,50,-1
+197,BRCA1,Fatty acid elongation,40,1,0,0,0,Metabolite,BRCA1:Fatty acid elongation,-4,1,49,-1
+198,GBM,Fatty acid elongation,40,1,0,1,-1,Metabolite,GBM:Fatty acid elongation,-4,3,49,1
+199,PDAC,Fatty acid elongation,40,1,0,0,0,Metabolite,PDAC:Fatty acid elongation,-4,4,49,-1
+200,PRAD,Fatty acid elongation,40,1,0,0,0,Metabolite,PRAD:Fatty acid elongation,-4,5,49,-1
+201,ccRCC3,Fatty acid elongation,40,1,1,0,1,Metabolite,ccRCC3:Fatty acid elongation,-4,6,49,-1
+202,ccRCC4,Fatty acid elongation,40,1,0,0,0,Metabolite,ccRCC4:Fatty acid elongation,-4,7,49,-1
+203,BRCA1,alpha-Linolenic acid metabolism,44,2,0,0,0,Metabolite,BRCA1:alpha-Linolenic acid metabolism,-4,1,48,-1
+204,GBM,alpha-Linolenic acid metabolism,44,34,0,27,-0.79411764705882304,Metabolite,GBM:alpha-Linolenic acid metabolism,-4,3,48,1
+205,PDAC,alpha-Linolenic acid metabolism,44,2,0,0,0,Metabolite,PDAC:alpha-Linolenic acid metabolism,-4,4,48,-1
+206,PRAD,alpha-Linolenic acid metabolism,44,1,0,0,0,Metabolite,PRAD:alpha-Linolenic acid metabolism,-4,5,48,-1
+207,ccRCC3,alpha-Linolenic acid metabolism,44,2,2,0,1,Metabolite,ccRCC3:alpha-Linolenic acid metabolism,-4,6,48,-1
+208,ccRCC4,alpha-Linolenic acid metabolism,44,2,0,0,0,Metabolite,ccRCC4:alpha-Linolenic acid metabolism,-4,7,48,-1
+209,BRCA1,Biosynthesis of unsaturated fatty acids,74,15,10,1,0.6,Metabolite,BRCA1:Biosynthesis of unsaturated fatty acids,-4,1,47,-1
+210,GBM,Biosynthesis of unsaturated fatty acids,74,5,0,5,-1,Metabolite,GBM:Biosynthesis of unsaturated fatty acids,-4,3,47,1
+211,PDAC,Biosynthesis of unsaturated fatty acids,74,14,0,0,0,Metabolite,PDAC:Biosynthesis of unsaturated fatty acids,-4,4,47,-1
+212,PRAD,Biosynthesis of unsaturated fatty acids,74,17,1,1,0,Metabolite,PRAD:Biosynthesis of unsaturated fatty acids,-4,5,47,-1
+213,ccRCC3,Biosynthesis of unsaturated fatty acids,74,16,9,5,0.25,Metabolite,ccRCC3:Biosynthesis of unsaturated fatty acids,-4,6,47,-1
+214,ccRCC4,Biosynthesis of unsaturated fatty acids,74,16,6,6,0,Metabolite,ccRCC4:Biosynthesis of unsaturated fatty acids,-4,7,47,-1
+215,BRCA1,Fatty acid elongation,27,27,4,14,-0.37037037037037002,Transcript,BRCA1:Fatty acid elongation,-4,1,49,-1
+216,GBM,Fatty acid elongation,27,27,5,9,-0.148148148148148,Transcript,GBM:Fatty acid elongation,-4,3,49,1
+217,COAD,Fatty acid elongation,27,26,9,11,-7.69230769230769E-2,Transcript,COAD:Fatty acid elongation,-4,2,49,NA
+218,PDAC,Fatty acid elongation,27,27,8,4,0.148148148148148,Transcript,PDAC:Fatty acid elongation,-4,4,49,-1
+219,PRAD,Fatty acid elongation,27,27,8,4,0.148148148148148,Transcript,PRAD:Fatty acid elongation,-4,5,49,-1
+220,ccRCC3,Fatty acid elongation,27,27,5,14,-0.33333333333333298,Transcript,ccRCC3:Fatty acid elongation,-4,6,49,-1
+221,ccRCC4,Fatty acid elongation,27,27,5,11,-0.22222222222222199,Transcript,ccRCC4:Fatty acid elongation,-4,7,49,-1
+222,BRCA1,alpha-Linolenic acid metabolism,25,21,5,6,-4.7619047619047603E-2,Transcript,BRCA1:alpha-Linolenic acid metabolism,-4,1,48,-1
+223,GBM,alpha-Linolenic acid metabolism,25,25,4,7,-0.12,Transcript,GBM:alpha-Linolenic acid metabolism,-4,3,48,1
+224,COAD,alpha-Linolenic acid metabolism,25,23,3,9,-0.26086956521739102,Transcript,COAD:alpha-Linolenic acid metabolism,-4,2,48,NA
+225,PDAC,alpha-Linolenic acid metabolism,25,22,3,10,-0.31818181818181801,Transcript,PDAC:alpha-Linolenic acid metabolism,-4,4,48,-1
+226,PRAD,alpha-Linolenic acid metabolism,25,23,1,2,-4.3478260869565202E-2,Transcript,PRAD:alpha-Linolenic acid metabolism,-4,5,48,-1
+227,ccRCC3,alpha-Linolenic acid metabolism,25,23,9,10,-4.3478260869565202E-2,Transcript,ccRCC3:alpha-Linolenic acid metabolism,-4,6,48,-1
+228,ccRCC4,alpha-Linolenic acid metabolism,25,23,7,9,-8.6956521739130405E-2,Transcript,ccRCC4:alpha-Linolenic acid metabolism,-4,7,48,-1
+229,BRCA1,Biosynthesis of unsaturated fatty acids,27,25,4,10,-0.24,Transcript,BRCA1:Biosynthesis of unsaturated fatty acids,-4,1,47,-1
+230,GBM,Biosynthesis of unsaturated fatty acids,27,27,4,8,-0.148148148148148,Transcript,GBM:Biosynthesis of unsaturated fatty acids,-4,3,47,1
+231,COAD,Biosynthesis of unsaturated fatty acids,27,26,7,10,-0.115384615384615,Transcript,COAD:Biosynthesis of unsaturated fatty acids,-4,2,47,NA
+232,PDAC,Biosynthesis of unsaturated fatty acids,27,26,10,5,0.19230769230769201,Transcript,PDAC:Biosynthesis of unsaturated fatty acids,-4,4,47,-1
+233,PRAD,Biosynthesis of unsaturated fatty acids,27,27,4,6,-7.4074074074074098E-2,Transcript,PRAD:Biosynthesis of unsaturated fatty acids,-4,5,47,-1
+234,ccRCC3,Biosynthesis of unsaturated fatty acids,27,27,8,13,-0.18518518518518501,Transcript,ccRCC3:Biosynthesis of unsaturated fatty acids,-4,6,47,-1
+235,ccRCC4,Biosynthesis of unsaturated fatty acids,27,27,7,10,-0.11111111111111099,Transcript,ccRCC4:Biosynthesis of unsaturated fatty acids,-4,7,47,-1
+236,BRCA1,Pentose phosphate pathway,35,8,5,0,0.625,Metabolite,BRCA1:Pentose phosphate pathway,-3,1,46,-1
+237,GBM,Pentose phosphate pathway,35,8,3,1,0.25,Metabolite,GBM:Pentose phosphate pathway,-3,3,46,-1
+238,COAD,Pentose phosphate pathway,35,7,0,5,-0.71428571428571397,Metabolite,COAD:Pentose phosphate pathway,-3,2,46,-1
+239,PDAC,Pentose phosphate pathway,35,11,1,0,9.0909090909090898E-2,Metabolite,PDAC:Pentose phosphate pathway,-3,4,46,1
+240,PRAD,Pentose phosphate pathway,35,8,0,2,-0.25,Metabolite,PRAD:Pentose phosphate pathway,-3,5,46,-1
+241,ccRCC3,Pentose phosphate pathway,35,12,8,3,0.41666666666666702,Metabolite,ccRCC3:Pentose phosphate pathway,-3,6,46,1
+242,ccRCC4,Pentose phosphate pathway,35,11,3,3,0,Metabolite,ccRCC4:Pentose phosphate pathway,-3,7,46,-1
+243,BRCA1,Pyruvate metabolism,31,5,2,0,0.4,Metabolite,BRCA1:Pyruvate metabolism,-3,1,45,-1
+244,GBM,Pyruvate metabolism,31,5,0,1,-0.2,Metabolite,GBM:Pyruvate metabolism,-3,3,45,1
+245,COAD,Pyruvate metabolism,31,5,0,1,-0.2,Metabolite,COAD:Pyruvate metabolism,-3,2,45,-1
+246,PDAC,Pyruvate metabolism,31,5,0,0,0,Metabolite,PDAC:Pyruvate metabolism,-3,4,45,-1
+247,PRAD,Pyruvate metabolism,31,4,0,0,0,Metabolite,PRAD:Pyruvate metabolism,-3,5,45,-1
+248,ccRCC3,Pyruvate metabolism,31,8,4,3,0.125,Metabolite,ccRCC3:Pyruvate metabolism,-3,6,45,-1
+249,ccRCC4,Pyruvate metabolism,31,8,1,3,-0.25,Metabolite,ccRCC4:Pyruvate metabolism,-3,7,45,1
+250,BRCA1,Butanoate metabolism,42,7,2,0,0.28571428571428598,Metabolite,BRCA1:Butanoate metabolism,-3,1,44,-1
+251,GBM,Butanoate metabolism,42,5,0,1,-0.2,Metabolite,GBM:Butanoate metabolism,-3,3,44,1
+252,COAD,Butanoate metabolism,42,6,1,0,0.16666666666666699,Metabolite,COAD:Butanoate metabolism,-3,2,44,-1
+253,PDAC,Butanoate metabolism,42,8,0,0,0,Metabolite,PDAC:Butanoate metabolism,-3,4,44,-1
+254,PRAD,Butanoate metabolism,42,8,0,0,0,Metabolite,PRAD:Butanoate metabolism,-3,5,44,-1
+255,ccRCC3,Butanoate metabolism,42,9,5,2,0.33333333333333298,Metabolite,ccRCC3:Butanoate metabolism,-3,6,44,-1
+256,ccRCC4,Butanoate metabolism,42,10,1,2,-0.1,Metabolite,ccRCC4:Butanoate metabolism,-3,7,44,1
+257,BRCA1,Oxidative phosphorylation,16,4,2,0,0.5,Metabolite,BRCA1:Oxidative phosphorylation,-3,1,43,1
+258,GBM,Oxidative phosphorylation,16,2,0,0,0,Metabolite,GBM:Oxidative phosphorylation,-3,3,43,-1
+259,COAD,Oxidative phosphorylation,16,6,0,0,0,Metabolite,COAD:Oxidative phosphorylation,-3,2,43,-1
+260,PDAC,Oxidative phosphorylation,16,4,0,1,-0.25,Metabolite,PDAC:Oxidative phosphorylation,-3,4,43,-1
+261,PRAD,Oxidative phosphorylation,16,7,0,0,0,Metabolite,PRAD:Oxidative phosphorylation,-3,5,43,-1
+262,ccRCC3,Oxidative phosphorylation,16,5,1,4,-0.6,Metabolite,ccRCC3:Oxidative phosphorylation,-3,6,43,1
+263,ccRCC4,Oxidative phosphorylation,16,8,3,3,0,Metabolite,ccRCC4:Oxidative phosphorylation,-3,7,43,-1
+264,BRCA1,Sulfur metabolism,33,5,3,0,0.6,Metabolite,BRCA1:Sulfur metabolism,-3,1,42,-1
+265,GBM,Sulfur metabolism,33,3,0,1,-0.33333333333333298,Metabolite,GBM:Sulfur metabolism,-3,3,42,-1
+266,COAD,Sulfur metabolism,33,3,1,0,0.33333333333333298,Metabolite,COAD:Sulfur metabolism,-3,2,42,-1
+267,PDAC,Sulfur metabolism,33,6,1,0,0.16666666666666699,Metabolite,PDAC:Sulfur metabolism,-3,4,42,1
+268,PRAD,Sulfur metabolism,33,5,1,1,0,Metabolite,PRAD:Sulfur metabolism,-3,5,42,-1
+269,ccRCC3,Sulfur metabolism,33,7,2,3,-0.14285714285714299,Metabolite,ccRCC3:Sulfur metabolism,-3,6,42,1
+270,ccRCC4,Sulfur metabolism,33,7,1,1,0,Metabolite,ccRCC4:Sulfur metabolism,-3,7,42,-1
+271,BRCA1,Fatty acid biosynthesis,58,7,1,3,-0.28571428571428598,Metabolite,BRCA1:Fatty acid biosynthesis,-3,1,41,1
+272,GBM,Fatty acid biosynthesis,58,5,0,3,-0.6,Metabolite,GBM:Fatty acid biosynthesis,-3,3,41,1
+273,COAD,Fatty acid biosynthesis,58,2,0,0,0,Metabolite,COAD:Fatty acid biosynthesis,-3,2,41,-1
+274,PDAC,Fatty acid biosynthesis,58,8,0,0,0,Metabolite,PDAC:Fatty acid biosynthesis,-3,4,41,-1
+275,PRAD,Fatty acid biosynthesis,58,8,0,1,-0.125,Metabolite,PRAD:Fatty acid biosynthesis,-3,5,41,-1
+276,ccRCC3,Fatty acid biosynthesis,58,6,5,0,0.83333333333333304,Metabolite,ccRCC3:Fatty acid biosynthesis,-3,6,41,-1
+277,ccRCC4,Fatty acid biosynthesis,58,7,4,0,0.57142857142857095,Metabolite,ccRCC4:Fatty acid biosynthesis,-3,7,41,-1
+278,BRCA1,Glycerolipid metabolism,38,5,1,0,0.2,Metabolite,BRCA1:Glycerolipid metabolism,-3,1,40,-1
+279,GBM,Glycerolipid metabolism,38,14,10,2,0.57142857142857095,Metabolite,GBM:Glycerolipid metabolism,-3,3,40,-1
+280,COAD,Glycerolipid metabolism,38,6,0,3,-0.5,Metabolite,COAD:Glycerolipid metabolism,-3,2,40,1
+281,PDAC,Glycerolipid metabolism,38,7,0,3,-0.42857142857142899,Metabolite,PDAC:Glycerolipid metabolism,-3,4,40,-1
+282,PRAD,Glycerolipid metabolism,38,7,0,0,0,Metabolite,PRAD:Glycerolipid metabolism,-3,5,40,-1
+283,ccRCC3,Glycerolipid metabolism,38,6,1,4,-0.5,Metabolite,ccRCC3:Glycerolipid metabolism,-3,6,40,1
+284,ccRCC4,Glycerolipid metabolism,38,7,3,2,0.14285714285714299,Metabolite,ccRCC4:Glycerolipid metabolism,-3,7,40,-1
+285,BRCA1,Ether lipid metabolism,25,1,0,1,-1,Metabolite,BRCA1:Ether lipid metabolism,-3,1,39,-1
+286,GBM,Ether lipid metabolism,25,2,1,0,0.5,Metabolite,GBM:Ether lipid metabolism,-3,3,39,-1
+287,COAD,Ether lipid metabolism,25,1,0,1,-1,Metabolite,COAD:Ether lipid metabolism,-3,2,39,1
+288,PDAC,Ether lipid metabolism,25,1,0,1,-1,Metabolite,PDAC:Ether lipid metabolism,-3,4,39,-1
+289,PRAD,Ether lipid metabolism,25,2,0,0,0,Metabolite,PRAD:Ether lipid metabolism,-3,5,39,-1
+290,ccRCC3,Ether lipid metabolism,25,2,1,1,0,Metabolite,ccRCC3:Ether lipid metabolism,-3,6,39,-1
+291,ccRCC4,Ether lipid metabolism,25,2,1,0,0.5,Metabolite,ccRCC4:Ether lipid metabolism,-3,7,39,1
+292,BRCA1,"Alanine, aspartate and glutamate metabolism",28,11,4,2,0.18181818181818199,Metabolite,"BRCA1:Alanine, aspartate and glutamate metabolism",-3,1,38,-1
+293,GBM,"Alanine, aspartate and glutamate metabolism",28,6,1,2,-0.16666666666666699,Metabolite,"GBM:Alanine, aspartate and glutamate metabolism",-3,3,38,1
+294,COAD,"Alanine, aspartate and glutamate metabolism",28,11,3,3,0,Metabolite,"COAD:Alanine, aspartate and glutamate metabolism",-3,2,38,1
+295,PDAC,"Alanine, aspartate and glutamate metabolism",28,13,2,0,0.15384615384615399,Metabolite,"PDAC:Alanine, aspartate and glutamate metabolism",-3,4,38,-1
+296,PRAD,"Alanine, aspartate and glutamate metabolism",28,12,0,1,-8.3333333333333301E-2,Metabolite,"PRAD:Alanine, aspartate and glutamate metabolism",-3,5,38,-1
+297,ccRCC3,"Alanine, aspartate and glutamate metabolism",28,15,7,7,0,Metabolite,"ccRCC3:Alanine, aspartate and glutamate metabolism",-3,6,38,-1
+298,ccRCC4,"Alanine, aspartate and glutamate metabolism",28,17,5,5,0,Metabolite,"ccRCC4:Alanine, aspartate and glutamate metabolism",-3,7,38,-1
+299,BRCA1,"Valine, leucine and isoleucine biosynthesis",23,8,0,1,-0.125,Metabolite,"BRCA1:Valine, leucine and isoleucine biosynthesis",-3,1,37,-1
+300,GBM,"Valine, leucine and isoleucine biosynthesis",23,5,0,3,-0.6,Metabolite,"GBM:Valine, leucine and isoleucine biosynthesis",-3,3,37,-1
+301,COAD,"Valine, leucine and isoleucine biosynthesis",23,5,2,1,0.2,Metabolite,"COAD:Valine, leucine and isoleucine biosynthesis",-3,2,37,-1
+302,PDAC,"Valine, leucine and isoleucine biosynthesis",23,8,0,1,-0.125,Metabolite,"PDAC:Valine, leucine and isoleucine biosynthesis",-3,4,37,1
+303,PRAD,"Valine, leucine and isoleucine biosynthesis",23,4,0,0,0,Metabolite,"PRAD:Valine, leucine and isoleucine biosynthesis",-3,5,37,-1
+304,ccRCC3,"Valine, leucine and isoleucine biosynthesis",23,8,2,2,0,Metabolite,"ccRCC3:Valine, leucine and isoleucine biosynthesis",-3,6,37,1
+305,ccRCC4,"Valine, leucine and isoleucine biosynthesis",23,9,4,0,0.44444444444444398,Metabolite,"ccRCC4:Valine, leucine and isoleucine biosynthesis",-3,7,37,-1
+306,BRCA1,Tyrosine metabolism,78,5,1,1,0,Metabolite,BRCA1:Tyrosine metabolism,-3,1,36,-1
+307,GBM,Tyrosine metabolism,78,2,0,0,0,Metabolite,GBM:Tyrosine metabolism,-3,3,36,-1
+308,COAD,Tyrosine metabolism,78,3,1,0,0.33333333333333298,Metabolite,COAD:Tyrosine metabolism,-3,2,36,-1
+309,PDAC,Tyrosine metabolism,78,5,0,0,0,Metabolite,PDAC:Tyrosine metabolism,-3,4,36,-1
+310,PRAD,Tyrosine metabolism,78,3,0,0,0,Metabolite,PRAD:Tyrosine metabolism,-3,5,36,1
+311,ccRCC3,Tyrosine metabolism,78,6,3,2,0.16666666666666699,Metabolite,ccRCC3:Tyrosine metabolism,-3,6,36,-1
+312,ccRCC4,Tyrosine metabolism,78,7,0,2,-0.28571428571428598,Metabolite,ccRCC4:Tyrosine metabolism,-3,7,36,1
+313,BRCA1,Phenylalanine metabolism,60,7,0,2,-0.28571428571428598,Metabolite,BRCA1:Phenylalanine metabolism,-3,1,35,-1
+314,GBM,Phenylalanine metabolism,60,3,0,0,0,Metabolite,GBM:Phenylalanine metabolism,-3,3,35,-1
+315,COAD,Phenylalanine metabolism,60,4,1,0,0.25,Metabolite,COAD:Phenylalanine metabolism,-3,2,35,-1
+316,PDAC,Phenylalanine metabolism,60,8,0,0,0,Metabolite,PDAC:Phenylalanine metabolism,-3,4,35,-1
+317,PRAD,Phenylalanine metabolism,60,6,0,0,0,Metabolite,PRAD:Phenylalanine metabolism,-3,5,35,1
+318,ccRCC3,Phenylalanine metabolism,60,10,4,3,0.1,Metabolite,ccRCC3:Phenylalanine metabolism,-3,6,35,-1
+319,ccRCC4,Phenylalanine metabolism,60,12,0,2,-0.16666666666666699,Metabolite,ccRCC4:Phenylalanine metabolism,-3,7,35,1
+320,BRCA1,"Phenylalanine, tyrosine and tryptophan biosynthesis",34,4,1,2,-0.25,Metabolite,"BRCA1:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,1,34,-1
+321,GBM,"Phenylalanine, tyrosine and tryptophan biosynthesis",34,2,0,0,0,Metabolite,"GBM:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,3,34,-1
+322,COAD,"Phenylalanine, tyrosine and tryptophan biosynthesis",34,5,1,1,0,Metabolite,"COAD:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,2,34,-1
+323,PDAC,"Phenylalanine, tyrosine and tryptophan biosynthesis",34,4,0,1,-0.25,Metabolite,"PDAC:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,4,34,1
+324,PRAD,"Phenylalanine, tyrosine and tryptophan biosynthesis",34,4,0,0,0,Metabolite,"PRAD:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,5,34,1
+325,ccRCC3,"Phenylalanine, tyrosine and tryptophan biosynthesis",34,7,2,2,0,Metabolite,"ccRCC3:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,6,34,-1
+326,ccRCC4,"Phenylalanine, tyrosine and tryptophan biosynthesis",34,8,1,1,0,Metabolite,"ccRCC4:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,7,34,-1
+327,BRCA1,beta-Alanine metabolism,32,9,5,1,0.44444444444444398,Metabolite,BRCA1:beta-Alanine metabolism,-3,1,33,-1
+328,GBM,beta-Alanine metabolism,32,2,0,2,-1,Metabolite,GBM:beta-Alanine metabolism,-3,3,33,1
+329,COAD,beta-Alanine metabolism,32,9,3,1,0.22222222222222199,Metabolite,COAD:beta-Alanine metabolism,-3,2,33,-1
+330,PDAC,beta-Alanine metabolism,32,7,0,0,0,Metabolite,PDAC:beta-Alanine metabolism,-3,4,33,-1
+331,PRAD,beta-Alanine metabolism,32,11,1,0,9.0909090909090898E-2,Metabolite,PRAD:beta-Alanine metabolism,-3,5,33,-1
+332,ccRCC3,beta-Alanine metabolism,32,12,3,7,-0.33333333333333298,Metabolite,ccRCC3:beta-Alanine metabolism,-3,6,33,1
+333,ccRCC4,beta-Alanine metabolism,32,11,4,3,9.0909090909090898E-2,Metabolite,ccRCC4:beta-Alanine metabolism,-3,7,33,-1
+334,BRCA1,D-Glutamine and D-glutamate metabolism,13,3,1,1,0,Metabolite,BRCA1:D-Glutamine and D-glutamate metabolism,-3,1,32,-1
+335,GBM,D-Glutamine and D-glutamate metabolism,13,1,0,1,-1,Metabolite,GBM:D-Glutamine and D-glutamate metabolism,-3,3,32,1
+336,COAD,D-Glutamine and D-glutamate metabolism,13,2,1,1,0,Metabolite,COAD:D-Glutamine and D-glutamate metabolism,-3,2,32,-1
+337,PDAC,D-Glutamine and D-glutamate metabolism,13,3,1,0,0.33333333333333298,Metabolite,PDAC:D-Glutamine and D-glutamate metabolism,-3,4,32,1
+338,PRAD,D-Glutamine and D-glutamate metabolism,13,3,0,1,-0.33333333333333298,Metabolite,PRAD:D-Glutamine and D-glutamate metabolism,-3,5,32,-1
+339,ccRCC3,D-Glutamine and D-glutamate metabolism,13,3,3,0,1,Metabolite,ccRCC3:D-Glutamine and D-glutamate metabolism,-3,6,32,-1
+340,ccRCC4,D-Glutamine and D-glutamate metabolism,13,3,1,1,0,Metabolite,ccRCC4:D-Glutamine and D-glutamate metabolism,-3,7,32,-1
+341,BRCA1,Pentose phosphate pathway,30,30,7,7,0,Transcript,BRCA1:Pentose phosphate pathway,-3,1,46,-1
+342,GBM,Pentose phosphate pathway,30,30,9,9,0,Transcript,GBM:Pentose phosphate pathway,-3,3,46,-1
+343,COAD,Pentose phosphate pathway,30,28,12,5,0.25,Transcript,COAD:Pentose phosphate pathway,-3,2,46,-1
+344,PDAC,Pentose phosphate pathway,30,30,11,7,0.133333333333333,Transcript,PDAC:Pentose phosphate pathway,-3,4,46,1
+345,PRAD,Pentose phosphate pathway,30,30,9,3,0.2,Transcript,PRAD:Pentose phosphate pathway,-3,5,46,-1
+346,ccRCC3,Pentose phosphate pathway,30,29,12,10,6.8965517241379296E-2,Transcript,ccRCC3:Pentose phosphate pathway,-3,6,46,1
+347,ccRCC4,Pentose phosphate pathway,30,29,10,9,3.4482758620689703E-2,Transcript,ccRCC4:Pentose phosphate pathway,-3,7,46,-1
+348,BRCA1,Pyruvate metabolism,39,38,6,17,-0.28947368421052599,Transcript,BRCA1:Pyruvate metabolism,-3,1,45,-1
+349,GBM,Pyruvate metabolism,39,39,5,18,-0.33333333333333298,Transcript,GBM:Pyruvate metabolism,-3,3,45,1
+350,COAD,Pyruvate metabolism,39,38,12,12,0,Transcript,COAD:Pyruvate metabolism,-3,2,45,-1
+351,PDAC,Pyruvate metabolism,39,37,13,5,0.21621621621621601,Transcript,PDAC:Pyruvate metabolism,-3,4,45,-1
+352,PRAD,Pyruvate metabolism,39,39,9,6,7.69230769230769E-2,Transcript,PRAD:Pyruvate metabolism,-3,5,45,-1
+353,ccRCC3,Pyruvate metabolism,39,39,5,31,-0.66666666666666696,Transcript,ccRCC3:Pyruvate metabolism,-3,6,45,-1
+354,ccRCC4,Pyruvate metabolism,39,39,5,24,-0.487179487179487,Transcript,ccRCC4:Pyruvate metabolism,-3,7,45,1
+355,BRCA1,Butanoate metabolism,28,26,3,10,-0.269230769230769,Transcript,BRCA1:Butanoate metabolism,-3,1,44,-1
+356,GBM,Butanoate metabolism,28,28,4,13,-0.32142857142857101,Transcript,GBM:Butanoate metabolism,-3,3,44,1
+357,COAD,Butanoate metabolism,28,28,3,21,-0.64285714285714302,Transcript,COAD:Butanoate metabolism,-3,2,44,-1
+358,PDAC,Butanoate metabolism,28,26,6,8,-7.69230769230769E-2,Transcript,PDAC:Butanoate metabolism,-3,4,44,-1
+359,PRAD,Butanoate metabolism,28,28,9,2,0.25,Transcript,PRAD:Butanoate metabolism,-3,5,44,-1
+360,ccRCC3,Butanoate metabolism,28,28,3,21,-0.64285714285714302,Transcript,ccRCC3:Butanoate metabolism,-3,6,44,-1
+361,ccRCC4,Butanoate metabolism,28,28,3,17,-0.5,Transcript,ccRCC4:Butanoate metabolism,-3,7,44,1
+362,BRCA1,Oxidative phosphorylation,133,116,22,17,4.31034482758621E-2,Transcript,BRCA1:Oxidative phosphorylation,-3,1,43,1
+363,GBM,Oxidative phosphorylation,133,119,10,58,-0.40336134453781503,Transcript,GBM:Oxidative phosphorylation,-3,3,43,-1
+364,COAD,Oxidative phosphorylation,133,125,17,63,-0.36799999999999999,Transcript,COAD:Oxidative phosphorylation,-3,2,43,-1
+365,PDAC,Oxidative phosphorylation,133,116,31,21,8.6206896551724102E-2,Transcript,PDAC:Oxidative phosphorylation,-3,4,43,-1
+366,PRAD,Oxidative phosphorylation,133,118,37,2,0.29661016949152502,Transcript,PRAD:Oxidative phosphorylation,-3,5,43,-1
+367,ccRCC3,Oxidative phosphorylation,133,118,7,84,-0.65254237288135597,Transcript,ccRCC3:Oxidative phosphorylation,-3,6,43,1
+368,ccRCC4,Oxidative phosphorylation,133,118,9,45,-0.305084745762712,Transcript,ccRCC4:Oxidative phosphorylation,-3,7,43,-1
+369,BRCA1,Sulfur metabolism,10,10,3,3,0,Transcript,BRCA1:Sulfur metabolism,-3,1,42,-1
+370,GBM,Sulfur metabolism,10,10,3,2,0.1,Transcript,GBM:Sulfur metabolism,-3,3,42,-1
+371,COAD,Sulfur metabolism,10,10,1,7,-0.6,Transcript,COAD:Sulfur metabolism,-3,2,42,-1
+372,PDAC,Sulfur metabolism,10,10,3,1,0.2,Transcript,PDAC:Sulfur metabolism,-3,4,42,1
+373,PRAD,Sulfur metabolism,10,10,4,0,0.4,Transcript,PRAD:Sulfur metabolism,-3,5,42,-1
+374,ccRCC3,Sulfur metabolism,10,10,1,6,-0.5,Transcript,ccRCC3:Sulfur metabolism,-3,6,42,1
+375,ccRCC4,Sulfur metabolism,10,10,1,5,-0.4,Transcript,ccRCC4:Sulfur metabolism,-3,7,42,-1
+376,BRCA1,Fatty acid biosynthesis,18,16,1,6,-0.3125,Transcript,BRCA1:Fatty acid biosynthesis,-3,1,41,1
+377,GBM,Fatty acid biosynthesis,18,18,3,7,-0.22222222222222199,Transcript,GBM:Fatty acid biosynthesis,-3,3,41,1
+378,COAD,Fatty acid biosynthesis,18,17,7,3,0.23529411764705899,Transcript,COAD:Fatty acid biosynthesis,-3,2,41,-1
+379,PDAC,Fatty acid biosynthesis,18,16,5,2,0.1875,Transcript,PDAC:Fatty acid biosynthesis,-3,4,41,-1
+380,PRAD,Fatty acid biosynthesis,18,17,8,2,0.35294117647058798,Transcript,PRAD:Fatty acid biosynthesis,-3,5,41,-1
+381,ccRCC3,Fatty acid biosynthesis,18,17,1,16,-0.88235294117647101,Transcript,ccRCC3:Fatty acid biosynthesis,-3,6,41,-1
+382,ccRCC4,Fatty acid biosynthesis,18,17,1,11,-0.58823529411764697,Transcript,ccRCC4:Fatty acid biosynthesis,-3,7,41,-1
+383,BRCA1,Glycerolipid metabolism,61,55,16,18,-3.6363636363636397E-2,Transcript,BRCA1:Glycerolipid metabolism,-3,1,40,-1
+384,GBM,Glycerolipid metabolism,61,61,14,15,-1.63934426229508E-2,Transcript,GBM:Glycerolipid metabolism,-3,3,40,-1
+385,COAD,Glycerolipid metabolism,61,58,16,22,-0.10344827586206901,Transcript,COAD:Glycerolipid metabolism,-3,2,40,1
+386,PDAC,Glycerolipid metabolism,61,58,20,16,6.8965517241379296E-2,Transcript,PDAC:Glycerolipid metabolism,-3,4,40,-1
+387,PRAD,Glycerolipid metabolism,61,61,9,13,-6.5573770491803296E-2,Transcript,PRAD:Glycerolipid metabolism,-3,5,40,-1
+388,ccRCC3,Glycerolipid metabolism,61,58,11,31,-0.34482758620689702,Transcript,ccRCC3:Glycerolipid metabolism,-3,6,40,1
+389,ccRCC4,Glycerolipid metabolism,61,61,8,28,-0.32786885245901598,Transcript,ccRCC4:Glycerolipid metabolism,-3,7,40,-1
+390,BRCA1,Ether lipid metabolism,49,45,13,13,0,Transcript,BRCA1:Ether lipid metabolism,-3,1,39,-1
+391,GBM,Ether lipid metabolism,49,49,10,14,-8.1632653061224497E-2,Transcript,GBM:Ether lipid metabolism,-3,3,39,-1
+392,COAD,Ether lipid metabolism,49,46,10,18,-0.173913043478261,Transcript,COAD:Ether lipid metabolism,-3,2,39,1
+393,PDAC,Ether lipid metabolism,49,46,13,13,0,Transcript,PDAC:Ether lipid metabolism,-3,4,39,-1
+394,PRAD,Ether lipid metabolism,49,45,7,8,-2.2222222222222199E-2,Transcript,PRAD:Ether lipid metabolism,-3,5,39,-1
+395,ccRCC3,Ether lipid metabolism,49,46,23,14,0.19565217391304299,Transcript,ccRCC3:Ether lipid metabolism,-3,6,39,-1
+396,ccRCC4,Ether lipid metabolism,49,46,19,10,0.19565217391304299,Transcript,ccRCC4:Ether lipid metabolism,-3,7,39,1
+397,BRCA1,"Alanine, aspartate and glutamate metabolism",37,35,8,12,-0.114285714285714,Transcript,"BRCA1:Alanine, aspartate and glutamate metabolism",-3,1,38,-1
+398,GBM,"Alanine, aspartate and glutamate metabolism",37,37,7,17,-0.27027027027027001,Transcript,"GBM:Alanine, aspartate and glutamate metabolism",-3,3,38,1
+399,COAD,"Alanine, aspartate and glutamate metabolism",37,36,12,12,0,Transcript,"COAD:Alanine, aspartate and glutamate metabolism",-3,2,38,1
+400,PDAC,"Alanine, aspartate and glutamate metabolism",37,36,5,9,-0.11111111111111099,Transcript,"PDAC:Alanine, aspartate and glutamate metabolism",-3,4,38,-1
+401,PRAD,"Alanine, aspartate and glutamate metabolism",37,36,10,4,0.16666666666666699,Transcript,"PRAD:Alanine, aspartate and glutamate metabolism",-3,5,38,-1
+402,ccRCC3,"Alanine, aspartate and glutamate metabolism",37,37,10,17,-0.18918918918918901,Transcript,"ccRCC3:Alanine, aspartate and glutamate metabolism",-3,6,38,-1
+403,ccRCC4,"Alanine, aspartate and glutamate metabolism",37,37,9,14,-0.135135135135135,Transcript,"ccRCC4:Alanine, aspartate and glutamate metabolism",-3,7,38,-1
+404,BRCA1,"Valine, leucine and isoleucine biosynthesis",4,4,2,0,0.5,Transcript,"BRCA1:Valine, leucine and isoleucine biosynthesis",-3,1,37,-1
+405,GBM,"Valine, leucine and isoleucine biosynthesis",4,4,1,0,0.25,Transcript,"GBM:Valine, leucine and isoleucine biosynthesis",-3,3,37,-1
+406,COAD,"Valine, leucine and isoleucine biosynthesis",4,4,0,2,-0.5,Transcript,"COAD:Valine, leucine and isoleucine biosynthesis",-3,2,37,-1
+407,PDAC,"Valine, leucine and isoleucine biosynthesis",4,4,0,3,-0.75,Transcript,"PDAC:Valine, leucine and isoleucine biosynthesis",-3,4,37,1
+408,PRAD,"Valine, leucine and isoleucine biosynthesis",4,4,1,0,0.25,Transcript,"PRAD:Valine, leucine and isoleucine biosynthesis",-3,5,37,-1
+409,ccRCC3,"Valine, leucine and isoleucine biosynthesis",4,4,2,2,0,Transcript,"ccRCC3:Valine, leucine and isoleucine biosynthesis",-3,6,37,1
+410,ccRCC4,"Valine, leucine and isoleucine biosynthesis",4,4,2,2,0,Transcript,"ccRCC4:Valine, leucine and isoleucine biosynthesis",-3,7,37,-1
+411,BRCA1,Tyrosine metabolism,36,32,7,14,-0.21875,Transcript,BRCA1:Tyrosine metabolism,-3,1,36,-1
+412,GBM,Tyrosine metabolism,36,36,12,11,2.7777777777777801E-2,Transcript,GBM:Tyrosine metabolism,-3,3,36,-1
+413,COAD,Tyrosine metabolism,36,36,6,15,-0.25,Transcript,COAD:Tyrosine metabolism,-3,2,36,-1
+414,PDAC,Tyrosine metabolism,36,32,3,9,-0.1875,Transcript,PDAC:Tyrosine metabolism,-3,4,36,-1
+415,PRAD,Tyrosine metabolism,36,35,5,5,0,Transcript,PRAD:Tyrosine metabolism,-3,5,36,1
+416,ccRCC3,Tyrosine metabolism,36,35,2,23,-0.6,Transcript,ccRCC3:Tyrosine metabolism,-3,6,36,-1
+417,ccRCC4,Tyrosine metabolism,36,35,4,19,-0.42857142857142899,Transcript,ccRCC4:Tyrosine metabolism,-3,7,36,1
+418,BRCA1,Phenylalanine metabolism,17,16,7,6,6.25E-2,Transcript,BRCA1:Phenylalanine metabolism,-3,1,35,-1
+419,GBM,Phenylalanine metabolism,17,17,4,6,-0.11764705882352899,Transcript,GBM:Phenylalanine metabolism,-3,3,35,-1
+420,COAD,Phenylalanine metabolism,17,17,4,5,-5.8823529411764698E-2,Transcript,COAD:Phenylalanine metabolism,-3,2,35,-1
+421,PDAC,Phenylalanine metabolism,17,16,1,4,-0.1875,Transcript,PDAC:Phenylalanine metabolism,-3,4,35,-1
+422,PRAD,Phenylalanine metabolism,17,16,3,3,0,Transcript,PRAD:Phenylalanine metabolism,-3,5,35,1
+423,ccRCC3,Phenylalanine metabolism,17,16,1,10,-0.5625,Transcript,ccRCC3:Phenylalanine metabolism,-3,6,35,-1
+424,ccRCC4,Phenylalanine metabolism,17,16,2,8,-0.375,Transcript,ccRCC4:Phenylalanine metabolism,-3,7,35,1
+425,BRCA1,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,5,3,0,0.6,Transcript,"BRCA1:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,1,34,-1
+426,GBM,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,6,1,4,-0.5,Transcript,"GBM:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,3,34,-1
+427,COAD,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,6,2,1,0.16666666666666699,Transcript,"COAD:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,2,34,-1
+428,PDAC,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,5,0,1,-0.2,Transcript,"PDAC:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,4,34,1
+429,PRAD,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,5,0,0,0,Transcript,"PRAD:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,5,34,1
+430,ccRCC3,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,6,1,4,-0.5,Transcript,"ccRCC3:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,6,34,-1
+431,ccRCC4,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,6,1,3,-0.33333333333333298,Transcript,"ccRCC4:Phenylalanine, tyrosine and tryptophan biosynthesis",-3,7,34,-1
+432,BRCA1,beta-Alanine metabolism,30,29,6,14,-0.27586206896551702,Transcript,BRCA1:beta-Alanine metabolism,-3,1,33,-1
+433,GBM,beta-Alanine metabolism,30,30,5,10,-0.16666666666666699,Transcript,GBM:beta-Alanine metabolism,-3,3,33,1
+434,COAD,beta-Alanine metabolism,30,29,5,15,-0.34482758620689702,Transcript,COAD:beta-Alanine metabolism,-3,2,33,-1
+435,PDAC,beta-Alanine metabolism,30,29,3,8,-0.17241379310344801,Transcript,PDAC:beta-Alanine metabolism,-3,4,33,-1
+436,PRAD,beta-Alanine metabolism,30,30,6,6,0,Transcript,PRAD:beta-Alanine metabolism,-3,5,33,-1
+437,ccRCC3,beta-Alanine metabolism,30,30,5,20,-0.5,Transcript,ccRCC3:beta-Alanine metabolism,-3,6,33,1
+438,ccRCC4,beta-Alanine metabolism,30,30,5,17,-0.4,Transcript,ccRCC4:beta-Alanine metabolism,-3,7,33,-1
+439,BRCA1,D-Glutamine and D-glutamate metabolism,5,4,0,1,-0.25,Transcript,BRCA1:D-Glutamine and D-glutamate metabolism,-3,1,32,-1
+440,GBM,D-Glutamine and D-glutamate metabolism,5,5,0,5,-1,Transcript,GBM:D-Glutamine and D-glutamate metabolism,-3,3,32,1
+441,COAD,D-Glutamine and D-glutamate metabolism,5,5,1,3,-0.4,Transcript,COAD:D-Glutamine and D-glutamate metabolism,-3,2,32,-1
+442,PDAC,D-Glutamine and D-glutamate metabolism,5,5,3,1,0.4,Transcript,PDAC:D-Glutamine and D-glutamate metabolism,-3,4,32,1
+443,PRAD,D-Glutamine and D-glutamate metabolism,5,5,1,1,0,Transcript,PRAD:D-Glutamine and D-glutamate metabolism,-3,5,32,-1
+444,ccRCC3,D-Glutamine and D-glutamate metabolism,5,5,0,3,-0.6,Transcript,ccRCC3:D-Glutamine and D-glutamate metabolism,-3,6,32,-1
+445,ccRCC4,D-Glutamine and D-glutamate metabolism,5,5,0,1,-0.2,Transcript,ccRCC4:D-Glutamine and D-glutamate metabolism,-3,7,32,-1
+446,BRCA1,Arachidonic acid metabolism,75,1,1,0,1,Metabolite,BRCA1:Arachidonic acid metabolism,-2,1,31,-1
+447,GBM,Arachidonic acid metabolism,75,34,0,27,-0.79411764705882304,Metabolite,GBM:Arachidonic acid metabolism,-2,3,31,1
+448,PDAC,Arachidonic acid metabolism,75,3,0,0,0,Metabolite,PDAC:Arachidonic acid metabolism,-2,4,31,-1
+449,PRAD,Arachidonic acid metabolism,75,1,0,0,0,Metabolite,PRAD:Arachidonic acid metabolism,-2,5,31,-1
+450,ccRCC3,Arachidonic acid metabolism,75,2,1,1,0,Metabolite,ccRCC3:Arachidonic acid metabolism,-2,6,31,-1
+451,ccRCC4,Arachidonic acid metabolism,75,5,0,2,-0.4,Metabolite,ccRCC4:Arachidonic acid metabolism,-2,7,31,1
+452,BRCA1,Pyrimidine metabolism,65,10,5,1,0.4,Metabolite,BRCA1:Pyrimidine metabolism,-2,1,30,1
+453,COAD,Pyrimidine metabolism,65,13,3,4,-7.69230769230769E-2,Metabolite,COAD:Pyrimidine metabolism,-2,2,30,-1
+454,PDAC,Pyrimidine metabolism,65,12,1,3,-0.16666666666666699,Metabolite,PDAC:Pyrimidine metabolism,-2,4,30,-1
+455,PRAD,Pyrimidine metabolism,65,10,1,1,0,Metabolite,PRAD:Pyrimidine metabolism,-2,5,30,-1
+456,ccRCC3,Pyrimidine metabolism,65,20,7,7,0,Metabolite,ccRCC3:Pyrimidine metabolism,-2,6,30,-1
+457,ccRCC4,Pyrimidine metabolism,65,25,9,6,0.12,Metabolite,ccRCC4:Pyrimidine metabolism,-2,7,30,1
+458,BRCA1,Caffeine metabolism,22,2,1,1,0,Metabolite,BRCA1:Caffeine metabolism,-2,1,29,-1
+459,COAD,Caffeine metabolism,22,1,0,0,0,Metabolite,COAD:Caffeine metabolism,-2,2,29,-1
+460,PDAC,Caffeine metabolism,22,2,0,0,0,Metabolite,PDAC:Caffeine metabolism,-2,4,29,-1
+461,PRAD,Caffeine metabolism,22,4,1,0,0.25,Metabolite,PRAD:Caffeine metabolism,-2,5,29,-1
+462,ccRCC3,Caffeine metabolism,22,9,1,4,-0.33333333333333298,Metabolite,ccRCC3:Caffeine metabolism,-2,6,29,1
+463,ccRCC4,Caffeine metabolism,22,13,0,7,-0.53846153846153799,Metabolite,ccRCC4:Caffeine metabolism,-2,7,29,1
+464,BRCA1,Arachidonic acid metabolism,63,60,9,17,-0.133333333333333,Transcript,BRCA1:Arachidonic acid metabolism,-2,1,31,-1
+465,GBM,Arachidonic acid metabolism,63,63,12,18,-9.5238095238095205E-2,Transcript,GBM:Arachidonic acid metabolism,-2,3,31,1
+466,COAD,Arachidonic acid metabolism,63,61,12,23,-0.18032786885245899,Transcript,COAD:Arachidonic acid metabolism,-2,2,31,NA
+467,PDAC,Arachidonic acid metabolism,63,60,16,23,-0.116666666666667,Transcript,PDAC:Arachidonic acid metabolism,-2,4,31,-1
+468,PRAD,Arachidonic acid metabolism,63,59,7,10,-5.0847457627118599E-2,Transcript,PRAD:Arachidonic acid metabolism,-2,5,31,-1
+469,ccRCC3,Arachidonic acid metabolism,63,60,20,22,-3.3333333333333298E-2,Transcript,ccRCC3:Arachidonic acid metabolism,-2,6,31,-1
+470,ccRCC4,Arachidonic acid metabolism,63,60,17,22,-8.3333333333333301E-2,Transcript,ccRCC4:Arachidonic acid metabolism,-2,7,31,1
+471,BRCA1,Pyrimidine metabolism,57,56,24,5,0.33928571428571402,Transcript,BRCA1:Pyrimidine metabolism,-2,1,30,1
+472,GBM,Pyrimidine metabolism,57,56,23,12,0.19642857142857101,Transcript,GBM:Pyrimidine metabolism,-2,3,30,NA
+473,COAD,Pyrimidine metabolism,57,54,22,17,9.2592592592592601E-2,Transcript,COAD:Pyrimidine metabolism,-2,2,30,-1
+474,PDAC,Pyrimidine metabolism,57,56,21,12,0.160714285714286,Transcript,PDAC:Pyrimidine metabolism,-2,4,30,-1
+475,PRAD,Pyrimidine metabolism,57,53,20,4,0.30188679245283001,Transcript,PRAD:Pyrimidine metabolism,-2,5,30,-1
+476,ccRCC3,Pyrimidine metabolism,57,57,27,19,0.140350877192982,Transcript,ccRCC3:Pyrimidine metabolism,-2,6,30,-1
+477,ccRCC4,Pyrimidine metabolism,57,57,22,14,0.140350877192982,Transcript,ccRCC4:Pyrimidine metabolism,-2,7,30,1
+478,BRCA1,Caffeine metabolism,5,5,1,0,0.2,Transcript,BRCA1:Caffeine metabolism,-2,1,29,-1
+479,GBM,Caffeine metabolism,5,5,2,1,0.2,Transcript,GBM:Caffeine metabolism,-2,3,29,NA
+480,COAD,Caffeine metabolism,5,4,0,4,-1,Transcript,COAD:Caffeine metabolism,-2,2,29,-1
+481,PDAC,Caffeine metabolism,5,3,1,2,-0.33333333333333298,Transcript,PDAC:Caffeine metabolism,-2,4,29,-1
+482,PRAD,Caffeine metabolism,5,5,0,0,0,Transcript,PRAD:Caffeine metabolism,-2,5,29,-1
+483,ccRCC3,Caffeine metabolism,5,5,0,4,-0.8,Transcript,ccRCC3:Caffeine metabolism,-2,6,29,1
+484,ccRCC4,Caffeine metabolism,5,5,0,3,-0.6,Transcript,ccRCC4:Caffeine metabolism,-2,7,29,1
+485,BRCA1,Glycolysis / Gluconeogenesis,31,5,3,0,0.6,Metabolite,BRCA1:Glycolysis / Gluconeogenesis,-1,1,28,1
+486,GBM,Glycolysis / Gluconeogenesis,31,6,2,1,0.16666666666666699,Metabolite,GBM:Glycolysis / Gluconeogenesis,-1,3,28,1
+487,COAD,Glycolysis / Gluconeogenesis,31,9,0,5,-0.55555555555555602,Metabolite,COAD:Glycolysis / Gluconeogenesis,-1,2,28,1
+488,PDAC,Glycolysis / Gluconeogenesis,31,6,0,0,0,Metabolite,PDAC:Glycolysis / Gluconeogenesis,-1,4,28,-1
+489,PRAD,Glycolysis / Gluconeogenesis,31,6,0,2,-0.33333333333333298,Metabolite,PRAD:Glycolysis / Gluconeogenesis,-1,5,28,-1
+490,ccRCC3,Glycolysis / Gluconeogenesis,31,6,5,0,0.83333333333333304,Metabolite,ccRCC3:Glycolysis / Gluconeogenesis,-1,6,28,-1
+491,ccRCC4,Glycolysis / Gluconeogenesis,31,7,4,0,0.57142857142857095,Metabolite,ccRCC4:Glycolysis / Gluconeogenesis,-1,7,28,-1
+492,BRCA1,Citrate cycle (TCA cycle),20,6,2,0,0.33333333333333298,Metabolite,BRCA1:Citrate cycle (TCA cycle),-1,1,27,-1
+493,GBM,Citrate cycle (TCA cycle),20,5,1,0,0.2,Metabolite,GBM:Citrate cycle (TCA cycle),-1,3,27,-1
+494,COAD,Citrate cycle (TCA cycle),20,7,0,4,-0.57142857142857095,Metabolite,COAD:Citrate cycle (TCA cycle),-1,2,27,1
+495,PDAC,Citrate cycle (TCA cycle),20,6,1,0,0.16666666666666699,Metabolite,PDAC:Citrate cycle (TCA cycle),-1,4,27,1
+496,PRAD,Citrate cycle (TCA cycle),20,6,0,0,0,Metabolite,PRAD:Citrate cycle (TCA cycle),-1,5,27,-1
+497,ccRCC3,Citrate cycle (TCA cycle),20,7,4,2,0.28571428571428598,Metabolite,ccRCC3:Citrate cycle (TCA cycle),-1,6,27,-1
+498,ccRCC4,Citrate cycle (TCA cycle),20,7,1,3,-0.28571428571428598,Metabolite,ccRCC4:Citrate cycle (TCA cycle),-1,7,27,1
+499,BRCA1,Ascorbate and aldarate metabolism,49,5,1,0,0.2,Metabolite,BRCA1:Ascorbate and aldarate metabolism,-1,1,26,-1
+500,GBM,Ascorbate and aldarate metabolism,49,2,0,0,0,Metabolite,GBM:Ascorbate and aldarate metabolism,-1,3,26,1
+501,COAD,Ascorbate and aldarate metabolism,49,4,1,0,0.25,Metabolite,COAD:Ascorbate and aldarate metabolism,-1,2,26,-1
+502,PDAC,Ascorbate and aldarate metabolism,49,4,0,0,0,Metabolite,PDAC:Ascorbate and aldarate metabolism,-1,4,26,-1
+503,PRAD,Ascorbate and aldarate metabolism,49,5,0,1,-0.2,Metabolite,PRAD:Ascorbate and aldarate metabolism,-1,5,26,1
+504,ccRCC3,Ascorbate and aldarate metabolism,49,8,3,2,0.125,Metabolite,ccRCC3:Ascorbate and aldarate metabolism,-1,6,26,-1
+505,ccRCC4,Ascorbate and aldarate metabolism,49,9,1,3,-0.22222222222222199,Metabolite,ccRCC4:Ascorbate and aldarate metabolism,-1,7,26,1
+506,BRCA1,Purine metabolism,95,11,5,3,0.18181818181818199,Metabolite,BRCA1:Purine metabolism,-1,1,25,1
+507,GBM,Purine metabolism,95,2,1,0,0.5,Metabolite,GBM:Purine metabolism,-1,3,25,-1
+508,COAD,Purine metabolism,95,19,3,9,-0.31578947368421101,Metabolite,COAD:Purine metabolism,-1,2,25,1
+509,PDAC,Purine metabolism,95,15,2,3,-6.6666666666666693E-2,Metabolite,PDAC:Purine metabolism,-1,4,25,-1
+510,PRAD,Purine metabolism,95,18,2,4,-0.11111111111111099,Metabolite,PRAD:Purine metabolism,-1,5,25,-1
+511,ccRCC3,Purine metabolism,95,22,6,8,-9.0909090909090898E-2,Metabolite,ccRCC3:Purine metabolism,-1,6,25,-1
+512,ccRCC4,Purine metabolism,95,28,7,8,-3.5714285714285698E-2,Metabolite,ccRCC4:Purine metabolism,-1,7,25,1
+513,BRCA1,"Glycine, serine and threonine metabolism",50,12,4,2,0.16666666666666699,Metabolite,"BRCA1:Glycine, serine and threonine metabolism",-1,1,24,-1
+514,GBM,"Glycine, serine and threonine metabolism",50,10,1,5,-0.4,Metabolite,"GBM:Glycine, serine and threonine metabolism",-1,3,24,-1
+515,COAD,"Glycine, serine and threonine metabolism",50,13,1,3,-0.15384615384615399,Metabolite,"COAD:Glycine, serine and threonine metabolism",-1,2,24,1
+516,PDAC,"Glycine, serine and threonine metabolism",50,12,0,1,-8.3333333333333301E-2,Metabolite,"PDAC:Glycine, serine and threonine metabolism",-1,4,24,1
+517,PRAD,"Glycine, serine and threonine metabolism",50,12,1,1,0,Metabolite,"PRAD:Glycine, serine and threonine metabolism",-1,5,24,-1
+518,ccRCC3,"Glycine, serine and threonine metabolism",50,13,3,6,-0.230769230769231,Metabolite,"ccRCC3:Glycine, serine and threonine metabolism",-1,6,24,1
+519,ccRCC4,"Glycine, serine and threonine metabolism",50,16,2,2,0,Metabolite,"ccRCC4:Glycine, serine and threonine metabolism",-1,7,24,-1
+520,BRCA1,Cysteine and methionine metabolism,63,11,6,2,0.36363636363636398,Metabolite,BRCA1:Cysteine and methionine metabolism,-1,1,23,1
+521,GBM,Cysteine and methionine metabolism,63,7,0,3,-0.42857142857142899,Metabolite,GBM:Cysteine and methionine metabolism,-1,3,23,-1
+522,COAD,Cysteine and methionine metabolism,63,10,3,1,0.2,Metabolite,COAD:Cysteine and methionine metabolism,-1,2,23,1
+523,PDAC,Cysteine and methionine metabolism,63,12,1,0,8.3333333333333301E-2,Metabolite,PDAC:Cysteine and methionine metabolism,-1,4,23,-1
+524,PRAD,Cysteine and methionine metabolism,63,11,2,0,0.18181818181818199,Metabolite,PRAD:Cysteine and methionine metabolism,-1,5,23,1
+525,ccRCC3,Cysteine and methionine metabolism,63,16,6,5,6.25E-2,Metabolite,ccRCC3:Cysteine and methionine metabolism,-1,6,23,-1
+526,ccRCC4,Cysteine and methionine metabolism,63,19,8,2,0.31578947368421101,Metabolite,ccRCC4:Cysteine and methionine metabolism,-1,7,23,-1
+527,BRCA1,"Valine, leucine and isoleucine degradation",42,6,0,1,-0.16666666666666699,Metabolite,"BRCA1:Valine, leucine and isoleucine degradation",-1,1,22,1
+528,GBM,"Valine, leucine and isoleucine degradation",42,3,0,3,-1,Metabolite,"GBM:Valine, leucine and isoleucine degradation",-1,3,22,1
+529,COAD,"Valine, leucine and isoleucine degradation",42,4,2,1,0.25,Metabolite,"COAD:Valine, leucine and isoleucine degradation",-1,2,22,-1
+530,PDAC,"Valine, leucine and isoleucine degradation",42,6,0,1,-0.16666666666666699,Metabolite,"PDAC:Valine, leucine and isoleucine degradation",-1,4,22,-1
+531,PRAD,"Valine, leucine and isoleucine degradation",42,3,0,0,0,Metabolite,"PRAD:Valine, leucine and isoleucine degradation",-1,5,22,-1
+532,ccRCC3,"Valine, leucine and isoleucine degradation",42,8,1,2,-0.125,Metabolite,"ccRCC3:Valine, leucine and isoleucine degradation",-1,6,22,1
+533,ccRCC4,"Valine, leucine and isoleucine degradation",42,8,4,1,0.375,Metabolite,"ccRCC4:Valine, leucine and isoleucine degradation",-1,7,22,-1
+534,BRCA1,Lysine degradation,50,7,3,1,0.28571428571428598,Metabolite,BRCA1:Lysine degradation,-1,1,21,-1
+535,GBM,Lysine degradation,50,4,2,1,0.25,Metabolite,GBM:Lysine degradation,-1,3,21,1
+536,COAD,Lysine degradation,50,10,1,0,0.1,Metabolite,COAD:Lysine degradation,-1,2,21,1
+537,PDAC,Lysine degradation,50,8,0,1,-0.125,Metabolite,PDAC:Lysine degradation,-1,4,21,-1
+538,PRAD,Lysine degradation,50,10,1,0,0.1,Metabolite,PRAD:Lysine degradation,-1,5,21,1
+539,ccRCC3,Lysine degradation,50,14,6,4,0.14285714285714299,Metabolite,ccRCC3:Lysine degradation,-1,6,21,-1
+540,ccRCC4,Lysine degradation,50,13,4,4,0,Metabolite,ccRCC4:Lysine degradation,-1,7,21,-1
+541,BRCA1,Nicotinate and nicotinamide metabolism,55,6,3,0,0.5,Metabolite,BRCA1:Nicotinate and nicotinamide metabolism,-1,1,20,-1
+542,GBM,Nicotinate and nicotinamide metabolism,55,3,0,1,-0.33333333333333298,Metabolite,GBM:Nicotinate and nicotinamide metabolism,-1,3,20,-1
+543,COAD,Nicotinate and nicotinamide metabolism,55,10,1,1,0,Metabolite,COAD:Nicotinate and nicotinamide metabolism,-1,2,20,-1
+544,PDAC,Nicotinate and nicotinamide metabolism,55,7,0,1,-0.14285714285714299,Metabolite,PDAC:Nicotinate and nicotinamide metabolism,-1,4,20,1
+545,PRAD,Nicotinate and nicotinamide metabolism,55,7,0,0,0,Metabolite,PRAD:Nicotinate and nicotinamide metabolism,-1,5,20,-1
+546,ccRCC3,Nicotinate and nicotinamide metabolism,55,16,5,7,-0.125,Metabolite,ccRCC3:Nicotinate and nicotinamide metabolism,-1,6,20,1
+547,ccRCC4,Nicotinate and nicotinamide metabolism,55,15,4,5,-6.6666666666666693E-2,Metabolite,ccRCC4:Nicotinate and nicotinamide metabolism,-1,7,20,1
+548,BRCA1,Pantothenate and CoA biosynthesis,30,10,6,0,0.6,Metabolite,BRCA1:Pantothenate and CoA biosynthesis,-1,1,19,1
+549,GBM,Pantothenate and CoA biosynthesis,30,5,0,4,-0.8,Metabolite,GBM:Pantothenate and CoA biosynthesis,-1,3,19,-1
+550,COAD,Pantothenate and CoA biosynthesis,30,5,2,0,0.4,Metabolite,COAD:Pantothenate and CoA biosynthesis,-1,2,19,-1
+551,PDAC,Pantothenate and CoA biosynthesis,30,8,0,0,0,Metabolite,PDAC:Pantothenate and CoA biosynthesis,-1,4,19,1
+552,PRAD,Pantothenate and CoA biosynthesis,30,9,2,0,0.22222222222222199,Metabolite,PRAD:Pantothenate and CoA biosynthesis,-1,5,19,-1
+553,ccRCC3,Pantothenate and CoA biosynthesis,30,12,2,7,-0.41666666666666702,Metabolite,ccRCC3:Pantothenate and CoA biosynthesis,-1,6,19,1
+554,ccRCC4,Pantothenate and CoA biosynthesis,30,12,4,2,0.16666666666666699,Metabolite,ccRCC4:Pantothenate and CoA biosynthesis,-1,7,19,-1
+555,BRCA1,Glycolysis / Gluconeogenesis,67,64,22,17,7.8125E-2,Transcript,BRCA1:Glycolysis / Gluconeogenesis,-1,1,28,1
+556,GBM,Glycolysis / Gluconeogenesis,67,66,23,17,9.0909090909090898E-2,Transcript,GBM:Glycolysis / Gluconeogenesis,-1,3,28,1
+557,COAD,Glycolysis / Gluconeogenesis,67,62,16,19,-4.8387096774193498E-2,Transcript,COAD:Glycolysis / Gluconeogenesis,-1,2,28,1
+558,PDAC,Glycolysis / Gluconeogenesis,67,63,26,12,0.22222222222222199,Transcript,PDAC:Glycolysis / Gluconeogenesis,-1,4,28,-1
+559,PRAD,Glycolysis / Gluconeogenesis,67,67,9,8,1.49253731343284E-2,Transcript,PRAD:Glycolysis / Gluconeogenesis,-1,5,28,-1
+560,ccRCC3,Glycolysis / Gluconeogenesis,67,67,21,38,-0.25373134328358199,Transcript,ccRCC3:Glycolysis / Gluconeogenesis,-1,6,28,-1
+561,ccRCC4,Glycolysis / Gluconeogenesis,67,67,22,32,-0.14925373134328401,Transcript,ccRCC4:Glycolysis / Gluconeogenesis,-1,7,28,-1
+562,BRCA1,Citrate cycle (TCA cycle),30,30,1,16,-0.5,Transcript,BRCA1:Citrate cycle (TCA cycle),-1,1,27,-1
+563,GBM,Citrate cycle (TCA cycle),30,30,5,12,-0.233333333333333,Transcript,GBM:Citrate cycle (TCA cycle),-1,3,27,-1
+564,COAD,Citrate cycle (TCA cycle),30,30,5,14,-0.3,Transcript,COAD:Citrate cycle (TCA cycle),-1,2,27,1
+565,PDAC,Citrate cycle (TCA cycle),30,30,13,3,0.33333333333333298,Transcript,PDAC:Citrate cycle (TCA cycle),-1,4,27,1
+566,PRAD,Citrate cycle (TCA cycle),30,30,9,0,0.3,Transcript,PRAD:Citrate cycle (TCA cycle),-1,5,27,-1
+567,ccRCC3,Citrate cycle (TCA cycle),30,30,2,27,-0.83333333333333304,Transcript,ccRCC3:Citrate cycle (TCA cycle),-1,6,27,-1
+568,ccRCC4,Citrate cycle (TCA cycle),30,30,2,18,-0.53333333333333299,Transcript,ccRCC4:Citrate cycle (TCA cycle),-1,7,27,1
+569,BRCA1,Ascorbate and aldarate metabolism,27,12,1,4,-0.25,Transcript,BRCA1:Ascorbate and aldarate metabolism,-1,1,26,-1
+570,GBM,Ascorbate and aldarate metabolism,27,25,2,2,0,Transcript,GBM:Ascorbate and aldarate metabolism,-1,3,26,1
+571,COAD,Ascorbate and aldarate metabolism,27,17,2,8,-0.35294117647058798,Transcript,COAD:Ascorbate and aldarate metabolism,-1,2,26,-1
+572,PDAC,Ascorbate and aldarate metabolism,27,13,2,3,-7.69230769230769E-2,Transcript,PDAC:Ascorbate and aldarate metabolism,-1,4,26,-1
+573,PRAD,Ascorbate and aldarate metabolism,27,14,1,3,-0.14285714285714299,Transcript,PRAD:Ascorbate and aldarate metabolism,-1,5,26,1
+574,ccRCC3,Ascorbate and aldarate metabolism,27,25,3,15,-0.48,Transcript,ccRCC3:Ascorbate and aldarate metabolism,-1,6,26,-1
+575,ccRCC4,Ascorbate and aldarate metabolism,27,25,1,12,-0.44,Transcript,ccRCC4:Ascorbate and aldarate metabolism,-1,7,26,1
+576,BRCA1,Purine metabolism,130,126,38,31,5.5555555555555601E-2,Transcript,BRCA1:Purine metabolism,-1,1,25,1
+577,GBM,Purine metabolism,130,128,30,49,-0.1484375,Transcript,GBM:Purine metabolism,-1,3,25,-1
+578,COAD,Purine metabolism,130,123,39,48,-7.3170731707317097E-2,Transcript,COAD:Purine metabolism,-1,2,25,1
+579,PDAC,Purine metabolism,130,125,38,28,0.08,Transcript,PDAC:Purine metabolism,-1,4,25,-1
+580,PRAD,Purine metabolism,130,126,36,12,0.19047619047618999,Transcript,PRAD:Purine metabolism,-1,5,25,-1
+581,ccRCC3,Purine metabolism,130,127,53,50,2.3622047244094498E-2,Transcript,ccRCC3:Purine metabolism,-1,6,25,-1
+582,ccRCC4,Purine metabolism,130,127,40,41,-7.8740157480314994E-3,Transcript,ccRCC4:Purine metabolism,-1,7,25,1
+583,BRCA1,"Glycine, serine and threonine metabolism",40,38,11,16,-0.13157894736842099,Transcript,"BRCA1:Glycine, serine and threonine metabolism",-1,1,24,-1
+584,GBM,"Glycine, serine and threonine metabolism",40,39,12,5,0.17948717948717899,Transcript,"GBM:Glycine, serine and threonine metabolism",-1,3,24,-1
+585,COAD,"Glycine, serine and threonine metabolism",40,38,8,18,-0.26315789473684198,Transcript,"COAD:Glycine, serine and threonine metabolism",-1,2,24,1
+586,PDAC,"Glycine, serine and threonine metabolism",40,38,6,16,-0.26315789473684198,Transcript,"PDAC:Glycine, serine and threonine metabolism",-1,4,24,1
+587,PRAD,"Glycine, serine and threonine metabolism",40,39,6,3,7.69230769230769E-2,Transcript,"PRAD:Glycine, serine and threonine metabolism",-1,5,24,-1
+588,ccRCC3,"Glycine, serine and threonine metabolism",40,39,4,31,-0.69230769230769196,Transcript,"ccRCC3:Glycine, serine and threonine metabolism",-1,6,24,1
+589,ccRCC4,"Glycine, serine and threonine metabolism",40,39,4,25,-0.53846153846153799,Transcript,"ccRCC4:Glycine, serine and threonine metabolism",-1,7,24,-1
+590,BRCA1,Cysteine and methionine metabolism,50,47,13,11,4.2553191489361701E-2,Transcript,BRCA1:Cysteine and methionine metabolism,-1,1,23,1
+591,GBM,Cysteine and methionine metabolism,50,50,10,8,0.04,Transcript,GBM:Cysteine and methionine metabolism,-1,3,23,-1
+592,COAD,Cysteine and methionine metabolism,50,47,18,13,0.10638297872340401,Transcript,COAD:Cysteine and methionine metabolism,-1,2,23,1
+593,PDAC,Cysteine and methionine metabolism,50,46,11,14,-6.5217391304347797E-2,Transcript,PDAC:Cysteine and methionine metabolism,-1,4,23,-1
+594,PRAD,Cysteine and methionine metabolism,50,48,9,3,0.125,Transcript,PRAD:Cysteine and methionine metabolism,-1,5,23,1
+595,ccRCC3,Cysteine and methionine metabolism,50,49,12,34,-0.44897959183673503,Transcript,ccRCC3:Cysteine and methionine metabolism,-1,6,23,-1
+596,ccRCC4,Cysteine and methionine metabolism,50,49,8,26,-0.36734693877551,Transcript,ccRCC4:Cysteine and methionine metabolism,-1,7,23,-1
+597,BRCA1,"Valine, leucine and isoleucine degradation",48,45,4,21,-0.37777777777777799,Transcript,"BRCA1:Valine, leucine and isoleucine degradation",-1,1,22,1
+598,GBM,"Valine, leucine and isoleucine degradation",48,48,10,15,-0.104166666666667,Transcript,"GBM:Valine, leucine and isoleucine degradation",-1,3,22,1
+599,COAD,"Valine, leucine and isoleucine degradation",48,47,6,24,-0.38297872340425498,Transcript,"COAD:Valine, leucine and isoleucine degradation",-1,2,22,-1
+600,PDAC,"Valine, leucine and isoleucine degradation",48,45,10,7,6.6666666666666693E-2,Transcript,"PDAC:Valine, leucine and isoleucine degradation",-1,4,22,-1
+601,PRAD,"Valine, leucine and isoleucine degradation",48,47,18,5,0.27659574468085102,Transcript,"PRAD:Valine, leucine and isoleucine degradation",-1,5,22,-1
+602,ccRCC3,"Valine, leucine and isoleucine degradation",48,48,3,41,-0.79166666666666696,Transcript,"ccRCC3:Valine, leucine and isoleucine degradation",-1,6,22,1
+603,ccRCC4,"Valine, leucine and isoleucine degradation",48,48,3,32,-0.60416666666666696,Transcript,"ccRCC4:Valine, leucine and isoleucine degradation",-1,7,22,-1
+604,BRCA1,Lysine degradation,63,62,15,26,-0.17741935483870999,Transcript,BRCA1:Lysine degradation,-1,1,21,-1
+605,GBM,Lysine degradation,63,63,18,16,3.1746031746031703E-2,Transcript,GBM:Lysine degradation,-1,3,21,1
+606,COAD,Lysine degradation,63,62,26,16,0.16129032258064499,Transcript,COAD:Lysine degradation,-1,2,21,1
+607,PDAC,Lysine degradation,63,61,22,11,0.18032786885245899,Transcript,PDAC:Lysine degradation,-1,4,21,-1
+608,PRAD,Lysine degradation,63,63,13,11,3.1746031746031703E-2,Transcript,PRAD:Lysine degradation,-1,5,21,1
+609,ccRCC3,Lysine degradation,63,63,17,40,-0.365079365079365,Transcript,ccRCC3:Lysine degradation,-1,6,21,-1
+610,ccRCC4,Lysine degradation,63,63,14,28,-0.22222222222222199,Transcript,ccRCC4:Lysine degradation,-1,7,21,-1
+611,BRCA1,Nicotinate and nicotinamide metabolism,35,35,4,9,-0.14285714285714299,Transcript,BRCA1:Nicotinate and nicotinamide metabolism,-1,1,20,-1
+612,GBM,Nicotinate and nicotinamide metabolism,35,34,11,11,0,Transcript,GBM:Nicotinate and nicotinamide metabolism,-1,3,20,-1
+613,COAD,Nicotinate and nicotinamide metabolism,35,34,4,21,-0.5,Transcript,COAD:Nicotinate and nicotinamide metabolism,-1,2,20,-1
+614,PDAC,Nicotinate and nicotinamide metabolism,35,35,7,10,-8.5714285714285701E-2,Transcript,PDAC:Nicotinate and nicotinamide metabolism,-1,4,20,1
+615,PRAD,Nicotinate and nicotinamide metabolism,35,34,5,6,-2.9411764705882401E-2,Transcript,PRAD:Nicotinate and nicotinamide metabolism,-1,5,20,-1
+616,ccRCC3,Nicotinate and nicotinamide metabolism,35,35,9,16,-0.2,Transcript,ccRCC3:Nicotinate and nicotinamide metabolism,-1,6,20,1
+617,ccRCC4,Nicotinate and nicotinamide metabolism,35,35,7,15,-0.22857142857142901,Transcript,ccRCC4:Nicotinate and nicotinamide metabolism,-1,7,20,1
+618,BRCA1,Pantothenate and CoA biosynthesis,21,20,4,3,0.05,Transcript,BRCA1:Pantothenate and CoA biosynthesis,-1,1,19,1
+619,GBM,Pantothenate and CoA biosynthesis,21,21,7,5,9.5238095238095205E-2,Transcript,GBM:Pantothenate and CoA biosynthesis,-1,3,19,-1
+620,COAD,Pantothenate and CoA biosynthesis,21,19,3,7,-0.21052631578947401,Transcript,COAD:Pantothenate and CoA biosynthesis,-1,2,19,-1
+621,PDAC,Pantothenate and CoA biosynthesis,21,20,6,6,0,Transcript,PDAC:Pantothenate and CoA biosynthesis,-1,4,19,1
+622,PRAD,Pantothenate and CoA biosynthesis,21,21,4,4,0,Transcript,PRAD:Pantothenate and CoA biosynthesis,-1,5,19,-1
+623,ccRCC3,Pantothenate and CoA biosynthesis,21,21,8,10,-9.5238095238095205E-2,Transcript,ccRCC3:Pantothenate and CoA biosynthesis,-1,6,19,1
+624,ccRCC4,Pantothenate and CoA biosynthesis,21,21,5,11,-0.28571428571428598,Transcript,ccRCC4:Pantothenate and CoA biosynthesis,-1,7,19,-1
+625,BRCA1,Ubiquinone and other terpenoid-quinone biosynthesis,92,5,1,3,-0.4,Metabolite,BRCA1:Ubiquinone and other terpenoid-quinone biosynthesis,0,1,18,1
+626,COAD,Ubiquinone and other terpenoid-quinone biosynthesis,92,1,1,0,1,Metabolite,COAD:Ubiquinone and other terpenoid-quinone biosynthesis,0,2,18,1
+627,PDAC,Ubiquinone and other terpenoid-quinone biosynthesis,92,3,0,0,0,Metabolite,PDAC:Ubiquinone and other terpenoid-quinone biosynthesis,0,4,18,1
+628,PRAD,Ubiquinone and other terpenoid-quinone biosynthesis,92,3,0,0,0,Metabolite,PRAD:Ubiquinone and other terpenoid-quinone biosynthesis,0,5,18,-1
+629,ccRCC3,Ubiquinone and other terpenoid-quinone biosynthesis,92,3,1,1,0,Metabolite,ccRCC3:Ubiquinone and other terpenoid-quinone biosynthesis,0,6,18,-1
+630,ccRCC4,Ubiquinone and other terpenoid-quinone biosynthesis,92,3,1,0,0.33333333333333298,Metabolite,ccRCC4:Ubiquinone and other terpenoid-quinone biosynthesis,0,7,18,-1
+631,BRCA1,Ubiquinone and other terpenoid-quinone biosynthesis,11,11,0,4,-0.36363636363636398,Transcript,BRCA1:Ubiquinone and other terpenoid-quinone biosynthesis,0,1,18,1
+632,GBM,Ubiquinone and other terpenoid-quinone biosynthesis,11,11,5,1,0.36363636363636398,Transcript,GBM:Ubiquinone and other terpenoid-quinone biosynthesis,0,3,18,NA
+633,COAD,Ubiquinone and other terpenoid-quinone biosynthesis,11,11,4,2,0.18181818181818199,Transcript,COAD:Ubiquinone and other terpenoid-quinone biosynthesis,0,2,18,1
+634,PDAC,Ubiquinone and other terpenoid-quinone biosynthesis,11,11,2,2,0,Transcript,PDAC:Ubiquinone and other terpenoid-quinone biosynthesis,0,4,18,1
+635,PRAD,Ubiquinone and other terpenoid-quinone biosynthesis,11,11,4,2,0.18181818181818199,Transcript,PRAD:Ubiquinone and other terpenoid-quinone biosynthesis,0,5,18,-1
+636,ccRCC3,Ubiquinone and other terpenoid-quinone biosynthesis,11,11,1,5,-0.36363636363636398,Transcript,ccRCC3:Ubiquinone and other terpenoid-quinone biosynthesis,0,6,18,-1
+637,ccRCC4,Ubiquinone and other terpenoid-quinone biosynthesis,11,11,2,4,-0.18181818181818199,Transcript,ccRCC4:Ubiquinone and other terpenoid-quinone biosynthesis,0,7,18,-1
+638,BRCA1,Pentose and glucuronate interconversions,56,5,0,0,0,Metabolite,BRCA1:Pentose and glucuronate interconversions,1,1,17,-1
+639,GBM,Pentose and glucuronate interconversions,56,2,1,0,0.5,Metabolite,GBM:Pentose and glucuronate interconversions,1,3,17,1
+640,COAD,Pentose and glucuronate interconversions,56,6,1,2,-0.16666666666666699,Metabolite,COAD:Pentose and glucuronate interconversions,1,2,17,1
+641,PDAC,Pentose and glucuronate interconversions,56,4,1,1,0,Metabolite,PDAC:Pentose and glucuronate interconversions,1,4,17,-1
+642,PRAD,Pentose and glucuronate interconversions,56,9,1,0,0.11111111111111099,Metabolite,PRAD:Pentose and glucuronate interconversions,1,5,17,1
+643,ccRCC3,Pentose and glucuronate interconversions,56,9,5,3,0.22222222222222199,Metabolite,ccRCC3:Pentose and glucuronate interconversions,1,6,17,-1
+644,ccRCC4,Pentose and glucuronate interconversions,56,10,2,5,-0.3,Metabolite,ccRCC4:Pentose and glucuronate interconversions,1,7,17,1
+645,BRCA1,Fructose and mannose metabolism,54,7,5,0,0.71428571428571397,Metabolite,BRCA1:Fructose and mannose metabolism,1,1,16,1
+646,GBM,Fructose and mannose metabolism,54,6,3,2,0.16666666666666699,Metabolite,GBM:Fructose and mannose metabolism,1,3,16,1
+647,COAD,Fructose and mannose metabolism,54,3,0,1,-0.33333333333333298,Metabolite,COAD:Fructose and mannose metabolism,1,2,16,-1
+648,PDAC,Fructose and mannose metabolism,54,6,0,0,0,Metabolite,PDAC:Fructose and mannose metabolism,1,4,16,-1
+649,PRAD,Fructose and mannose metabolism,54,7,0,0,0,Metabolite,PRAD:Fructose and mannose metabolism,1,5,16,-1
+650,ccRCC3,Fructose and mannose metabolism,54,6,4,1,0.5,Metabolite,ccRCC3:Fructose and mannose metabolism,1,6,16,1
+651,ccRCC4,Fructose and mannose metabolism,54,6,5,1,0.66666666666666696,Metabolite,ccRCC4:Fructose and mannose metabolism,1,7,16,1
+652,BRCA1,Galactose metabolism,46,7,3,0,0.42857142857142899,Metabolite,BRCA1:Galactose metabolism,1,1,15,1
+653,GBM,Galactose metabolism,46,8,2,2,0,Metabolite,GBM:Galactose metabolism,1,3,15,-1
+654,COAD,Galactose metabolism,46,5,0,2,-0.4,Metabolite,COAD:Galactose metabolism,1,2,15,1
+655,PDAC,Galactose metabolism,46,6,0,1,-0.16666666666666699,Metabolite,PDAC:Galactose metabolism,1,4,15,-1
+656,PRAD,Galactose metabolism,46,8,0,3,-0.375,Metabolite,PRAD:Galactose metabolism,1,5,15,-1
+657,ccRCC3,Galactose metabolism,46,9,5,2,0.33333333333333298,Metabolite,ccRCC3:Galactose metabolism,1,6,15,1
+658,ccRCC4,Galactose metabolism,46,12,7,4,0.25,Metabolite,ccRCC4:Galactose metabolism,1,7,15,1
+659,BRCA1,Starch and sucrose metabolism,37,3,2,0,0.66666666666666696,Metabolite,BRCA1:Starch and sucrose metabolism,1,1,14,-1
+660,GBM,Starch and sucrose metabolism,37,4,2,2,0,Metabolite,GBM:Starch and sucrose metabolism,1,3,14,-1
+661,COAD,Starch and sucrose metabolism,37,4,0,1,-0.25,Metabolite,COAD:Starch and sucrose metabolism,1,2,14,1
+662,PDAC,Starch and sucrose metabolism,37,3,0,0,0,Metabolite,PDAC:Starch and sucrose metabolism,1,4,14,-1
+663,PRAD,Starch and sucrose metabolism,37,4,0,1,-0.25,Metabolite,PRAD:Starch and sucrose metabolism,1,5,14,1
+664,ccRCC3,Starch and sucrose metabolism,37,3,3,0,1,Metabolite,ccRCC3:Starch and sucrose metabolism,1,6,14,1
+665,ccRCC4,Starch and sucrose metabolism,37,4,4,0,1,Metabolite,ccRCC4:Starch and sucrose metabolism,1,7,14,1
+666,BRCA1,Amino sugar and nucleotide sugar metabolism,108,9,6,0,0.66666666666666696,Metabolite,BRCA1:Amino sugar and nucleotide sugar metabolism,1,1,13,1
+667,GBM,Amino sugar and nucleotide sugar metabolism,108,4,2,0,0.5,Metabolite,GBM:Amino sugar and nucleotide sugar metabolism,1,3,13,1
+668,COAD,Amino sugar and nucleotide sugar metabolism,108,13,4,2,0.15384615384615399,Metabolite,COAD:Amino sugar and nucleotide sugar metabolism,1,2,13,-1
+669,PDAC,Amino sugar and nucleotide sugar metabolism,108,7,0,0,0,Metabolite,PDAC:Amino sugar and nucleotide sugar metabolism,1,4,13,-1
+670,PRAD,Amino sugar and nucleotide sugar metabolism,108,9,1,2,-0.11111111111111099,Metabolite,PRAD:Amino sugar and nucleotide sugar metabolism,1,5,13,-1
+671,ccRCC3,Amino sugar and nucleotide sugar metabolism,108,10,7,1,0.6,Metabolite,ccRCC3:Amino sugar and nucleotide sugar metabolism,1,6,13,1
+672,ccRCC4,Amino sugar and nucleotide sugar metabolism,108,13,9,1,0.61538461538461497,Metabolite,ccRCC4:Amino sugar and nucleotide sugar metabolism,1,7,13,1
+673,BRCA1,Inositol phosphate metabolism,47,4,1,0,0.25,Metabolite,BRCA1:Inositol phosphate metabolism,1,1,12,-1
+674,GBM,Inositol phosphate metabolism,47,2,0,0,0,Metabolite,GBM:Inositol phosphate metabolism,1,3,12,-1
+675,COAD,Inositol phosphate metabolism,47,2,0,1,-0.5,Metabolite,COAD:Inositol phosphate metabolism,1,2,12,1
+676,PDAC,Inositol phosphate metabolism,47,3,0,0,0,Metabolite,PDAC:Inositol phosphate metabolism,1,4,12,-1
+677,PRAD,Inositol phosphate metabolism,47,4,0,2,-0.5,Metabolite,PRAD:Inositol phosphate metabolism,1,5,12,1
+678,ccRCC3,Inositol phosphate metabolism,47,4,1,3,-0.5,Metabolite,ccRCC3:Inositol phosphate metabolism,1,6,12,1
+679,ccRCC4,Inositol phosphate metabolism,47,4,1,3,-0.5,Metabolite,ccRCC4:Inositol phosphate metabolism,1,7,12,1
+680,BRCA1,Glycerophospholipid metabolism,52,7,3,2,0.14285714285714299,Metabolite,BRCA1:Glycerophospholipid metabolism,1,1,11,1
+681,GBM,Glycerophospholipid metabolism,52,74,4,45,-0.55405405405405395,Metabolite,GBM:Glycerophospholipid metabolism,1,3,11,1
+682,COAD,Glycerophospholipid metabolism,52,9,1,4,-0.33333333333333298,Metabolite,COAD:Glycerophospholipid metabolism,1,2,11,1
+683,PDAC,Glycerophospholipid metabolism,52,7,0,2,-0.28571428571428598,Metabolite,PDAC:Glycerophospholipid metabolism,1,4,11,-1
+684,PRAD,Glycerophospholipid metabolism,52,11,0,0,0,Metabolite,PRAD:Glycerophospholipid metabolism,1,5,11,-1
+685,ccRCC3,Glycerophospholipid metabolism,52,11,3,4,-9.0909090909090898E-2,Metabolite,ccRCC3:Glycerophospholipid metabolism,1,6,11,1
+686,ccRCC4,Glycerophospholipid metabolism,52,11,3,2,9.0909090909090898E-2,Metabolite,ccRCC4:Glycerophospholipid metabolism,1,7,11,-1
+687,BRCA1,Sphingolipid metabolism,25,4,3,0,0.75,Metabolite,BRCA1:Sphingolipid metabolism,1,1,10,1
+688,GBM,Sphingolipid metabolism,25,12,3,7,-0.33333333333333298,Metabolite,GBM:Sphingolipid metabolism,1,3,10,1
+689,COAD,Sphingolipid metabolism,25,2,0,0,0,Metabolite,COAD:Sphingolipid metabolism,1,2,10,-1
+690,PDAC,Sphingolipid metabolism,25,5,0,0,0,Metabolite,PDAC:Sphingolipid metabolism,1,4,10,-1
+691,PRAD,Sphingolipid metabolism,25,4,0,0,0,Metabolite,PRAD:Sphingolipid metabolism,1,5,10,1
+692,ccRCC3,Sphingolipid metabolism,25,7,2,4,-0.28571428571428598,Metabolite,ccRCC3:Sphingolipid metabolism,1,6,10,-1
+693,ccRCC4,Sphingolipid metabolism,25,7,2,1,0.14285714285714299,Metabolite,ccRCC4:Sphingolipid metabolism,1,7,10,1
+694,BRCA1,Arginine biosynthesis,23,10,2,4,-0.2,Metabolite,BRCA1:Arginine biosynthesis,1,1,9,1
+695,GBM,Arginine biosynthesis,23,3,0,2,-0.66666666666666696,Metabolite,GBM:Arginine biosynthesis,1,3,9,1
+696,COAD,Arginine biosynthesis,23,9,1,2,-0.11111111111111099,Metabolite,COAD:Arginine biosynthesis,1,2,9,1
+697,PDAC,Arginine biosynthesis,23,9,1,1,0,Metabolite,PDAC:Arginine biosynthesis,1,4,9,-1
+698,PRAD,Arginine biosynthesis,23,10,1,1,0,Metabolite,PRAD:Arginine biosynthesis,1,5,9,-1
+699,ccRCC3,Arginine biosynthesis,23,13,8,5,0.230769230769231,Metabolite,ccRCC3:Arginine biosynthesis,1,6,9,-1
+700,ccRCC4,Arginine biosynthesis,23,14,4,5,-7.1428571428571397E-2,Metabolite,ccRCC4:Arginine biosynthesis,1,7,9,1
+701,BRCA1,Arginine and proline metabolism,78,12,4,4,0,Metabolite,BRCA1:Arginine and proline metabolism,1,1,8,-1
+702,GBM,Arginine and proline metabolism,78,5,1,2,-0.2,Metabolite,GBM:Arginine and proline metabolism,1,3,8,1
+703,COAD,Arginine and proline metabolism,78,15,6,3,0.2,Metabolite,COAD:Arginine and proline metabolism,1,2,8,1
+704,PDAC,Arginine and proline metabolism,78,14,0,1,-7.1428571428571397E-2,Metabolite,PDAC:Arginine and proline metabolism,1,4,8,1
+705,PRAD,Arginine and proline metabolism,78,17,1,2,-5.8823529411764698E-2,Metabolite,PRAD:Arginine and proline metabolism,1,5,8,-1
+706,ccRCC3,Arginine and proline metabolism,78,19,7,9,-0.105263157894737,Metabolite,ccRCC3:Arginine and proline metabolism,1,6,8,1
+707,ccRCC4,Arginine and proline metabolism,78,21,9,5,0.19047619047618999,Metabolite,ccRCC4:Arginine and proline metabolism,1,7,8,-1
+708,BRCA1,Thiamine metabolism,31,4,2,1,0.25,Metabolite,BRCA1:Thiamine metabolism,1,1,7,-1
+709,GBM,Thiamine metabolism,31,3,1,1,0,Metabolite,GBM:Thiamine metabolism,1,3,7,-1
+710,COAD,Thiamine metabolism,31,3,1,0,0.33333333333333298,Metabolite,COAD:Thiamine metabolism,1,2,7,-1
+711,PDAC,Thiamine metabolism,31,5,0,1,-0.2,Metabolite,PDAC:Thiamine metabolism,1,4,7,1
+712,PRAD,Thiamine metabolism,31,4,1,0,0.25,Metabolite,PRAD:Thiamine metabolism,1,5,7,1
+713,ccRCC3,Thiamine metabolism,31,7,1,4,-0.42857142857142899,Metabolite,ccRCC3:Thiamine metabolism,1,6,7,1
+714,ccRCC4,Thiamine metabolism,31,7,0,2,-0.28571428571428598,Metabolite,ccRCC4:Thiamine metabolism,1,7,7,1
+715,BRCA1,Riboflavin metabolism,20,2,1,0,0.5,Metabolite,BRCA1:Riboflavin metabolism,1,1,6,1
+716,GBM,Riboflavin metabolism,20,1,1,0,1,Metabolite,GBM:Riboflavin metabolism,1,3,6,1
+717,COAD,Riboflavin metabolism,20,2,0,1,-0.5,Metabolite,COAD:Riboflavin metabolism,1,2,6,1
+718,PDAC,Riboflavin metabolism,20,3,1,0,0.33333333333333298,Metabolite,PDAC:Riboflavin metabolism,1,4,6,-1
+719,PRAD,Riboflavin metabolism,20,3,1,0,0.33333333333333298,Metabolite,PRAD:Riboflavin metabolism,1,5,6,1
+720,ccRCC3,Riboflavin metabolism,20,5,1,4,-0.6,Metabolite,ccRCC3:Riboflavin metabolism,1,6,6,-1
+721,ccRCC4,Riboflavin metabolism,20,5,1,3,-0.4,Metabolite,ccRCC4:Riboflavin metabolism,1,7,6,-1
+722,BRCA1,Vitamin B6 metabolism,29,1,0,1,-1,Metabolite,BRCA1:Vitamin B6 metabolism,1,1,5,1
+723,GBM,Vitamin B6 metabolism,29,1,0,0,0,Metabolite,GBM:Vitamin B6 metabolism,1,3,5,-1
+724,COAD,Vitamin B6 metabolism,29,1,0,1,-1,Metabolite,COAD:Vitamin B6 metabolism,1,2,5,1
+725,PDAC,Vitamin B6 metabolism,29,3,1,0,0.33333333333333298,Metabolite,PDAC:Vitamin B6 metabolism,1,4,5,-1
+726,PRAD,Vitamin B6 metabolism,29,3,0,1,-0.33333333333333298,Metabolite,PRAD:Vitamin B6 metabolism,1,5,5,-1
+727,ccRCC3,Vitamin B6 metabolism,29,7,2,4,-0.28571428571428598,Metabolite,ccRCC3:Vitamin B6 metabolism,1,6,5,1
+728,ccRCC4,Vitamin B6 metabolism,29,7,1,5,-0.57142857142857095,Metabolite,ccRCC4:Vitamin B6 metabolism,1,7,5,1
+729,BRCA1,"Neomycin, kanamycin and gentamicin biosynthesis",81,2,1,0,0.5,Metabolite,"BRCA1:Neomycin, kanamycin and gentamicin biosynthesis",1,1,4,1
+730,GBM,"Neomycin, kanamycin and gentamicin biosynthesis",81,2,1,1,0,Metabolite,"GBM:Neomycin, kanamycin and gentamicin biosynthesis",1,3,4,-1
+731,COAD,"Neomycin, kanamycin and gentamicin biosynthesis",81,4,2,1,0.25,Metabolite,"COAD:Neomycin, kanamycin and gentamicin biosynthesis",1,2,4,-1
+732,PDAC,"Neomycin, kanamycin and gentamicin biosynthesis",81,2,0,0,0,Metabolite,"PDAC:Neomycin, kanamycin and gentamicin biosynthesis",1,4,4,-1
+733,PRAD,"Neomycin, kanamycin and gentamicin biosynthesis",81,3,0,1,-0.33333333333333298,Metabolite,"PRAD:Neomycin, kanamycin and gentamicin biosynthesis",1,5,4,1
+734,ccRCC3,"Neomycin, kanamycin and gentamicin biosynthesis",81,2,2,0,1,Metabolite,"ccRCC3:Neomycin, kanamycin and gentamicin biosynthesis",1,6,4,1
+735,ccRCC4,"Neomycin, kanamycin and gentamicin biosynthesis",81,3,2,0,0.66666666666666696,Metabolite,"ccRCC4:Neomycin, kanamycin and gentamicin biosynthesis",1,7,4,1
+736,BRCA1,Pentose and glucuronate interconversions,34,17,7,3,0.23529411764705899,Transcript,BRCA1:Pentose and glucuronate interconversions,1,1,17,-1
+737,GBM,Pentose and glucuronate interconversions,34,32,6,4,6.25E-2,Transcript,GBM:Pentose and glucuronate interconversions,1,3,17,1
+738,COAD,Pentose and glucuronate interconversions,34,23,3,11,-0.34782608695652201,Transcript,COAD:Pentose and glucuronate interconversions,1,2,17,1
+739,PDAC,Pentose and glucuronate interconversions,34,19,7,4,0.157894736842105,Transcript,PDAC:Pentose and glucuronate interconversions,1,4,17,-1
+740,PRAD,Pentose and glucuronate interconversions,34,21,7,1,0.28571428571428598,Transcript,PRAD:Pentose and glucuronate interconversions,1,5,17,1
+741,ccRCC3,Pentose and glucuronate interconversions,34,32,6,17,-0.34375,Transcript,ccRCC3:Pentose and glucuronate interconversions,1,6,17,-1
+742,ccRCC4,Pentose and glucuronate interconversions,34,32,4,13,-0.28125,Transcript,ccRCC4:Pentose and glucuronate interconversions,1,7,17,1
+743,BRCA1,Fructose and mannose metabolism,33,31,17,4,0.41935483870967699,Transcript,BRCA1:Fructose and mannose metabolism,1,1,16,1
+744,GBM,Fructose and mannose metabolism,33,33,15,8,0.21212121212121199,Transcript,GBM:Fructose and mannose metabolism,1,3,16,1
+745,COAD,Fructose and mannose metabolism,33,33,11,8,9.0909090909090898E-2,Transcript,COAD:Fructose and mannose metabolism,1,2,16,-1
+746,PDAC,Fructose and mannose metabolism,33,32,12,4,0.25,Transcript,PDAC:Fructose and mannose metabolism,1,4,16,-1
+747,PRAD,Fructose and mannose metabolism,33,32,8,2,0.1875,Transcript,PRAD:Fructose and mannose metabolism,1,5,16,-1
+748,ccRCC3,Fructose and mannose metabolism,33,33,15,12,9.0909090909090898E-2,Transcript,ccRCC3:Fructose and mannose metabolism,1,6,16,1
+749,ccRCC4,Fructose and mannose metabolism,33,33,13,12,3.03030303030303E-2,Transcript,ccRCC4:Fructose and mannose metabolism,1,7,16,1
+750,BRCA1,Galactose metabolism,31,28,10,5,0.17857142857142899,Transcript,BRCA1:Galactose metabolism,1,1,15,1
+751,GBM,Galactose metabolism,31,31,15,6,0.29032258064516098,Transcript,GBM:Galactose metabolism,1,3,15,-1
+752,COAD,Galactose metabolism,31,29,7,12,-0.17241379310344801,Transcript,COAD:Galactose metabolism,1,2,15,1
+753,PDAC,Galactose metabolism,31,28,13,4,0.32142857142857101,Transcript,PDAC:Galactose metabolism,1,4,15,-1
+754,PRAD,Galactose metabolism,31,30,3,3,0,Transcript,PRAD:Galactose metabolism,1,5,15,-1
+755,ccRCC3,Galactose metabolism,31,31,11,7,0.12903225806451599,Transcript,ccRCC3:Galactose metabolism,1,6,15,1
+756,ccRCC4,Galactose metabolism,31,31,11,4,0.225806451612903,Transcript,ccRCC4:Galactose metabolism,1,7,15,1
+757,BRCA1,Starch and sucrose metabolism,36,30,7,14,-0.233333333333333,Transcript,BRCA1:Starch and sucrose metabolism,1,1,14,-1
+758,GBM,Starch and sucrose metabolism,36,35,12,9,8.5714285714285701E-2,Transcript,GBM:Starch and sucrose metabolism,1,3,14,-1
+759,COAD,Starch and sucrose metabolism,36,30,6,12,-0.2,Transcript,COAD:Starch and sucrose metabolism,1,2,14,1
+760,PDAC,Starch and sucrose metabolism,36,29,10,5,0.17241379310344801,Transcript,PDAC:Starch and sucrose metabolism,1,4,14,-1
+761,PRAD,Starch and sucrose metabolism,36,33,4,5,-3.03030303030303E-2,Transcript,PRAD:Starch and sucrose metabolism,1,5,14,1
+762,ccRCC3,Starch and sucrose metabolism,36,33,14,12,6.0606060606060601E-2,Transcript,ccRCC3:Starch and sucrose metabolism,1,6,14,1
+763,ccRCC4,Starch and sucrose metabolism,36,33,15,7,0.24242424242424199,Transcript,ccRCC4:Starch and sucrose metabolism,1,7,14,1
+764,BRCA1,Amino sugar and nucleotide sugar metabolism,48,47,25,6,0.40425531914893598,Transcript,BRCA1:Amino sugar and nucleotide sugar metabolism,1,1,13,1
+765,GBM,Amino sugar and nucleotide sugar metabolism,48,48,22,8,0.29166666666666702,Transcript,GBM:Amino sugar and nucleotide sugar metabolism,1,3,13,1
+766,COAD,Amino sugar and nucleotide sugar metabolism,48,48,15,17,-4.1666666666666699E-2,Transcript,COAD:Amino sugar and nucleotide sugar metabolism,1,2,13,-1
+767,PDAC,Amino sugar and nucleotide sugar metabolism,48,47,16,7,0.19148936170212799,Transcript,PDAC:Amino sugar and nucleotide sugar metabolism,1,4,13,-1
+768,PRAD,Amino sugar and nucleotide sugar metabolism,48,47,13,3,0.21276595744680901,Transcript,PRAD:Amino sugar and nucleotide sugar metabolism,1,5,13,-1
+769,ccRCC3,Amino sugar and nucleotide sugar metabolism,48,48,21,13,0.16666666666666699,Transcript,ccRCC3:Amino sugar and nucleotide sugar metabolism,1,6,13,1
+770,ccRCC4,Amino sugar and nucleotide sugar metabolism,48,48,21,10,0.22916666666666699,Transcript,ccRCC4:Amino sugar and nucleotide sugar metabolism,1,7,13,1
+771,BRCA1,Inositol phosphate metabolism,73,72,19,21,-2.7777777777777801E-2,Transcript,BRCA1:Inositol phosphate metabolism,1,1,12,-1
+772,GBM,Inositol phosphate metabolism,73,73,13,35,-0.301369863013699,Transcript,GBM:Inositol phosphate metabolism,1,3,12,-1
+773,COAD,Inositol phosphate metabolism,73,71,13,35,-0.309859154929577,Transcript,COAD:Inositol phosphate metabolism,1,2,12,1
+774,PDAC,Inositol phosphate metabolism,73,72,41,11,0.41666666666666702,Transcript,PDAC:Inositol phosphate metabolism,1,4,12,-1
+775,PRAD,Inositol phosphate metabolism,73,73,8,19,-0.150684931506849,Transcript,PRAD:Inositol phosphate metabolism,1,5,12,1
+776,ccRCC3,Inositol phosphate metabolism,73,73,28,32,-5.4794520547945202E-2,Transcript,ccRCC3:Inositol phosphate metabolism,1,6,12,1
+777,ccRCC4,Inositol phosphate metabolism,73,73,18,24,-8.2191780821917804E-2,Transcript,ccRCC4:Inositol phosphate metabolism,1,7,12,1
+778,BRCA1,Glycerophospholipid metabolism,98,93,28,27,1.0752688172042999E-2,Transcript,BRCA1:Glycerophospholipid metabolism,1,1,11,1
+779,GBM,Glycerophospholipid metabolism,98,98,24,33,-9.1836734693877597E-2,Transcript,GBM:Glycerophospholipid metabolism,1,3,11,1
+780,COAD,Glycerophospholipid metabolism,98,94,27,32,-5.31914893617021E-2,Transcript,COAD:Glycerophospholipid metabolism,1,2,11,1
+781,PDAC,Glycerophospholipid metabolism,98,95,27,24,3.1578947368421102E-2,Transcript,PDAC:Glycerophospholipid metabolism,1,4,11,-1
+782,PRAD,Glycerophospholipid metabolism,98,95,14,19,-5.2631578947368397E-2,Transcript,PRAD:Glycerophospholipid metabolism,1,5,11,-1
+783,ccRCC3,Glycerophospholipid metabolism,98,96,36,37,-1.0416666666666701E-2,Transcript,ccRCC3:Glycerophospholipid metabolism,1,6,11,1
+784,ccRCC4,Glycerophospholipid metabolism,98,96,29,31,-2.0833333333333301E-2,Transcript,ccRCC4:Glycerophospholipid metabolism,1,7,11,-1
+785,BRCA1,Sphingolipid metabolism,49,48,18,7,0.22916666666666699,Transcript,BRCA1:Sphingolipid metabolism,1,1,10,1
+786,GBM,Sphingolipid metabolism,49,49,12,15,-6.1224489795918401E-2,Transcript,GBM:Sphingolipid metabolism,1,3,10,1
+787,COAD,Sphingolipid metabolism,49,48,9,22,-0.27083333333333298,Transcript,COAD:Sphingolipid metabolism,1,2,10,-1
+788,PDAC,Sphingolipid metabolism,49,48,17,12,0.104166666666667,Transcript,PDAC:Sphingolipid metabolism,1,4,10,-1
+789,PRAD,Sphingolipid metabolism,49,49,6,6,0,Transcript,PRAD:Sphingolipid metabolism,1,5,10,1
+790,ccRCC3,Sphingolipid metabolism,49,48,15,15,0,Transcript,ccRCC3:Sphingolipid metabolism,1,6,10,-1
+791,ccRCC4,Sphingolipid metabolism,49,48,12,11,2.0833333333333301E-2,Transcript,ccRCC4:Sphingolipid metabolism,1,7,10,1
+792,BRCA1,Arginine biosynthesis,22,19,3,9,-0.31578947368421101,Transcript,BRCA1:Arginine biosynthesis,1,1,9,1
+793,GBM,Arginine biosynthesis,22,22,2,11,-0.40909090909090901,Transcript,GBM:Arginine biosynthesis,1,3,9,1
+794,COAD,Arginine biosynthesis,22,21,6,8,-9.5238095238095205E-2,Transcript,COAD:Arginine biosynthesis,1,2,9,1
+795,PDAC,Arginine biosynthesis,22,22,2,9,-0.31818181818181801,Transcript,PDAC:Arginine biosynthesis,1,4,9,-1
+796,PRAD,Arginine biosynthesis,22,21,3,0,0.14285714285714299,Transcript,PRAD:Arginine biosynthesis,1,5,9,-1
+797,ccRCC3,Arginine biosynthesis,22,21,4,13,-0.42857142857142899,Transcript,ccRCC3:Arginine biosynthesis,1,6,9,-1
+798,ccRCC4,Arginine biosynthesis,22,21,2,10,-0.38095238095238099,Transcript,ccRCC4:Arginine biosynthesis,1,7,9,1
+799,BRCA1,Arginine and proline metabolism,51,47,19,13,0.12765957446808501,Transcript,BRCA1:Arginine and proline metabolism,1,1,8,-1
+800,GBM,Arginine and proline metabolism,51,50,14,17,-0.06,Transcript,GBM:Arginine and proline metabolism,1,3,8,1
+801,COAD,Arginine and proline metabolism,51,49,18,14,8.1632653061224497E-2,Transcript,COAD:Arginine and proline metabolism,1,2,8,1
+802,PDAC,Arginine and proline metabolism,51,48,8,16,-0.16666666666666699,Transcript,PDAC:Arginine and proline metabolism,1,4,8,1
+803,PRAD,Arginine and proline metabolism,51,50,11,5,0.12,Transcript,PRAD:Arginine and proline metabolism,1,5,8,-1
+804,ccRCC3,Arginine and proline metabolism,51,50,14,29,-0.3,Transcript,ccRCC3:Arginine and proline metabolism,1,6,8,1
+805,ccRCC4,Arginine and proline metabolism,51,50,10,24,-0.28000000000000003,Transcript,ccRCC4:Arginine and proline metabolism,1,7,8,-1
+806,BRCA1,Thiamine metabolism,15,15,3,3,0,Transcript,BRCA1:Thiamine metabolism,1,1,7,-1
+807,GBM,Thiamine metabolism,15,15,2,7,-0.33333333333333298,Transcript,GBM:Thiamine metabolism,1,3,7,-1
+808,COAD,Thiamine metabolism,15,15,2,9,-0.46666666666666701,Transcript,COAD:Thiamine metabolism,1,2,7,-1
+809,PDAC,Thiamine metabolism,15,14,5,6,-7.1428571428571397E-2,Transcript,PDAC:Thiamine metabolism,1,4,7,1
+810,PRAD,Thiamine metabolism,15,15,5,0,0.33333333333333298,Transcript,PRAD:Thiamine metabolism,1,5,7,1
+811,ccRCC3,Thiamine metabolism,15,15,3,10,-0.46666666666666701,Transcript,ccRCC3:Thiamine metabolism,1,6,7,1
+812,ccRCC4,Thiamine metabolism,15,15,3,4,-6.6666666666666693E-2,Transcript,ccRCC4:Thiamine metabolism,1,7,7,1
+813,BRCA1,Riboflavin metabolism,8,8,4,0,0.5,Transcript,BRCA1:Riboflavin metabolism,1,1,6,1
+814,GBM,Riboflavin metabolism,8,8,4,1,0.375,Transcript,GBM:Riboflavin metabolism,1,3,6,1
+815,COAD,Riboflavin metabolism,8,8,2,6,-0.5,Transcript,COAD:Riboflavin metabolism,1,2,6,1
+816,PDAC,Riboflavin metabolism,8,8,1,1,0,Transcript,PDAC:Riboflavin metabolism,1,4,6,-1
+817,PRAD,Riboflavin metabolism,8,8,5,0,0.625,Transcript,PRAD:Riboflavin metabolism,1,5,6,1
+818,ccRCC3,Riboflavin metabolism,8,8,4,1,0.375,Transcript,ccRCC3:Riboflavin metabolism,1,6,6,-1
+819,ccRCC4,Riboflavin metabolism,8,8,5,1,0.5,Transcript,ccRCC4:Riboflavin metabolism,1,7,6,-1
+820,BRCA1,Vitamin B6 metabolism,6,6,0,2,-0.33333333333333298,Transcript,BRCA1:Vitamin B6 metabolism,1,1,5,1
+821,GBM,Vitamin B6 metabolism,6,6,0,2,-0.33333333333333298,Transcript,GBM:Vitamin B6 metabolism,1,3,5,-1
+822,COAD,Vitamin B6 metabolism,6,6,1,2,-0.16666666666666699,Transcript,COAD:Vitamin B6 metabolism,1,2,5,1
+823,PDAC,Vitamin B6 metabolism,6,6,1,3,-0.33333333333333298,Transcript,PDAC:Vitamin B6 metabolism,1,4,5,-1
+824,PRAD,Vitamin B6 metabolism,6,6,4,1,0.5,Transcript,PRAD:Vitamin B6 metabolism,1,5,5,-1
+825,ccRCC3,Vitamin B6 metabolism,6,6,0,4,-0.66666666666666696,Transcript,ccRCC3:Vitamin B6 metabolism,1,6,5,1
+826,ccRCC4,Vitamin B6 metabolism,6,6,0,3,-0.5,Transcript,ccRCC4:Vitamin B6 metabolism,1,7,5,1
+827,BRCA1,"Neomycin, kanamycin and gentamicin biosynthesis",5,5,3,1,0.4,Transcript,"BRCA1:Neomycin, kanamycin and gentamicin biosynthesis",1,1,4,1
+828,GBM,"Neomycin, kanamycin and gentamicin biosynthesis",5,5,3,1,0.4,Transcript,"GBM:Neomycin, kanamycin and gentamicin biosynthesis",1,3,4,-1
+829,COAD,"Neomycin, kanamycin and gentamicin biosynthesis",5,5,1,2,-0.2,Transcript,"COAD:Neomycin, kanamycin and gentamicin biosynthesis",1,2,4,-1
+830,PDAC,"Neomycin, kanamycin and gentamicin biosynthesis",5,5,2,1,0.2,Transcript,"PDAC:Neomycin, kanamycin and gentamicin biosynthesis",1,4,4,-1
+831,PRAD,"Neomycin, kanamycin and gentamicin biosynthesis",5,5,0,1,-0.2,Transcript,"PRAD:Neomycin, kanamycin and gentamicin biosynthesis",1,5,4,1
+832,ccRCC3,"Neomycin, kanamycin and gentamicin biosynthesis",5,5,3,0,0.6,Transcript,"ccRCC3:Neomycin, kanamycin and gentamicin biosynthesis",1,6,4,1
+833,ccRCC4,"Neomycin, kanamycin and gentamicin biosynthesis",5,5,3,0,0.6,Transcript,"ccRCC4:Neomycin, kanamycin and gentamicin biosynthesis",1,7,4,1
+834,BRCA1,Linoleic acid metabolism,28,3,2,0,0.66666666666666696,Metabolite,BRCA1:Linoleic acid metabolism,2,1,3,-1
+835,GBM,Linoleic acid metabolism,28,35,0,28,-0.8,Metabolite,GBM:Linoleic acid metabolism,2,3,3,1
+836,PDAC,Linoleic acid metabolism,28,5,0,1,-0.2,Metabolite,PDAC:Linoleic acid metabolism,2,4,3,1
+837,PRAD,Linoleic acid metabolism,28,3,0,0,0,Metabolite,PRAD:Linoleic acid metabolism,2,5,3,-1
+838,ccRCC3,Linoleic acid metabolism,28,6,0,3,-0.5,Metabolite,ccRCC3:Linoleic acid metabolism,2,6,3,1
+839,ccRCC4,Linoleic acid metabolism,28,4,0,3,-0.75,Metabolite,ccRCC4:Linoleic acid metabolism,2,7,3,1
+840,BRCA1,Linoleic acid metabolism,29,25,4,6,-0.08,Transcript,BRCA1:Linoleic acid metabolism,2,1,3,-1
+841,GBM,Linoleic acid metabolism,29,29,3,12,-0.31034482758620702,Transcript,GBM:Linoleic acid metabolism,2,3,3,1
+842,COAD,Linoleic acid metabolism,29,27,3,11,-0.296296296296296,Transcript,COAD:Linoleic acid metabolism,2,2,3,NA
+843,PDAC,Linoleic acid metabolism,29,27,5,13,-0.296296296296296,Transcript,PDAC:Linoleic acid metabolism,2,4,3,1
+844,PRAD,Linoleic acid metabolism,29,25,3,1,0.08,Transcript,PRAD:Linoleic acid metabolism,2,5,3,-1
+845,ccRCC3,Linoleic acid metabolism,29,27,9,10,-3.7037037037037E-2,Transcript,ccRCC3:Linoleic acid metabolism,2,6,3,1
+846,ccRCC4,Linoleic acid metabolism,29,27,8,10,-7.4074074074074098E-2,Transcript,ccRCC4:Linoleic acid metabolism,2,7,3,1
+847,BRCA1,Steroid hormone biosynthesis,99,4,0,1,-0.25,Metabolite,BRCA1:Steroid hormone biosynthesis,4,1,2,1
+848,GBM,Steroid hormone biosynthesis,99,1,0,1,-1,Metabolite,GBM:Steroid hormone biosynthesis,4,3,2,1
+849,PDAC,Steroid hormone biosynthesis,99,4,0,0,0,Metabolite,PDAC:Steroid hormone biosynthesis,4,4,2,-1
+850,PRAD,Steroid hormone biosynthesis,99,5,0,1,-0.2,Metabolite,PRAD:Steroid hormone biosynthesis,4,5,2,1
+851,ccRCC3,Steroid hormone biosynthesis,99,8,1,2,-0.125,Metabolite,ccRCC3:Steroid hormone biosynthesis,4,6,2,1
+852,ccRCC4,Steroid hormone biosynthesis,99,13,2,6,-0.30769230769230799,Metabolite,ccRCC4:Steroid hormone biosynthesis,4,7,2,1
+853,BRCA1,Steroid hormone biosynthesis,61,40,6,12,-0.15,Transcript,BRCA1:Steroid hormone biosynthesis,4,1,2,1
+854,GBM,Steroid hormone biosynthesis,61,58,6,17,-0.18965517241379301,Transcript,GBM:Steroid hormone biosynthesis,4,3,2,1
+855,COAD,Steroid hormone biosynthesis,61,47,7,24,-0.36170212765957399,Transcript,COAD:Steroid hormone biosynthesis,4,2,2,NA
+856,PDAC,Steroid hormone biosynthesis,61,43,6,12,-0.13953488372093001,Transcript,PDAC:Steroid hormone biosynthesis,4,4,2,-1
+857,PRAD,Steroid hormone biosynthesis,61,47,4,6,-4.2553191489361701E-2,Transcript,PRAD:Steroid hormone biosynthesis,4,5,2,1
+858,ccRCC3,Steroid hormone biosynthesis,61,58,11,29,-0.31034482758620702,Transcript,ccRCC3:Steroid hormone biosynthesis,4,6,2,1
+859,ccRCC4,Steroid hormone biosynthesis,61,59,7,26,-0.322033898305085,Transcript,ccRCC4:Steroid hormone biosynthesis,4,7,2,1
+860,BRCA1,Histidine metabolism,47,6,2,1,0.16666666666666699,Metabolite,BRCA1:Histidine metabolism,7,1,1,1
+861,GBM,Histidine metabolism,47,2,0,2,-1,Metabolite,GBM:Histidine metabolism,7,3,1,1
+862,COAD,Histidine metabolism,47,7,1,3,-0.28571428571428598,Metabolite,COAD:Histidine metabolism,7,2,1,1
+863,PDAC,Histidine metabolism,47,7,0,0,0,Metabolite,PDAC:Histidine metabolism,7,4,1,1
+864,PRAD,Histidine metabolism,47,10,0,1,-0.1,Metabolite,PRAD:Histidine metabolism,7,5,1,1
+865,ccRCC3,Histidine metabolism,47,14,3,8,-0.35714285714285698,Metabolite,ccRCC3:Histidine metabolism,7,6,1,1
+866,ccRCC4,Histidine metabolism,47,17,1,9,-0.47058823529411797,Metabolite,ccRCC4:Histidine metabolism,7,7,1,1
+867,BRCA1,Histidine metabolism,22,22,8,7,4.5454545454545497E-2,Transcript,BRCA1:Histidine metabolism,7,1,1,1
+868,GBM,Histidine metabolism,22,22,5,8,-0.13636363636363599,Transcript,GBM:Histidine metabolism,7,3,1,1
+869,COAD,Histidine metabolism,22,22,4,7,-0.13636363636363599,Transcript,COAD:Histidine metabolism,7,2,1,1
+870,PDAC,Histidine metabolism,22,22,4,4,0,Transcript,PDAC:Histidine metabolism,7,4,1,1
+871,PRAD,Histidine metabolism,22,22,4,6,-9.0909090909090898E-2,Transcript,PRAD:Histidine metabolism,7,5,1,1
+872,ccRCC3,Histidine metabolism,22,22,4,13,-0.40909090909090901,Transcript,ccRCC3:Histidine metabolism,7,6,1,1
+873,ccRCC4,Histidine metabolism,22,22,2,11,-0.40909090909090901,Transcript,ccRCC4:Histidine metabolism,7,7,1,1

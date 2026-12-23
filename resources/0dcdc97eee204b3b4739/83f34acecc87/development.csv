@@ -1,0 +1,14 @@
+node,stage,label,parent,x,y
+bud,Ureteric Bud,Ureteric bud,,20.7,10
+meta,Metanephric mesenchyme,Metanephric mesenchyme,,94,10
+tip,Ureteric tip,Ureteric tip,bud,20.7,30.4
+cap,Cap Mesenchyme,Cap mesenchyme,meta,58.7,30.4
+stromal,,Stromal progenitors,meta,140.7,24.7
+mesangial,Mesangial cells,Mesangial cells,stromal,121.7,44.3
+interstitial,Renal Interstitium,Renal interstitium,stromal,159.7,44.3
+duct,Collecting duct,Collecting duct,tip,20.7,51.2
+vesicle,Renal vesicle & comma-shaped body,Renal vesicle &|comma-shaped body,cap,58.7,51.2
+sbody,S-shaped body,S-shaped body,vesicle,58.7,70.2
+podocyte,Podocyte,Podocytes,sbody,34.4,90.2
+proximal,Proximal tubule,Proximal tubule,sbody,83,90.2
+distal,Distal tubule & loop of Henle,Distal tubule &|loop of Henle,sbody,58.7,110.6

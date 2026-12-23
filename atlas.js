@@ -311,6 +311,8 @@ function render() {
     const ref=row.reference;
     const metadata=ref?[ref.doi,ref.credit,String(ref.year),...ref.tags]:[];
     const terms=[row.id,row.title.en,row.title.zh,row.chart.en,row.chart.zh,...row.packages,...metadata,
+      row.batch, row.method_id, ...(row.keywords||[]), row.source?.paper_author, row.source?.journal,
+      row.source?.paper_panel, row.source?.doi,
       ...row.categories.flatMap(id=>Object.values(categories.get(id)))].join(" ").toLowerCase();
     return words.every(word=>terms.includes(word));
   });
@@ -440,18 +442,35 @@ function fillDetail(row) {
   const download=$("download");
   download.hidden=Boolean(ref&&!row.image);
   download.href=ref?ref.original:(row.pdf||row.image);
-  download.querySelector("span").textContent=ref?imageLabel:text().download;
+  download.querySelector("span").textContent=ref?imageLabel:(row.png ? (lang==="zh"?"下载 PDF":"Download PDF") : text().download);
   download.querySelector("use").setAttribute("href",ref?"#i-link":"#i-down");
   if(ref){
     download.removeAttribute("download");
     download.target="_blank";download.rel="noopener noreferrer";
   }else{
-    download.download=row.id+(row.pdf?".pdf":".webp");
+    download.download=row.png ? row.pdf.split("/").at(-1) : row.id+(row.pdf?".pdf":".webp");
     download.removeAttribute("target");download.removeAttribute("rel");
   }
   $("detail-code").closest("section").hidden=Boolean(ref);
   $("detail-data").closest("section").hidden=Boolean(ref);
   const source=$("detail-source");
+  const downloads=$("detail-downloads");
+  const copy=downloads.parentElement;
+  copy.classList.toggle("plot-files",Boolean(row.png));
+  downloads.replaceChildren(download);
+  if(row.png){
+    const png=node("a","secondary action",lang==="zh"?"下载 PNG":"Download PNG");
+    png.href=row.png.url;
+    png.download=row.png.name;
+    png.append(icon("down"));
+    downloads.append(png);
+  }
+  const size=row.png && row.size;
+  if(size?.[0] && size[1])figure.style.setProperty("--plot-ratio",size[0]+" / "+size[1]);
+  else figure.style.removeProperty("--plot-ratio");
+  // Keep keyboard order identical to the visual order, including after switching cards.
+  if(row.png)copy.append(source);
+  else downloads.before(source);
   const vector=row.editable;
   source.replaceChildren();
   source.hidden=!ref&&!vector?.svg;
@@ -468,6 +487,16 @@ function fillDetail(row) {
   if(vector?.svg){
     appendEditableLinks(source,row,vector);
     source.hidden=!source.childElementCount;
+  }
+  if(row.png && row.source?.figure_url){
+    const paper=row.source;
+    const credit=publisherLink(paper.figure_url,
+      paper.paper_author+" · "+paper.journal+" · "+paper.paper_panel);
+    credit.append(icon("link"));
+    const citation=node("p");
+    citation.append(credit);
+    source.append(citation);
+    source.hidden=false;
   }
   const data=row.resources.data;
   $("data-title").textContent=data.length&&data.every(item=>item.origin==="synthetic")?

@@ -1,0 +1,98 @@
+"disease","up","down","row_id","enhanced","enriched","group_enriched"
+"Longevity",2564,2587,1,42,0,1
+"Rheumatoid Arthritis",3816,3071,2,58,0,0
+"Ankylosing Spondylitis",4963,3982,3,83,0,0
+"Atopic Dermatitis",2466,3501,4,519,1,0
+"Familial Mediterranean Fever",363,1133,5,69,0,0
+"Systemic Lupus Erythematosus",1578,1432,6,28,0,0
+"Scleroderma",2796,3202,7,110,0,1
+"ANCA-Associated Vasculitis",430,341,8,83,5,3
+"Breast Cancer",2641,2732,9,8,0,0
+"Lung Cancer",3325,3236,10,6,0,1
+"Colon and Rectum Cancer",3956,3767,11,5,0,0
+"Stomach Cancer",3149,3175,12,2,0,0
+"Cervical Cancer",3827,3110,13,25,1,0
+"Esophageal Cancer",4475,3202,14,5,0,0
+"Musculoskeletal System Tumors",751,1198,15,3,0,0
+"Bladder Cancer",2477,2121,16,12,0,0
+"Liver Cancer",2133,2063,17,20,0,0
+"Leukemia",5766,2122,18,987,395,34
+"Prostate Cancer",1478,1564,19,66,2,0
+"Bile Duct Cancer",2673,2459,20,94,3,0
+"Lymphoma",3943,1329,21,182,14,9
+"Pancreatic Cancer",2232,1736,22,33,3,1
+"Congenital Heart Diseases",2480,1373,23,18,0,6
+"Coronary Artery Disease",4541,4031,24,2,0,0
+"Mitral Valve Prolapse",1889,2768,25,3,0,0
+"Acute Rheumatic Fever",2197,2805,26,5,0,0
+"Cerebral Venous Thrombosis",3489,2535,27,13,0,0
+"Deep Vein Thrombosis",3063,3580,28,6,0,0
+"Pulmonary Embolism",3798,4420,29,53,2,1
+"Premature Patent Ductus Arteriosus",3680,3176,30,660,11,48
+"Hypertension",782,837,31,23,0,1
+"Arrhythmias",413,241,32,30,0,0
+"Aortic and Mitral Valve Stenosis and Insufficiency",2608,1793,33,109,7,1
+"Apical Dental Abscess",2673,3802,34,6,0,2
+"Periodontitis",1157,635,35,3,0,0
+"Gallbladder Stones",3851,2804,36,4,0,0
+"Idiopathic Granulomatous Mastitis",2738,3570,37,9,0,0
+"Gluten Enteropathy",3735,3023,38,23,0,0
+"Colon Volvulus",3987,3733,39,123,0,6
+"Acute Pancreatitis",2551,2597,40,70,0,2
+"Type 2 Diabetes",2027,1828,41,5,0,0
+"Polycystic Ovary Syndrome",845,1196,42,0,0,0
+"Childhood Hashimoto's Thyroiditis",2618,3641,43,13,0,0
+"Type 1 Diabetes",2804,2328,44,86,0,0
+"Diabetic Complications",2341,2221,45,5,0,0
+"Childhood Hypothyroidism",3590,3816,46,477,1,6
+"Precocious Puberty",1410,2508,47,28,0,0
+"Idiopathic Direct Hyperbilirubinemia",3472,2353,48,583,12,44
+"Sepsis",5563,5496,49,455,11,18
+"Hydatid Cyst",3834,3540,50,11,0,0
+"Chronic Hepatitis B",2230,1987,51,9,0,0
+"Acute Poststreptococcal Glomerulonephritis",556,1115,52,14,0,1
+"Nonalcoholic Steatohepatitis",1959,1919,53,12,3,1
+"Brucellosis",968,610,54,46,0,0
+"Anaphylaxis",4970,3723,55,198,25,6
+"Tuberculosis",1462,896,56,86,2,1
+"Gonarthrosis",1843,1604,57,5,0,2
+"Rotator Cuff Tear",2699,1314,58,67,0,1
+"Scoliosis",1886,1325,59,106,1,2
+"Parkinson's Disease",3260,2792,60,1,0,0
+"Epilepsy",3709,2040,61,112,1,7
+"Essential Tremor",3754,2696,62,52,11,3
+"Dystonia",2981,3111,63,5,0,0
+"Bipolar Disorder",2960,2644,64,13,0,1
+"Alzheimer's Disease",1807,1014,65,24,2,2
+"Schizophrenia",2197,3341,66,3,4,0
+"Multiple Sclerosis",5413,2340,67,130,82,16
+"Major Depressive Disorder",2561,1987,68,1,0,0
+"Atypical Parkinsonism",1408,1770,69,12,1,0
+"Frontotemporal Dementia",1250,1411,70,5,0,0
+"Blepharospasm",21,242,71,10,0,0
+"Febrile Convulsion",551,1154,72,424,0,2
+"First-Episode Psychosis",1703,2245,73,27,0,0
+"Neurofibromatosis",207,486,74,14,0,0
+"Age-Related Macular Degeneration",961,1018,75,9,0,0
+"Retinal Vein Occlusion",857,808,76,23,2,5
+"Glaucoma",2124,1980,77,3,0,0
+"Habitual Abortion",3013,2847,78,0,0,1
+"Drug Intoxication",3806,3562,79,37,2,2
+"Sudden Hearing Loss",243,141,80,7,0,0
+"Carbon Monoxide Poisoning",1466,1038,81,74,0,2
+"Non-Syndromic Congenital Anomaly",3184,2770,82,401,4,35
+"Childhood Isolated Growth Hormone Deficiency",2875,1804,83,111,0,0
+"Congenital Deafness",806,871,84,161,0,0
+"Childhood Renal Stones",176,567,85,193,0,0
+"Down Syndrome",1853,1742,86,228,1,2
+"Nocturnal Enuresis",2097,2371,87,165,0,0
+"Renal Stones",2145,748,88,7,0,0
+"Vesicoureteral Reflux",2660,2949,89,250,0,0
+"Gynecomastia",522,1002,90,14,0,0
+"Benign Prostatic Hyperplasia",1306,503,91,80,0,4
+"Polycystic Kidney Disease",1733,2163,92,20,0,1
+"Pyelonephritis",3945,3527,93,142,1,1
+"Spontaneous Pneumothorax",3638,4463,94,11,0,1
+"Asthma",4149,3573,95,160,1,2
+"Chronic Obstructive Pulmonary Disease",5260,4994,96,283,5,14
+"Bronchopulmonary Dysplasia",2287,2727,97,436,1,28

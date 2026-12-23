@@ -1,0 +1,311 @@
+source_row,ensg_id,Gene,RNA_specificity,Tissues,Cell_types,tissue_peak_nTPM,cell_peak_nTPM,rna_order,tissue_order,cell_order,author_override
+2,ENSG00000102854,MSLN,Tissue enhanced,Fallopian tube,Secretory cells,268.6,822.8,1,29,38,0
+3,ENSG00000078900,TP73,Tissue enhanced,Fallopian tube,Ciliated cells,6.5,38.4,1,29,41,0
+4,ENSG00000124212,PTGIS,Tissue enhanced,Urinary bladder,Mesothelial cells,79.0,441.0,1,2,35,0
+5,ENSG00000082175,PGR,Group enriched,Endometrium,Endometrial stromal cells,100.2,163.3,2,24,29,0
+6,ENSG00000091831,ESR1,Tissue enhanced,Endometrium,Glandular and luminal cells,107.4,95.3,1,24,24,0
+7,ENSG00000243710,CFAP57,Group enriched,Fallopian tube,Ciliated cells,22.7,71.9,2,29,41,0
+8,ENSG00000128408,RIBC2,Group enriched,Testis,Early spermatids,29.8,285.9,2,28,40,0
+9,ENSG00000140057,AK7,Tissue enhanced,Fallopian tube,Ciliated cells,23.5,90.7,1,29,41,0
+10,ENSG00000129654,FOXJ1,Tissue enhanced,Choroid plexus,Ciliated cells,72.3,235.6,1,27,41,0
+11,ENSG00000106992,AK1,Group enriched,Skeletal muscle,Distal enterocytes,1300.0,104.8,2,21,10,0
+12,ENSG00000166959,MS4A8,Tissue enhanced,Small intestine,Proximal enterocytes,192.2,686.9,1,20,31,0
+13,ENSG00000095713,CRTAC1,Tissue enhanced,Lung,AT2 cells,48.4,125.1,1,10,9,0
+14,ENSG00000113396,SLC27A6,Tissue enhanced,Adrenal gland,Cytotrophoblasts,23.6,54.9,1,22,19,0
+15,ENSG00000089101,CFAP61,Tissue enhanced,Skeletal muscle,Early spermatids,27.6,90.5,1,21,40,0
+16,ENSG00000128536,CDHR3,Group enriched,Fallopian tube,Ciliated cells,105.2,249.2,2,29,41,0
+17,ENSG00000139292,LGR5,Tissue enhanced,Skeletal muscle,Oligodendrocytes,21.5,97.7,1,21,27,0
+18,ENSG00000160188,RSPH1,Group enriched,Fallopian tube,Ciliated cells,156.2,947.8,2,29,41,0
+19,ENSG00000100218,RSPH14,Tissue enhanced,Testis,Late spermatids,24.3,268.8,1,28,39,0
+20,ENSG00000008226,DLEC1,Tissue enhanced,Fallopian tube,Ciliated cells,27.1,63.5,1,29,41,0
+21,ENSG00000164746,C7orf57,Tissue enhanced,Fallopian tube,Ciliated cells,13.4,76.0,1,29,41,0
+22,ENSG00000160401,CFAP157,Group enriched,Fallopian tube,Ciliated cells,57.7,221.8,2,29,41,0
+23,ENSG00000122735,DNAI1,Group enriched,Choroid plexus,Ciliated cells,67.4,88.3,2,27,41,0
+24,ENSG00000141519,CCDC40,Tissue enhanced,Fallopian tube,Ciliated cells,14.3,74.9,1,29,41,0
+25,ENSG00000166596,CFAP52,Tissue enhanced,Fallopian tube,Ciliated cells,55.9,143.0,1,29,41,0
+26,ENSG00000034239,CLXN,Group enriched,Fallopian tube,Late spermatids,88.6,593.6,2,29,39,0
+27,ENSG00000165695,AK8,Tissue enhanced,Fallopian tube,Late spermatids,25.0,139.8,1,29,39,0
+28,ENSG00000204815,ODAD4,Group enriched,Testis,Early spermatids,43.6,261.4,2,28,40,0
+29,ENSG00000120262,CCDC170,Tissue enhanced,Fallopian tube,Ciliated cells,32.4,315.2,1,29,41,0
+30,ENSG00000092850,TEKT2,Group enriched,Testis,Early spermatids,69.2,487.9,2,28,40,0
+31,ENSG00000163879,DNALI1,Tissue enhanced,Choroid plexus,Late spermatids,77.1,1073.4,1,27,39,0
+32,ENSG00000159588,CCDC17,Tissue enriched,Fallopian tube,Ciliated cells,34.8,217.7,3,29,41,0
+33,ENSG00000142609,CFAP74,Tissue enhanced,Fallopian tube,Ciliated cells,6.7,52.3,1,29,41,0
+34,ENSG00000111834,RSPH4A,Group enriched,Fallopian tube,Ciliated cells,36.0,146.5,2,29,41,0
+35,ENSG00000162598,C1orf87,Tissue enriched,Fallopian tube,Early spermatids,29.0,141.1,3,29,40,0
+36,ENSG00000183831,ANKRD45,Tissue enhanced,Fallopian tube,Early spermatids,12.3,57.8,1,29,40,0
+37,ENSG00000172426,RSPH9,Tissue enhanced,Testis,Early spermatids,14.7,242.2,1,28,40,0
+38,ENSG00000183690,EFHC2,Tissue enhanced,Choroid plexus,Early spermatids,27.1,92.6,1,27,40,0
+39,ENSG00000168016,TRANK1,Tissue enhanced,Cerebellum,Inhibitory neurons,49.0,88.0,1,13,36,0
+40,ENSG00000171962,DRC3,Tissue enhanced,Fallopian tube,Ciliated cells,59.2,195.7,1,29,41,0
+41,ENSG00000169064,ZBBX,Group enriched,Testis,Early spermatids,34.9,418.2,2,28,40,0
+42,ENSG00000118492,ADGB,Tissue enhanced,Testis,Early spermatids,25.4,367.7,1,28,40,0
+43,ENSG00000115423,DNAH6,Tissue enhanced,Fallopian tube,Ciliated cells,5.3,105.2,1,29,41,0
+44,ENSG00000168658,VWA3B,Group enriched,Testis,Late spermatids,29.2,1004.2,2,28,39,0
+45,ENSG00000185250,PPIL6,Tissue enhanced,Fallopian tube,Early spermatids,34.4,470.6,1,29,40,0
+46,ENSG00000163071,SPATA18,Tissue enhanced,Fallopian tube,Late spermatids,66.1,2353.2,1,29,39,0
+47,ENSG00000039139,DNAH5,Tissue enhanced,Fallopian tube,Ciliated cells,3.4,228.3,1,29,41,0
+48,ENSG00000165309,ARMC3,Group enriched,Choroid plexus,Early spermatids,50.1,437.2,2,27,40,0
+49,ENSG00000169126,ODAD2,Tissue enhanced,Testis,Early spermatids,39.5,346.9,1,28,40,0
+50,ENSG00000188316,ENO4,Tissue enhanced,Choroid plexus,Oligodendrocytes,5.3,58.1,1,27,27,0
+51,ENSG00000133665,DYDC2,Group enriched,Fallopian tube,Ciliated cells,94.2,186.9,2,29,41,0
+52,ENSG00000179133,C10orf67,Tissue enhanced,Testis,Spermatocytes,12.0,86.0,1,28,33,0
+53,ENSG00000077327,SPAG6,Group enriched,Choroid plexus,Spermatocytes,96.8,306.3,2,27,33,0
+54,ENSG00000162643,DNAI3,Group enriched,Choroid plexus,Ciliated cells,41.2,81.9,2,27,41,0
+55,ENSG00000137691,CFAP300,Tissue enhanced,Testis,Early spermatids,29.3,522.3,1,28,40,0
+56,ENSG00000197653,DNAH10,Tissue enhanced,Fallopian tube,Ciliated cells,4.0,90.5,1,29,41,0
+57,ENSG00000186231,KLHL32,Group enriched,Spinal cord,Oligodendrocytes,21.3,674.1,2,11,27,0
+58,ENSG00000165383,LRRC18,Group enriched,Choroid plexus,Early spermatids,23.9,221.7,2,27,40,0
+59,ENSG00000118307,DNAI7,Tissue enhanced,Testis,Early spermatids,22.3,353.4,1,28,40,0
+60,ENSG00000158023,CFAP251,Tissue enhanced,Fallopian tube,Ciliated cells,21.6,111.2,1,29,41,0
+61,ENSG00000188659,SAXO2,Group enriched,Fallopian tube,Late spermatids,49.5,163.2,2,29,39,0
+62,ENSG00000153789,CIBAR2,Tissue enhanced,Fallopian tube,Ciliated cells,82.7,314.2,1,29,41,0
+63,ENSG00000183346,CABCOCO1,Tissue enhanced,Fallopian tube,Ciliated cells,25.8,100.9,1,29,41,0
+64,ENSG00000197168,NEK5,Tissue enhanced,Testis,Ciliated cells,10.4,131.2,1,28,41,0
+65,ENSG00000205084,TMEM231,Group enriched,Fallopian tube,Ciliated cells,71.1,130.5,2,29,41,0
+66,ENSG00000105479,ODAD1,Group enriched,Choroid plexus,Ciliated cells,28.3,78.8,2,27,41,0
+67,ENSG00000188817,SNTN,Tissue enriched,Fallopian tube,Ciliated cells,167.6,565.0,3,29,41,0
+68,ENSG00000186973,FAM183A,Group enriched,Fallopian tube,Ciliated cells,113.0,626.8,2,29,41,0
+69,ENSG00000197826,CFAP299,Group enriched,Testis,Early spermatids,26.6,158.1,2,28,40,0
+70,ENSG00000105519,CAPS,Tissue enhanced,Fallopian tube,Ciliated cells,323.5,2457.1,1,29,41,0
+71,ENSG00000213085,CFAP45,Group enriched,Fallopian tube,Early spermatids,43.3,299.7,2,29,40,0
+72,ENSG00000215217,C5orf49,Group enriched,Fallopian tube,Early spermatids,73.2,774.0,2,29,40,0
+73,ENSG00000181322,NME9,Tissue enhanced,Choroid plexus,Oligodendrocyte precursor cells,20.1,63.7,1,27,34,0
+74,ENSG00000270765,GAS2L2,Group enriched,Fallopian tube,Ciliated cells,15.5,34.5,2,29,41,0
+75,ENSG00000168081,PNOC,Group enriched,Cerebral cortex,Plasma cells,29.2,90.7,2,25,16,0
+76,ENSG00000112981,NME5,Tissue enhanced,Testis,Early spermatids,51.7,844.1,1,28,40,0
+77,ENSG00000158428,CATIP,Tissue enhanced,Fallopian tube,Ciliated cells,19.4,49.8,1,29,41,0
+78,ENSG00000272514,CFAP206,Group enriched,Testis,Early spermatids,57.4,355.5,2,28,40,0
+79,ENSG00000178796,RIIAD1,Group enriched,Pituitary gland,Ciliated cells,33.8,127.2,2,8,41,0
+80,ENSG00000188931,CFAP126,Tissue enhanced,Choroid plexus,Ciliated cells,207.8,298.1,1,27,41,0
+81,ENSG00000123977,DAW1,Group enriched,Choroid plexus,Late spermatids,57.1,212.4,2,27,39,0
+82,ENSG00000163885,CFAP100,Tissue enhanced,Testis,Late spermatids,31.5,750.4,1,28,39,0
+83,ENSG00000170482,SLC23A1,Group enriched,Small intestine,Proximal enterocytes,63.5,128.7,2,20,31,0
+84,ENSG00000186710,CFAP73,Tissue enhanced,Fallopian tube,Ciliated cells,41.0,148.7,1,29,41,0
+85,ENSG00000226321,CROCC2,Tissue enhanced,Fallopian tube,Ciliated cells,6.8,26.0,1,29,41,0
+86,ENSG00000166246,DNAAF8,Group enriched,Testis,Spermatocytes,71.9,98.9,2,28,33,0
+87,ENSG00000179902,CFAP276,Group enriched,Testis,Late spermatids,143.8,3650.3,2,28,39,0
+88,ENSG00000171595,DNAI2,Group enriched,Fallopian tube,Ciliated cells,29.4,68.6,2,29,41,0
+89,ENSG00000101222,SPEF1,Group enriched,Basal ganglia,Ciliated cells,28.2,109.5,2,26,41,0
+90,ENSG00000165698,SPACA9,Group enriched,Testis,Late spermatids,127.6,2403.0,2,28,39,0
+91,ENSG00000114473,IQCG,Tissue enhanced,Choroid plexus,Late spermatids,53.1,506.4,1,27,39,0
+92,ENSG00000187726,DNAJB13,Group enriched,Fallopian tube,Ciliated cells,51.5,106.9,2,29,41,0
+93,ENSG00000203985,LDLRAD1,Tissue enriched,Fallopian tube,Ciliated cells,112.4,195.6,3,29,41,0
+94,ENSG00000007174,DNAH9,Tissue enhanced,Fallopian tube,Ciliated cells,34.1,128.5,1,29,41,0
+95,ENSG00000005448,WDR54,Tissue enhanced,Fallopian tube,Ciliated cells,67.8,317.6,1,29,41,0
+96,ENSG00000173467,AGR3,Tissue enhanced,Small intestine,Proximal enterocytes,230.7,1057.5,1,20,31,0
+97,ENSG00000134258,VTCN1,Tissue enhanced,Breast,Ductal cells,98.1,81.0,1,18,7,0
+98,ENSG00000142621,FHAD1,Tissue enhanced,Fallopian tube,Late spermatids,15.0,261.3,1,29,39,0
+99,ENSG00000096006,CRISP3,Group enriched,Salivary gland,Secretory cells,2242.7,1674.5,2,7,38,0
+100,ENSG00000284308,C2orf81,Tissue enhanced,Testis,Early spermatids,26.6,44.6,1,28,40,0
+101,ENSG00000010626,LRRC23,Tissue enhanced,Fallopian tube,Ciliated cells,98.5,237.3,1,29,41,0
+102,ENSG00000174844,DNAH12,Group enriched,Fallopian tube,Ciliated cells,9.9,191.2,2,29,41,0
+103,ENSG00000152611,CAPSL,Group enriched,Fallopian tube,Ciliated cells,107.2,567.2,2,29,41,0
+104,ENSG00000186471,AKAP14,Group enriched,Testis,Late spermatids,81.5,1686.3,2,28,39,0
+105,ENSG00000188523,CFAP77,Group enriched,Fallopian tube,Early spermatids,28.7,147.2,2,29,40,0
+106,ENSG00000151023,ENKUR,Tissue enhanced,Fallopian tube,Ciliated cells,42.2,164.9,1,29,41,0
+107,ENSG00000159713,TPPP3,Tissue enhanced,Fallopian tube,Ciliated cells,830.2,1271.6,1,29,41,0
+108,ENSG00000085465,OVGP1,Tissue enriched,Fallopian tube,Secretory cells,2005.5,1748.2,3,29,38,0
+109,ENSG00000167858,TEKT1,Group enriched,Fallopian tube,Early spermatids,48.8,430.6,2,29,40,0
+110,ENSG00000188396,DYNLT4,Group enriched,Choroid plexus,Ciliated cells,23.6,124.6,2,27,41,0
+111,ENSG00000177989,ODF3B,Tissue enhanced,Fallopian tube,Late spermatids,86.2,790.4,1,29,39,0
+112,ENSG00000150873,C2orf50,Group enriched,Fallopian tube,Ciliated cells,7.2,62.2,2,29,41,0
+113,ENSG00000174950,CD164L2,Tissue enhanced,Fallopian tube,Ciliated cells,29.0,121.3,1,29,41,0
+114,ENSG00000205129,C4orf47,Tissue enhanced,Choroid plexus,Early spermatids,30.8,279.2,1,27,40,0
+115,ENSG00000160345,PIERCE1,Tissue enhanced,Fallopian tube,Late spermatids,94.0,576.4,1,29,39,0
+116,ENSG00000124237,C20orf85,Tissue enriched,Fallopian tube,Ciliated cells,440.1,1473.8,3,29,41,0
+117,ENSG00000181143,MUC16,Group enriched,Cervix,Mesothelial cells,15.4,429.4,2,23,35,0
+118,ENSG00000172361,CFAP53,Group enriched,Testis,Early spermatids,77.4,908.8,2,28,40,0
+119,ENSG00000112530,PACRG,Tissue enhanced,Fallopian tube,Late spermatids,29.4,388.0,1,29,39,0
+120,ENSG00000183914,DNAH2,Tissue enhanced,Retina,Rod photoreceptor cells,20.1,130.7,1,14,26,0
+121,ENSG00000230873,STMND1,Tissue enhanced,Fallopian tube,Ciliated cells,17.2,114.2,1,29,41,0
+122,ENSG00000137098,SPAG8,Group enriched,Fallopian tube,Ciliated cells,13.7,111.2,2,29,41,0
+123,ENSG00000133115,STOML3,Tissue enriched,Fallopian tube,Ciliated cells,33.8,88.7,3,29,41,0
+124,ENSG00000135108,FBXO21,Tissue enhanced,Fallopian tube,Secretory cells,111.5,388.6,1,29,38,0
+125,ENSG00000080572,DNAAF6,Group enriched,Testis,Early spermatids,11.6,225.6,2,28,40,0
+126,ENSG00000178965,ERICH3,Tissue enhanced,Testis,Early spermatids,23.4,353.1,1,28,40,0
+127,ENSG00000196169,KIF19,Group enriched,Spleen,Ciliated cells,13.1,64.8,2,3,41,0
+128,ENSG00000138400,MDH1B,Tissue enhanced,Testis,Early spermatids,23.8,233.1,1,28,40,0
+129,ENSG00000154099,DNAAF1,Tissue enhanced,Testis,Monocytes,43.9,589.7,1,28,23,0
+130,ENSG00000141294,LRRC46,Tissue enhanced,Fallopian tube,Ciliated cells,75.9,204.1,1,29,41,0
+131,ENSG00000187492,CDHR4,Tissue enriched,Fallopian tube,Ciliated cells,57.4,107.6,3,29,41,0
+132,ENSG00000156206,CFAP161,Group enriched,Choroid plexus,Ciliated cells,20.9,29.0,2,27,41,0
+133,ENSG00000165807,PPP1R36,Tissue enhanced,Testis,Late spermatids,36.0,774.7,1,28,39,0
+134,ENSG00000182329,KIAA2012,Tissue enriched,Fallopian tube,Late spermatids,8.9,39.6,3,29,39,0
+135,ENSG00000161905,ALOX15,Tissue enhanced,Adipose tissue,Mesothelial cells,36.0,110.2,1,19,35,0
+136,ENSG00000147400,CETN2,Tissue enhanced,Choroid plexus,Ciliated cells,240.7,753.7,1,27,41,0
+137,ENSG00000132259,CNGA4,Group enriched,Fallopian tube,Astrocytes,16.7,8.7,2,29,37,0
+138,ENSG00000178568,ERBB4,Tissue enhanced,Fallopian tube,Inhibitory neurons,10.9,5860.5,1,29,36,0
+139,ENSG00000174156,GSTA3,Group enriched,Adrenal gland,Syncytiotrophoblasts,65.2,550.9,2,22,21,0
+140,ENSG00000106004,HOXA5,Tissue enhanced,Adrenal gland,Basal squamous epithelial cells,78.4,78.9,1,22,25,0
+141,ENSG00000106006,HOXA6,Tissue enhanced,Fallopian tube,Endometrial stromal cells,9.7,14.9,1,29,29,0
+142,ENSG00000198353,HOXC4,Tissue enhanced,Fallopian tube,Ciliated cells,26.2,17.4,1,29,41,0
+143,ENSG00000172789,HOXC5,Tissue enhanced,Fallopian tube,Basal squamous epithelial cells,4.0,2.9,1,29,25,0
+144,ENSG00000197757,HOXC6,Tissue enhanced,Fallopian tube,Spermatocytes,26.2,39.1,1,29,33,0
+145,ENSG00000091181,IL5RA,Tissue enhanced,Fallopian tube,Granulocytes,10.4,34.5,1,29,17,0
+146,ENSG00000180509,KCNE1,Group enriched,Choroid plexus,Monocytes,15.4,65.7,2,27,23,0
+147,ENSG00000166603,MC4R,Group enriched,Retina,Bipolar cells,3.8,7.0,2,14,3,0
+148,ENSG00000118849,RARRES1,Tissue enhanced,Adipose tissue,Mesothelial cells,214.9,1729.6,1,19,35,0
+149,ENSG00000107014,RLN2,Tissue enhanced,Fallopian tube,Oocytes,5.0,48.5,1,29,30,0
+150,ENSG00000134595,SOX3,Tissue enhanced,Fallopian tube,Secretory cells,8.9,37.3,1,29,38,0
+151,ENSG00000277893,SRD5A2,Group enriched,Liver,Late spermatids,59.0,70.8,2,15,39,0
+152,ENSG00000184937,WT1,Tissue enhanced,Endometrium,Granulosa cells,65.3,160.4,1,24,6,0
+153,ENSG00000128918,ALDH1A2,Tissue enhanced,Endometrium,Endometrial stromal cells,79.7,135.6,1,24,29,0
+154,ENSG00000100228,RAB36,Tissue enhanced,Fallopian tube,Ciliated cells,26.4,66.4,1,29,41,0
+155,ENSG00000197584,KCNMB2,Tissue enhanced,Epididymis,Oligodendrocyte precursor cells,34.5,1860.2,1,16,34,0
+156,ENSG00000196090,PTPRT,Tissue enhanced,Cerebral cortex,Inhibitory neurons,14.2,667.6,1,25,36,0
+157,ENSG00000144134,RABL2A,Tissue enhanced,Fallopian tube,Ciliated cells,20.7,65.4,1,29,41,0
+158,ENSG00000121871,SLITRK3,Tissue enhanced,Cerebral cortex,Oligodendrocyte precursor cells,9.7,19.8,1,25,34,0
+159,ENSG00000171517,LPAR3,Tissue enhanced,Fallopian tube,Prostatic glandular cells,35.2,58.8,1,29,11,0
+160,ENSG00000165300,SLITRK5,Tissue enhanced,Fallopian tube,Dendritic cells,9.8,32.3,1,29,18,0
+161,ENSG00000103021,CCDC113,Tissue enhanced,Fallopian tube,Late spermatids,30.2,191.5,1,29,39,0
+162,ENSG00000122136,OBP2A,Tissue enriched,Fallopian tube,Secretory cells,24.1,43.7,3,29,38,0
+163,ENSG00000004838,ZMYND10,Group enriched,Testis,Spermatocytes,251.3,425.7,2,28,33,0
+164,ENSG00000160298,C21orf58,Tissue enhanced,Fallopian tube,Ciliated cells,25.6,128.1,1,29,41,0
+165,ENSG00000198088,NUP62CL,Tissue enhanced,Epididymis,Ciliated cells,16.9,21.0,1,16,41,0
+166,ENSG00000100557,CCDC198,Tissue enhanced,Kidney,Proximal tubular cells,94.7,165.4,1,1,5,0
+167,ENSG00000138587,MNS1,Tissue enhanced,Testis,Early spermatids,46.8,734.7,1,28,40,0
+168,ENSG00000158486,DNAH3,Tissue enhanced,Fallopian tube,Ciliated cells,5.3,47.8,1,29,41,0
+169,ENSG00000102904,TSNAXIP1,Tissue enhanced,Testis,Late spermatids,20.9,181.7,1,28,39,0
+170,ENSG00000147206,NXF3,Tissue enhanced,Testis,Secretory cells,56.2,17.9,1,28,38,0
+171,ENSG00000176029,C11orf16,Group enriched,Choroid plexus,Ciliated cells,13.7,60.1,2,27,41,0
+172,ENSG00000140527,WDR93,Tissue enhanced,Testis,Early spermatids,11.2,51.5,1,28,40,0
+173,ENSG00000135205,CCDC146,Tissue enhanced,Fallopian tube,Early spermatids,32.9,448.2,1,29,40,0
+174,ENSG00000149201,CCDC81,Tissue enhanced,Fallopian tube,Early spermatids,26.5,50.9,1,29,40,0
+175,ENSG00000160183,TMPRSS3,Tissue enhanced,Fallopian tube,Ciliated cells,22.9,32.8,1,29,41,0
+176,ENSG00000116455,WDR77,Tissue enhanced,Fallopian tube,Secretory cells,101.5,54.8,1,29,38,0
+177,ENSG00000152763,DNAI4,Tissue enhanced,Testis,Early spermatids,34.2,290.1,1,28,40,0
+178,ENSG00000165923,AGBL2,Tissue enhanced,Testis,Early spermatids,12.0,46.8,1,28,40,0
+179,ENSG00000120055,C10orf95,Tissue enhanced,Fallopian tube,Syncytiotrophoblasts,9.3,36.8,1,29,21,0
+180,ENSG00000129951,PLPPR3,Tissue enhanced,Basal ganglia,Ciliated cells,40.8,50.2,1,26,41,0
+181,ENSG00000243910,TUBA4B,Group enriched,Fallopian tube,Ciliated cells,38.8,188.5,2,29,41,0
+182,ENSG00000176601,MAP3K19,Tissue enhanced,Fallopian tube,Late spermatids,17.5,156.0,1,29,39,0
+183,ENSG00000140481,CCDC33,Group enriched,Testis,Ciliated cells,19.6,118.5,2,28,41,0
+184,ENSG00000117501,MROH9,Tissue enhanced,Fallopian tube,Oligodendrocyte precursor cells,2.5,53.3,1,29,34,0
+185,ENSG00000197748,CFAP43,Group enriched,Choroid plexus,Ciliated cells,96.9,169.9,2,27,41,0
+186,ENSG00000168589,DYNLRB2,Group enriched,Testis,Early spermatids,220.8,2100.7,2,28,40,0
+187,ENSG00000137473,TTC29,Group enriched,Testis,Early spermatids,69.8,783.6,2,28,40,0
+188,ENSG00000133640,LRRIQ1,Group enriched,Testis,Early spermatids,15.0,554.8,2,28,40,0
+189,ENSG00000066185,ZMYND12,Tissue enhanced,Testis,Early spermatids,27.9,206.5,1,28,40,0
+190,ENSG00000159625,DRC7,Group enriched,Testis,Late spermatids,44.7,133.2,2,28,39,0
+191,ENSG00000164972,C9orf24,Group enriched,Choroid plexus,Late spermatids,232.8,3094.0,2,27,39,0
+192,ENSG00000139537,CCDC65,Tissue enhanced,Testis,Early spermatids,36.2,213.0,1,28,40,0
+193,ENSG00000177398,UMODL1,Tissue enhanced,Fallopian tube,Early spermatids,1.0,4.5,1,29,40,0
+194,ENSG00000183833,CFAP91,Tissue enhanced,Choroid plexus,Early spermatids,15.8,675.7,1,27,40,0
+195,ENSG00000172771,EFCAB12,Tissue enhanced,Fallopian tube,Ciliated cells,19.0,31.7,1,29,41,0
+196,ENSG00000224383,PRR29,Tissue enhanced,Fallopian tube,Ciliated cells,56.4,123.5,1,29,41,0
+197,ENSG00000203780,FANK1,Tissue enhanced,Choroid plexus,Early spermatids,66.4,617.5,1,27,40,0
+198,ENSG00000157856,DRC1,Group enriched,Fallopian tube,Late spermatids,38.0,326.5,2,29,39,0
+199,ENSG00000157330,CFAP107,Group enriched,Testis,Early spermatids,47.5,263.4,2,28,40,0
+200,ENSG00000096093,EFHC1,Tissue enhanced,Fallopian tube,Ciliated cells,33.4,427.5,1,29,41,0
+201,ENSG00000166578,IQCD,Group enriched,Testis,Early spermatids,43.0,156.5,2,28,40,0
+202,ENSG00000164920,OSR2,Tissue enhanced,Cervix,Leydig cells,160.6,800.6,1,23,15,0
+203,ENSG00000165084,C8orf34,Tissue enhanced,Fallopian tube,Inhibitory neurons,8.8,378.7,1,29,36,0
+204,ENSG00000150551,LYPD1,Group enriched,Basal ganglia,Secretory cells,80.4,306.1,2,26,38,0
+205,ENSG00000116032,GRIN3B,Tissue enhanced,Fallopian tube,Ciliated cells,4.0,39.7,1,29,41,0
+206,ENSG00000126733,DACH2,Group enriched,Cerebral cortex,Oligodendrocyte precursor cells,7.2,67.0,2,25,34,0
+207,ENSG00000162004,CCDC78,Tissue enhanced,Fallopian tube,Ciliated cells,29.0,283.2,1,29,41,0
+208,ENSG00000162543,UBXN10,Tissue enhanced,Fallopian tube,Late spermatids,48.1,150.4,1,29,39,0
+209,ENSG00000173947,PIFO,Group enriched,Fallopian tube,Ciliated cells,168.5,719.3,2,29,41,0
+210,ENSG00000164185,ZNF474,Group enriched,Fallopian tube,Early spermatids,16.6,22.4,2,29,40,0
+211,ENSG00000155530,LRGUK,Tissue enhanced,Testis,Early spermatids,5.0,40.0,1,28,40,0
+212,ENSG00000204711,CFAP95,Tissue enhanced,Fallopian tube,Early spermatids,35.6,276.4,1,29,40,0
+213,ENSG00000156920,ADGRG4,Tissue enhanced,Duodenum,Enteroendocrine cells,2.4,61.8,1,5,14,0
+214,ENSG00000179813,FAM216B,Tissue enriched,Fallopian tube,Ciliated cells,75.1,175.2,3,29,41,0
+215,ENSG00000175267,VWA3A,Tissue enhanced,Choroid plexus,Ciliated cells,55.4,56.5,1,27,41,0
+216,ENSG00000160472,TMEM190,Group enriched,Fallopian tube,Ciliated cells,133.4,916.9,2,29,41,0
+217,ENSG00000222046,DCDC2B,Tissue enriched,Fallopian tube,Ciliated cells,26.7,71.1,3,29,41,0
+218,ENSG00000160838,LRRC71,Group enriched,Testis,Late spermatids,24.7,629.1,2,28,39,0
+219,ENSG00000169314,C22orf15,Tissue enriched,Fallopian tube,Ciliated cells,17.7,109.4,3,29,41,0
+220,ENSG00000163792,TCF23,Group enriched,Endometrium,Peritubular cells,49.5,30.3,2,24,12,0
+221,ENSG00000163576,EFHB,Tissue enhanced,Fallopian tube,Early spermatids,16.5,100.6,1,29,40,0
+222,ENSG00000174776,WDR49,Tissue enhanced,Choroid plexus,Astrocytes,9.1,74.9,1,27,37,0
+223,ENSG00000244607,CCDC13,Tissue enhanced,Testis,Distal tubular cells,5.7,15.4,1,28,8,0
+224,ENSG00000153347,FAM81B,Group enriched,Testis,Late spermatids,81.1,1819.3,2,28,39,0
+225,ENSG00000167094,TTC16,Group enriched,Testis,Late spermatids,15.5,255.2,2,28,39,0
+226,ENSG00000158423,RIBC1,Group enriched,Testis,Late spermatids,38.2,632.0,2,28,39,0
+227,ENSG00000120051,CFAP58,Tissue enhanced,Testis,Early spermatids,13.0,90.5,1,28,40,0
+228,ENSG00000165325,DEUP1,Group enriched,Testis,Early spermatids,15.9,378.1,2,28,40,0
+229,ENSG00000152936,LMNTD1,Group enriched,Fallopian tube,Early spermatids,16.4,47.6,2,29,40,0
+230,ENSG00000183273,CCDC60,Tissue enhanced,Choroid plexus,Early spermatids,31.9,157.0,1,27,40,0
+231,ENSG00000153930,ANKFN1,Tissue enhanced,Cervix,Astrocytes,8.6,131.3,1,23,37,0
+232,ENSG00000131044,TTLL9,Tissue enhanced,Choroid plexus,Late spermatids,15.0,70.2,1,27,39,0
+233,ENSG00000170500,LONRF2,Tissue enhanced,Fallopian tube,Excitatory neurons,44.1,161.3,1,29,28,0
+234,ENSG00000189350,TOGARAM2,Group enriched,Fallopian tube,Ciliated cells,19.5,72.8,2,29,41,0
+235,ENSG00000164287,CDC20B,Tissue enhanced,Testis,Ciliated cells,2.5,20.2,1,28,41,0
+236,ENSG00000112539,C6orf118,Group enriched,Fallopian tube,Early spermatids,15.9,160.4,2,29,40,0
+237,ENSG00000174460,ZCCHC12,Group enriched,Hypothalamus,Smooth muscle cells,143.0,35.7,2,12,22,0
+238,ENSG00000187889,FYB2,Tissue enhanced,Liver,Late spermatids,16.6,97.2,1,15,39,0
+239,ENSG00000152760,DYNLT5,Tissue enhanced,Choroid plexus,Ciliated cells,13.0,92.5,1,27,41,0
+240,ENSG00000163075,CFAP221,Tissue enhanced,Fallopian tube,Late spermatids,28.6,276.2,1,29,39,0
+241,ENSG00000141665,FBXO15,Tissue enhanced,Testis,Ciliated cells,6.9,51.0,1,28,41,0
+242,ENSG00000146221,TCTE1,Group enriched,Testis,Late spermatids,29.2,359.3,2,28,39,0
+243,ENSG00000184154,LRRC51,Tissue enhanced,Testis,Late spermatids,109.4,2162.6,1,28,39,0
+244,ENSG00000284922,LRTOMT,Group enriched,Testis,Late spermatids,8.8,33.0,2,28,39,0
+245,ENSG00000249481,SPATS1,Group enriched,Testis,Early spermatids,21.4,37.4,2,28,40,0
+246,ENSG00000155026,RSPH10B,Tissue enhanced,Testis,Late spermatids,19.2,123.5,1,28,39,0
+247,ENSG00000181085,MAPK15,Tissue enhanced,Choroid plexus,Ciliated cells,72.7,110.7,1,27,41,0
+248,ENSG00000180383,DEFB124,Tissue enhanced,Testis,Sertoli cells,6.9,5.4,1,28,4,0
+249,ENSG00000158113,LRRC43,Tissue enhanced,Fallopian tube,Late spermatids,18.4,43.3,1,29,39,0
+250,ENSG00000162571,TTLL10,Group enriched,Testis,Late spermatids,40.8,765.3,2,28,39,0
+251,ENSG00000185681,MORN5,Tissue enhanced,Fallopian tube,Late spermatids,107.3,699.5,1,29,39,0
+252,ENSG00000181378,CFAP65,Tissue enhanced,Fallopian tube,Early spermatids,24.8,159.9,1,29,40,0
+253,ENSG00000103355,PRSS33,Tissue enriched,Fallopian tube,Secretory cells,4.7,13.1,3,29,38,0
+254,ENSG00000248712,CCDC153,Group enriched,Choroid plexus,Ciliated cells,24.0,151.5,2,27,41,0
+255,ENSG00000215475,SIAH3,Tissue enhanced,Fallopian tube,Inhibitory neurons,3.0,34.1,1,29,36,0
+256,ENSG00000198553,KCNRG,Tissue enriched,Fallopian tube,Ciliated cells,34.6,58.1,3,29,41,0
+257,ENSG00000172824,CES4A,Tissue enhanced,Fallopian tube,Excitatory neurons,17.4,51.8,1,29,28,0
+258,ENSG00000257108,NHLRC4,Tissue enhanced,Fallopian tube,Ciliated cells,11.3,31.6,1,29,41,0
+259,ENSG00000163704,PRRT3,Group enriched,Parathyroid gland,Rod photoreceptor cells,14.7,25.4,2,9,26,0
+260,ENSG00000178125,PPP1R42,Group enriched,Testis,Early spermatids,8.9,95.9,2,28,40,0
+261,ENSG00000165164,CFAP47,Tissue enhanced,Fallopian tube,Ciliated cells,4.6,55.3,1,29,41,0
+262,ENSG00000198520,ARMH1,Tissue enhanced,Testis,Astrocytes,11.3,70.0,1,28,37,0
+263,ENSG00000173557,FAM166C,Tissue enhanced,Testis,Late spermatids,25.8,387.2,1,28,39,0
+264,ENSG00000110975,SYT10,Tissue enhanced,Fallopian tube,Schwann cells,2.1,35.3,1,29,2,0
+265,ENSG00000203734,ECT2L,Tissue enriched,Fallopian tube,Ciliated cells,8.4,36.1,3,29,41,0
+266,ENSG00000167646,DNAAF3,Group enriched,Testis,Late spermatids,63.6,782.8,2,28,39,0
+267,ENSG00000164411,GJB7,Group enriched,Fallopian tube,Ciliated cells,6.8,10.7,2,29,41,0
+268,ENSG00000187479,C11orf96,Tissue enhanced,Fallopian tube,Smooth muscle cells,725.1,2619.7,1,29,22,0
+269,ENSG00000167131,CCDC103,Tissue enhanced,Testis,Not detected,26.5,1.0,1,28,32,1
+270,ENSG00000163263,CFAP141,Group enriched,Fallopian tube,Early spermatids,29.5,249.7,2,29,40,0
+271,ENSG00000206199,ANKUB1,Tissue enhanced,Fallopian tube,Ciliated cells,5.7,98.5,1,29,41,0
+272,ENSG00000186329,TMEM212,Tissue enriched,Fallopian tube,Ciliated cells,29.1,27.2,3,29,41,0
+273,ENSG00000204950,LRRC10B,Group enriched,Basal ganglia,Ciliated cells,63.1,98.6,2,26,41,0
+274,ENSG00000184471,C1QTNF8,Tissue enhanced,Fallopian tube,Ciliated cells,1.7,3.4,1,29,41,0
+275,ENSG00000260220,CCDC187,Tissue enhanced,Testis,Late spermatids,28.8,438.8,1,28,39,0
+276,ENSG00000183644,HOATZ,Group enriched,Choroid plexus,Ciliated cells,163.6,662.0,2,27,41,0
+277,ENSG00000180440,SERTM1,Tissue enhanced,Fallopian tube,Mesothelial cells,34.1,70.0,1,29,35,0
+278,ENSG00000203963,C1orf141,Tissue enhanced,Testis,Early spermatids,14.9,132.5,1,28,40,0
+279,ENSG00000187905,LRRC74B,Tissue enhanced,Fallopian tube,Ciliated cells,3.6,36.3,1,29,41,0
+280,ENSG00000197057,DTHD1,Group enriched,Fallopian tube,Ciliated cells,13.3,174.8,2,29,41,0
+281,ENSG00000136918,WDR38,Group enriched,Fallopian tube,Ciliated cells,75.2,152.0,2,29,41,0
+282,ENSG00000206113,CFAP99,Group enriched,Testis,Early spermatids,5.1,19.7,2,28,40,0
+283,ENSG00000173627,APOBEC4,Group enriched,Fallopian tube,Early spermatids,11.2,149.9,2,29,40,0
+284,ENSG00000197745,SCGB1D4,Group enriched,Fallopian tube,Ciliated cells,52.2,1028.5,2,29,41,0
+285,ENSG00000187510,PLEKHG7,Tissue enhanced,Fallopian tube,Ciliated cells,2.5,53.7,1,29,41,0
+286,ENSG00000283526,PRRT1B,Tissue enhanced,Fallopian tube,Not detected,7.2,0.8,1,29,32,1
+287,ENSG00000186952,TMEM232,Group enriched,Testis,Excitatory neurons,16.4,250.0,2,28,28,0
+288,ENSG00000257057,C11orf97,Group enriched,Fallopian tube,Early spermatids,18.5,320.1,2,29,40,0
+289,ENSG00000197889,MEIG1,Group enriched,Testis,Early spermatids,9.9,153.6,2,28,40,0
+290,ENSG00000205835,GMNC,Tissue enhanced,Fallopian tube,Early spermatids,7.8,22.2,1,29,40,0
+291,ENSG00000169402,RSPH10B2,Tissue enhanced,Testis,Late spermatids,18.9,48.3,1,28,39,0
+292,ENSG00000189045,ANKDD1B,Tissue enhanced,Fallopian tube,Ciliated cells,4.2,23.7,1,29,41,0
+293,ENSG00000185055,EFCAB10,Group enriched,Fallopian tube,Oocytes,28.7,416.9,2,29,30,0
+294,ENSG00000259120,SMIM6,Tissue enhanced,Stomach,Late spermatids,32.3,1339.9,1,6,39,0
+295,ENSG00000230062,ANKRD66,Tissue enriched,Fallopian tube,Ciliated cells,39.4,131.2,3,29,41,0
+296,ENSG00000183921,SDR42E2,Tissue enhanced,Fallopian tube,Proximal enterocytes,2.1,35.8,1,29,31,0
+297,ENSG00000250366,TUNAR,Tissue enhanced,Basal ganglia,Glandular and luminal cells,12.6,16.4,1,26,24,0
+298,ENSG00000283361,CFAP97D2,Group enriched,Fallopian tube,Ciliated cells,18.9,30.0,2,29,41,0
+299,ENSG00000226690,ENSG00000226690,Tissue enriched,Fallopian tube,Ciliated cells,4.2,57.2,3,29,41,0
+300,ENSG00000229453,SPINK8,Group enriched,Breast,Breast glandular cells,15.4,18.0,2,18,20,0
+301,ENSG00000171811,CFAP46,Tissue enhanced,Testis,Ciliated cells,40.6,89.2,1,28,41,0
+302,ENSG00000103599,IQCH,Tissue enhanced,Testis,Early spermatids,11.2,69.3,1,28,40,0
+303,ENSG00000130045,NXNL2,Tissue enhanced,Fallopian tube,Secretory cells,14.5,52.9,1,29,38,0
+304,ENSG00000188778,ADRB3,Tissue enhanced,Ovary,Ovarian stromal cells,11.3,14.0,1,17,13,0
+305,ENSG00000187569,DPPA3,Tissue enhanced,Ovary,Oocytes,3.1,614.6,1,17,30,0
+306,ENSG00000197816,CCDC180,Group enriched,Choroid plexus,Late spermatids,13.7,18.7,2,27,39,0
+307,ENSG00000186976,EFCAB6,Group enriched,Testis,Late spermatids,23.6,479.3,2,28,39,0
+308,ENSG00000078549,ADCYAP1R1,Group enriched,Cerebral cortex,Astrocytes,79.0,54.2,2,25,37,0
+309,ENSG00000275163,ENSG00000275163,Group enriched,Fallopian tube,Not detected,5.4,0.8,2,29,32,1
+310,ENSG00000286022,ENSG00000286022,Tissue enhanced,Fallopian tube,Not detected,3.3,0.2,1,29,32,1
+311,ENSG00000289723,ENSG00000289723,Group enriched,Thymus,Not available,13.6,NA,2,4,1,1

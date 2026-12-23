@@ -21,12 +21,14 @@
     categoryGallery.search = '?view=gallery&lang=' + (chinese ? 'zh' : 'en');
     categoryGallery.querySelector('[data-copy]').textContent = chinese ? '可编辑画廊' : 'Editable gallery';
   }
+  const version = document.getElementById('atlas-data').dataset.version;
+  const asset = path => version ? path+'?v='+encodeURIComponent(version) : path;
   const network = ['https:', 'http:'].includes(location.protocol);
   let offline;
   function readOffline() {
     if (!offline) offline = new Promise(resolve => {
       const script = document.createElement('script');
-      script.src = './card-previews/offline.js';
+      script.src = asset('./card-previews/offline.js');
       script.onload = () => resolve(window.biofigureOffline);
       script.onerror = () => resolve(null);
       document.head.append(script);
@@ -42,9 +44,9 @@
     }).finally(() => clearTimeout(timer));
   }
   const catalogSource = document.getElementById('atlas-data').dataset.catalogSrc || './gallery.json';
-  window.biofigureCatalogReady = network ? readJSON(catalogSource).catch(() => null) : Promise.resolve(null);
+  window.biofigureCatalogReady = network ? readJSON(asset(catalogSource)).catch(() => null) : Promise.resolve(null);
   window.biofigureOfflineCatalog = async () => (await readOffline())?.catalog;
-  window.biofigureCardPreviewsReady = (network ? readJSON('./card-previews/index.json') : readOffline().then(data=>data?.previews))
+  window.biofigureCardPreviewsReady = (network ? readJSON(asset('./card-previews/index.json')) : readOffline().then(data=>data?.previews))
     .then(data => { if (data?.version === 2 && data.figures) window.biofigureCardPreviews = data; })
     .catch(() => {});
   function paintImage(image, url, backup, width, height) {

@@ -1,0 +1,15 @@
+code,variable,family,order,PCA1,PCA2
+altitude,Altitude,Environment,1,-0.0144020092981879,0.0991302983634783
+dist_to_ocean,Distance to Ocean,Environment,2,-0.252899147385697,-0.052083786344377
+island,Island,Environment,3,0.125464614792939,0.025127097241885
+annual_precipitation,Precipitation,Environment,4,0.227036519914633,-0.717071819336755
+freshwater,Freshwater,Environment,5,0.0735531721122628,-0.021688659329798
+ndvi,NDVI,Environment,6,0.318442541660911,0.380376164134513
+mean_temperature,Temperature,Environment,7,-0.197552063796897,0.51252376180137
+gdp,Local GDP,Socioeconomic,8,-0.0973866981504685,0.112798018145063
+human_footprint,Human Footprint,Socioeconomic,9,-0.165546109103996,-0.17643140509564
+conflicts,Conflict,Socioeconomic,10,-0.330109542143049,-0.0397914268397034
+hdi,HDI,Socioeconomic,11,0.469003087481048,0.104105914624617
+ngo,NGO,Socioeconomic,12,0.417952485041615,0.063251842154465
+accessibility,Accessibility,Socioeconomic,13,0.0268630020143391,-0.0368090035296649
+natural_resources,Natural Resources,Socioeconomic,14,-0.425996858363496,-0.0563163960087423
