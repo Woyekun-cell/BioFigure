@@ -1,0 +1,62 @@
+group_id,display_group,source_types,lineage,colour,label_x,label_y,cells
+1,Erythroid,Erythroid,Blood/endothelium,#C8253F,550.0,772.0,11774
+2,MEP,MEP,Blood/endothelium,#E96830,665.0,689.0,569
+3,Megakaryocytes,Megakaryocytes,Blood/endothelium,#9F152F,678.0,872.0,967
+4,EMP,EMP,Blood/endothelium,#882255,748.0,666.0,896
+5,YS endothelium,YS endothelium,Blood/endothelium,#F19929,799.0,820.0,1951
+6,Endocardium,Endocardium,Blood/endothelium,#AA3377,860.0,809.0,209
+7,Venous endothelium,Venous endothelium,Blood/endothelium,#BC3C29,802.0,755.0,2605
+8,Mesothelium–endothelium/masked,Mesothelium-endothelium/Masked,Blood/endothelium,#3B4992,860.0,767.0,58
+9,Allantois endothelium,Allantois endothelium,Blood/endothelium,#244C66,810.0,684.0,900
+10,Embryo proper endothelium,Embryo proper endothelium,Blood/endothelium,#79CDB4,858.0,631.0,470
+11,Haematoendothelial progenitors,Haematoendothelial progenitors,Blood/endothelium,#F7B588,1084.0,649.0,536
+12,Allantois,Allantois,Extra-embryonic mesoderm,#534093,750.0,467.0,4272
+13,Mesenchyme,Mesenchyme,Extra-embryonic mesoderm,#D8811E,923.0,483.0,9325
+14,Mesothelium,Mesothelium,Extra-embryonic mesoderm,#EA7199,1077.0,442.0,7615
+15,Lateral plate mesoderm,Lateral plate mesoderm,Extra-embryonic mesoderm,#F2CCD7,1085.0,583.0,6551
+16,Epicardium,Epicardium,Mesoderm,#EB8369,961.0,614.0,968
+17,Cardiomyocytes FHF 1,Cardiomyocytes FHF 1,Mesoderm,#AC4878,915.0,638.0,477
+18,Cranial neural crest,Cranial neural crest,Mesoderm,#BE89BB,875.0,678.0,898
+19,Migratory neural crest,Migratory neural crest,Mesoderm,#5075A9,916.0,694.0,1425
+20,Cardiopharyngeal progenitors,Cardiopharyngeal progenitors,Mesoderm,#3C5488,995.0,666.0,3025
+21,Limb mesoderm,Limb mesoderm,Mesoderm,#E65271,1020.0,636.0,891
+22,Cranial mesoderm,Cranial mesoderm,Mesoderm,#477522,921.0,765.0,2267
+23,Anterior cardiopharyngeal progenitors,Anterior cardiopharyngeal progenitors,Mesoderm,#7561AE,944.0,719.0,496
+24,Anterior somitic tissues,Anterior somitic tissues,Mesoderm,#BCCE39,978.0,785.0,1330
+25,Sclerotome,Sclerotome,Mesoderm,#E8BC3E,1022.0,783.0,2827
+26,Posterior somitic tissues,Posterior somitic tissues,Mesoderm,#59C7D8,1010.0,707.0,961
+27,Dermomyotome,Dermomyotome,Mesoderm,#00A79B,1049.0,740.0,4593
+28,Nephron progenitors,Nephron progenitors,Mesoderm,#E64B35,1084.0,690.0,717
+29,Presomitic mesoderm,Presomitic mesoderm,Mesoderm,#5A86CC,1132.0,623.0,980
+30,Somitic mesoderm,Somitic mesoderm,Mesoderm,#00547D,1172.0,603.0,1142
+31,Caudal mesoderm,Caudal mesoderm,Mesoderm,#3898BC,1187.0,567.0,873
+32,Cardiomyocytes FHF 2,Cardiomyocytes FHF 2,Mesoderm,#A20064,1350.0,499.0,782
+33,NMPs/mesoderm-biased,NMPs/Mesoderm-biased,Mesoderm,#88BCED,1206.0,630.0,1149
+34,NMPs,NMPs,Mesoderm,#83BE7B,1244.0,635.0,1466
+35,Nascent mesoderm,Nascent mesoderm,Mesoderm,#C38EB9,1256.0,678.0,1200
+36,Spinal cord,Spinal cord,Neural/epiblast,#761C36,1141.0,698.0,1976
+37,Hindbrain,Hindbrain,Neural/epiblast,#52B685,1111.0,780.0,3910
+38,Roof plate,Roof plate,Neural/epiblast,#913D18,1154.0,739.0,172
+39,Midbrain,Midbrain,Neural/epiblast,#343174,1195.0,724.0,1719
+40,Forebrain,Forebrain,Neural/epiblast,#EA4844,1215.0,756.0,2788
+41,Differentiating neurons,Differentiating neurons,Neural/epiblast,#70B541,1163.0,829.0,402
+42,Floor plate,Floor plate,Neural/epiblast,#BC96A0,1208.0,794.0,345
+43,Primitive streak,Primitive Streak,Neural/epiblast,#D6B388,1268.0,714.0,1426
+44,Anterior primitive streak,Anterior Primitive Streak,Neural/epiblast,#AE8254,1310.0,738.0,823
+45,Epiblast,Epiblast,Neural/epiblast,#625143,1337.0,699.0,3053
+46,PGCs,PGC,Neural/epiblast,#F2C02E,1377.0,782.0,143
+47,Definitive endoderm,Definitive Endoderm,Endoderm/non-neural ectoderm,#ED6436,1270.0,757.0,329
+48,Placodal ectoderm,Placodal ectoderm,Endoderm/non-neural ectoderm,#DC7621,1292.0,795.0,2056
+49,Notochord,Notochord,Endoderm/non-neural ectoderm,#00468B,1376.0,819.0,329
+50,Pharyngeal endoderm,Pharyngeal endoderm,Endoderm/non-neural ectoderm,#77D4F0,1227.0,826.0,2403
+51,Thyroid primordium,Thyroid primordium,Endoderm/non-neural ectoderm,#83A9CE,1345.0,852.0,206
+52,Gut endoderm,Gut endoderm,Endoderm/non-neural ectoderm,#EF699B,1200.0,865.0,753
+53,Gut tube,Gut tube,Endoderm/non-neural ectoderm,#CE337E,1106.0,873.0,815
+54,Non-neural ectoderm 2,Non-neural ectoderm 2,Endoderm/non-neural ectoderm,#E6CA22,1251.0,873.0,883
+55,Non-neural ectoderm 4,Non-neural ectoderm 4,Endoderm/non-neural ectoderm,#F8AC26,1296.0,891.0,2073
+56,ExE ectoderm,Amnion 1|Amnion 2|Amnion 3|Cytotrophoblast|Trophoblast|Early SCT|SCT progenitors,Endoderm/non-neural ectoderm,#9EA4AB,1308.0,1076.0,26853
+57,Visceral endoderm,Visceral endoderm,Extra-embryonic endoderm,#F6ABB8,997.0,993.0,546
+58,Hypoblast,Hypoblast,Extra-embryonic endoderm,#856B81,963.0,1090.0,5315
+59,Parietal YS endoderm,Parietal YS endoderm,Extra-embryonic endoderm,#202232,866.0,1167.0,2323
+60,Visceral YS endoderm,Visceral YS endoderm,Extra-embryonic endoderm,#A8496B,891.0,967.0,3222
+61,Visceral YS endoderm 2,Visceral YS endoderm 2,Extra-embryonic endoderm,#71503C,752.0,1060.0,4105
