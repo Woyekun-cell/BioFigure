@@ -1,0 +1,60 @@
+celltype_l2,outline,display,x,y,colour,n
+mIC-A,IC,mIC-A,492,96,#159C9A,114
+cIC-A,IC,cIC-A,564,104,#087481,629
+IC-A Injured,IC,IC-A Injured,510,132,#54B8A6,360
+IC-B,IC,IC-B,708,165,#1D8492,691
+Macula Densa,TAL,Macula Densa,332,231,#8065B5,111
+cTAL2,TAL,cTAL2,411,214,#9570C2,2753
+mTAL,TAL,mTAL,470,253,#6646A4,2199
+cTAL1,TAL,cTAL1,473,300,#9567AA,1912
+TAL Injured,TAL,TAL Injured,358,273,#5260A5,1869
+TAL Inflammatory,TAL,TAL Inflammatory,366,303,#58559B,1179
+mPC,DCT,mPC,161,385,#296FA8,347
+cPC,DCT,cPC,144,426,#508DBA,805
+PC Injured,DCT,PC Injured,201,359,#31689D,337
+CNT Injured,DCT,CNT Injured,253,388,#4A8CBA,240
+CNT,DCT,CNT,236,432,#326B8A,1562
+DCT Injured,DCT,DCT Injured,311,355,#245F98,724
+DCT2,DCT,DCT2,359,419,#4483B8,932
+DCT1,DCT,DCT1,422,406,#2F65A1,1330
+ATL,TL,ATL,330,474,#C38A33,617
+DTL,TL,DTL,305,498,#A67B22,269
+PT Inflammatory,PT,PT Inflammatory,247,545,#D1483D,613
+PT Injured,PT,PT Injured,299,567,#CA4B57,2019
+PT S1,PT,PT S1,364,614,#AF3948,1815
+PT S2,PT,PT S2,390,575,#F07B5F,1160
+PT S3,PT,PT S3,390,532,#D55939,1002
+Endothelia Glomerular,Endo,Endothelia/Glomerular,355,704,#19816D,363
+Descending Vasa Recta,Endo,Descending/Vasa Recta,436,687,#49965E,55
+Ascending Vasa Recta,Endo,Ascending/Vasa Recta,527,700,#268370,354
+Peritubular Capillary Endothelia,Endo,Peritubular capillary/endothelia,456,727,#3A8E71,825
+Podocyte,Glom,Podocyte,566,425,#785193,108
+PEC,Glom,PEC,541,464,#886394,333
+Mast Cell,Mast,Mast Cell,637,451,#DA8528,142
+Treg,T,Treg,694,358,#A73163,1160
+Naïve Th Cell,T,Naïve Th Cell,751,302,#B13666,3658
+Effector Th Cell,T,Effector Th Cell,832,321,#AB3678,794
+Naïve Tc Cell,T,Naïve Tc Cell,770,360,#C35085,1802
+Effector Tc Cell,T,Effector Tc Cell,869,352,#AE3060,1821
+NKT Cell,T,NKT Cell,855,397,#B54273,480
+MAIT,T,MAIT,860,284,#C1568A,395
+NK CD56bright,T,NK CD56bright,792,439,#D4556E,381
+NK CD56dim,T,NK CD56dim,881,426,#A7346C,561
+vSMC,Inter,vSMC,701,484,#578732,60
+JG Cell,Inter,JG Cell,685,508,#739437,32
+Pericyte,Inter,Pericyte,693,531,#548545,87
+Myofibroblast,Inter,Myofibroblast,766,490,#77A237,585
+Fibroblast,Inter,Fibroblast,768,524,#67904F,141
+Memory B Cell,B,Memory B Cell,594,576,#5556AD,3356
+Naïve B Cell,B,Naïve B Cell,610,631,#6263BA,620
+Plasma Cell,B,Plasma Cell,705,706,#5F52A8,356
+Macrophage Activated,Myeloid,Macrophage Activated,919,491,#D7741D,982
+Macrophage HIF1A+,Myeloid,Macrophage/HIF1A+,866,529,#C27221,93
+Macrophage Resident,Myeloid,Macrophage/Resident,964,529,#DE902E,292
+Monocyte Transitioning,Myeloid,Monocyte Transitioning,910,562,#DD8024,287
+CD14 Monocyte,Myeloid,CD14 Monocyte,859,588,#BC6329,424
+CD16 Monocyte,Myeloid,CD16 Monocyte,851,614,#A65B24,210
+pDC,Myeloid,pDC,783,580,#CE7028,228
+cDC2,Myeloid,cDC2,931,586,#DE803E,294
+cDC1,Myeloid,cDC1,927,614,#C58540,51
+cDC CCR7+,Myeloid,cDC/CCR7+,979,600,#BC6020,38

@@ -1,0 +1,13 @@
+outline,title,x,y,colour
+IC,Intercalated cells,555,40,#087C83
+TAL,Thick loop of Henle,388,160,#5D479C
+DCT,"Distal tubule, connecting/tubule and principal cells",144,286,#27669B
+TL,Thin loop/of Henle,421,475,#91712F
+PT,Proximal tubule,171,585,#BE493F
+Endo,Endothelia,429,648,#276D62
+Glom,Glomerular/epithelia,562,356,#655681
+Mast,,0,0,#A35316
+T,T/NK cells,805,228,#A43766
+Inter,Interstitium,716,559,#3D6E39
+B,B cells,617,682,#4D4B9B
+Myeloid,Myeloid cells,900,675,#A35316
