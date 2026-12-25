@@ -1,0 +1,5 @@
+kind,metric,q95_read,q99_read
+SV,FST,0.1393,0.261
+SNP,FST,0.0815,0.1366
+SV,pi_score,1.6263,2.2629
+SNP,pi_score,0.8977,1.0116

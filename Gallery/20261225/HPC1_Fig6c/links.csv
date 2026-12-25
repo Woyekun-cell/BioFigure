@@ -1,0 +1,9 @@
+"start","end","steps"
+"I","II",1
+"II","III",1
+"II","V",1
+"II","VII",4
+"VII","IV",1
+"IV","VIII",1
+"VII","VI",1
+"VI","IX",1
