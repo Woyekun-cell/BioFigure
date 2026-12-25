@@ -1,0 +1,10 @@
+panel,id,display,semantics,source
+b,ENSG00000162711,8.12e-10,"as typeset P, script refers to padj",published Fig. 5a–e
+c,ENST00000697350.1,3.3e-3,"adjusted P, DEXSeq LRT",published Fig. 5a–e
+c,b8276f1b-9f90-4171-8d54-8e106acd1d37,6.9e-8,"adjusted P, DEXSeq LRT",published Fig. 5a–e
+c,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,5.4e-3,"adjusted P, DEXSeq LRT",published Fig. 5a–e
+c,ENST00000366496.7,3e-26,"adjusted P, DEXSeq LRT",published Fig. 5a–e
+c,0c1c943e-169e-4aa6-bb90-63ab201ad80b,4.1e-4,"adjusted P, DEXSeq LRT",published Fig. 5a–e
+c,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,1.9e-15,"adjusted P, DEXSeq LRT",published Fig. 5a–e
+c,c63b533d-1b78-43a6-9982-13c79a4b553b,4.8e-2,"adjusted P, DEXSeq LRT",published Fig. 5a–e
+e,longest_ORF,0.015,"reported P, script unpaired Welch, caption paired. See LEARN.md",published Fig. 5a–e

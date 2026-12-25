@@ -1,0 +1,8 @@
+region,label,colour,n_qc
+NE,Northeast China,#E64B35,5
+N,North China,#D8A72D,8
+E,East China,#4DBBD5,46
+S,South China,#00A087,6
+C,Central China,#3C5488,4
+NW,Northwest China,#8491B4,13
+SW,Southwest China,#B07AA1,79

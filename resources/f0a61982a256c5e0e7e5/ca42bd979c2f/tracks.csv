@@ -1,0 +1,301 @@
+row,isoform_id,label,layer,feature,height,x0_pt,x1_pt,path
+1,ENST00000697350.1,ENST00000697350.1,arrow,forward,thin,289.376,292.402,430
+1,ENST00000697350.1,ENST00000697350.1,arrow,forward,thin,305.44,308.467,428
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,short,182.225,184.5582,431
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,short,190.983,193.316,432
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,193.324,195.076,433
+1,ENST00000697350.1,ENST00000697350.1,block,PYRIN,tall,195.076,202.083,453
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,202.083,203.835,434
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,213.19,216.113,435
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,220.779,221.949,436
+1,ENST00000697350.1,ENST00000697350.1,block,FISNA,tall,221.949,225.453,454
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,225.453,227.205,437
+1,ENST00000697350.1,ENST00000697350.1,block,NACHT,tall,227.205,231.879,455
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,231.879,235.382,438
+1,ENST00000697350.1,ENST00000697350.1,block,NOD2_WH,tall,235.39,240.064,456
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,240.064,240.645,439
+1,ENST00000697350.1,ENST00000697350.1,block,NLRC4_HD2,tall,240.645,249.4119,457
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,249.412,252.916,440
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,262.264,265.767,441
+1,ENST00000697350.1,ENST00000697350.1,block,LRR5,tall,265.767,269.271,458
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,269.271,271.604,442
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,280.96,283.293,443
+1,ENST00000697350.1,ENST00000697350.1,block,LRR5,tall,283.293,285.626,459
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,285.634,287.385,444
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,294.393,296.726,445
+1,ENST00000697350.1,ENST00000697350.1,block,LRR5,tall,296.733,299.067,460
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,299.067,300.818,446
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,312.507,314.84,447
+1,ENST00000697350.1,ENST00000697350.1,block,LRR5,tall,314.84,317.173,461
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,317.181,318.933,448
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,323.607,325.94,449
+1,ENST00000697350.1,ENST00000697350.1,block,LRR5,tall,325.94,328.273,462
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,328.281,330.033,450
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,tall,338.792,342.295,451
+1,ENST00000697350.1,ENST00000697350.1,block,Exon,short,342.303,350.4799,452
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,arrow,forward,thin,289.376,292.402,249
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,arrow,forward,thin,305.44,308.467,247
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,short,182.225,184.5582,250
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,short,188.65,193.3239,251
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,193.324,195.076,252
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,PYRIN,tall,195.076,202.083,272
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,202.083,203.835,253
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,213.19,216.113,254
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,220.779,221.949,255
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,FISNA,tall,221.949,225.453,273
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,225.453,227.205,256
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,NACHT,tall,227.205,231.879,274
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,231.879,235.382,257
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,NOD2_WH,tall,235.39,240.064,275
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,240.064,240.645,258
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,NLRC4_HD2,tall,240.645,249.4119,276
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,249.412,252.916,259
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,262.264,265.767,260
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,LRR5,tall,265.767,269.271,277
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,269.271,271.604,261
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,280.96,283.293,262
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,LRR5,tall,283.293,285.626,278
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,285.634,287.385,263
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,294.393,296.726,264
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,LRR5,tall,296.733,299.067,279
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,299.067,300.818,265
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,312.507,314.84,266
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,LRR5,tall,314.84,317.173,280
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,317.181,318.933,267
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,323.607,325.94,268
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,LRR5,tall,325.94,328.273,281
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,328.281,330.033,269
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,tall,338.792,342.295,270
+2,b8276f1b-9f90-4171-8d54-8e106acd1d37,Isoform 1,block,Exon,short,342.303,350.4799,271
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,arrow,forward,thin,289.376,292.402,208
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,arrow,forward,thin,305.44,308.467,206
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,short,197.998,199.75,209
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,199.75,203.843,210
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,213.19,216.113,211
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,220.779,221.949,212
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,FISNA,tall,221.949,225.453,229
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,225.453,227.205,213
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,NACHT,tall,227.205,231.879,230
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,231.879,235.382,214
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,NOD2_WH,tall,235.39,240.064,231
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,240.064,240.645,215
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,NLRC4_HD2,tall,240.645,249.4119,232
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,249.412,252.916,216
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,262.264,265.767,217
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,LRR5,tall,265.767,269.271,233
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,269.271,271.604,218
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,280.96,283.293,219
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,LRR5,tall,283.293,285.626,234
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,285.634,287.385,220
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,294.393,296.726,221
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,LRR5,tall,296.733,299.067,235
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,299.067,300.818,222
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,312.507,314.84,223
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,LRR5,tall,314.84,317.173,236
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,317.181,318.933,224
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,323.607,325.94,225
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,LRR5,tall,325.94,328.273,237
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,328.281,330.033,226
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,tall,338.792,342.295,227
+3,a4b4aa00-743a-40f2-850b-5b823cc8cdd8,Isoform 2,block,Exon,short,342.303,350.4799,228
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,arrow,forward,thin,207.003,210.03,164
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,arrow,forward,thin,255.747,258.773,158
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,arrow,forward,thin,265.661,268.688,160
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,arrow,forward,thin,274.772,277.799,162
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,arrow,forward,thin,289.628,292.655,168
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,arrow,forward,thin,304.711,308.467,166
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,short,182.225,184.5582,169
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,short,190.983,193.316,170
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,193.324,195.076,171
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,PYRIN,tall,195.076,202.083,189
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,202.083,203.835,172
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,213.19,216.113,173
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,220.779,221.949,174
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,FISNA,tall,221.949,225.453,190
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,225.453,227.205,175
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,NACHT,tall,227.205,231.879,191
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,231.879,235.382,176
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,NOD2_WH,tall,235.39,240.064,192
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,240.064,240.645,177
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,NLRC4_HD2,tall,240.645,249.4119,193
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,249.412,252.916,178
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,280.96,283.293,179
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,LRR4,tall,283.293,285.626,194
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,285.634,287.385,180
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,294.393,296.726,181
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,LRR4,tall,296.733,299.067,195
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,299.067,300.818,182
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,312.507,314.84,183
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,LRR4,tall,314.84,317.173,196
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,317.181,318.933,184
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,323.607,325.94,185
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,LRR4,tall,325.94,328.273,197
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,328.281,330.033,186
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,tall,338.792,342.295,187
+4,5915a690-09b0-4422-ad61-0a528c72064a,Isoform 3,block,Exon,short,342.303,350.4799,188
+5,ENST00000366496.7,ENST00000366496.7,arrow,forward,thin,293.848,296.874,387
+5,ENST00000366496.7,ENST00000366496.7,arrow,forward,thin,305.44,308.467,389
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,short,178.721,193.324,391
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,193.324,195.076,392
+5,ENST00000366496.7,ENST00000366496.7,block,PYRIN,tall,195.076,202.083,410
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,202.083,203.835,393
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,213.19,216.113,394
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,220.779,221.949,395
+5,ENST00000366496.7,ENST00000366496.7,block,FISNA,tall,221.949,225.453,411
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,225.453,227.205,396
+5,ENST00000366496.7,ENST00000366496.7,block,NACHT,tall,227.205,231.879,412
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,231.879,235.382,397
+5,ENST00000366496.7,ENST00000366496.7,block,NOD2_WH,tall,235.39,240.064,413
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,240.064,240.645,398
+5,ENST00000366496.7,ENST00000366496.7,block,NLRC4_HD2,tall,240.645,249.4119,414
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,249.412,252.916,399
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,262.264,265.767,400
+5,ENST00000366496.7,ENST00000366496.7,block,LRR4,tall,265.767,269.271,415
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,269.271,271.604,401
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,280.96,283.293,402
+5,ENST00000366496.7,ENST00000366496.7,block,LRR4,tall,283.293,285.626,416
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,285.634,287.385,403
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,312.507,314.84,404
+5,ENST00000366496.7,ENST00000366496.7,block,LRR4,tall,314.84,317.173,417
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,317.181,318.933,405
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,323.607,325.94,406
+5,ENST00000366496.7,ENST00000366496.7,block,LRR4,tall,325.94,328.273,418
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,328.281,330.033,407
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,tall,338.792,342.295,408
+5,ENST00000366496.7,ENST00000366496.7,block,Exon,short,342.303,350.4799,409
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,arrow,forward,thin,284.563,287.589,70
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,arrow,forward,thin,294.085,297.111,72
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,arrow,forward,thin,305.44,308.467,74
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,arrow,forward,thin,332.899,335.925,1130
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,short,182.225,193.325,76
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,193.324,195.076,77
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,PYRIN,tall,195.076,202.083,93
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,202.083,203.835,78
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,213.19,216.113,79
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,220.779,221.949,80
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,FISNA,tall,221.949,225.453,94
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,225.453,227.205,81
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,NACHT,tall,227.205,231.879,95
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,231.879,235.382,82
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,NOD2_WH,tall,235.39,240.064,96
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,240.064,240.645,83
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,NLRC4_HD2,tall,240.645,249.4119,97
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,249.412,252.916,84
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,262.264,265.767,85
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,LRR3,tall,265.767,269.271,98
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,269.271,271.604,86
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,312.507,314.84,87
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,LRR3,tall,314.84,317.173,99
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,317.181,318.933,88
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,323.607,325.94,89
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,LRR3,tall,325.94,328.273,100
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,328.281,330.033,90
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,tall,338.792,342.295,91
+6,0c1c943e-169e-4aa6-bb90-63ab201ad80b,Isoform 4,block,Exon,short,342.303,346.396,92
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,arrow,forward,thin,265.87,268.897,316
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,arrow,forward,thin,275.03,278.056,318
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,arrow,forward,thin,284.9189,287.946,320
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,arrow,forward,thin,294.0789,297.106,322
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,arrow,forward,thin,305.4389,308.4659,324
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,arrow,forward,thin,332.899,335.925,1131
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,short,169.955,171.7068,326
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,short,178.721,193.324,327
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,193.324,195.076,328
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,PYRIN,tall,195.076,202.083,342
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,202.083,203.835,329
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,213.19,216.113,330
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,220.779,221.949,331
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,FISNA,tall,221.949,225.453,343
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,225.453,227.205,332
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,NACHT,tall,227.205,231.879,344
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,231.879,235.382,333
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,NOD2_WH,tall,235.39,240.064,345
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,240.064,240.645,334
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,NLRC4_HD2,tall,240.645,249.4119,346
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,249.412,252.916,335
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,312.507,314.84,336
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,LRR2,tall,314.84,317.173,347
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,317.181,318.933,337
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,323.607,325.94,338
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,LRR2,tall,325.94,328.273,348
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,328.281,330.033,339
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,tall,338.792,342.295,340
+7,c8fe74ba-1f2d-488a-8ebf-628e9bcc218d,Isoform 5,block,Exon,short,342.303,346.396,341
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,arrow,forward,thin,275.179,278.206,354
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,arrow,forward,thin,305.44,308.467,358
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,short,238.312,241.234,360
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,NLRC4_HD2,tall,241.227,249.404,374
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,249.412,252.916,361
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,262.264,265.767,362
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,LRR5,tall,265.767,269.271,375
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,269.271,271.023,363
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,280.96,283.293,364
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,LRR5,tall,283.293,285.626,376
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,285.634,287.385,365
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,294.393,296.726,366
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,LRR5,tall,296.733,299.067,377
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,299.067,300.818,367
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,312.507,314.84,368
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,LRR5,tall,314.84,317.173,378
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,317.181,318.933,369
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,323.607,325.94,370
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,LRR5,tall,325.94,328.273,379
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,328.281,330.033,371
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,tall,338.792,342.295,372
+8,ccd59934-d371-4161-9eee-1a1c9f4da3ab,Isoform 6,block,Exon,short,342.303,350.4799,373
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,arrow,forward,thin,275.502,278.528,356
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,arrow,forward,thin,305.44,308.467,288
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,short,244.149,247.653,290
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,247.653,252.908,291
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,262.264,265.767,292
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,LRR5,tall,265.767,269.271,304
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,269.271,271.604,293
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,280.96,283.293,294
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,LRR5,tall,283.293,285.626,305
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,285.634,287.385,295
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,294.393,296.726,296
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,LRR5,tall,296.733,299.067,306
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,299.067,300.818,297
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,312.507,314.84,298
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,LRR5,tall,314.84,317.173,307
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,317.181,318.933,299
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,323.607,325.94,300
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,LRR5,tall,325.94,328.273,308
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,328.281,330.033,301
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,tall,338.792,342.295,302
+9,c63b533d-1b78-43a6-9982-13c79a4b553b,Isoform 7,block,Exon,short,342.303,350.4799,303
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,arrow,forward,thin,256.076,259.103,104
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,arrow,forward,thin,265.871,268.898,106
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,arrow,forward,thin,275.031,278.057,108
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,arrow,forward,thin,284.191,287.217,110
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,arrow,forward,thin,292.621,295.647,112
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,arrow,forward,thin,305.44,308.467,114
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,Exon,short,238.312,241.234,117
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,NLRC4_HD2,tall,241.227,249.404,125
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,Exon,tall,249.412,252.916,118
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,Exon,tall,312.507,314.84,119
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,LRR2,tall,314.84,317.173,126
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,Exon,tall,317.181,318.933,120
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,Exon,tall,323.607,325.94,121
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,LRR2,tall,325.94,328.273,127
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,Exon,tall,328.281,330.033,122
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,Exon,tall,338.792,342.295,123
+10,46be636a-f26e-490c-82ab-6ff496968b77,Isoform 8,block,Exon,short,342.303,350.4799,124
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,arrow,forward,thin,274.772,277.799,116
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,arrow,forward,thin,305.44,308.467,133
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,short,264.015,268.108,135
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,268.1,271.604,136
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,280.96,283.293,137
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,LRR4,tall,283.293,285.626,147
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,285.634,287.385,138
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,294.393,296.726,139
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,LRR4,tall,296.733,299.067,148
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,299.067,300.818,140
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,312.507,314.84,141
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,LRR4,tall,314.84,317.173,149
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,317.181,318.933,142
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,323.607,325.94,143
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,LRR4,tall,325.94,328.273,150
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,328.281,330.033,144
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,tall,338.792,342.295,145
+11,4effd3b0-2351-4f95-b9e8-0af5d96a9e20,Isoform 9,block,Exon,short,342.303,350.4799,146
