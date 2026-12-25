@@ -1,0 +1,8 @@
+clone,parent,display_row,paper_x_pt,paper_y_pt,mutations,gene,highlight
+P1-purple,P1-blue,1,134.48,319.92,,,0
+P1-blue,P1-grey,2,99.14,326.83,192,CREBBP,1
+P1-green,P1-blue,3,106.49,333.53,163,SF3B1,1
+P1-grey,root,4,91.14,337.51,447,,1
+P1-orange,P1-grey,5,117.8,348.98,616,FGFR1,1
+P1-red,P1-orange,6,134.48,353.78,,,0
+Wildtype,,7,,,,,0
