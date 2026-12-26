@@ -1,0 +1,131 @@
+neighborhood,site,logFC_est,stars,group
+PERIVASC-I,Occipital scalp,-0.27,1,C4
+PERIVASC-I,Central scalp,-0.13,0,C4
+PERIVASC-I,Postauricular,-0.12,0,C4
+PERIVASC-I,Face,0.76,0,C4
+PERIVASC-I,Buttocks,-0.17,0,C1
+PERIVASC-I,Abdomen,0.2,0,C1
+PERIVASC-I,Back,0.39,0,C1
+PERIVASC-I,Inguinal fold,0.02,0,C1
+PERIVASC-I,Elbow,-0.2,0,C3
+PERIVASC-I,Knee,-0.3,0,C3
+PERIVASC-I,Antecubital fossa,0.41,0,C3
+PERIVASC-I,Popliteal fossa,0.29,0,C3
+PERIVASC-I,Sole,-0.2,0,C2
+STROMA,Occipital scalp,-1.89,3,C4
+STROMA,Central scalp,-1.6,3,C4
+STROMA,Postauricular,-0.89,3,C4
+STROMA,Face,-0.66,0,C4
+STROMA,Buttocks,-0.08,0,C1
+STROMA,Abdomen,0.46,0,C1
+STROMA,Back,0.16,0,C1
+STROMA,Inguinal fold,-0.0,0,C1
+STROMA,Elbow,1.4,2,C3
+STROMA,Knee,1.28,3,C3
+STROMA,Antecubital fossa,1.06,2,C3
+STROMA,Popliteal fossa,0.6,0,C3
+STROMA,Sole,0.88,0,C2
+SUBCUTIS,Occipital scalp,-0.83,1,C4
+SUBCUTIS,Central scalp,-0.56,0,C4
+SUBCUTIS,Postauricular,-0.14,0,C4
+SUBCUTIS,Face,-0.98,0,C4
+SUBCUTIS,Buttocks,-0.0,0,C1
+SUBCUTIS,Abdomen,0.2,0,C1
+SUBCUTIS,Back,0.07,0,C1
+SUBCUTIS,Inguinal fold,0.25,0,C1
+SUBCUTIS,Elbow,0.44,0,C3
+SUBCUTIS,Knee,0.34,0,C3
+SUBCUTIS,Antecubital fossa,0.87,1,C3
+SUBCUTIS,Popliteal fossa,1.11,0,C3
+SUBCUTIS,Sole,-0.06,0,C2
+DEJ,Occipital scalp,-1.08,3,C4
+DEJ,Central scalp,-1.1,3,C4
+DEJ,Postauricular,-0.83,3,C4
+DEJ,Face,-0.96,1,C4
+DEJ,Buttocks,0.46,0,C1
+DEJ,Abdomen,0.29,0,C1
+DEJ,Back,0.34,0,C1
+DEJ,Inguinal fold,0.19,0,C1
+DEJ,Elbow,1.03,2,C3
+DEJ,Knee,0.79,2,C3
+DEJ,Antecubital fossa,0.35,0,C3
+DEJ,Popliteal fossa,0.34,0,C3
+DEJ,Sole,0.89,1,C2
+DIFF-IFE,Occipital scalp,-0.73,2,C4
+DIFF-IFE,Central scalp,-0.98,3,C4
+DIFF-IFE,Postauricular,-0.93,3,C4
+DIFF-IFE,Face,-0.91,1,C4
+DIFF-IFE,Buttocks,0.64,0,C1
+DIFF-IFE,Abdomen,-0.0,0,C1
+DIFF-IFE,Back,0.01,0,C1
+DIFF-IFE,Inguinal fold,-0.13,0,C1
+DIFF-IFE,Elbow,1.37,2,C3
+DIFF-IFE,Knee,0.73,1,C3
+DIFF-IFE,Antecubital fossa,0.51,0,C3
+DIFF-IFE,Popliteal fossa,0.27,0,C3
+DIFF-IFE,Sole,0.8,0,C2
+PERIVASC-II,Occipital scalp,-0.71,3,C4
+PERIVASC-II,Central scalp,-0.73,3,C4
+PERIVASC-II,Postauricular,-0.64,3,C4
+PERIVASC-II,Face,-1.52,2,C4
+PERIVASC-II,Buttocks,0.23,0,C1
+PERIVASC-II,Abdomen,0.1,0,C1
+PERIVASC-II,Back,0.57,1,C1
+PERIVASC-II,Inguinal fold,0.07,0,C1
+PERIVASC-II,Elbow,0.71,1,C3
+PERIVASC-II,Knee,0.76,3,C3
+PERIVASC-II,Antecubital fossa,0.98,3,C3
+PERIVASC-II,Popliteal fossa,0.44,0,C3
+PERIVASC-II,Sole,0.44,0,C2
+ECCRINE,Occipital scalp,-0.64,2,C4
+ECCRINE,Central scalp,-1.0,3,C4
+ECCRINE,Postauricular,-0.66,2,C4
+ECCRINE,Face,-0.96,1,C4
+ECCRINE,Buttocks,0.42,0,C1
+ECCRINE,Abdomen,0.01,0,C1
+ECCRINE,Back,0.58,0,C1
+ECCRINE,Inguinal fold,0.01,0,C1
+ECCRINE,Elbow,0.45,0,C3
+ECCRINE,Knee,1.1,3,C3
+ECCRINE,Antecubital fossa,0.75,1,C3
+ECCRINE,Popliteal fossa,0.09,0,C3
+ECCRINE,Sole,0.53,0,C2
+UPPER-HF,Occipital scalp,1.43,2,C4
+UPPER-HF,Central scalp,1.35,2,C4
+UPPER-HF,Postauricular,-0.21,0,C4
+UPPER-HF,Face,2.34,1,C4
+UPPER-HF,Buttocks,-0.46,0,C1
+UPPER-HF,Abdomen,-0.48,0,C1
+UPPER-HF,Back,-1.48,2,C1
+UPPER-HF,Inguinal fold,0.83,0,C1
+UPPER-HF,Elbow,-1.08,1,C3
+UPPER-HF,Knee,-0.99,1,C3
+UPPER-HF,Antecubital fossa,-1.49,2,C3
+UPPER-HF,Popliteal fossa,-1.32,0,C3
+UPPER-HF,Sole,2.29,3,C2
+SEB-GLND,Occipital scalp,2.17,3,C4
+SEB-GLND,Central scalp,2.84,3,C4
+SEB-GLND,Postauricular,2.65,3,C4
+SEB-GLND,Face,2.84,2,C4
+SEB-GLND,Buttocks,0.39,0,C1
+SEB-GLND,Abdomen,0.31,0,C1
+SEB-GLND,Back,0.87,0,C1
+SEB-GLND,Inguinal fold,-0.78,0,C1
+SEB-GLND,Elbow,-2.18,1,C3
+SEB-GLND,Knee,-2.12,2,C3
+SEB-GLND,Antecubital fossa,-2.44,2,C3
+SEB-GLND,Popliteal fossa,-1.58,0,C3
+SEB-GLND,Sole,-2.5,1,C2
+LOWER-HF,Occipital scalp,2.37,3,C4
+LOWER-HF,Central scalp,1.9,3,C4
+LOWER-HF,Postauricular,0.93,0,C4
+LOWER-HF,Face,0.77,0,C4
+LOWER-HF,Buttocks,0.26,0,C1
+LOWER-HF,Abdomen,-0.71,0,C1
+LOWER-HF,Back,-0.39,0,C1
+LOWER-HF,Inguinal fold,0.9,0,C1
+LOWER-HF,Elbow,-1.05,0,C3
+LOWER-HF,Knee,-1.09,1,C3
+LOWER-HF,Antecubital fossa,-1.44,2,C3
+LOWER-HF,Popliteal fossa,-0.01,0,C3
+LOWER-HF,Sole,-1.74,1,C2

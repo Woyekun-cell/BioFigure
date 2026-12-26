@@ -1,0 +1,13 @@
+role,key,hex
+enrichment,0,#315B98
+enrichment,1,#91C4DE
+enrichment,2,#F8F7F4
+enrichment,3,#F6B980
+enrichment,4,#B32650
+variance,Anatomic site,#F17C58
+variance,Imaging batch,#F4C578
+variance,Donor ID,#2EA09C
+variance,Donor sex,#91C4DE
+variance,Donor age,#184772
+variance,Tissue area,#9274C8
+variance,Residual,#DCDFE6
