@@ -1,0 +1,22 @@
+role,key,hex,tissue,sender_order,receiver_order
+tissue,HR,#ED0000,Heart,1,18
+tissue,LV,#AE4990,Liver,2,19
+tissue,IE,#56B4E9,Inner ear,3,16
+tissue,LP,#A9BA59,Lung primordium,4,17
+tissue,UR,#9274C8,Urogenital ridge,5,15
+tissue,MST,#D0898C,Mesothelium,6,14
+tissue,ME,#4796B6,Mucosal epithelium,7,10
+tissue,GT,#62527A,GI tract,8,12
+tissue,CRP,#397164,Cartilage primordium,9,13
+tissue,OE,#91C4DE,Olfactory epithelium,10,7
+tissue,MSN,#DD6641,Mesentery,11,8
+tissue,DRG,#865235,Dorsal root ganglion,12,5
+tissue,MSC,#B32650,Muscle,13,9
+tissue,BR,#F17C58,Brain,14,11
+tissue,JAT,#EA95AE,Jaw and tooth,15,4
+tissue,CP,#925E9F,Choroid plexus,16,3
+tissue,MN,#E9B42A,Meninges,17,6
+tissue,EP,#2342A4,Epidermis,18,1
+tissue,CT,#2EA09C,Connective tissue,19,2
+tissue,CAV,#B8C4CC,Cavity,0,0
+tissue,UNK,#CDD5DE,Unassigned,0,0

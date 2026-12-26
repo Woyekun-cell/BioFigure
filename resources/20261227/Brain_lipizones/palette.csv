@@ -1,0 +1,27 @@
+role,key,label,colour
+group,group22,Cell-body-rich,#DD6641
+group,group21,Process-rich,#F4C578
+group,group12,Mixed types,#70C8BE
+group,group11,Myelin-rich,#184772
+division,fiber tracts,Fibre tracts,#D9E1E7
+division,Hindbrain,Hindbrain,#F0AB8D
+division,Midbrain,Midbrain,#B4759E
+division,Thalamus,Thalamus,#F1898B
+division,Hypothalamus,Hypothalamus,#DA5C54
+division,Pallidum,Pallidum,#968ACC
+division,Striatum,Striatum,#7DAFDB
+division,Isocortex,Isocortex,#8ED0BB
+division,Cerebellum,Cerebellum,#F5D580
+division,Cortical subplate,Cortical subplate,#A4BA7C
+division,Olfactory areas,Olfactory areas,#6DC0C5
+division,Hippocampal formation,HPF,#54A28E
+division,ventricular systems,Ventricles,#53647E
+ramp,rank0,,#243664
+ramp,rank1,,#3569A0
+ramp,rank2,,#2899B6
+ramp,rank3,,#41BDB0
+ramp,rank4,,#9FD7AD
+ramp,rank5,,#F6D68D
+ramp,rank6,,#F39A5D
+ramp,rank7,,#DE5D4B
+ramp,rank8,,#A43865

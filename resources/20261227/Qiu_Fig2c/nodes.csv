@@ -1,0 +1,478 @@
+state_id,stage_order,stage,row,annotation,group
+E3:Morula,1,E3,94,Morula,Other
+E3.5:Inner cell mass,2,E3.5,93,Inner cell mass,Other
+E3.5:Trophectoderm,2,E3.5,95,Trophectoderm,Extraembryonic
+E4.5:Epiblast,3,E4.5,28,Epiblast,Other
+E4.5:Hypoblast,3,E4.5,92,Hypoblast,Extraembryonic
+E4.5:Trophectoderm,3,E4.5,95,Trophectoderm,Extraembryonic
+E5.25:Epiblast,4,E5.25,28,Epiblast,Other
+E5.25:Visceral endoderm,4,E5.25,90,Visceral endoderm,Extraembryonic
+E5.25:Parietal endoderm,4,E5.25,91,Parietal endoderm,Extraembryonic
+E5.25:Extraembryonic ectoderm,4,E5.25,96,Extraembryonic ectoderm,Extraembryonic
+E5.5:Epiblast,5,E5.5,28,Epiblast,Other
+E5.5:Embryonic visceral endoderm,5,E5.5,88,Embryonic visceral endoderm,Extraembryonic
+E5.5:Extraembryonic visceral endoderm,5,E5.5,89,Extraembryonic visceral endoderm,Extraembryonic
+E5.5:Parietal endoderm,5,E5.5,91,Parietal endoderm,Extraembryonic
+E5.5:Extraembryonic ectoderm,5,E5.5,96,Extraembryonic ectoderm,Extraembryonic
+E6.25:Epiblast,6,E6.25,28,Epiblast,Other
+E6.25:Embryonic visceral endoderm,6,E6.25,88,Embryonic visceral endoderm,Extraembryonic
+E6.25:Extraembryonic visceral endoderm,6,E6.25,89,Extraembryonic visceral endoderm,Extraembryonic
+E6.25:Parietal endoderm,6,E6.25,91,Parietal endoderm,Extraembryonic
+E6.25:Extraembryonic ectoderm,6,E6.25,96,Extraembryonic ectoderm,Extraembryonic
+E6.5:Epiblast,7,E6.5,28,Epiblast,Other
+E6.5:Primitive streak and adjacent ectoderm,7,E6.5,41,Primitive streak and adjacent ectoderm,Other
+E6.5:Embryonic visceral endoderm,7,E6.5,88,Embryonic visceral endoderm,Extraembryonic
+E6.5:Extraembryonic visceral endoderm,7,E6.5,89,Extraembryonic visceral endoderm,Extraembryonic
+E6.5:Parietal endoderm,7,E6.5,91,Parietal endoderm,Extraembryonic
+E6.5:Extraembryonic ectoderm,7,E6.5,96,Extraembryonic ectoderm,Extraembryonic
+E6.75:Epiblast,8,E6.75,28,Epiblast,Other
+E6.75:Primitive streak and adjacent ectoderm,8,E6.75,41,Primitive streak and adjacent ectoderm,Other
+E6.75:Nascent mesoderm,8,E6.75,62,Nascent mesoderm,Mesoderm
+E6.75:Embryonic visceral endoderm,8,E6.75,88,Embryonic visceral endoderm,Extraembryonic
+E6.75:Extraembryonic visceral endoderm,8,E6.75,89,Extraembryonic visceral endoderm,Extraembryonic
+E6.75:Parietal endoderm,8,E6.75,91,Parietal endoderm,Extraembryonic
+E6.75:Extraembryonic ectoderm,8,E6.75,96,Extraembryonic ectoderm,Extraembryonic
+E7:Epiblast,9,E7,28,Epiblast,Other
+E7:Primitive streak and adjacent ectoderm,9,E7,41,Primitive streak and adjacent ectoderm,Other
+E7:Primordial germ cells,9,E7,42,Primordial germ cells,Other
+E7:Anterior primitive streak,9,E7,51,Anterior primitive streak,Other
+E7:Nascent mesoderm,9,E7,62,Nascent mesoderm,Mesoderm
+E7:Mixed mesoderm,9,E7,78,Mixed mesoderm,Mesoderm
+E7:Hematoendothelial progenitors,9,E7,82,Hematoendothelial progenitors,Mesoderm
+E7:Embryonic visceral endoderm,9,E7,88,Embryonic visceral endoderm,Extraembryonic
+E7:Extraembryonic visceral endoderm,9,E7,89,Extraembryonic visceral endoderm,Extraembryonic
+E7:Parietal endoderm,9,E7,91,Parietal endoderm,Extraembryonic
+E7:Extraembryonic ectoderm,9,E7,96,Extraembryonic ectoderm,Extraembryonic
+E7.25:Epiblast,10,E7.25,28,Epiblast,Other
+E7.25:Primitive streak and adjacent ectoderm,10,E7.25,41,Primitive streak and adjacent ectoderm,Other
+E7.25:Primordial germ cells,10,E7.25,42,Primordial germ cells,Other
+E7.25:Definitive endoderm,10,E7.25,50,Definitive endoderm,Endoderm
+E7.25:Anterior primitive streak,10,E7.25,51,Anterior primitive streak,Other
+E7.25:Notochord,10,E7.25,52,Notochord,Mesoderm
+E7.25:Nascent mesoderm,10,E7.25,62,Nascent mesoderm,Mesoderm
+E7.25:Amniochorionic mesoderm,10,E7.25,75,Amniochorionic mesoderm,Mesoderm
+E7.25:Mixed mesoderm,10,E7.25,78,Mixed mesoderm,Mesoderm
+E7.25:Hematoendothelial progenitors,10,E7.25,82,Hematoendothelial progenitors,Mesoderm
+E7.25:Blood progenitors,10,E7.25,83,Blood progenitors,Mesoderm
+E7.25:Embryonic visceral endoderm,10,E7.25,88,Embryonic visceral endoderm,Extraembryonic
+E7.25:Extraembryonic visceral endoderm,10,E7.25,89,Extraembryonic visceral endoderm,Extraembryonic
+E7.25:Parietal endoderm,10,E7.25,91,Parietal endoderm,Extraembryonic
+E7.25:Extraembryonic ectoderm,10,E7.25,96,Extraembryonic ectoderm,Extraembryonic
+E7.5:Rostral neuroectoderm,11,E7.5,27,Rostral neuroectoderm,Neuroectoderm
+E7.5:Epiblast,11,E7.5,28,Epiblast,Other
+E7.5:Caudal neuroectoderm,11,E7.5,29,Caudal neuroectoderm,Neuroectoderm
+E7.5:Caudal lateral epiblast,11,E7.5,31,Caudal lateral epiblast,Neuroectoderm
+E7.5:Surface ectoderm,11,E7.5,40,Surface ectoderm,Surface ectoderm
+E7.5:Primitive streak and adjacent ectoderm,11,E7.5,41,Primitive streak and adjacent ectoderm,Other
+E7.5:Primordial germ cells,11,E7.5,42,Primordial germ cells,Other
+E7.5:Gut,11,E7.5,49,Gut,Endoderm
+E7.5:Definitive endoderm,11,E7.5,50,Definitive endoderm,Endoderm
+E7.5:Anterior primitive streak,11,E7.5,51,Anterior primitive streak,Other
+E7.5:Notochord,11,E7.5,52,Notochord,Mesoderm
+E7.5:Paraxial mesoderm A,11,E7.5,59,Paraxial mesoderm A,Mesoderm
+E7.5:Paraxial mesoderm B,11,E7.5,60,Paraxial mesoderm B,Mesoderm
+E7.5:Nascent mesoderm,11,E7.5,62,Nascent mesoderm,Mesoderm
+E7.5:Splanchnic mesoderm,11,E7.5,72,Splanchnic mesoderm,Mesoderm
+E7.5:Amniochorionic mesoderm,11,E7.5,75,Amniochorionic mesoderm,Mesoderm
+E7.5:Extraembryonic mesoderm,11,E7.5,76,Extraembryonic mesoderm,Mesoderm
+E7.5:Mixed mesoderm,11,E7.5,78,Mixed mesoderm,Mesoderm
+E7.5:Hematoendothelial progenitors,11,E7.5,82,Hematoendothelial progenitors,Mesoderm
+E7.5:Blood progenitors,11,E7.5,83,Blood progenitors,Mesoderm
+E7.5:Embryonic visceral endoderm,11,E7.5,88,Embryonic visceral endoderm,Extraembryonic
+E7.5:Extraembryonic visceral endoderm,11,E7.5,89,Extraembryonic visceral endoderm,Extraembryonic
+E7.5:Parietal endoderm,11,E7.5,91,Parietal endoderm,Extraembryonic
+E7.5:Extraembryonic ectoderm,11,E7.5,96,Extraembryonic ectoderm,Extraembryonic
+E7.75:Rostral neuroectoderm,12,E7.75,27,Rostral neuroectoderm,Neuroectoderm
+E7.75:Caudal neuroectoderm,12,E7.75,29,Caudal neuroectoderm,Neuroectoderm
+E7.75:Caudal lateral epiblast,12,E7.75,31,Caudal lateral epiblast,Neuroectoderm
+E7.75:Surface ectoderm,12,E7.75,40,Surface ectoderm,Surface ectoderm
+E7.75:Primordial germ cells,12,E7.75,42,Primordial germ cells,Other
+E7.75:Gut,12,E7.75,49,Gut,Endoderm
+E7.75:Definitive endoderm,12,E7.75,50,Definitive endoderm,Endoderm
+E7.75:Notochord,12,E7.75,52,Notochord,Mesoderm
+E7.75:Paraxial mesoderm A,12,E7.75,59,Paraxial mesoderm A,Mesoderm
+E7.75:Paraxial mesoderm B,12,E7.75,60,Paraxial mesoderm B,Mesoderm
+E7.75:Paraxial mesoderm C,12,E7.75,61,Paraxial mesoderm C,Mesoderm
+E7.75:Nascent mesoderm,12,E7.75,62,Nascent mesoderm,Mesoderm
+E7.75:Intermediate mesoderm,12,E7.75,63,Intermediate mesoderm,Mesoderm
+E7.75:Somatic mesoderm,12,E7.75,66,Somatic mesoderm,Mesoderm
+E7.75:First heart field,12,E7.75,70,First heart field,Mesoderm
+E7.75:Splanchnic mesoderm,12,E7.75,72,Splanchnic mesoderm,Mesoderm
+E7.75:Amniochorionic mesoderm,12,E7.75,75,Amniochorionic mesoderm,Mesoderm
+E7.75:Extraembryonic mesoderm,12,E7.75,76,Extraembryonic mesoderm,Mesoderm
+E7.75:Allantois,12,E7.75,77,Allantois,Mesoderm
+E7.75:Endothelium,12,E7.75,81,Endothelium,Mesoderm
+E7.75:Hematoendothelial progenitors,12,E7.75,82,Hematoendothelial progenitors,Mesoderm
+E7.75:Blood progenitors,12,E7.75,83,Blood progenitors,Mesoderm
+E7.75:Primitive erythroid cells,12,E7.75,86,Primitive erythroid cells,Mesoderm
+E7.75:Embryonic visceral endoderm,12,E7.75,88,Embryonic visceral endoderm,Extraembryonic
+E7.75:Extraembryonic visceral endoderm,12,E7.75,89,Extraembryonic visceral endoderm,Extraembryonic
+E7.75:Parietal endoderm,12,E7.75,91,Parietal endoderm,Extraembryonic
+E7.75:Extraembryonic ectoderm,12,E7.75,96,Extraembryonic ectoderm,Extraembryonic
+E8:Spinal cord,13,E8,24,Spinal cord,Neuroectoderm
+E8:Rostral neuroectoderm,13,E8,27,Rostral neuroectoderm,Neuroectoderm
+E8:Caudal neuroectoderm,13,E8,29,Caudal neuroectoderm,Neuroectoderm
+E8:Caudal lateral epiblast,13,E8,31,Caudal lateral epiblast,Neuroectoderm
+E8:Surface ectoderm,13,E8,40,Surface ectoderm,Surface ectoderm
+E8:Primordial germ cells,13,E8,42,Primordial germ cells,Other
+E8:Gut,13,E8,49,Gut,Endoderm
+E8:Definitive endoderm,13,E8,50,Definitive endoderm,Endoderm
+E8:Notochord,13,E8,52,Notochord,Mesoderm
+E8:Paraxial mesoderm A,13,E8,59,Paraxial mesoderm A,Mesoderm
+E8:Paraxial mesoderm B,13,E8,60,Paraxial mesoderm B,Mesoderm
+E8:Paraxial mesoderm C,13,E8,61,Paraxial mesoderm C,Mesoderm
+E8:Intermediate mesoderm,13,E8,63,Intermediate mesoderm,Mesoderm
+E8:Somatic mesoderm,13,E8,66,Somatic mesoderm,Mesoderm
+E8:First heart field,13,E8,70,First heart field,Mesoderm
+E8:Splanchnic mesoderm,13,E8,72,Splanchnic mesoderm,Mesoderm
+E8:Amniochorionic mesoderm,13,E8,75,Amniochorionic mesoderm,Mesoderm
+E8:Extraembryonic mesoderm,13,E8,76,Extraembryonic mesoderm,Mesoderm
+E8:Allantois,13,E8,77,Allantois,Mesoderm
+E8:Endothelium,13,E8,81,Endothelium,Mesoderm
+E8:Hematoendothelial progenitors,13,E8,82,Hematoendothelial progenitors,Mesoderm
+E8:Blood progenitors,13,E8,83,Blood progenitors,Mesoderm
+E8:Primitive erythroid cells,13,E8,86,Primitive erythroid cells,Mesoderm
+E8:Embryonic visceral endoderm,13,E8,88,Embryonic visceral endoderm,Extraembryonic
+E8:Extraembryonic visceral endoderm,13,E8,89,Extraembryonic visceral endoderm,Extraembryonic
+E8:Parietal endoderm,13,E8,91,Parietal endoderm,Extraembryonic
+E8:Extraembryonic ectoderm,13,E8,96,Extraembryonic ectoderm,Extraembryonic
+E8.25:Neural crest,14,E8.25,4,Neural crest,Neuroectoderm
+E8.25:Forebrain/midbrain,14,E8.25,10,Forebrain/midbrain,Neuroectoderm
+E8.25:Hindbrain,14,E8.25,20,Hindbrain,Neuroectoderm
+E8.25:Spinal cord,14,E8.25,24,Spinal cord,Neuroectoderm
+E8.25:Rostral neuroectoderm,14,E8.25,27,Rostral neuroectoderm,Neuroectoderm
+E8.25:Caudal neuroectoderm,14,E8.25,29,Caudal neuroectoderm,Neuroectoderm
+E8.25:Neuromesodermal progenitors,14,E8.25,30,Neuromesodermal progenitors,Neuroectoderm
+E8.25:Caudal lateral epiblast,14,E8.25,31,Caudal lateral epiblast,Neuroectoderm
+E8.25:Surface ectoderm,14,E8.25,40,Surface ectoderm,Surface ectoderm
+E8.25:Primordial germ cells,14,E8.25,42,Primordial germ cells,Other
+E8.25:Gut,14,E8.25,49,Gut,Endoderm
+E8.25:Definitive endoderm,14,E8.25,50,Definitive endoderm,Endoderm
+E8.25:Notochord,14,E8.25,52,Notochord,Mesoderm
+E8.25:Paraxial mesoderm A,14,E8.25,59,Paraxial mesoderm A,Mesoderm
+E8.25:Paraxial mesoderm B,14,E8.25,60,Paraxial mesoderm B,Mesoderm
+E8.25:Paraxial mesoderm C,14,E8.25,61,Paraxial mesoderm C,Mesoderm
+E8.25:Intermediate mesoderm,14,E8.25,63,Intermediate mesoderm,Mesoderm
+E8.25:Somatic mesoderm,14,E8.25,66,Somatic mesoderm,Mesoderm
+E8.25:First heart field,14,E8.25,70,First heart field,Mesoderm
+E8.25:Second heart field,14,E8.25,71,Second heart field,Mesoderm
+E8.25:Splanchnic mesoderm,14,E8.25,72,Splanchnic mesoderm,Mesoderm
+E8.25:Amniochorionic mesoderm A,14,E8.25,73,Amniochorionic mesoderm A,Mesoderm
+E8.25:Amniochorionic mesoderm B,14,E8.25,74,Amniochorionic mesoderm B,Mesoderm
+E8.25:Extraembryonic mesoderm,14,E8.25,76,Extraembryonic mesoderm,Mesoderm
+E8.25:Allantois,14,E8.25,77,Allantois,Mesoderm
+E8.25:Endothelium,14,E8.25,81,Endothelium,Mesoderm
+E8.25:Hematoendothelial progenitors,14,E8.25,82,Hematoendothelial progenitors,Mesoderm
+E8.25:Blood progenitors,14,E8.25,83,Blood progenitors,Mesoderm
+E8.25:Primitive erythroid cells,14,E8.25,86,Primitive erythroid cells,Mesoderm
+E8.25:Extraembryonic visceral endoderm,14,E8.25,89,Extraembryonic visceral endoderm,Extraembryonic
+E8.25:Extraembryonic ectoderm,14,E8.25,96,Extraembryonic ectoderm,Extraembryonic
+E8.5a:Neural crest,15,E8.5a,4,Neural crest,Neuroectoderm
+E8.5a:Forebrain/midbrain,15,E8.5a,10,Forebrain/midbrain,Neuroectoderm
+E8.5a:Hindbrain,15,E8.5a,20,Hindbrain,Neuroectoderm
+E8.5a:Anterior floor plate,15,E8.5a,22,Anterior floor plate,Neuroectoderm
+E8.5a:Posterior floor plate,15,E8.5a,23,Posterior floor plate,Neuroectoderm
+E8.5a:Spinal cord,15,E8.5a,24,Spinal cord,Neuroectoderm
+E8.5a:Neuromesodermal progenitors,15,E8.5a,30,Neuromesodermal progenitors,Neuroectoderm
+E8.5a:Placodal area,15,E8.5a,34,Placodal area,Surface ectoderm
+E8.5a:Fusing epithelium,15,E8.5a,36,Fusing epithelium,Surface ectoderm
+E8.5a:Pre-epidermal keratinocytes,15,E8.5a,39,Pre-epidermal keratinocytes,Surface ectoderm
+E8.5a:Primordial germ cells,15,E8.5a,42,Primordial germ cells,Other
+E8.5a:Gut,15,E8.5a,49,Gut,Endoderm
+E8.5a:Definitive endoderm,15,E8.5a,50,Definitive endoderm,Endoderm
+E8.5a:Notochord,15,E8.5a,52,Notochord,Mesoderm
+E8.5a:Paraxial mesoderm A,15,E8.5a,59,Paraxial mesoderm A,Mesoderm
+E8.5a:Paraxial mesoderm B,15,E8.5a,60,Paraxial mesoderm B,Mesoderm
+E8.5a:Intermediate mesoderm,15,E8.5a,63,Intermediate mesoderm,Mesoderm
+E8.5a:Somatic mesoderm,15,E8.5a,66,Somatic mesoderm,Mesoderm
+E8.5a:First heart field,15,E8.5a,70,First heart field,Mesoderm
+E8.5a:Second heart field,15,E8.5a,71,Second heart field,Mesoderm
+E8.5a:Splanchnic mesoderm,15,E8.5a,72,Splanchnic mesoderm,Mesoderm
+E8.5a:Amniochorionic mesoderm A,15,E8.5a,73,Amniochorionic mesoderm A,Mesoderm
+E8.5a:Amniochorionic mesoderm B,15,E8.5a,74,Amniochorionic mesoderm B,Mesoderm
+E8.5a:Extraembryonic mesoderm,15,E8.5a,76,Extraembryonic mesoderm,Mesoderm
+E8.5a:Allantois,15,E8.5a,77,Allantois,Mesoderm
+E8.5a:Endothelium,15,E8.5a,81,Endothelium,Mesoderm
+E8.5a:Hematoendothelial progenitors,15,E8.5a,82,Hematoendothelial progenitors,Mesoderm
+E8.5a:Blood progenitors,15,E8.5a,83,Blood progenitors,Mesoderm
+E8.5a:Primitive erythroid cells,15,E8.5a,86,Primitive erythroid cells,Mesoderm
+E8.5a:Extraembryonic visceral endoderm,15,E8.5a,89,Extraembryonic visceral endoderm,Extraembryonic
+E8.5b:Neural crest,16,E8.5b,4,Neural crest,Neuroectoderm
+E8.5b:Forebrain/midbrain,16,E8.5b,10,Forebrain/midbrain,Neuroectoderm
+E8.5b:Hindbrain,16,E8.5b,20,Hindbrain,Neuroectoderm
+E8.5b:Anterior floor plate,16,E8.5b,22,Anterior floor plate,Neuroectoderm
+E8.5b:Posterior floor plate,16,E8.5b,23,Posterior floor plate,Neuroectoderm
+E8.5b:Spinal cord,16,E8.5b,24,Spinal cord,Neuroectoderm
+E8.5b:Neuromesodermal progenitors,16,E8.5b,30,Neuromesodermal progenitors,Neuroectoderm
+E8.5b:Placodal area,16,E8.5b,34,Placodal area,Surface ectoderm
+E8.5b:Fusing epithelium,16,E8.5b,36,Fusing epithelium,Surface ectoderm
+E8.5b:Pre-epidermal keratinocytes,16,E8.5b,39,Pre-epidermal keratinocytes,Surface ectoderm
+E8.5b:Primordial germ cells,16,E8.5b,42,Primordial germ cells,Other
+E8.5b:Gut,16,E8.5b,49,Gut,Endoderm
+E8.5b:Definitive endoderm,16,E8.5b,50,Definitive endoderm,Endoderm
+E8.5b:Notochord,16,E8.5b,52,Notochord,Mesoderm
+E8.5b:Paraxial mesoderm A,16,E8.5b,59,Paraxial mesoderm A,Mesoderm
+E8.5b:Paraxial mesoderm B,16,E8.5b,60,Paraxial mesoderm B,Mesoderm
+E8.5b:Intermediate mesoderm,16,E8.5b,63,Intermediate mesoderm,Mesoderm
+E8.5b:Somatic mesoderm,16,E8.5b,66,Somatic mesoderm,Mesoderm
+E8.5b:First heart field,16,E8.5b,70,First heart field,Mesoderm
+E8.5b:Second heart field,16,E8.5b,71,Second heart field,Mesoderm
+E8.5b:Splanchnic mesoderm,16,E8.5b,72,Splanchnic mesoderm,Mesoderm
+E8.5b:Amniochorionic mesoderm A,16,E8.5b,73,Amniochorionic mesoderm A,Mesoderm
+E8.5b:Amniochorionic mesoderm B,16,E8.5b,74,Amniochorionic mesoderm B,Mesoderm
+E8.5b:Extraembryonic mesoderm,16,E8.5b,76,Extraembryonic mesoderm,Mesoderm
+E8.5b:Allantois,16,E8.5b,77,Allantois,Mesoderm
+E8.5b:Endothelium,16,E8.5b,81,Endothelium,Mesoderm
+E8.5b:Hematoendothelial progenitors,16,E8.5b,82,Hematoendothelial progenitors,Mesoderm
+E8.5b:Blood progenitors,16,E8.5b,83,Blood progenitors,Mesoderm
+E8.5b:Primitive erythroid cells,16,E8.5b,86,Primitive erythroid cells,Mesoderm
+E8.5b:Extraembryonic visceral endoderm,16,E8.5b,89,Extraembryonic visceral endoderm,Extraembryonic
+E9.5:Neural crest (PNS glia),17,E9.5,1,Neural crest (PNS glia),Neuroectoderm
+E9.5:Neural crest (PNS neurons),17,E9.5,2,Neural crest (PNS neurons),Neuroectoderm
+E9.5:Mesencephalon/MHB,17,E9.5,5,Mesencephalon/MHB,Neuroectoderm
+E9.5:Di/telencephalon,17,E9.5,6,Di/telencephalon,Neuroectoderm
+E9.5:Retinal primordium,17,E9.5,9,Retinal primordium,Neuroectoderm
+E9.5:Motor neurons,17,E9.5,12,Motor neurons,Neuroectoderm
+E9.5:Neuron progenitor cells,17,E9.5,19,Neuron progenitor cells,Neuroectoderm
+E9.5:Hindbrain,17,E9.5,20,Hindbrain,Neuroectoderm
+E9.5:Roof plate,17,E9.5,21,Roof plate,Neuroectoderm
+E9.5:Anterior floor plate,17,E9.5,22,Anterior floor plate,Neuroectoderm
+E9.5:Posterior floor plate,17,E9.5,23,Posterior floor plate,Neuroectoderm
+E9.5:Spinal cord (dorsal),17,E9.5,25,Spinal cord (dorsal),Neuroectoderm
+E9.5:Spinal cord (ventral),17,E9.5,26,Spinal cord (ventral),Neuroectoderm
+E9.5:Neuromesodermal progenitors,17,E9.5,30,Neuromesodermal progenitors,Neuroectoderm
+E9.5:Otic epithelium,17,E9.5,32,Otic epithelium,Surface ectoderm
+E9.5:Olfactory epithelium,17,E9.5,33,Olfactory epithelium,Surface ectoderm
+E9.5:Placodal area,17,E9.5,34,Placodal area,Surface ectoderm
+E9.5:Branchial arch epithelium,17,E9.5,35,Branchial arch epithelium,Surface ectoderm
+E9.5:Fusing epithelium,17,E9.5,36,Fusing epithelium,Surface ectoderm
+E9.5:Apical ectodermal ridge,17,E9.5,37,Apical ectodermal ridge,Surface ectoderm
+E9.5:Pre-epidermal keratinocytes,17,E9.5,39,Pre-epidermal keratinocytes,Surface ectoderm
+E9.5:Primordial germ cells,17,E9.5,42,Primordial germ cells,Other
+E9.5:Gut and lung epithelium,17,E9.5,47,Gut and lung epithelium,Endoderm
+E9.5:Hepatocytes,17,E9.5,48,Hepatocytes,Endoderm
+E9.5:Osteoblast progenitors A,17,E9.5,53,Osteoblast progenitors A,Mesoderm
+E9.5:Osteoblast progenitors B,17,E9.5,54,Osteoblast progenitors B,Mesoderm
+E9.5:Skeletal muscle progenitors,17,E9.5,56,Skeletal muscle progenitors,Mesoderm
+E9.5:Chondrocyte and osteoblast progenitors,17,E9.5,58,Chondrocyte and osteoblast progenitors,Mesoderm
+E9.5:Paraxial mesoderm B,17,E9.5,60,Paraxial mesoderm B,Mesoderm
+E9.5:Intermediate mesoderm,17,E9.5,63,Intermediate mesoderm,Mesoderm
+E9.5:Renal epithelium,17,E9.5,64,Renal epithelium,Mesoderm
+E9.5:Mesenchymal stromal cells,17,E9.5,65,Mesenchymal stromal cells,Mesoderm
+E9.5:Somatic mesoderm,17,E9.5,66,Somatic mesoderm,Mesoderm
+E9.5:Limb mesenchyme progenitors,17,E9.5,68,Limb mesenchyme progenitors,Mesoderm
+E9.5:First heart field,17,E9.5,70,First heart field,Mesoderm
+E9.5:Second heart field,17,E9.5,71,Second heart field,Mesoderm
+E9.5:Splanchnic mesoderm,17,E9.5,72,Splanchnic mesoderm,Mesoderm
+E9.5:Amniochorionic mesoderm A,17,E9.5,73,Amniochorionic mesoderm A,Mesoderm
+E9.5:Amniochorionic mesoderm B,17,E9.5,74,Amniochorionic mesoderm B,Mesoderm
+E9.5:Extraembryonic mesoderm,17,E9.5,76,Extraembryonic mesoderm,Mesoderm
+E9.5:Endothelium,17,E9.5,81,Endothelium,Mesoderm
+E9.5:Blood progenitors,17,E9.5,83,Blood progenitors,Mesoderm
+E9.5:Primitive erythroid cells,17,E9.5,86,Primitive erythroid cells,Mesoderm
+E9.5:Extraembryonic visceral endoderm,17,E9.5,89,Extraembryonic visceral endoderm,Extraembryonic
+E10.5:Neural crest (PNS glia),18,E10.5,1,Neural crest (PNS glia),Neuroectoderm
+E10.5:Neural crest (PNS neurons),18,E10.5,2,Neural crest (PNS neurons),Neuroectoderm
+E10.5:Olfactory sensory neurons,18,E10.5,3,Olfactory sensory neurons,Neuroectoderm
+E10.5:Mesencephalon/MHB,18,E10.5,5,Mesencephalon/MHB,Neuroectoderm
+E10.5:Di/telencephalon,18,E10.5,6,Di/telencephalon,Neuroectoderm
+E10.5:Retinal primordium,18,E10.5,9,Retinal primordium,Neuroectoderm
+E10.5:Noradrenergic neurons,18,E10.5,11,Noradrenergic neurons,Neuroectoderm
+E10.5:Motor neurons,18,E10.5,12,Motor neurons,Neuroectoderm
+E10.5:Intermediate progenitor cells,18,E10.5,13,Intermediate progenitor cells,Neuroectoderm
+E10.5:Inhibitory interneurons,18,E10.5,14,Inhibitory interneurons,Neuroectoderm
+E10.5:Di/mesencephalon inhibitory neurons,18,E10.5,15,Di/mesencephalon inhibitory neurons,Neuroectoderm
+E10.5:Spinal cord inhibitory neurons,18,E10.5,16,Spinal cord inhibitory neurons,Neuroectoderm
+E10.5:Di/mesencephalon excitatory neurons,18,E10.5,17,Di/mesencephalon excitatory neurons,Neuroectoderm
+E10.5:Spinal cord excitatory neurons,18,E10.5,18,Spinal cord excitatory neurons,Neuroectoderm
+E10.5:Neuron progenitor cells,18,E10.5,19,Neuron progenitor cells,Neuroectoderm
+E10.5:Hindbrain,18,E10.5,20,Hindbrain,Neuroectoderm
+E10.5:Roof plate,18,E10.5,21,Roof plate,Neuroectoderm
+E10.5:Anterior floor plate,18,E10.5,22,Anterior floor plate,Neuroectoderm
+E10.5:Posterior floor plate,18,E10.5,23,Posterior floor plate,Neuroectoderm
+E10.5:Spinal cord (dorsal),18,E10.5,25,Spinal cord (dorsal),Neuroectoderm
+E10.5:Spinal cord (ventral),18,E10.5,26,Spinal cord (ventral),Neuroectoderm
+E10.5:Otic epithelium,18,E10.5,32,Otic epithelium,Surface ectoderm
+E10.5:Olfactory epithelium,18,E10.5,33,Olfactory epithelium,Surface ectoderm
+E10.5:Branchial arch epithelium,18,E10.5,35,Branchial arch epithelium,Surface ectoderm
+E10.5:Fusing epithelium,18,E10.5,36,Fusing epithelium,Surface ectoderm
+E10.5:Apical ectodermal ridge,18,E10.5,37,Apical ectodermal ridge,Surface ectoderm
+E10.5:Pre-epidermal keratinocytes,18,E10.5,39,Pre-epidermal keratinocytes,Surface ectoderm
+E10.5:Gut and lung epithelium,18,E10.5,47,Gut and lung epithelium,Endoderm
+E10.5:Hepatocytes,18,E10.5,48,Hepatocytes,Endoderm
+E10.5:Osteoblast progenitors A,18,E10.5,53,Osteoblast progenitors A,Mesoderm
+E10.5:Osteoblast progenitors B,18,E10.5,54,Osteoblast progenitors B,Mesoderm
+E10.5:Myocytes,18,E10.5,55,Myocytes,Mesoderm
+E10.5:Skeletal muscle progenitors,18,E10.5,56,Skeletal muscle progenitors,Mesoderm
+E10.5:Early chondrocytes,18,E10.5,57,Early chondrocytes,Mesoderm
+E10.5:Chondrocyte and osteoblast progenitors,18,E10.5,58,Chondrocyte and osteoblast progenitors,Mesoderm
+E10.5:Intermediate mesoderm,18,E10.5,63,Intermediate mesoderm,Mesoderm
+E10.5:Renal epithelium,18,E10.5,64,Renal epithelium,Mesoderm
+E10.5:Mesenchymal stromal cells,18,E10.5,65,Mesenchymal stromal cells,Mesoderm
+E10.5:Somatic mesoderm,18,E10.5,66,Somatic mesoderm,Mesoderm
+E10.5:Limb mesenchyme progenitors,18,E10.5,68,Limb mesenchyme progenitors,Mesoderm
+E10.5:Cardiomyocytes,18,E10.5,69,Cardiomyocytes,Mesoderm
+E10.5:Splanchnic mesoderm,18,E10.5,72,Splanchnic mesoderm,Mesoderm
+E10.5:Amniochorionic mesoderm A,18,E10.5,73,Amniochorionic mesoderm A,Mesoderm
+E10.5:Amniochorionic mesoderm B,18,E10.5,74,Amniochorionic mesoderm B,Mesoderm
+E10.5:Endothelium,18,E10.5,81,Endothelium,Mesoderm
+E10.5:White blood cells,18,E10.5,84,White blood cells,Mesoderm
+E10.5:Megakaryocytes,18,E10.5,85,Megakaryocytes,Mesoderm
+E10.5:Primitive erythroid cells,18,E10.5,86,Primitive erythroid cells,Mesoderm
+E10.5:Definitive erythroid cells,18,E10.5,87,Definitive erythroid cells,Mesoderm
+E11.5:Neural crest (PNS glia),19,E11.5,1,Neural crest (PNS glia),Neuroectoderm
+E11.5:Neural crest (PNS neurons),19,E11.5,2,Neural crest (PNS neurons),Neuroectoderm
+E11.5:Olfactory sensory neurons,19,E11.5,3,Olfactory sensory neurons,Neuroectoderm
+E11.5:Mesencephalon/MHB,19,E11.5,5,Mesencephalon/MHB,Neuroectoderm
+E11.5:Di/telencephalon,19,E11.5,6,Di/telencephalon,Neuroectoderm
+E11.5:Retinal neurons,19,E11.5,7,Retinal neurons,Neuroectoderm
+E11.5:Retinal pigment cells,19,E11.5,8,Retinal pigment cells,Neuroectoderm
+E11.5:Noradrenergic neurons,19,E11.5,11,Noradrenergic neurons,Neuroectoderm
+E11.5:Motor neurons,19,E11.5,12,Motor neurons,Neuroectoderm
+E11.5:Intermediate progenitor cells,19,E11.5,13,Intermediate progenitor cells,Neuroectoderm
+E11.5:Inhibitory interneurons,19,E11.5,14,Inhibitory interneurons,Neuroectoderm
+E11.5:Di/mesencephalon inhibitory neurons,19,E11.5,15,Di/mesencephalon inhibitory neurons,Neuroectoderm
+E11.5:Spinal cord inhibitory neurons,19,E11.5,16,Spinal cord inhibitory neurons,Neuroectoderm
+E11.5:Di/mesencephalon excitatory neurons,19,E11.5,17,Di/mesencephalon excitatory neurons,Neuroectoderm
+E11.5:Spinal cord excitatory neurons,19,E11.5,18,Spinal cord excitatory neurons,Neuroectoderm
+E11.5:Neuron progenitor cells,19,E11.5,19,Neuron progenitor cells,Neuroectoderm
+E11.5:Hindbrain,19,E11.5,20,Hindbrain,Neuroectoderm
+E11.5:Roof plate,19,E11.5,21,Roof plate,Neuroectoderm
+E11.5:Anterior floor plate,19,E11.5,22,Anterior floor plate,Neuroectoderm
+E11.5:Posterior floor plate,19,E11.5,23,Posterior floor plate,Neuroectoderm
+E11.5:Spinal cord (dorsal),19,E11.5,25,Spinal cord (dorsal),Neuroectoderm
+E11.5:Spinal cord (ventral),19,E11.5,26,Spinal cord (ventral),Neuroectoderm
+E11.5:Otic epithelium,19,E11.5,32,Otic epithelium,Surface ectoderm
+E11.5:Olfactory epithelium,19,E11.5,33,Olfactory epithelium,Surface ectoderm
+E11.5:Branchial arch epithelium,19,E11.5,35,Branchial arch epithelium,Surface ectoderm
+E11.5:Fusing epithelium,19,E11.5,36,Fusing epithelium,Surface ectoderm
+E11.5:Apical ectodermal ridge,19,E11.5,37,Apical ectodermal ridge,Surface ectoderm
+E11.5:Epidermis,19,E11.5,38,Epidermis,Surface ectoderm
+E11.5:Pre-epidermal keratinocytes,19,E11.5,39,Pre-epidermal keratinocytes,Surface ectoderm
+E11.5:Foregut epithelium,19,E11.5,43,Foregut epithelium,Endoderm
+E11.5:Midgut/Hindgut epithelium,19,E11.5,44,Midgut/Hindgut epithelium,Endoderm
+E11.5:Lung epithelium,19,E11.5,45,Lung epithelium,Endoderm
+E11.5:Pancreatic epithelium,19,E11.5,46,Pancreatic epithelium,Endoderm
+E11.5:Hepatocytes,19,E11.5,48,Hepatocytes,Endoderm
+E11.5:Osteoblast progenitors A,19,E11.5,53,Osteoblast progenitors A,Mesoderm
+E11.5:Osteoblast progenitors B,19,E11.5,54,Osteoblast progenitors B,Mesoderm
+E11.5:Myocytes,19,E11.5,55,Myocytes,Mesoderm
+E11.5:Skeletal muscle progenitors,19,E11.5,56,Skeletal muscle progenitors,Mesoderm
+E11.5:Early chondrocytes,19,E11.5,57,Early chondrocytes,Mesoderm
+E11.5:Chondrocyte and osteoblast progenitors,19,E11.5,58,Chondrocyte and osteoblast progenitors,Mesoderm
+E11.5:Intermediate mesoderm,19,E11.5,63,Intermediate mesoderm,Mesoderm
+E11.5:Renal epithelium,19,E11.5,64,Renal epithelium,Mesoderm
+E11.5:Mesenchymal stromal cells,19,E11.5,65,Mesenchymal stromal cells,Mesoderm
+E11.5:Somatic mesoderm,19,E11.5,66,Somatic mesoderm,Mesoderm
+E11.5:Connective tissue progenitors,19,E11.5,67,Connective tissue progenitors,Mesoderm
+E11.5:Limb mesenchyme progenitors,19,E11.5,68,Limb mesenchyme progenitors,Mesoderm
+E11.5:Cardiomyocytes,19,E11.5,69,Cardiomyocytes,Mesoderm
+E11.5:Splanchnic mesoderm,19,E11.5,72,Splanchnic mesoderm,Mesoderm
+E11.5:Amniochorionic mesoderm A,19,E11.5,73,Amniochorionic mesoderm A,Mesoderm
+E11.5:Amniochorionic mesoderm B,19,E11.5,74,Amniochorionic mesoderm B,Mesoderm
+E11.5:Endothelium,19,E11.5,81,Endothelium,Mesoderm
+E11.5:White blood cells,19,E11.5,84,White blood cells,Mesoderm
+E11.5:Megakaryocytes,19,E11.5,85,Megakaryocytes,Mesoderm
+E11.5:Primitive erythroid cells,19,E11.5,86,Primitive erythroid cells,Mesoderm
+E11.5:Definitive erythroid cells,19,E11.5,87,Definitive erythroid cells,Mesoderm
+E12.5:Neural crest (PNS glia),20,E12.5,1,Neural crest (PNS glia),Neuroectoderm
+E12.5:Neural crest (PNS neurons),20,E12.5,2,Neural crest (PNS neurons),Neuroectoderm
+E12.5:Olfactory sensory neurons,20,E12.5,3,Olfactory sensory neurons,Neuroectoderm
+E12.5:Mesencephalon/MHB,20,E12.5,5,Mesencephalon/MHB,Neuroectoderm
+E12.5:Di/telencephalon,20,E12.5,6,Di/telencephalon,Neuroectoderm
+E12.5:Retinal neurons,20,E12.5,7,Retinal neurons,Neuroectoderm
+E12.5:Retinal pigment cells,20,E12.5,8,Retinal pigment cells,Neuroectoderm
+E12.5:Noradrenergic neurons,20,E12.5,11,Noradrenergic neurons,Neuroectoderm
+E12.5:Motor neurons,20,E12.5,12,Motor neurons,Neuroectoderm
+E12.5:Intermediate progenitor cells,20,E12.5,13,Intermediate progenitor cells,Neuroectoderm
+E12.5:Inhibitory interneurons,20,E12.5,14,Inhibitory interneurons,Neuroectoderm
+E12.5:Di/mesencephalon inhibitory neurons,20,E12.5,15,Di/mesencephalon inhibitory neurons,Neuroectoderm
+E12.5:Spinal cord inhibitory neurons,20,E12.5,16,Spinal cord inhibitory neurons,Neuroectoderm
+E12.5:Di/mesencephalon excitatory neurons,20,E12.5,17,Di/mesencephalon excitatory neurons,Neuroectoderm
+E12.5:Spinal cord excitatory neurons,20,E12.5,18,Spinal cord excitatory neurons,Neuroectoderm
+E12.5:Neuron progenitor cells,20,E12.5,19,Neuron progenitor cells,Neuroectoderm
+E12.5:Hindbrain,20,E12.5,20,Hindbrain,Neuroectoderm
+E12.5:Roof plate,20,E12.5,21,Roof plate,Neuroectoderm
+E12.5:Anterior floor plate,20,E12.5,22,Anterior floor plate,Neuroectoderm
+E12.5:Posterior floor plate,20,E12.5,23,Posterior floor plate,Neuroectoderm
+E12.5:Spinal cord (dorsal),20,E12.5,25,Spinal cord (dorsal),Neuroectoderm
+E12.5:Spinal cord (ventral),20,E12.5,26,Spinal cord (ventral),Neuroectoderm
+E12.5:Otic epithelium,20,E12.5,32,Otic epithelium,Surface ectoderm
+E12.5:Olfactory epithelium,20,E12.5,33,Olfactory epithelium,Surface ectoderm
+E12.5:Branchial arch epithelium,20,E12.5,35,Branchial arch epithelium,Surface ectoderm
+E12.5:Fusing epithelium,20,E12.5,36,Fusing epithelium,Surface ectoderm
+E12.5:Apical ectodermal ridge,20,E12.5,37,Apical ectodermal ridge,Surface ectoderm
+E12.5:Epidermis,20,E12.5,38,Epidermis,Surface ectoderm
+E12.5:Pre-epidermal keratinocytes,20,E12.5,39,Pre-epidermal keratinocytes,Surface ectoderm
+E12.5:Foregut epithelium,20,E12.5,43,Foregut epithelium,Endoderm
+E12.5:Midgut/Hindgut epithelium,20,E12.5,44,Midgut/Hindgut epithelium,Endoderm
+E12.5:Lung epithelium,20,E12.5,45,Lung epithelium,Endoderm
+E12.5:Pancreatic epithelium,20,E12.5,46,Pancreatic epithelium,Endoderm
+E12.5:Hepatocytes,20,E12.5,48,Hepatocytes,Endoderm
+E12.5:Osteoblast progenitors A,20,E12.5,53,Osteoblast progenitors A,Mesoderm
+E12.5:Osteoblast progenitors B,20,E12.5,54,Osteoblast progenitors B,Mesoderm
+E12.5:Myocytes,20,E12.5,55,Myocytes,Mesoderm
+E12.5:Early chondrocytes,20,E12.5,57,Early chondrocytes,Mesoderm
+E12.5:Chondrocyte and osteoblast progenitors,20,E12.5,58,Chondrocyte and osteoblast progenitors,Mesoderm
+E12.5:Intermediate mesoderm,20,E12.5,63,Intermediate mesoderm,Mesoderm
+E12.5:Renal epithelium,20,E12.5,64,Renal epithelium,Mesoderm
+E12.5:Connective tissue progenitors,20,E12.5,67,Connective tissue progenitors,Mesoderm
+E12.5:Limb mesenchyme progenitors,20,E12.5,68,Limb mesenchyme progenitors,Mesoderm
+E12.5:Cardiomyocytes,20,E12.5,69,Cardiomyocytes,Mesoderm
+E12.5:Splanchnic mesoderm,20,E12.5,72,Splanchnic mesoderm,Mesoderm
+E12.5:Amniochorionic mesoderm A,20,E12.5,73,Amniochorionic mesoderm A,Mesoderm
+E12.5:Amniochorionic mesoderm B,20,E12.5,74,Amniochorionic mesoderm B,Mesoderm
+E12.5:Endothelium,20,E12.5,81,Endothelium,Mesoderm
+E12.5:White blood cells,20,E12.5,84,White blood cells,Mesoderm
+E12.5:Megakaryocytes,20,E12.5,85,Megakaryocytes,Mesoderm
+E12.5:Definitive erythroid cells,20,E12.5,87,Definitive erythroid cells,Mesoderm
+E13.5:Neural crest (PNS glia),21,E13.5,1,Neural crest (PNS glia),Neuroectoderm
+E13.5:Neural crest (PNS neurons),21,E13.5,2,Neural crest (PNS neurons),Neuroectoderm
+E13.5:Olfactory sensory neurons,21,E13.5,3,Olfactory sensory neurons,Neuroectoderm
+E13.5:Mesencephalon/MHB,21,E13.5,5,Mesencephalon/MHB,Neuroectoderm
+E13.5:Di/telencephalon,21,E13.5,6,Di/telencephalon,Neuroectoderm
+E13.5:Retinal neurons,21,E13.5,7,Retinal neurons,Neuroectoderm
+E13.5:Retinal pigment cells,21,E13.5,8,Retinal pigment cells,Neuroectoderm
+E13.5:Noradrenergic neurons,21,E13.5,11,Noradrenergic neurons,Neuroectoderm
+E13.5:Motor neurons,21,E13.5,12,Motor neurons,Neuroectoderm
+E13.5:Intermediate progenitor cells,21,E13.5,13,Intermediate progenitor cells,Neuroectoderm
+E13.5:Inhibitory interneurons,21,E13.5,14,Inhibitory interneurons,Neuroectoderm
+E13.5:Di/mesencephalon inhibitory neurons,21,E13.5,15,Di/mesencephalon inhibitory neurons,Neuroectoderm
+E13.5:Spinal cord inhibitory neurons,21,E13.5,16,Spinal cord inhibitory neurons,Neuroectoderm
+E13.5:Di/mesencephalon excitatory neurons,21,E13.5,17,Di/mesencephalon excitatory neurons,Neuroectoderm
+E13.5:Spinal cord excitatory neurons,21,E13.5,18,Spinal cord excitatory neurons,Neuroectoderm
+E13.5:Neuron progenitor cells,21,E13.5,19,Neuron progenitor cells,Neuroectoderm
+E13.5:Hindbrain,21,E13.5,20,Hindbrain,Neuroectoderm
+E13.5:Roof plate,21,E13.5,21,Roof plate,Neuroectoderm
+E13.5:Anterior floor plate,21,E13.5,22,Anterior floor plate,Neuroectoderm
+E13.5:Posterior floor plate,21,E13.5,23,Posterior floor plate,Neuroectoderm
+E13.5:Spinal cord (dorsal),21,E13.5,25,Spinal cord (dorsal),Neuroectoderm
+E13.5:Spinal cord (ventral),21,E13.5,26,Spinal cord (ventral),Neuroectoderm
+E13.5:Otic epithelium,21,E13.5,32,Otic epithelium,Surface ectoderm
+E13.5:Olfactory epithelium,21,E13.5,33,Olfactory epithelium,Surface ectoderm
+E13.5:Branchial arch epithelium,21,E13.5,35,Branchial arch epithelium,Surface ectoderm
+E13.5:Fusing epithelium,21,E13.5,36,Fusing epithelium,Surface ectoderm
+E13.5:Epidermis,21,E13.5,38,Epidermis,Surface ectoderm
+E13.5:Pre-epidermal keratinocytes,21,E13.5,39,Pre-epidermal keratinocytes,Surface ectoderm
+E13.5:Foregut epithelium,21,E13.5,43,Foregut epithelium,Endoderm
+E13.5:Midgut/Hindgut epithelium,21,E13.5,44,Midgut/Hindgut epithelium,Endoderm
+E13.5:Lung epithelium,21,E13.5,45,Lung epithelium,Endoderm
+E13.5:Pancreatic epithelium,21,E13.5,46,Pancreatic epithelium,Endoderm
+E13.5:Hepatocytes,21,E13.5,48,Hepatocytes,Endoderm
+E13.5:Osteoblast progenitors A,21,E13.5,53,Osteoblast progenitors A,Mesoderm
+E13.5:Osteoblast progenitors B,21,E13.5,54,Osteoblast progenitors B,Mesoderm
+E13.5:Myocytes,21,E13.5,55,Myocytes,Mesoderm
+E13.5:Early chondrocytes,21,E13.5,57,Early chondrocytes,Mesoderm
+E13.5:Intermediate mesoderm,21,E13.5,63,Intermediate mesoderm,Mesoderm
+E13.5:Renal epithelium,21,E13.5,64,Renal epithelium,Mesoderm
+E13.5:Connective tissue progenitors,21,E13.5,67,Connective tissue progenitors,Mesoderm
+E13.5:Limb mesenchyme progenitors,21,E13.5,68,Limb mesenchyme progenitors,Mesoderm
+E13.5:Cardiomyocytes,21,E13.5,69,Cardiomyocytes,Mesoderm
+E13.5:Splanchnic mesoderm,21,E13.5,72,Splanchnic mesoderm,Mesoderm
+E13.5:Amniochorionic mesoderm A,21,E13.5,73,Amniochorionic mesoderm A,Mesoderm
+E13.5:Brain endothelium,21,E13.5,79,Brain endothelium,Mesoderm
+E13.5:Liver endothelium,21,E13.5,80,Liver endothelium,Mesoderm
+E13.5:Endothelium,21,E13.5,81,Endothelium,Mesoderm
+E13.5:White blood cells,21,E13.5,84,White blood cells,Mesoderm
+E13.5:Megakaryocytes,21,E13.5,85,Megakaryocytes,Mesoderm
+E13.5:Definitive erythroid cells,21,E13.5,87,Definitive erythroid cells,Mesoderm

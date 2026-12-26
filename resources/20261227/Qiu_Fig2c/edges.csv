@@ -1,0 +1,577 @@
+source,target,weight
+E3:Morula,E3.5:Inner cell mass,1.0
+E3.5:Inner cell mass,E4.5:Epiblast,1.0
+E4.5:Epiblast,E5.25:Epiblast,0.983673469387755
+E5.25:Epiblast,E5.5:Epiblast,0.881226053639847
+E5.5:Epiblast,E6.25:Epiblast,0.991379310344828
+E6.25:Epiblast,E6.5:Epiblast,0.996235546917929
+E6.5:Epiblast,E6.75:Epiblast,0.926054255126111
+E6.75:Epiblast,E7:Primitive streak and adjacent ectoderm,0.2446778966589
+E6.75:Epiblast,E7:Epiblast,0.975848073045588
+E7:Epiblast,E7.25:Epiblast,0.872239758563223
+E7.25:Epiblast,E7.5:Epiblast,0.977904799233516
+E7.5:Epiblast,E7.75:Rostral neuroectoderm,0.20483928165188
+E7.25:Epiblast,E7.5:Rostral neuroectoderm,0.528868873389421
+E7.5:Rostral neuroectoderm,E7.75:Surface ectoderm,0.274378047874842
+E7.5:Rostral neuroectoderm,E7.75:Caudal neuroectoderm,0.565303507766743
+E7.75:Caudal neuroectoderm,E8:Caudal neuroectoderm,0.811186423003728
+E8:Caudal neuroectoderm,E8.25:Caudal neuroectoderm,0.872595520421607
+E8:Caudal neuroectoderm,E8.25:Spinal cord,0.629103298213468
+E8.25:Spinal cord,E8.5a:Posterior floor plate,0.538244853737812
+E8.5a:Posterior floor plate,E8.5b:Posterior floor plate,0.576963377348162
+E8.5b:Posterior floor plate,E9.5:Posterior floor plate,0.568715080420327
+E9.5:Posterior floor plate,E10.5:Posterior floor plate,0.840445018078307
+E10.5:Posterior floor plate,E11.5:Posterior floor plate,0.788930660573654
+E11.5:Posterior floor plate,E12.5:Posterior floor plate,0.732244111143337
+E12.5:Posterior floor plate,E13.5:Posterior floor plate,0.922448857132307
+E8.25:Spinal cord,E8.5a:Spinal cord,0.891048211843609
+E8.5a:Spinal cord,E8.5b:Spinal cord,0.780686260090832
+E8.5b:Spinal cord,E9.5:Roof plate,0.474553429027113
+E9.5:Roof plate,E10.5:Roof plate,0.89930338326991
+E10.5:Roof plate,E11.5:Roof plate,0.848965808310194
+E11.5:Roof plate,E12.5:Roof plate,0.706779280619575
+E12.5:Roof plate,E13.5:Roof plate,0.904285725083712
+E8.5b:Spinal cord,E9.5:Spinal cord (dorsal),0.956438278207415
+E9.5:Spinal cord (dorsal),E10.5:Spinal cord (dorsal),0.856584645952586
+E10.5:Spinal cord (dorsal),E11.5:Spinal cord (dorsal),0.659632430247751
+E11.5:Spinal cord (dorsal),E12.5:Spinal cord (dorsal),0.757553512750855
+E12.5:Spinal cord (dorsal),E13.5:Neuron progenitor cells,0.252452006946389
+E12.5:Spinal cord (dorsal),E13.5:Spinal cord (dorsal),0.685552343694056
+E8.5b:Spinal cord,E9.5:Spinal cord (ventral),0.829268301762983
+E9.5:Spinal cord (ventral),E10.5:Spinal cord (ventral),0.780162311474276
+E10.5:Spinal cord (ventral),E11.5:Hindbrain,0.235702240552434
+E10.5:Spinal cord (ventral),E11.5:Spinal cord (ventral),0.699780661077063
+E11.5:Spinal cord (ventral),E12.5:Spinal cord (ventral),0.871318388307328
+E12.5:Spinal cord (ventral),E13.5:Spinal cord (ventral),0.764623537243361
+E7.75:Caudal neuroectoderm,E8:Spinal cord,0.896825396825397
+E8:Spinal cord,E8.25:Spinal cord,0.268448495225865
+E7.5:Rostral neuroectoderm,E7.75:Rostral neuroectoderm,0.680440077456053
+E7.75:Rostral neuroectoderm,E8:Rostral neuroectoderm,0.916750497194623
+E8:Rostral neuroectoderm,E8.25:Forebrain/midbrain,0.987645923234159
+E8.25:Forebrain/midbrain,E8.5a:Forebrain/midbrain,0.869312955406587
+E8.5a:Forebrain/midbrain,E8.5b:Forebrain/midbrain,0.875972948631263
+E8.5b:Forebrain/midbrain,E9.5:Neural crest (PNS neurons),0.287057659564677
+E8.5b:Forebrain/midbrain,E9.5:Di/telencephalon,0.985011192876239
+E9.5:Di/telencephalon,E10.5:Anterior floor plate,0.247782863064742
+E9.5:Di/telencephalon,E10.5:Inhibitory interneurons,0.337733894086036
+E9.5:Di/telencephalon,E10.5:Di/telencephalon,0.876721846869494
+E10.5:Di/telencephalon,E11.5:Anterior floor plate,0.259593312563553
+E10.5:Di/telencephalon,E11.5:Di/telencephalon,0.896796834599564
+E11.5:Di/telencephalon,E12.5:Mesencephalon/MHB,0.222259988732704
+E11.5:Di/telencephalon,E12.5:Roof plate,0.272047296308098
+E11.5:Di/telencephalon,E12.5:Di/telencephalon,0.877762496139207
+E12.5:Di/telencephalon,E13.5:Di/telencephalon,0.845810725984022
+E8.5b:Forebrain/midbrain,E9.5:Mesencephalon/MHB,0.898319267845046
+E9.5:Mesencephalon/MHB,E10.5:Mesencephalon/MHB,0.827404285081073
+E10.5:Mesencephalon/MHB,E11.5:Mesencephalon/MHB,0.661734642892907
+E11.5:Mesencephalon/MHB,E12.5:Hindbrain,0.210562705608372
+E11.5:Mesencephalon/MHB,E12.5:Mesencephalon/MHB,0.585699976097713
+E12.5:Mesencephalon/MHB,E13.5:Retinal neurons,0.204145134496618
+E12.5:Mesencephalon/MHB,E13.5:Mesencephalon/MHB,0.660591284010844
+E8.5b:Forebrain/midbrain,E9.5:Motor neurons,0.685811999218292
+E9.5:Motor neurons,E10.5:Motor neurons,0.991945220360025
+E10.5:Motor neurons,E11.5:Noradrenergic neurons,0.428082521140471
+E10.5:Motor neurons,E11.5:Motor neurons,0.976493856271967
+E11.5:Motor neurons,E12.5:Motor neurons,0.97500690989497
+E12.5:Motor neurons,E13.5:Motor neurons,0.918487772607626
+E9.5:Motor neurons,E10.5:Noradrenergic neurons,0.585567010309278
+E10.5:Noradrenergic neurons,E11.5:Noradrenergic neurons,0.517880794701987
+E11.5:Noradrenergic neurons,E12.5:Noradrenergic neurons,0.760339352064272
+E12.5:Noradrenergic neurons,E13.5:Noradrenergic neurons,0.578967867575462
+E8.5b:Forebrain/midbrain,E9.5:Neuron progenitor cells,0.608129993395027
+E9.5:Neuron progenitor cells,E10.5:Inhibitory interneurons,0.618187854642038
+E10.5:Inhibitory interneurons,E11.5:Inhibitory interneurons,0.695347478941949
+E11.5:Inhibitory interneurons,E12.5:Inhibitory interneurons,0.777900926438356
+E12.5:Inhibitory interneurons,E13.5:Inhibitory interneurons,0.730589518122872
+E9.5:Neuron progenitor cells,E10.5:Olfactory sensory neurons,0.494696665327441
+E10.5:Olfactory sensory neurons,E11.5:Olfactory sensory neurons,0.871151865147495
+E11.5:Olfactory sensory neurons,E12.5:Olfactory sensory neurons,0.965284178187404
+E12.5:Olfactory sensory neurons,E13.5:Olfactory sensory neurons,0.955290281248601
+E9.5:Neuron progenitor cells,E10.5:Di/mesencephalon excitatory neurons,0.988946580120893
+E10.5:Di/mesencephalon excitatory neurons,E11.5:Di/mesencephalon excitatory neurons,0.718351544059217
+E11.5:Di/mesencephalon excitatory neurons,E12.5:Di/mesencephalon excitatory neurons,0.631100563170318
+E12.5:Di/mesencephalon excitatory neurons,E13.5:Di/mesencephalon excitatory neurons,0.722146306299774
+E9.5:Neuron progenitor cells,E10.5:Di/mesencephalon inhibitory neurons,0.943967134631559
+E10.5:Di/mesencephalon inhibitory neurons,E11.5:Di/mesencephalon inhibitory neurons,0.610892217341185
+E11.5:Di/mesencephalon inhibitory neurons,E12.5:Di/mesencephalon inhibitory neurons,0.857934828718903
+E12.5:Di/mesencephalon inhibitory neurons,E13.5:Di/mesencephalon inhibitory neurons,0.677968756898248
+E9.5:Neuron progenitor cells,E10.5:Intermediate progenitor cells,0.819325795306536
+E10.5:Intermediate progenitor cells,E11.5:Intermediate progenitor cells,0.651302450779195
+E11.5:Intermediate progenitor cells,E12.5:Intermediate progenitor cells,0.929022113512704
+E12.5:Intermediate progenitor cells,E13.5:Intermediate progenitor cells,0.956737936094312
+E9.5:Neuron progenitor cells,E10.5:Neuron progenitor cells,0.712250428996025
+E10.5:Neuron progenitor cells,E11.5:Neuron progenitor cells,0.790495303914035
+E11.5:Neuron progenitor cells,E12.5:Neuron progenitor cells,0.704772270156135
+E12.5:Neuron progenitor cells,E13.5:Neuron progenitor cells,0.546434240225067
+E9.5:Neuron progenitor cells,E10.5:Spinal cord excitatory neurons,0.923650076548509
+E10.5:Spinal cord excitatory neurons,E11.5:Spinal cord excitatory neurons,0.666827058747256
+E11.5:Spinal cord excitatory neurons,E12.5:Di/mesencephalon excitatory neurons,0.238279486017593
+E11.5:Spinal cord excitatory neurons,E12.5:Spinal cord excitatory neurons,0.795834013943183
+E12.5:Spinal cord excitatory neurons,E13.5:Di/mesencephalon excitatory neurons,0.226409661497171
+E12.5:Spinal cord excitatory neurons,E13.5:Spinal cord excitatory neurons,0.788195617795869
+E9.5:Neuron progenitor cells,E10.5:Spinal cord inhibitory neurons,0.938496438055482
+E10.5:Spinal cord inhibitory neurons,E11.5:Spinal cord inhibitory neurons,0.783510296427246
+E11.5:Spinal cord inhibitory neurons,E12.5:Spinal cord inhibitory neurons,0.797119433036774
+E12.5:Spinal cord inhibitory neurons,E13.5:Spinal cord inhibitory neurons,0.775320966307292
+E8.5b:Forebrain/midbrain,E9.5:Retinal primordium,0.984389760496621
+E9.5:Retinal primordium,E10.5:Retinal primordium,0.822564526760928
+E10.5:Retinal primordium,E11.5:Retinal neurons,0.78996383421553
+E11.5:Retinal neurons,E12.5:Retinal neurons,0.46501693774216
+E12.5:Retinal neurons,E13.5:Retinal neurons,0.592035242290749
+E10.5:Retinal primordium,E11.5:Retinal pigment cells,0.952898550724638
+E11.5:Retinal pigment cells,E12.5:Retinal pigment cells,0.96551724137931
+E12.5:Retinal pigment cells,E13.5:Retinal pigment cells,0.848629130966952
+E8:Rostral neuroectoderm,E8.25:Hindbrain,0.750742060682989
+E8.25:Hindbrain,E8.5a:Posterior floor plate,0.406560846560847
+E8.25:Hindbrain,E8.5a:Anterior floor plate,0.947572815533981
+E8.5a:Anterior floor plate,E8.5b:Posterior floor plate,0.324392224409449
+E8.5a:Anterior floor plate,E8.5b:Anterior floor plate,0.781451875194241
+E8.5b:Anterior floor plate,E9.5:Posterior floor plate,0.268198396658463
+E8.5b:Anterior floor plate,E9.5:Anterior floor plate,0.92364308469075
+E9.5:Anterior floor plate,E10.5:Anterior floor plate,0.604740126902673
+E10.5:Anterior floor plate,E11.5:Anterior floor plate,0.647864248098303
+E11.5:Anterior floor plate,E12.5:Anterior floor plate,0.818857810572075
+E12.5:Anterior floor plate,E13.5:Anterior floor plate,0.580537518037518
+E8.25:Hindbrain,E8.5a:Hindbrain,0.812714955822718
+E8.5a:Hindbrain,E8.5b:Hindbrain,0.960947463247441
+E8.5b:Hindbrain,E9.5:Roof plate,0.406581325301205
+E8.5b:Hindbrain,E9.5:Hindbrain,0.800838391134058
+E9.5:Hindbrain,E10.5:Hindbrain,0.678006134039954
+E10.5:Hindbrain,E11.5:Hindbrain,0.576190032442367
+E11.5:Hindbrain,E12.5:Hindbrain,0.478373708885112
+E12.5:Hindbrain,E13.5:Hindbrain,0.371539476342126
+E8:Rostral neuroectoderm,E8.25:Neural crest,0.933665854022588
+E8.25:Neural crest,E8.5a:Neural crest,0.984937476731708
+E8.5a:Neural crest,E8.5b:Neural crest,0.956770885724321
+E8.5b:Neural crest,E9.5:Motor neurons,0.213044802625871
+E8.5b:Neural crest,E9.5:Osteoblast progenitors A,0.390433612440191
+E8.5b:Neural crest,E9.5:Osteoblast progenitors B,0.278578387718407
+E8.5b:Neural crest,E9.5:Neural crest (PNS neurons),0.61293062893537
+E9.5:Neural crest (PNS neurons),E10.5:Olfactory sensory neurons,0.344728485233407
+E9.5:Neural crest (PNS neurons),E10.5:Neural crest (PNS neurons),0.993843742269679
+E10.5:Neural crest (PNS neurons),E11.5:Neural crest (PNS neurons),0.973762899317309
+E11.5:Neural crest (PNS neurons),E12.5:Neural crest (PNS neurons),0.963470912321652
+E12.5:Neural crest (PNS neurons),E13.5:Neural crest (PNS neurons),0.825047689830299
+E8.5b:Neural crest,E9.5:Neural crest (PNS glia),0.975472161412819
+E9.5:Neural crest (PNS glia),E10.5:Neural crest (PNS glia),0.93687424937763
+E10.5:Neural crest (PNS glia),E11.5:Neural crest (PNS glia),0.977255501989694
+E11.5:Neural crest (PNS glia),E12.5:Neural crest (PNS glia),0.982866293034428
+E12.5:Neural crest (PNS glia),E13.5:Neural crest (PNS glia),0.976343426381157
+E8:Rostral neuroectoderm,E8.25:Rostral neuroectoderm,0.996774193548387
+E6.25:Epiblast,E6.5:Primitive streak and adjacent ectoderm,0.986587183308495
+E6.5:Primitive streak and adjacent ectoderm,E6.75:Nascent mesoderm,1.0
+E6.75:Nascent mesoderm,E7:Hematoendothelial progenitors,1.0
+E7:Hematoendothelial progenitors,E7.25:Blood progenitors,1.0
+E7.25:Blood progenitors,E7.5:Blood progenitors,0.719942363112392
+E7.5:Blood progenitors,E7.75:Blood progenitors,0.934480643114026
+E7.75:Blood progenitors,E8:Primitive erythroid cells,0.231145251396648
+E7.75:Blood progenitors,E8:Blood progenitors,0.95816359079517
+E8:Blood progenitors,E8.25:Blood progenitors,0.98796992481203
+E8.25:Blood progenitors,E8.5a:Blood progenitors,0.793845992005049
+E8.5a:Blood progenitors,E8.5b:Blood progenitors,0.628571428571429
+E8.5b:Blood progenitors,E9.5:Blood progenitors,0.939189189189189
+E9.5:Blood progenitors,E10.5:Definitive erythroid cells,0.580696495956873
+E10.5:Definitive erythroid cells,E11.5:Definitive erythroid cells,0.558347055765666
+E11.5:Definitive erythroid cells,E12.5:Definitive erythroid cells,0.725699171731226
+E12.5:Definitive erythroid cells,E13.5:Definitive erythroid cells,0.978699253306141
+E9.5:Blood progenitors,E10.5:Megakaryocytes,0.897857033522118
+E10.5:Megakaryocytes,E11.5:Megakaryocytes,0.939608743483044
+E11.5:Megakaryocytes,E12.5:Megakaryocytes,0.883737721433969
+E12.5:Megakaryocytes,E13.5:Megakaryocytes,0.935338345864662
+E9.5:Blood progenitors,E10.5:White blood cells,0.912142857142857
+E10.5:White blood cells,E11.5:White blood cells,0.839530970641286
+E11.5:White blood cells,E12.5:White blood cells,0.9011813353206
+E12.5:White blood cells,E13.5:White blood cells,0.963333305930324
+E7.5:Blood progenitors,E7.75:Primitive erythroid cells,1.0
+E7.75:Primitive erythroid cells,E8:Primitive erythroid cells,0.768854748603352
+E8:Primitive erythroid cells,E8.25:Primitive erythroid cells,0.838204940431389
+E8.25:Primitive erythroid cells,E8.5a:Primitive erythroid cells,0.965796404327987
+E8.5a:Primitive erythroid cells,E8.5b:Primitive erythroid cells,1.0
+E8.5b:Primitive erythroid cells,E9.5:Primitive erythroid cells,0.989838432087301
+E9.5:Primitive erythroid cells,E10.5:Definitive erythroid cells,0.28274923282713
+E9.5:Primitive erythroid cells,E10.5:Primitive erythroid cells,0.998555956223302
+E10.5:Primitive erythroid cells,E11.5:Definitive erythroid cells,0.364558918425296
+E10.5:Primitive erythroid cells,E11.5:Primitive erythroid cells,0.993338374830401
+E11.5:Primitive erythroid cells,E12.5:Definitive erythroid cells,0.250431997571631
+E7:Hematoendothelial progenitors,E7.25:Hematoendothelial progenitors,0.992399006996163
+E7.25:Hematoendothelial progenitors,E7.5:Blood progenitors,0.280057636887608
+E7.25:Hematoendothelial progenitors,E7.5:Hematoendothelial progenitors,0.866407758204633
+E7.5:Hematoendothelial progenitors,E7.75:Endothelium,1.0
+E7.75:Endothelium,E8:Endothelium,0.639700269420745
+E8:Endothelium,E8.25:Endothelium,0.563238004231793
+E8.25:Endothelium,E8.5a:Endothelium,0.814496879369243
+E8.5a:Endothelium,E8.5b:Blood progenitors,0.236363636363636
+E8.5a:Endothelium,E8.5b:Hematoendothelial progenitors,0.259361215529088
+E8.5a:Endothelium,E8.5b:Endothelium,0.788256913342984
+E8.5b:Endothelium,E9.5:Endothelium,0.723853852324382
+E9.5:Endothelium,E10.5:Endothelium,0.981915255701716
+E10.5:Endothelium,E11.5:Endothelium,0.972337705814813
+E11.5:Endothelium,E12.5:Endothelium,0.98690719108109
+E12.5:Endothelium,E13.5:Brain endothelium,0.986007512698131
+E12.5:Endothelium,E13.5:Endothelium,0.975492196433353
+E12.5:Endothelium,E13.5:Liver endothelium,0.986818081628155
+E7.5:Hematoendothelial progenitors,E7.75:Hematoendothelial progenitors,0.912716175977599
+E7.75:Hematoendothelial progenitors,E8:Endothelium,0.340599378003958
+E7.75:Hematoendothelial progenitors,E8:Hematoendothelial progenitors,0.869655598482475
+E8:Hematoendothelial progenitors,E8.25:Endothelium,0.318120805369128
+E8:Hematoendothelial progenitors,E8.25:Hematoendothelial progenitors,0.944780425178416
+E8.25:Hematoendothelial progenitors,E8.5a:Hematoendothelial progenitors,0.925038699690403
+E8.5a:Hematoendothelial progenitors,E8.5b:Hematoendothelial progenitors,0.705132580823059
+E6.75:Nascent mesoderm,E7:Mixed mesoderm,0.9710212650684
+E7:Mixed mesoderm,E7.25:Amniochorionic mesoderm,0.941319942611191
+E7.25:Amniochorionic mesoderm,E7.5:Amniochorionic mesoderm,0.680743987127371
+E7.5:Amniochorionic mesoderm,E7.75:Amniochorionic mesoderm,0.787064335614829
+E7.75:Amniochorionic mesoderm,E8:Amniochorionic mesoderm,0.97469387755102
+E8:Amniochorionic mesoderm,E8.25:Amniochorionic mesoderm A,0.885777777777778
+E8.25:Amniochorionic mesoderm A,E8.5a:Amniochorionic mesoderm A,0.985714285714286
+E8.5a:Amniochorionic mesoderm A,E8.5b:Amniochorionic mesoderm A,0.450319964289352
+E8.5b:Amniochorionic mesoderm A,E9.5:Amniochorionic mesoderm A,0.651872320539651
+E9.5:Amniochorionic mesoderm A,E10.5:Amniochorionic mesoderm A,0.705329736978019
+E10.5:Amniochorionic mesoderm A,E11.5:Amniochorionic mesoderm A,0.559932884205548
+E11.5:Amniochorionic mesoderm A,E12.5:Amniochorionic mesoderm A,0.654247850548893
+E12.5:Amniochorionic mesoderm A,E13.5:Amniochorionic mesoderm A,0.502356420355839
+E8:Amniochorionic mesoderm,E8.25:Amniochorionic mesoderm B,0.934551014734501
+E8.25:Amniochorionic mesoderm B,E8.5a:Amniochorionic mesoderm B,0.876579122340426
+E8.5a:Amniochorionic mesoderm B,E8.5b:Amniochorionic mesoderm A,0.230812741390783
+E8.5a:Amniochorionic mesoderm B,E8.5b:Amniochorionic mesoderm B,0.870616089845043
+E8.5b:Amniochorionic mesoderm B,E9.5:Amniochorionic mesoderm B,0.614616183452018
+E9.5:Amniochorionic mesoderm B,E10.5:Amniochorionic mesoderm B,0.706843774539015
+E10.5:Amniochorionic mesoderm B,E11.5:Amniochorionic mesoderm B,0.496755049296449
+E11.5:Amniochorionic mesoderm B,E12.5:Amniochorionic mesoderm B,0.202174057526862
+E7:Mixed mesoderm,E7.25:Mixed mesoderm,0.568448252413981
+E7.25:Mixed mesoderm,E7.5:Amniochorionic mesoderm,0.291122170711754
+E7.25:Mixed mesoderm,E7.5:Mixed mesoderm,0.31131221719457
+E7.25:Mixed mesoderm,E7.5:Splanchnic mesoderm,0.392349498327759
+E7.25:Mixed mesoderm,E7.5:Extraembryonic mesoderm,0.861797752808989
+E7.5:Extraembryonic mesoderm,E7.75:Allantois,0.908850250626566
+E7.75:Allantois,E8:Allantois,0.938372093023256
+E8:Allantois,E8.25:Allantois,0.874467930953287
+E8.25:Allantois,E8.5a:Allantois,0.987996247654784
+E8.5a:Allantois,E8.5b:Allantois,0.865800573394747
+E8.5b:Allantois,E9.5:Amniochorionic mesoderm B,0.239160052910053
+E7.5:Extraembryonic mesoderm,E7.75:Extraembryonic mesoderm,0.409254743353358
+E7.75:Extraembryonic mesoderm,E8:Extraembryonic mesoderm,0.825683386610104
+E8:Extraembryonic mesoderm,E8.25:Extraembryonic mesoderm,0.902076488015082
+E8.25:Extraembryonic mesoderm,E8.5a:Extraembryonic mesoderm,0.920449157130323
+E8.5a:Extraembryonic mesoderm,E8.5b:Extraembryonic mesoderm,0.908501827191448
+E8.5b:Extraembryonic mesoderm,E9.5:Extraembryonic mesoderm,0.509315529559214
+E6.75:Nascent mesoderm,E7:Nascent mesoderm,0.932586955548592
+E7:Nascent mesoderm,E7.25:Mixed mesoderm,0.238119783996073
+E7:Nascent mesoderm,E7.25:Nascent mesoderm,0.917629900900818
+E7.25:Nascent mesoderm,E7.5:Mixed mesoderm,0.675
+E7.5:Mixed mesoderm,E7.75:Extraembryonic mesoderm,0.35084958921712
+E7.25:Nascent mesoderm,E7.5:Splanchnic mesoderm,0.607650501672241
+E7.5:Splanchnic mesoderm,E7.75:Paraxial mesoderm A,0.222476158093295
+E7.5:Splanchnic mesoderm,E7.75:First heart field,0.9575
+E7.75:First heart field,E8:First heart field,0.964932432432432
+E8:First heart field,E8.25:First heart field,0.628352490421456
+E8.25:First heart field,E8.5a:First heart field,0.89512981879131
+E8.5a:First heart field,E8.5b:First heart field,0.889336035380425
+E8.5b:First heart field,E9.5:First heart field,0.81723591443776
+E9.5:First heart field,E10.5:Cardiomyocytes,0.719376692738956
+E10.5:Cardiomyocytes,E11.5:Cardiomyocytes,0.980444444444444
+E11.5:Cardiomyocytes,E12.5:Cardiomyocytes,0.834545454545455
+E12.5:Cardiomyocytes,E13.5:Cardiomyocytes,0.836129032258065
+E7.5:Splanchnic mesoderm,E7.75:Splanchnic mesoderm,0.890938416422287
+E7.75:Splanchnic mesoderm,E8:Splanchnic mesoderm,0.794444636203973
+E8:Splanchnic mesoderm,E8.25:First heart field,0.364341085271318
+E8:Splanchnic mesoderm,E8.25:Second heart field,0.79822608558842
+E8.25:Second heart field,E8.5a:Second heart field,0.87037037037037
+E8.5a:Second heart field,E8.5b:Second heart field,0.876690097152286
+E8.5b:Second heart field,E9.5:Second heart field,0.847618780972646
+E8:Splanchnic mesoderm,E8.25:Splanchnic mesoderm,0.91834622255723
+E8.25:Splanchnic mesoderm,E8.5a:Splanchnic mesoderm,0.773444555743613
+E8.5a:Splanchnic mesoderm,E8.5b:Somatic mesoderm,0.339851841114273
+E8.5a:Splanchnic mesoderm,E8.5b:Splanchnic mesoderm,0.843909581456298
+E8.5b:Splanchnic mesoderm,E9.5:Amniochorionic mesoderm A,0.289100739104665
+E8.5b:Splanchnic mesoderm,E9.5:Splanchnic mesoderm,0.81307090790006
+E9.5:Splanchnic mesoderm,E10.5:Amniochorionic mesoderm A,0.204334349169241
+E9.5:Splanchnic mesoderm,E10.5:Splanchnic mesoderm,0.605343376892671
+E10.5:Splanchnic mesoderm,E11.5:Amniochorionic mesoderm A,0.356221839752357
+E10.5:Splanchnic mesoderm,E11.5:Amniochorionic mesoderm B,0.393272171253823
+E10.5:Splanchnic mesoderm,E11.5:Connective tissue progenitors,0.232242626722502
+E10.5:Splanchnic mesoderm,E11.5:Somatic mesoderm,0.298630157373049
+E10.5:Splanchnic mesoderm,E11.5:Splanchnic mesoderm,0.741424235506753
+E11.5:Splanchnic mesoderm,E12.5:Amniochorionic mesoderm A,0.229926103206778
+E11.5:Splanchnic mesoderm,E12.5:Amniochorionic mesoderm B,0.655035120361156
+E11.5:Splanchnic mesoderm,E12.5:Splanchnic mesoderm,0.578541327267563
+E12.5:Splanchnic mesoderm,E13.5:Amniochorionic mesoderm A,0.343616228484937
+E12.5:Splanchnic mesoderm,E13.5:Splanchnic mesoderm,0.589088818089345
+E7.25:Nascent mesoderm,E7.5:Nascent mesoderm,0.909788027150328
+E7.5:Nascent mesoderm,E7.75:Extraembryonic mesoderm,0.222631808701557
+E7.5:Nascent mesoderm,E7.75:Paraxial mesoderm B,0.47666217888567
+E7.5:Nascent mesoderm,E7.75:Paraxial mesoderm C,0.691991561181435
+E7.75:Paraxial mesoderm C,E8:Paraxial mesoderm C,0.541871635610766
+E8:Paraxial mesoderm C,E8.25:Neuromesodermal progenitors,0.218018958212885
+E8:Paraxial mesoderm C,E8.25:Paraxial mesoderm C,0.743939393939394
+E7.5:Nascent mesoderm,E7.75:Intermediate mesoderm,0.90891973125884
+E7.75:Intermediate mesoderm,E8:Intermediate mesoderm,0.743614130434783
+E8:Intermediate mesoderm,E8.25:Intermediate mesoderm,0.61360607182525
+E8.25:Intermediate mesoderm,E8.5a:Intermediate mesoderm,0.615789473684211
+E8.5a:Intermediate mesoderm,E8.5b:Intermediate mesoderm,0.725957849348821
+E8.5b:Intermediate mesoderm,E9.5:Intermediate mesoderm,0.65012987363464
+E9.5:Intermediate mesoderm,E10.5:Intermediate mesoderm,0.476977567886659
+E10.5:Intermediate mesoderm,E11.5:Intermediate mesoderm,0.737857562999195
+E11.5:Intermediate mesoderm,E12.5:Intermediate mesoderm,0.888052680083157
+E12.5:Intermediate mesoderm,E13.5:Intermediate mesoderm,0.646379314980105
+E8.5b:Intermediate mesoderm,E9.5:Renal epithelium,0.757229965156794
+E9.5:Renal epithelium,E10.5:Renal epithelium,0.437798733456422
+E10.5:Renal epithelium,E11.5:Renal epithelium,0.690793650793651
+E11.5:Renal epithelium,E12.5:Renal epithelium,0.553472892147405
+E12.5:Renal epithelium,E13.5:Renal epithelium,0.347299845705469
+E7.5:Nascent mesoderm,E7.75:Nascent mesoderm,0.675382907880133
+E7.5:Nascent mesoderm,E7.75:Somatic mesoderm,0.921739130434783
+E7.75:Somatic mesoderm,E8:Somatic mesoderm,0.428403361344538
+E8:Somatic mesoderm,E8.25:Somatic mesoderm,0.549820143884892
+E8.25:Somatic mesoderm,E8.5a:Somatic mesoderm,0.702156862745098
+E8.5a:Somatic mesoderm,E8.5b:Somatic mesoderm,0.459687952014205
+E8.5b:Somatic mesoderm,E9.5:Extraembryonic mesoderm,0.236499198993973
+E8.5b:Somatic mesoderm,E9.5:Mesenchymal stromal cells,0.385997789127341
+E9.5:Mesenchymal stromal cells,E10.5:Mesenchymal stromal cells,0.48865662246097
+E10.5:Mesenchymal stromal cells,E11.5:Mesenchymal stromal cells,0.750891776638045
+E8.5b:Somatic mesoderm,E9.5:Limb mesenchyme progenitors,0.824813003068978
+E9.5:Limb mesenchyme progenitors,E10.5:Limb mesenchyme progenitors,0.708397016762696
+E10.5:Limb mesenchyme progenitors,E11.5:Somatic mesoderm,0.265281046970839
+E10.5:Limb mesenchyme progenitors,E11.5:Connective tissue progenitors,0.29425474029023
+E11.5:Connective tissue progenitors,E12.5:Connective tissue progenitors,0.494465213356623
+E12.5:Connective tissue progenitors,E13.5:Connective tissue progenitors,0.700275079007222
+E10.5:Limb mesenchyme progenitors,E11.5:Limb mesenchyme progenitors,0.639187998595533
+E11.5:Limb mesenchyme progenitors,E12.5:Limb mesenchyme progenitors,0.550817757073629
+E12.5:Limb mesenchyme progenitors,E13.5:Limb mesenchyme progenitors,0.436658349585466
+E8.5b:Somatic mesoderm,E9.5:Somatic mesoderm,0.732285527177472
+E9.5:Somatic mesoderm,E10.5:Somatic mesoderm,0.792512212716908
+E10.5:Somatic mesoderm,E11.5:Somatic mesoderm,0.268391376157547
+E7.25:Nascent mesoderm,E7.5:Paraxial mesoderm A,0.996013245033113
+E7.5:Paraxial mesoderm A,E7.75:Paraxial mesoderm A,0.688365561694291
+E7.75:Paraxial mesoderm A,E8:Paraxial mesoderm A,0.902788344149586
+E8:Paraxial mesoderm A,E8.25:Paraxial mesoderm A,0.9358674680597
+E8.25:Paraxial mesoderm A,E8.5a:Paraxial mesoderm A,0.944874422026061
+E8.5a:Paraxial mesoderm A,E8.5b:Paraxial mesoderm A,0.927156090971437
+E8.5b:Paraxial mesoderm A,E9.5:Mesenchymal stromal cells,0.328715642178911
+E8.5b:Paraxial mesoderm A,E9.5:Osteoblast progenitors A,0.514333656218293
+E9.5:Osteoblast progenitors A,E10.5:Osteoblast progenitors A,0.786673751976646
+E10.5:Osteoblast progenitors A,E11.5:Osteoblast progenitors A,0.596034908133525
+E11.5:Osteoblast progenitors A,E12.5:Osteoblast progenitors B,0.234102103245617
+E11.5:Osteoblast progenitors A,E12.5:Osteoblast progenitors A,0.410466052061971
+E12.5:Osteoblast progenitors A,E13.5:Osteoblast progenitors B,0.237855454081869
+E12.5:Osteoblast progenitors A,E13.5:Osteoblast progenitors A,0.412089296094334
+E8.5b:Paraxial mesoderm A,E9.5:Osteoblast progenitors B,0.486810540392101
+E9.5:Osteoblast progenitors B,E10.5:Osteoblast progenitors B,0.687789352508322
+E10.5:Osteoblast progenitors B,E11.5:Limb mesenchyme progenitors,0.211714441704556
+E10.5:Osteoblast progenitors B,E11.5:Osteoblast progenitors A,0.204455738628668
+E10.5:Osteoblast progenitors B,E11.5:Osteoblast progenitors B,0.546075818873763
+E11.5:Osteoblast progenitors B,E12.5:Osteoblast progenitors A,0.316968363952939
+E11.5:Osteoblast progenitors B,E12.5:Osteoblast progenitors B,0.482543733958235
+E12.5:Osteoblast progenitors B,E13.5:Osteoblast progenitors A,0.3233223019521
+E12.5:Osteoblast progenitors B,E13.5:Osteoblast progenitors B,0.542679849884801
+E8.5b:Paraxial mesoderm A,E9.5:Chondrocyte and osteoblast progenitors,0.978769473956834
+E9.5:Chondrocyte and osteoblast progenitors,E10.5:Chondrocyte and osteoblast progenitors,0.862424442867547
+E10.5:Chondrocyte and osteoblast progenitors,E11.5:Early chondrocytes,0.223369800157074
+E10.5:Chondrocyte and osteoblast progenitors,E11.5:Chondrocyte and osteoblast progenitors,0.473593557313913
+E11.5:Chondrocyte and osteoblast progenitors,E12.5:Chondrocyte and osteoblast progenitors,0.41513462312119
+E9.5:Chondrocyte and osteoblast progenitors,E10.5:Early chondrocytes,0.938651008078566
+E10.5:Early chondrocytes,E11.5:Early chondrocytes,0.675135637661676
+E11.5:Early chondrocytes,E12.5:Early chondrocytes,0.703155637254902
+E12.5:Early chondrocytes,E13.5:Early chondrocytes,0.832635095813917
+E8.5b:Paraxial mesoderm A,E9.5:Skeletal muscle progenitors,0.904101728161977
+E9.5:Skeletal muscle progenitors,E10.5:Myocytes,0.836423532303066
+E10.5:Myocytes,E11.5:Myocytes,0.836388362603973
+E11.5:Myocytes,E12.5:Myocytes,0.969269422701419
+E12.5:Myocytes,E13.5:Myocytes,0.974270127903861
+E9.5:Skeletal muscle progenitors,E10.5:Skeletal muscle progenitors,0.846815143593647
+E10.5:Skeletal muscle progenitors,E11.5:Skeletal muscle progenitors,0.766916859873025
+E7.25:Nascent mesoderm,E7.5:Paraxial mesoderm B,1.0
+E7.5:Paraxial mesoderm B,E7.75:Paraxial mesoderm B,0.516137432795699
+E7.75:Paraxial mesoderm B,E8:Paraxial mesoderm B,0.845308183701657
+E8:Paraxial mesoderm B,E8.25:Paraxial mesoderm B,0.91826337575835
+E8.25:Paraxial mesoderm B,E8.5a:Paraxial mesoderm B,0.905084451347237
+E8.5a:Paraxial mesoderm B,E8.5b:Paraxial mesoderm B,0.910528148432045
+E8.5b:Paraxial mesoderm B,E9.5:Paraxial mesoderm B,0.725561215497318
+E6.5:Primitive streak and adjacent ectoderm,E6.75:Primitive streak and adjacent ectoderm,0.859136212624585
+E6.75:Primitive streak and adjacent ectoderm,E7:Primitive streak and adjacent ectoderm,0.745665325381761
+E7:Primitive streak and adjacent ectoderm,E7.25:Primitive streak and adjacent ectoderm,0.882915975325402
+E7.25:Primitive streak and adjacent ectoderm,E7.5:Rostral neuroectoderm,0.468356989484535
+E7.25:Primitive streak and adjacent ectoderm,E7.5:Caudal lateral epiblast,0.859032006245121
+E7.5:Caudal lateral epiblast,E7.75:Paraxial mesoderm C,0.272176684881603
+E7.5:Caudal lateral epiblast,E7.75:Caudal lateral epiblast,0.603823051948052
+E7.75:Caudal lateral epiblast,E8:Paraxial mesoderm C,0.380654072357868
+E7.75:Caudal lateral epiblast,E8:Caudal lateral epiblast,0.693190869107824
+E8:Caudal lateral epiblast,E8.25:Caudal lateral epiblast,0.810086122189469
+E8:Caudal lateral epiblast,E8.25:Neuromesodermal progenitors,0.774507815718995
+E8.25:Neuromesodermal progenitors,E8.5a:Neuromesodermal progenitors,0.744249037227214
+E8.5a:Neuromesodermal progenitors,E8.5b:Neuromesodermal progenitors,0.950875413633423
+E8.5b:Neuromesodermal progenitors,E9.5:Neuromesodermal progenitors,0.904595114745709
+E7.25:Primitive streak and adjacent ectoderm,E7.5:Caudal neuroectoderm,0.967242921013413
+E7.5:Caudal neuroectoderm,E7.75:Caudal neuroectoderm,0.329593201668109
+E7.25:Primitive streak and adjacent ectoderm,E7.5:Primitive streak and adjacent ectoderm,0.782304981839866
+E7.25:Primitive streak and adjacent ectoderm,E7.5:Surface ectoderm,0.944105970377157
+E7.5:Surface ectoderm,E7.75:Surface ectoderm,0.607045306869868
+E7.75:Surface ectoderm,E8:Surface ectoderm,0.882395841568503
+E8:Surface ectoderm,E8.25:Surface ectoderm,0.817610391920418
+E8.25:Surface ectoderm,E8.5a:Fusing epithelium,0.993406593406593
+E8.5a:Fusing epithelium,E8.5b:Fusing epithelium,0.863343188705743
+E8.5b:Fusing epithelium,E9.5:Fusing epithelium,0.920610687022901
+E9.5:Fusing epithelium,E10.5:Fusing epithelium,0.762341382314942
+E10.5:Fusing epithelium,E11.5:Fusing epithelium,0.656920036485254
+E11.5:Fusing epithelium,E12.5:Fusing epithelium,0.585478389682816
+E12.5:Fusing epithelium,E13.5:Fusing epithelium,0.526315789473684
+E8.25:Surface ectoderm,E8.5a:Placodal area,0.923255813953488
+E8.5a:Placodal area,E8.5b:Placodal area,0.906375953684867
+E8.5b:Placodal area,E9.5:Pre-epidermal keratinocytes,0.205735765042671
+E8.5b:Placodal area,E9.5:Primordial germ cells,0.338461538461538
+E8.5b:Placodal area,E9.5:Branchial arch epithelium,0.491857918313423
+E9.5:Branchial arch epithelium,E10.5:Renal epithelium,0.202528980679547
+E9.5:Branchial arch epithelium,E10.5:Branchial arch epithelium,0.381659179065138
+E10.5:Branchial arch epithelium,E11.5:Midgut/Hindgut epithelium,0.204376388569677
+E10.5:Branchial arch epithelium,E11.5:Branchial arch epithelium,0.57508402734837
+E11.5:Branchial arch epithelium,E12.5:Apical ectodermal ridge,0.278526220614828
+E11.5:Branchial arch epithelium,E12.5:Lung epithelium,0.242399740295654
+E11.5:Branchial arch epithelium,E12.5:Branchial arch epithelium,0.386323760904261
+E12.5:Branchial arch epithelium,E13.5:Lung epithelium,0.215274682132315
+E12.5:Branchial arch epithelium,E13.5:Branchial arch epithelium,0.404844562954606
+E8.5b:Placodal area,E9.5:Olfactory epithelium,0.978064528064528
+E9.5:Olfactory epithelium,E10.5:Olfactory epithelium,0.472195253505933
+E10.5:Olfactory epithelium,E11.5:Olfactory epithelium,0.573110863922877
+E11.5:Olfactory epithelium,E12.5:Olfactory epithelium,0.674757240873619
+E12.5:Olfactory epithelium,E13.5:Otic epithelium,0.22366879576258
+E12.5:Olfactory epithelium,E13.5:Olfactory epithelium,0.585820657653985
+E8.5b:Placodal area,E9.5:Otic epithelium,0.978655258506005
+E9.5:Otic epithelium,E10.5:Otic epithelium,0.818581134099748
+E10.5:Otic epithelium,E11.5:Otic epithelium,0.746974246097356
+E11.5:Otic epithelium,E12.5:Otic epithelium,0.636942675159236
+E12.5:Otic epithelium,E13.5:Otic epithelium,0.335104421719718
+E8.5b:Placodal area,E9.5:Placodal area,0.893137228516834
+E9.5:Placodal area,E10.5:Branchial arch epithelium,0.252998956258345
+E9.5:Placodal area,E10.5:Olfactory epithelium,0.295026300951962
+E8.25:Surface ectoderm,E8.5a:Pre-epidermal keratinocytes,0.98067816091954
+E8.5a:Pre-epidermal keratinocytes,E8.5b:Pre-epidermal keratinocytes,0.789231717266399
+E8.5b:Pre-epidermal keratinocytes,E9.5:Pre-epidermal keratinocytes,0.757471016743346
+E9.5:Pre-epidermal keratinocytes,E10.5:Apical ectodermal ridge,0.253103448275862
+E9.5:Pre-epidermal keratinocytes,E10.5:Branchial arch epithelium,0.226739613618455
+E9.5:Pre-epidermal keratinocytes,E10.5:Pre-epidermal keratinocytes,0.806780023127103
+E10.5:Pre-epidermal keratinocytes,E11.5:Apical ectodermal ridge,0.243438738104936
+E10.5:Pre-epidermal keratinocytes,E11.5:Branchial arch epithelium,0.265544931602044
+E10.5:Pre-epidermal keratinocytes,E11.5:Fusing epithelium,0.248399897593446
+E10.5:Pre-epidermal keratinocytes,E11.5:Epidermis,0.875829339613214
+E11.5:Epidermis,E12.5:Epidermis,0.804835993912508
+E12.5:Epidermis,E13.5:Fusing epithelium,0.261728395061728
+E12.5:Epidermis,E13.5:Epidermis,0.721317860392357
+E10.5:Pre-epidermal keratinocytes,E11.5:Pre-epidermal keratinocytes,0.882511065049812
+E11.5:Pre-epidermal keratinocytes,E12.5:Branchial arch epithelium,0.239246414373626
+E11.5:Pre-epidermal keratinocytes,E12.5:Apical ectodermal ridge,0.430068493150685
+E11.5:Pre-epidermal keratinocytes,E12.5:Pre-epidermal keratinocytes,0.874911299303676
+E12.5:Pre-epidermal keratinocytes,E13.5:Branchial arch epithelium,0.201505066257765
+E12.5:Pre-epidermal keratinocytes,E13.5:Pre-epidermal keratinocytes,0.8226839496685
+E8.5b:Pre-epidermal keratinocytes,E9.5:Apical ectodermal ridge,0.977693873448259
+E9.5:Apical ectodermal ridge,E10.5:Apical ectodermal ridge,0.599300699300699
+E10.5:Apical ectodermal ridge,E11.5:Apical ectodermal ridge,0.616956719128329
+E11.5:Apical ectodermal ridge,E12.5:Apical ectodermal ridge,0.225641025641026
+E6.75:Primitive streak and adjacent ectoderm,E7:Anterior primitive streak,0.9276864069649
+E7:Anterior primitive streak,E7.25:Anterior primitive streak,0.804981389578164
+E7.25:Anterior primitive streak,E7.5:Definitive endoderm,0.295255411255411
+E7.25:Anterior primitive streak,E7.5:Gut,0.209677419354839
+E7.25:Anterior primitive streak,E7.5:Anterior primitive streak,0.848074074074074
+E7:Anterior primitive streak,E7.25:Definitive endoderm,0.985221674876847
+E7.25:Definitive endoderm,E7.5:Definitive endoderm,0.52445243804956
+E7.5:Definitive endoderm,E7.75:Notochord,0.283720930232558
+E7.5:Definitive endoderm,E7.75:Definitive endoderm,0.724037037037037
+E7.75:Definitive endoderm,E8:Definitive endoderm,0.903448275862069
+E8:Definitive endoderm,E8.25:Definitive endoderm,0.904761904761905
+E8.25:Definitive endoderm,E8.5a:Definitive endoderm,0.283333333333333
+E7.5:Definitive endoderm,E7.75:Gut,0.636711434925094
+E7.75:Gut,E8:Gut,0.784112421727101
+E8:Gut,E8.25:Gut,0.829080338266385
+E8.25:Gut,E8.5a:Gut,0.967421370761193
+E8.5a:Gut,E8.5b:Gut,0.862636632394108
+E8.5b:Gut,E9.5:Branchial arch epithelium,0.455154249038782
+E8.5b:Gut,E9.5:Gut and lung epithelium,0.907594259798281
+E9.5:Gut and lung epithelium,E10.5:Renal epithelium,0.209394308039121
+E9.5:Gut and lung epithelium,E10.5:Gut and lung epithelium,0.772576317788626
+E10.5:Gut and lung epithelium,E11.5:Midgut/Hindgut epithelium,0.691827919194909
+E11.5:Midgut/Hindgut epithelium,E12.5:Foregut epithelium,0.270119566432004
+E11.5:Midgut/Hindgut epithelium,E12.5:Pancreatic epithelium,0.271698113207547
+E11.5:Midgut/Hindgut epithelium,E12.5:Midgut/Hindgut epithelium,0.4878046458492
+E12.5:Midgut/Hindgut epithelium,E13.5:Foregut epithelium,0.260176991150442
+E12.5:Midgut/Hindgut epithelium,E13.5:Midgut/Hindgut epithelium,0.682214369846879
+E10.5:Gut and lung epithelium,E11.5:Foregut epithelium,0.840708915145005
+E11.5:Foregut epithelium,E12.5:Foregut epithelium,0.37125374251497
+E12.5:Foregut epithelium,E13.5:Pancreatic epithelium,0.233136094674556
+E12.5:Foregut epithelium,E13.5:Foregut epithelium,0.359571396846547
+E10.5:Gut and lung epithelium,E11.5:Lung epithelium,0.656696439377436
+E11.5:Lung epithelium,E12.5:Lung epithelium,0.317589150572138
+E12.5:Lung epithelium,E13.5:Lung epithelium,0.474221099579276
+E10.5:Gut and lung epithelium,E11.5:Pancreatic epithelium,0.811320754716981
+E11.5:Pancreatic epithelium,E12.5:Pancreatic epithelium,0.336586062452399
+E12.5:Pancreatic epithelium,E13.5:Pancreatic epithelium,0.285714285714286
+E8.5b:Gut,E9.5:Hepatocytes,0.886121248986212
+E9.5:Hepatocytes,E10.5:Hepatocytes,0.929991859037159
+E10.5:Hepatocytes,E11.5:Hepatocytes,0.985390292795951
+E11.5:Hepatocytes,E12.5:Hepatocytes,0.968413465172242
+E12.5:Hepatocytes,E13.5:Hepatocytes,0.989804721972274
+E7.25:Definitive endoderm,E7.5:Gut,0.780798771121352
+E7.5:Gut,E7.75:Gut,0.219809595681073
+E7:Anterior primitive streak,E7.25:Notochord,0.972549019607843
+E7.25:Notochord,E7.5:Notochord,0.933333333333333
+E7.5:Notochord,E7.75:Notochord,0.676044197616568
+E7.75:Notochord,E8:Notochord,0.964373932466167
+E8:Notochord,E8.25:Notochord,0.768627450980392
+E8.25:Notochord,E8.5a:Definitive endoderm,0.663636363636364
+E8.5a:Definitive endoderm,E8.5b:Definitive endoderm,0.806876790830946
+E8.25:Notochord,E8.5a:Notochord,0.948644688644689
+E8.5a:Notochord,E8.5b:Notochord,0.857407685540799
+E6.75:Primitive streak and adjacent ectoderm,E7:Primordial germ cells,0.922352941176471
+E7:Primordial germ cells,E7.25:Primordial germ cells,1.0
+E7.25:Primordial germ cells,E7.5:Primordial germ cells,0.982608695652174
+E7.5:Primordial germ cells,E7.75:Primordial germ cells,0.97
+E7.75:Primordial germ cells,E8:Primordial germ cells,0.897674418604651
+E8:Primordial germ cells,E8.25:Primordial germ cells,1.0
+E8.25:Primordial germ cells,E8.5a:Primordial germ cells,0.933333333333333
+E8.5a:Primordial germ cells,E8.5b:Primordial germ cells,0.70750469043152
+E8.5b:Primordial germ cells,E9.5:Primordial germ cells,0.4
+E3.5:Inner cell mass,E4.5:Hypoblast,1.0
+E4.5:Hypoblast,E5.25:Parietal endoderm,0.930434782608696
+E5.25:Parietal endoderm,E5.5:Parietal endoderm,0.976470588235294
+E5.5:Parietal endoderm,E6.25:Parietal endoderm,1.0
+E6.25:Parietal endoderm,E6.5:Parietal endoderm,0.916666666666667
+E6.5:Parietal endoderm,E6.75:Parietal endoderm,1.0
+E6.75:Parietal endoderm,E7:Parietal endoderm,1.0
+E7:Parietal endoderm,E7.25:Parietal endoderm,1.0
+E7.25:Parietal endoderm,E7.5:Parietal endoderm,0.971428571428571
+E7.5:Parietal endoderm,E7.75:Parietal endoderm,1.0
+E7.75:Parietal endoderm,E8:Parietal endoderm,0.780952380952381
+E4.5:Hypoblast,E5.25:Visceral endoderm,1.0
+E5.25:Visceral endoderm,E5.5:Embryonic visceral endoderm,0.925
+E5.5:Embryonic visceral endoderm,E6.25:Embryonic visceral endoderm,0.888888888888889
+E6.25:Embryonic visceral endoderm,E6.5:Embryonic visceral endoderm,0.931561053240741
+E6.5:Embryonic visceral endoderm,E6.75:Embryonic visceral endoderm,0.920481927710843
+E6.75:Embryonic visceral endoderm,E7:Embryonic visceral endoderm,0.971929824561404
+E7:Embryonic visceral endoderm,E7.25:Embryonic visceral endoderm,0.942105263157895
+E7.25:Embryonic visceral endoderm,E7.5:Embryonic visceral endoderm,0.971267543024068
+E7.5:Embryonic visceral endoderm,E7.75:Embryonic visceral endoderm,0.993548387096774
+E7.75:Embryonic visceral endoderm,E8:Embryonic visceral endoderm,0.763265306122449
+E5.25:Visceral endoderm,E5.5:Extraembryonic visceral endoderm,0.865116279069767
+E5.5:Extraembryonic visceral endoderm,E6.25:Extraembryonic visceral endoderm,0.829128787878788
+E6.25:Extraembryonic visceral endoderm,E6.5:Extraembryonic visceral endoderm,0.777827737809752
+E6.5:Extraembryonic visceral endoderm,E6.75:Extraembryonic visceral endoderm,0.952713305001635
+E6.75:Extraembryonic visceral endoderm,E7:Extraembryonic visceral endoderm,0.970919302618042
+E7:Extraembryonic visceral endoderm,E7.25:Extraembryonic visceral endoderm,0.983893874267903
+E7.25:Extraembryonic visceral endoderm,E7.5:Extraembryonic visceral endoderm,0.986044728206592
+E7.5:Extraembryonic visceral endoderm,E7.75:Extraembryonic visceral endoderm,0.990289448172341
+E7.75:Extraembryonic visceral endoderm,E8:Extraembryonic visceral endoderm,1.0
+E8:Extraembryonic visceral endoderm,E8.25:Extraembryonic visceral endoderm,0.997546012269939
+E8.25:Extraembryonic visceral endoderm,E8.5a:Extraembryonic visceral endoderm,0.999095022624434
+E8.5a:Extraembryonic visceral endoderm,E8.5b:Extraembryonic visceral endoderm,0.990470892216832
+E8.5b:Extraembryonic visceral endoderm,E9.5:Extraembryonic visceral endoderm,0.964421208475988
+E3:Morula,E3.5:Trophectoderm,1.0
+E3.5:Trophectoderm,E4.5:Trophectoderm,1.0
+E4.5:Trophectoderm,E5.25:Extraembryonic ectoderm,1.0
+E5.25:Extraembryonic ectoderm,E5.5:Extraembryonic ectoderm,0.975974025974026
+E5.5:Extraembryonic ectoderm,E6.25:Extraembryonic ectoderm,0.930769230769231
+E6.25:Extraembryonic ectoderm,E6.5:Extraembryonic ectoderm,0.981514346964314
+E6.5:Extraembryonic ectoderm,E6.75:Extraembryonic ectoderm,0.99297124600639
+E6.75:Extraembryonic ectoderm,E7:Extraembryonic ectoderm,1.0
+E7:Extraembryonic ectoderm,E7.25:Extraembryonic ectoderm,0.998026565180671
+E7.25:Extraembryonic ectoderm,E7.5:Extraembryonic ectoderm,1.0
+E7.5:Extraembryonic ectoderm,E7.75:Extraembryonic ectoderm,1.0
+E7.75:Extraembryonic ectoderm,E8:Extraembryonic ectoderm,1.0
+E8:Extraembryonic ectoderm,E8.25:Extraembryonic ectoderm,0.999152542372881

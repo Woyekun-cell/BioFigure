@@ -1,0 +1,51 @@
+subclass,name,full_name,colour
+22222,L6 and thalamus,Cortical layer 6 and thalamic,#AF3C61
+22221,"Cerebellar
+granule cells",Cerebellar glutamatergic neurons,#DA6981
+22212,"L6 and
+cerebellar Y",Cortical layer 6 and cerebellar Y,#E690A2
+22211,"Retrosplenial,
+cortex, cerebellum","Retrosplenial, cortical, cerebellar",#BA456A
+22122,"Striatum,
+hypothal., HPF II","Striatum, hypothalamus and hippocampus #2",#E15B4A
+22121,"Striatum,
+hypothal., HPF I","Striatum, hypothalamus and hippocampus",#F17C58
+22112,"L6 and
+dentate gyrus","Cortical layer 6, dentate gyrus",#C74736
+22111,Cortical L5,Cortical layer 5,#ED8969
+21222,Cortical L1–3,Cortical layers 1 and 2-3,#F1A14F
+21221,Piriform cortex,Piriform cortex,#E48330
+21212,Cortical L2–4,Cortical layers 2-3 and 4,#F6BD66
+21211,Purkinje cells,GABA-ergic Purkinje cells of the cerebellum,#CD6E28
+21120,"Subcortical plate,
+HPF, hypothal.","Subcortical plate, hippocampus and hypothalamus",#F2C44C
+21112,Cortical L4,Cortical layer 4,#DB9E25
+21111,"Pallidum and
+projections",Pallidum and projections,#C48010
+12222,"Neuron-rich
+lateral WM II",Neuron-rich lateral white matter #2,#319A95
+12221,"Neuron-rich
+lateral WM I",Neuron-rich lateral white matter,#74C5B7
+12212,"Thalamic mixed
+GM and WM II",Thalamic mixed gray and white matter #2,#247E82
+12211,"Thalamic mixed
+GM and WM I",Thalamic mixed gray and white matter,#48B6A8
+12122,"GM and WM
+boundary",White and gray matter boundary,#56A9AF
+12121,"Thalamus and
+midbrain",Thalamic and midbrain regions,#2B858C
+12112,Ventricular lining,Ventricular linings,#73BBB5
+12111,"Choroid plexus
+and ventricles",Choroid plexus and ventricles,#275F79
+11222,Mixed WM,Mixed white matter,#649FC4
+11221,"Midbrain and
+hindbrain WM",Mid/hindbrain white matter,#3878A6
+11212,"Thalamus, mid-
+and hindbrain WM",Thalamic and mid/hindbrain white matter,#7FB9DC
+11211,Boundary WM,Boundary white matter,#3B688F
+11122,Ventral WM,Ventral white matter,#354578
+11121,"Callosal and
+cerebellar WM",Callosal and cerebellar white matter,#55679C
+11112,Core callosal WM,Core callosal white matter,#23375B
+11111,"Mixed and
+hindbrain WM",Mixed and hindbrain white matter,#466298
