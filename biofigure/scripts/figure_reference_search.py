@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from functools import lru_cache
 from pathlib import PurePosixPath
 
 from figure_library_categories import classify_card
@@ -22,6 +23,7 @@ TYPE_ALIASES = {
     'scatter': ('scatter', '散点'),
     'volcano': ('volcano', '火山'), 'ridge': ('ridge', 'ridgeline', '山脊', '岭线'),
     'sankey': ('sankey', 'alluvial', '桑基', '河流图'),
+    'venn': ('venn', '韦恩', '维恩'),
     'circular': ('circular', 'circos', '环状', '环形'),
     'chord': ('chord', '弦图'), 'network': ('network', '网络'),
     'tree': ('phylogeny', 'phylogenetic', '系统发育'),
@@ -52,7 +54,7 @@ SEMANTIC_KEYS = {
     'packages', 'r_packages', 'core_packages', 'key_functions', 'r_functions',
     'functions', 'plot_packages', 'figure_locator', 'published_reference',
     'advantage_tags', 'layout_tags', 'label', 'id', 'case_id', 'reference',
-    'scientific_mapping', 'panel_mapping', 'layout',
+    'scientific_mapping', 'panel_mapping', 'layout', 'reproduction_scope',
 }
 STRUCTURE_KEYS = {
     'title', 'name', 'chart_selection', 'category', 'family', 'figure_family', 'figure_families', 'method_family', 'method_families',
@@ -70,22 +72,25 @@ STOP_WORDS = {
     'group', 'grouped', 'data', 'with', 'and', 'the', 'for', 'of', 'a', 'in', 'by',
     'from', 'current', 'test', 'unknown', '我要', '一个', '当前', '数据', '请用',
     '请画', '绘制', '作图', '做个', '做一', '图形', '不存在', '存在', '多少',
-    '做一个', '我要画', '基因', '样本', '分组', '比较', '能够', '进行',
+    '做一个', '我要画', '基因', '样本', '分组', '比较', '能够', '进行', '的图',
 }
+CHINESE_STOP_WORDS = sorted((w for w in STOP_WORDS if not w.isascii()), key=len, reverse=True)
 IMAGE_SUFFIXES = {'.png', '.jpg', '.jpeg', '.webp', '.avif', '.svg', '.pdf'}
 CODE_SUFFIXES = {'.r', '.py', '.rmd', '.ipynb', '.sh', '.jl', '.m'}
 
 
-def _has(text, alias):
-    alias = alias.casefold()
-    if re.search(r'[\u4e00-\u9fff]', alias):
-        return alias in text
-    return bool(re.search(r'(?<![a-z0-9])' + re.escape(alias) + r'(?![a-z0-9])', text))
+@lru_cache(maxsize=64)
+def _alias_pattern(words):
+    # Match Chinese compounds directly but keep Latin terms (e.g. PCA) whole.
+    return re.compile('|'.join(
+        r'(?<![a-z0-9])' + re.escape(word) + r'(?![a-z0-9])'
+        if word.isascii() else re.escape(word) for word in words))
 
 
 def _tags(text, aliases):
     text = text.casefold()
-    return {tag for tag, words in aliases.items() if any(_has(text, x) for x in words)}
+    return {tag for tag, words in aliases.items()
+            if any(word in text for word in words) and _alias_pattern(words).search(text)}
 
 
 def _values(value):
@@ -202,7 +207,7 @@ def _assets(entry):
     return images, codes, warnings
 
 
-def build_catalog(full_index):
+def build_catalog(full_index, *, classify_all=True):
     """Compile one compact card per persisted ID without reading any other file."""
     cards = []
     for entry in full_index['entries']:
@@ -268,26 +273,29 @@ def build_catalog(full_index):
                       'archive_status': detail.get('status'), 'archive_note': detail.get('note'),
                       'collection_overview': bool(detail.get('plot_recipes') or detail.get('figures')),
                       'validation_status': 'NOT_VERIFIED'}
-        card.update(classify_card(card, entry))
-        card['warnings'] = list(dict.fromkeys(card.get('classification_warnings', []) + card['warnings']))
+        # Gallery ranking only needs the generic category as a fallback for
+        # cards without a geometry tag. Full indexes and --type always classify.
+        if classify_all or not types:
+            card.update(classify_card(card, entry))
+            card['warnings'] = list(dict.fromkeys(card.get('classification_warnings', []) + card['warnings']))
         cards.append(card)
     return {'schema_version': 1, 'coverage': full_index.get('coverage', {}), 'cards': cards,
             'boundary': 'Retrieval candidates only; current bytes, source pairing, runtime and new-input rendering are not verified.'}
 
 
+@lru_cache(maxsize=2048)
 def _tokens(text):
     text = text.casefold()
     english = re.findall(r'[a-z0-9]+(?:[_.+][a-z0-9]+)*', text)
     chinese = re.findall(r'[\u4e00-\u9fff]{2,}', text)
     tokens = set(english)
     for phrase in chinese:
-        for stop in sorted(STOP_WORDS, key=len, reverse=True):
-            if re.search(r'[\u4e00-\u9fff]', stop):
-                phrase = phrase.replace(stop, ' ')
+        for stop in CHINESE_STOP_WORDS:
+            phrase = phrase.replace(stop, ' ')
         for part in phrase.split():
             tokens.add(part)
             tokens.update(part[i:i+n] for n in (2, 3, 4) for i in range(len(part)-n+1))
-    return tokens - STOP_WORDS
+    return frozenset(tokens - STOP_WORDS)
 
 
 def rank_catalog(catalog, query, limit=3, case_id=None):
@@ -311,17 +319,22 @@ def rank_catalog(catalog, query, limit=3, case_id=None):
     tokens |= species
     alias_tokens = _tokens(' '.join(word for tag in wanted_types for word in TYPE_ALIASES[tag])
                            + ' ' + ' '.join(word for tag in wanted_domains for word in DOMAIN_ALIASES[tag]))
+    exact_words = {token for token in tokens - alias_tokens if token.isascii()}
     if not tokens and not wanted_types and not wanted_domains:
         return []
     ranked = []
+    layout_candidates = []
     for card in cards:
         types, domains = set(card['type_tags']), set(card['domain'])
         if wanted_types and not wanted_types.issubset(types):
             continue
-        if wanted_domains & {'correlation', 'expression', 'enrichment'}:
-            specific = wanted_domains & {'correlation', 'expression', 'enrichment'}
-            if not specific & domains:
-                continue
+        specific = wanted_domains & {'correlation', 'expression', 'enrichment'}
+        # An unlabelled volcano layout is useful for differential expression,
+        # but cannot establish a data match or replace an exact domain hit.
+        layout_only = (wanted_types == {'volcano'} and specific == {'expression'}
+                       and not domains & {'correlation', 'expression', 'enrichment'})
+        if specific and not specific & domains and not layout_only:
+            continue
         if ('upper-triangle' in wanted_types and 'lower-triangle' in types and 'upper-triangle' not in types
                 or 'lower-triangle' in wanted_types and 'upper-triangle' in types and 'lower-triangle' not in types):
             continue
@@ -333,6 +346,9 @@ def rank_catalog(catalog, query, limit=3, case_id=None):
         if not overlap and not type_overlap and not domain_overlap:
             continue
         score = sum(8 if t in title_tokens else 2 for t in overlap - alias_tokens)
+        # An exact multiword match in the evidence deserves the weight of a title term.
+        if len(exact_words) > 1 and exact_words <= overlap:
+            score += 8
         score += 32 * len(type_overlap) + 28 * len(domain_overlap)
         score -= 18 * len(wanted_types - types)
         reasons = ([f'type:{x}' for x in sorted(type_overlap)]
@@ -349,10 +365,21 @@ def rank_catalog(catalog, query, limit=3, case_id=None):
                 and 'upper-triangle' in types):
             quality += 1
             reasons.append('bound_upper_triangle_source_candidate')
-        ranked.append((score, quality, card['method_id'], dict(card, score=score, match_reasons=reasons)))
+        if layout_only:
+            reasons.append('layout_only:requires_differential_expression_results')
+        target = layout_candidates if layout_only else ranked
+        target.append((score, quality, card['method_id'], dict(card, score=score, match_reasons=reasons)))
+    if not ranked:
+        ranked = layout_candidates
     if wanted_types:
         focused_sources = {item[3]['source_record'] for item in ranked if not item[3].get('collection_overview')}
         ranked = [item for item in ranked if not (item[3].get('collection_overview')
                   and item[3]['source_record'] in focused_sources)]
-    ranked.sort(key=lambda x: (-x[0], -x[1], x[2]))
+    # Break exact ties by completeness before resorting to the arbitrary method ID.
+    def sort_key(item):
+        score, quality, method_id, card = item
+        unresolved = any(w.startswith('unresolved asset binding:') or w=='unresolved material bindings'
+                         for w in card['warnings'])
+        return -score, -quality, unresolved, method_id
+    ranked.sort(key=sort_key)
     return [item[3] for item in ranked[:limit]]

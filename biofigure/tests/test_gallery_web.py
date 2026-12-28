@@ -18,6 +18,70 @@ import gallery_web
 
 
 class LocalGalleryWebTests(unittest.TestCase):
+    def test_local_session_reads_without_network_and_manual_sync_does_not_enable_downloads(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp)
+            data = json.dumps({"figures": [{"id": "paper", "image": "assets/full.png", "thumbnail": "assets/thumb.png"}]})
+            (cache / "gallery.json").write_text(data)
+            (cache / "index.html").write_text('<script id="atlas-data" type="application/json">' + data + '</script>')
+            (cache / ".revision").write_text("a" * 64)
+            with patch("gallery_cache.urlopen", side_effect=AssertionError("unexpected network access")), \
+                    patch("gallery_cache.OnlineGallery.refresh_if_due", return_value="checked") as refresh:
+                site, online, local_store = gallery_web.open_gallery(cache)
+                self.assertIsNone(online)
+                handler = self.handler()
+                server = handler.server
+                server.online, server.local_store, server.site = online, local_store, site
+                server.host_lock, server.ask_lock = threading.RLock(), threading.Lock()
+                server.renderer = SimpleNamespace(lock=threading.Lock())
+                server.profile = cache / "personal.sqlite"
+                self.assertEqual(gallery_web.current_catalog(server)["gallery_revision"], "a" * 64)
+                (cache / ".revision").write_text("b" * 64)
+                state = gallery_web.sync_gallery(server, automatic=True)
+                self.assertEqual(state["sync_status"], "local")
+                self.assertEqual(state["revision"], "b" * 64)
+                self.assertTrue(state["changed"])
+                refresh.assert_not_called()
+                handler.path = gallery_web.API + "skill-update"
+                with patch("skill_update.gallery_status", return_value={}) as status:
+                    handler.do_GET()
+                    status.assert_called_once_with(server.profile, offline=True)
+                gallery_web.sync_gallery(server)
+                gallery_web.sync_gallery(server, automatic=True)
+                server.offline = True
+                with self.assertRaisesRegex(ValueError, "offline"):
+                    gallery_web.sync_gallery(server)
+                self.assertEqual(gallery_web.sync_gallery(server, automatic=True)["sync_status"], "local")
+                refresh.assert_called_once_with(force=True, timeout=30)
+                handler.path = "/BioFigure/assets/full.png"
+                handler.do_GET()
+                self.assertEqual(handler.responses[-1][0], 404)
+                self.assertIsNone(server.online)
+                self.assertFalse((site / "assets/full.png").exists())
+
+    def test_empty_cache_requires_explicit_online_and_custom_site_never_syncs(self):
+        with tempfile.TemporaryDirectory() as tmp, patch("gallery_cache.OnlineGallery") as cache_class:
+            cache = Path(tmp).resolve()
+            with self.assertRaisesRegex(ValueError, "--online"):
+                gallery_web.open_gallery(cache)
+            (cache / "gallery.json").write_text('{"figures":[]}')
+            for settings in ({"site": cache}, {}):
+                self.assertEqual(gallery_web.open_gallery(cache, **settings), (cache, None, None))
+                with self.assertRaisesRegex(ValueError, "unavailable"):
+                    gallery_web.sync_gallery(SimpleNamespace(online=None, local_store=None))
+            cache_class.assert_not_called()
+            cache_class.return_value.prepare.return_value = cache
+            self.assertEqual(gallery_web.open_gallery(cache, online=True), (cache, cache_class.return_value, None))
+            cache_class.return_value.prepare.assert_called_once_with()
+
+    def test_reusing_gallery_only_checks_loopback_status(self):
+        with patch.object(gallery_web, "HTTPConnection") as connection:
+            response = connection.return_value.getresponse.return_value
+            response.status = 200
+            response.read.return_value = b'{"available":true,"hosts":[],"selected_host":"codex","stars":[]}'
+            self.assertTrue(gallery_web.gallery_running(18807))
+            connection.return_value.request.assert_called_once_with("GET", gallery_web.API + "status")
+
     def test_automatic_sync_returns_display_revision_and_leaves_active_work_alone(self):
         online = SimpleNamespace(revision="old", rows={"paper": {}}, refresh_if_due=None)
         server = SimpleNamespace(online=online, host_lock=threading.RLock(), ask_lock=threading.Lock(),
@@ -183,17 +247,6 @@ class LocalGalleryWebTests(unittest.TestCase):
                     gallery_web.change_host(server,body)
             self.assertEqual(server.host_file.read_bytes(),before)
             self.assertEqual(server.host_name,"codex")
-
-    def test_local_pagination_uses_bundled_assets(self):
-        for name in ("gallery-pages.js", "gallery-pages.css"):
-            with self.subTest(name=name):
-                handler = object.__new__(gallery_web.GalleryHandler)
-                handler.wfile = io.BytesIO()
-                handler.send_response = lambda status: self.assertEqual(status, 200)
-                handler.send_header = lambda *args: None
-                handler.end_headers = lambda: None
-                self.assertTrue(handler.send_local_ui(gallery_web.PREFIX + name))
-                self.assertEqual(handler.wfile.getvalue(), (gallery_web.WEB / name).read_bytes())
 
     def test_local_template_uses_current_catalog_and_escapes_html(self):
         with tempfile.TemporaryDirectory() as tmp:

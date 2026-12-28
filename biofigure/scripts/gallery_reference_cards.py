@@ -10,17 +10,20 @@ from urllib.parse import quote, urlsplit
 
 from PIL import Image
 
-from figure_reference_search import build_catalog, rank_catalog, TYPE_ALIASES, _tags
+from figure_reference_search import build_catalog, TYPE_ALIASES, _tags
+import gallery_ranking as ranking
 from gallery_cache import DEFAULT_BASE, OnlineGallery, _relative
 from personal_style import default_path
+from gallery_sources import collect, material_listing
+from gallery_ranking import rank as rank_catalog
 
 ROOT = Path(__file__).resolve().parents[1]
 STRUCTURES = {
     "faceted": r"分面|facets?|faceted", "stacked": r"堆积|堆叠|stacked",
     "half": r"半小提琴|半环|half[- ]", "dendrogram": r"聚类树|树状图|dendrogram",
-    "map": r"地图|locator map|geographic", "upset": r"upset", "venn": r"venn|韦恩",
+    "map": r"地图|locator map|geographic", "upset": r"upset",
     "bar": r"柱图|柱状|柱形|条形|\bbars?\b", "annotated": r"注释|annotation",
-    "clustered": r"聚类|cluster", "within-group": r"组内|分组内|within[- ]group",
+    "clustered": r"聚类|\bcluster(?:ed|ing)\b", "within-group": r"组内|分组内|within[- ]group",
     "module": r"模块|\bmodules?\b",
     "forest": r"森林|forest", "row-trend": r"行趋势|row[- ](?:trend|profile)",
 }
@@ -29,6 +32,8 @@ EXTRA_MATRIX_RESULTS = (r"森林|forest|效应量|effect size|hazard|差异|diff
                         r"系统发育|phylogen|突变|mutation|oncoprint|轨道|genomic.?track|"
                         r"因子|\bfactors?\b|组成|composition|upset|venn|集合交叠|set (overlap|intersection)|气泡|bubble|dotplot|"
                         r"火山|volcano|小提琴|violin|箱线|boxplot|桑基|sankey")
+TEMPORAL = r"时序|时间序列|时间轨迹|时程|轨迹|time[- ]?(?:course|series)|temporal|longitudinal|trajector"
+CORRELATION = r"相关|correlat|spearman|pearson|mantel"
 
 
 def _local(directory, raw):
@@ -46,6 +51,18 @@ def _text(value):
     if isinstance(value, dict):
         return str(value.get("zh") or value.get("en") or "")
     return str(value or "")
+
+
+def _reviewed_preview(directory, row):
+    """A newer index timestamp alone need not invalidate an exact, reviewed offline reference."""
+    from gallery_visual_learning import visual_study
+    for field in ("image", "thumbnail"):
+        if row.get(field + "_sha256"):
+            continue  # Never override a failed checksum from the current catalogue.
+        image = _local(directory, _relative(row[field]))
+        if image and visual_study(row["id"], sha256(image.read_bytes()).hexdigest()):
+            return image
+    return None
 
 
 def _https(value):
@@ -78,9 +95,41 @@ def _asset_location(directory, asset, official_cache):
     return None
 
 
-def _chart_text(row):
-    value = row.get("chart") or row.get("title", {})
+def _editable_sources(directory, row, remote, offline):
+    """Only select explicitly registered, local artwork for this card."""
+    editable = row.get("editable") or {}
+    if not isinstance(editable, dict):
+        return {}
+    assets = {a["url"]: a for a in row.get("resources", {}).get("artwork", [])
+              if isinstance(a, dict) and isinstance(a.get("url"), str)}
+    sources = {}
+    for ext in ("svg", "pptx"):
+        path = editable.get(ext)
+        if not isinstance(path, str) or not path.lower().endswith("." + ext) or _https(path):
+            continue
+        recorded = assets.get(path, {}).get("sha256")
+        expected = editable.get(ext + "_sha256")
+        if recorded and expected and recorded != expected:
+            continue
+        asset = {"url": path, "sha256": expected or recorded}
+        location = _asset_location(directory, asset, remote is not None)
+        if remote and not offline and _https(location) and path in assets:
+            try:
+                remote.ensure(path, timeout=15)
+                location = _asset_location(directory, asset, True)
+            except (OSError, ValueError, HTTPException):
+                continue
+        if location and Path(location).is_absolute():
+            sources[ext] = location
+    return sources
+
+
+def _bilingual(value):
     return " ".join(str(v) for v in value.values()) if isinstance(value, dict) else str(value)
+
+
+def _chart_text(row):
+    return _bilingual(row.get("chart") or row.get("title", {}))
 
 
 def _sample_matrix(query):
@@ -91,26 +140,36 @@ def _sample_matrix(query):
 
 def _structure(card, row):
     structural = set(card["type_tags"])
-    structural.update(key for key, pattern in STRUCTURES.items() if re.search(pattern, _chart_text(row), re.I))
+    text = _chart_text(row)
+    structural.update(key for key, pattern in STRUCTURES.items() if re.search(pattern, text, re.I))
+    if "umap" in structural and not structural.intersection({"heatmap", "dendrogram"}):
+        structural.discard("clustered")  # Existing cluster labels do not imply a tree.
     return tuple(sorted(structural or {card["primary_category"]}))
 
 
 def _transfer_details(structure, row):
+    if row.get("category") == "graphical-abstracts":
+        return ["图形摘要的布局与对象关系"], ["参考图、待表达的科学关系；逐对象修改还需 SVG 或 PPTX 源文件"]
     text = _chart_text(row)
     labels = {"heatmap": "热图主体", "annotated": "行/列注释", "clustered": "聚类",
         "within-group": "分组内聚类", "module": "模块注释", "triangle": "三角矩阵",
         "upper-triangle": "上三角", "lower-triangle": "下三角", "violin": "小提琴分布",
         "boxplot": "箱线分布", "bubble": "大小编码气泡", "tree": "系统树",
-        "circular": "环形布局", "bar": "柱形轨道", "map": "定位地图",
+        "circular": "环形布局", "bar": "柱形轨道", "pie": "比例扇区", "scatter": "观测点", "map": "定位地图",
         "sankey": "流向连接", "upset": "交集矩阵与计数", "raincloud": "云雨分布",
         "stacked": "堆积计数", "faceted": "分面", "trajectory": "轨迹",
         "network": "网络连接", "dendrogram": "聚类树", "venn": "集合交叠", "forest": "效应与区间",
+        "umap": "UMAP 二维坐标与分组或连续色标", "volcano": "效应量与显著性",
         "row-trend": "按矩阵列序展示的行趋势"}
     layers = [labels[key] for key in structure if key in labels]
     inputs = []
+    if "umap" in structure:
+        inputs.append("逐点 ID、两列 UMAP 坐标及按 ID 对齐的分组或连续值；簇轮廓另需簇标签")
     if "heatmap" in structure:
         inputs.append("带行列 ID 的数值矩阵")
-    if re.search(r"相关|correlat|spearman|pearson|mantel", text, re.I):
+    if "heatmap" in structure and _temporal_correlation(row):
+        inputs.append("匹配的特征/访视 ID、时间轨迹和按共同访视计算的相关系数")
+    elif re.search(CORRELATION, text, re.I):
         inputs.append("相关系数；显著性/连线还需对应统计结果")
     if "annotated" in structure or "within-group" in structure:
         inputs.append("按行/列 ID 对齐的分组或注释表")
@@ -118,10 +177,14 @@ def _transfer_details(structure, row):
         inputs.append("特征与模块的对应表（仅表达矩阵不能提供）")
     if "forest" in structure:
         inputs.append("效应估计、置信区间、比较方向与统计单位")
-    if re.search(r"差异|differential", text, re.I):
+    if "volcano" in structure:
+        inputs.append("差异分析结果表（特征 ID、效应量、P 值或校正值）、比较方向与筛选阈值；原始表达矩阵不能直接代替")
+    elif re.search(r"差异|differential", text, re.I):
         inputs.append("对应差异分析结果及比较定义；不能把普通表达矩阵当统计结果")
     if "bubble" in structure or "dotplot" in structure:
         inputs.append("颜色与大小的数值映射；若大小为细胞比例，需对应比例矩阵")
+    if "pie" in structure:
+        inputs.append("各组成计数、分母和对应节点或样本 ID")
     if "tree" in structure:
         inputs.append("有来源的系统树及匹配的叶 ID")
     elif set(structure) & {"dendrogram", "clustered"}:
@@ -129,7 +192,10 @@ def _transfer_details(structure, row):
     if "row-trend" in structure:
         inputs.append("明确的列顺序；解释时间变化时还需有时间含义的列")
     if "sankey" in structure:
-        inputs.append("来源、目标与流量/权重表")
+        if "stacked" in structure and re.search(r"composition|组成", text, re.I):
+            inputs.append("分面、阶段、类别及该阶段的组成比例；流带连接同类，不代表个体转移")
+        else:
+            inputs.append("来源、目标与流量/权重表")
     if "upset" in structure or "venn" in structure:
         inputs.append("元素与集合的成员关系")
     if set(structure) & {"violin", "boxplot", "raincloud", "scatter"}:
@@ -137,10 +203,25 @@ def _transfer_details(structure, row):
     return layers or [row.get("category", "图层")], inputs or ["该图型对应的原始观测及 ID；需按代码核字段"]
 
 
-def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *, offline=False, refresh=False):
+def _temporal_correlation(row):
+    title = _chart_text(row)
+    description = _bilingual(row.get("intro", {}))
+    return ("heatmap" in _tags(title, TYPE_ALIASES) and re.search(TEMPORAL, title, re.I)
+            and re.search(CORRELATION, title + " " + description, re.I))
+
+
+def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *, offline=None, refresh=False, inventory=False, reusable=False):
+    """Read the local library by default. Only explicit online requests may fetch missing assets."""
+    if offline is None:
+        offline = not refresh
+    if offline and refresh:
+        raise ValueError("Offline lookup and official refresh are mutually exclusive")
     if not 1 <= limit <= 3:
         raise ValueError("gallery cards limit must be between 1 and 3")
     profile = default_path().resolve()
+    if directory is None and not refresh and not os.environ.get('BIOFIGURE_GALLERY_DIR') and case_id:
+        from protein_design import directory_for
+        directory = directory_for(case_id)
     explicit = directory is not None
     cache = profile.parent / "gallery" / profile.stem
     if directory is None:
@@ -170,7 +251,7 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
     elif index.is_file():
         rows = json.loads(index.read_text(encoding="utf-8")).get("figures")
     elif sync_state == "local":
-        raise ValueError("Local gallery.json is missing; supply --gallery-dir or start gallery-web once")
+        raise ValueError("Local gallery.json is missing; supply --gallery-dir or initialize with gallery-web --online")
     else:
         rows = []  # Personal imports are still available without a bundled official library.
     if not isinstance(rows, list) or any(not isinstance(r, dict) or not isinstance(r.get("id"), str) for r in rows):
@@ -179,15 +260,28 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
         raise ValueError("Duplicate gallery IDs")
     # Only the profile resolver, never catalogue metadata, may introduce private images.
     rows = [r for r in rows if not r.get("personal") and not r["id"].startswith("image-")]
-    if not explicit:
-        from gallery_personal import personal_rows
-        from gallery_web import read_curation
-        curated = read_curation(profile.with_name(profile.stem + "-gallery.sqlite"))
-        rows += personal_rows(profile)
-        rows = [{**r, **curated["edits"].get(r["id"], {})} for r in rows if r["id"] not in curated["hidden"]]
+    # The project archive belongs only to this installation's primary profile.
+    project = (not explicit and not os.environ.get("BIOFIGURE_GALLERY_DIR")
+               and profile == (Path.home()/".local/share/biofigure/personal.sqlite").resolve())
+    fallback = None
+    if official_cache:
+        from gallery_preview_manifest import manifest_fallback
+        fallback = manifest_fallback(directory)
+    mirror = fallback.mirror if fallback else None
+    rows,starred,rejected,stats=collect(rows,profile,explicit,project,case_id,
+                                      fallback.previews if fallback else None)
+    selected_root=directory
+    if reusable:
+        rows=[r for r in rows if material_listing(r) in {"paired","embedded"}]
+    if not case_id and not inventory:
+        rows=[r['_completed_row'] if r.get('_preferred_materials') else r for r in rows]
     by_id, entries, previews = {}, [], {}
     for row in rows:
-        if row.get("personal"):
+        if case_id and row["id"] != case_id:
+            continue
+        if row.get("_completed"):
+            preview = row.get("_image")
+        elif row.get("personal"):
             from gallery_personal import safe_personal_image
             try:
                 preview = safe_personal_image(profile, row["id"])
@@ -197,73 +291,112 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
             preview = directory / _relative(row["thumbnail"])
         else:
             preview = _local(directory, row.get("image")) or _local(directory, row.get("thumbnail"))
-        if preview is None:
-            continue
         ident = row["id"]
         by_id[ident], previews[ident] = row, preview
         entries.append({"method_id": ident, "title": _text(row.get("chart") or row.get("title")),
             "source_record": "gallery.json", "collection": "local-gallery",
-            "learned_contract": {"chart": row.get("chart", row.get("title", {})),
-                "intent": row.get("intro", {}), "category": row.get("category", ""),
+            "learned_contract": {"chart": _chart_text(row),
+                "intent": _bilingual(row.get("intro", {})), "category": row.get("category", ""),
                 "local_reference_image": str(preview)}})
-    catalog = build_catalog({"entries": entries})
+    if category:
+        catalog = build_catalog({"entries": entries})
+    else:
+        catalog = {"cards":[dict(method_id=e["method_id"],title=e["title"],
+                       primary_category=e["learned_contract"]["category"]) for e in entries]}
     if category:
         from find_figure_reference import _category
         key = _category(category)
         catalog["cards"] = [c for c in catalog["cards"] if key in c["categories"]]
     if case_id and case_id not in {c["method_id"] for c in catalog["cards"]}:
         raise ValueError("unknown gallery ID or no local preview: " + case_id)
-    wanted = _tags(query, TYPE_ALIASES)
-    matrix_input = not case_id and "heatmap" in wanted and _sample_matrix(query)
-    sample_matrix = matrix_input and wanted == {"heatmap"}
+    search=ranking.positive_text(query)
+    marks,details=ranking.concepts(search)
+    temporal_query = (not case_id and "heatmap" in marks
+                      and re.search(TEMPORAL, search, re.I) and re.search(CORRELATION, search, re.I))
+    matrix_input = not case_id and "heatmap" in marks and _sample_matrix(search)
+    sample_matrix = matrix_input and marks == {"heatmap"} and "circular" not in details
     if matrix_input:
         incompatible = EXTRA_MATRIX_RESULTS + (r"|环形|circular|circos" if sample_matrix else "")
         catalog["cards"] = [c for c in catalog["cards"]
                             if not re.search(incompatible, _chart_text(by_id[c["method_id"]]), re.I)]
-    rank_query = "heatmap 热图 samples 样本 group 分组 annotation 注释" if sample_matrix else query
-    ranked = (rank_catalog(catalog, rank_query, len(entries) or 1, case_id) if query.strip() or case_id
-              else [dict(c, score=0, match_reasons=["gallery-browse"]) for c in catalog["cards"]])
-    layout_only = matrix_input and not sample_matrix and not ranked
-    if layout_only:
-        geometry = " ".join(TYPE_ALIASES[key][0] for key in sorted(wanted))
-        ranked = rank_catalog(catalog, geometry, len(entries) or 1)
-    def matrix_fit(card):
-        shape = set(_structure(card, by_id[card["method_id"]]))
-        sample_annotation = re.search(r"样本.*注释|sample.*annotat|column.*annotat", _chart_text(by_id[card["method_id"]]), re.I)
-        return 3 * ("within-group" in shape) + 2 * ("annotated" in shape) + 2 * bool(sample_annotation) + ("clustered" in shape) - 2 * ("module" in shape)
-    ranked.sort(key=lambda c: (-matrix_fit(c) if sample_matrix else 0,
-                               -len(wanted & _tags(_chart_text(by_id[c["method_id"]]), TYPE_ALIASES)),
-                               -c["score"], bool(by_id[c["method_id"]].get("simulated")),
-                               -len(c["type_tags"]), c["method_id"]))
-    results, structures, hashes = [], set(), set()
+    if case_id or not query.strip():
+        ranked = [dict(c,score=0,type_tags=sorted(set().union(*ranking.concepts(_chart_text(by_id[c["method_id"]])))))
+                  for c in catalog["cards"]]
+    else:
+        preferred = {c["method_id"] for c in catalog["cards"]
+                     if temporal_query and _temporal_correlation(by_id[c["method_id"]])}
+        ranked = rank_catalog(catalog["cards"],by_id,query,starred=starred,sample_matrix=sample_matrix,
+                              temporal=preferred,matrix_input=matrix_input)
+    stats["matched"]=len(ranked)
+    if inventory:
+        from collections import Counter
+        records=[]
+        for card in ranked:
+            ident=card['method_id']
+            r=by_id[ident]
+            records.append(dict(id=ident,title=card['title'],category=r.get('category'),
+                preferred_lookup_id=r['_completion'] if r.get('_preferred_materials') else ident,
+                source="completed" if r.get("_completed") else "personal" if r.get("personal") else "catalog",
+                materials_listed=material_listing(r),completed_id=r.get("_completion") or (ident if r.get("_completed") else None),
+                personal_ids=r.get("_personal_ids",[]),missing_layers=card.get('missing',[])))
+        stats['materials_listed']=dict(Counter(x['materials_listed'] for x in records))
+        return dict(mode="local-gallery-inventory",counts=stats,results=records,
+                    scope="Active designs and declared resources. File hashes and replay are checked separately.")
+    results, structures, hashes, unavailable = [], set(), set(), []
     downloads_left = 0 if sync_state in {"offline", "offline-requested"} else 2 * limit
     for card in ranked:
         ident = card["method_id"]
         row = by_id[ident]
         structure = _structure(card, row)
-        if structure in structures:
+        design = (structure,tuple(card.get("source_topics",())))
+        if design in structures:
             continue
         preview = previews[ident]
+        reviewed_copy = False
         try:
-            if official_cache and not row.get("personal"):
-                try:
-                    preview = remote.ensure(row["thumbnail"], download=False)
-                except FileNotFoundError:
-                    try:
-                        preview = remote.ensure(row["image"], download=False)
-                    except FileNotFoundError:
-                        if not downloads_left:
-                            continue
-                        downloads_left -= 1
-                        preview = remote.ensure(row["thumbnail"], timeout=5)
+            if official_cache and not (row.get("personal") or row.get("_completed")):
+                fields = ("image", "thumbnail") if case_id else ("thumbnail", "image")
+                preview = None
+                for field in fields:
+                    if ident in fallback.previews:
+                        preview=fallback(row,field)
+                    else:
+                        try:
+                            preview=remote.ensure(row[field],download=False)
+                        except FileNotFoundError:
+                            pass
+                    if preview:
+                        break
+                if not preview and case_id and offline and ident not in fallback.previews:
+                    preview=_reviewed_preview(directory,row)
+                    reviewed_copy=bool(preview)
+                if not preview and not case_id and row.get("_completed_row"):
+                    row=row["_completed_row"]
+                    preview=row['_image']
+                    ident=row['id']
+                if not preview and downloads_left and not row.get('_completed'):
+                    downloads_left-=1
+                    preview=remote.ensure(row["thumbnail"],timeout=5)
+                    if ident in fallback.previews and fallback(row,"thumbnail")!=preview:
+                        preview=None
+                if preview and mirror and preview.is_relative_to(mirror) and case_id:
+                    selected_root=mirror
+            if not preview:
+                raise FileNotFoundError("No local preview")
             with Image.open(preview) as image:
                 image.verify()
             fingerprint = sha256(preview.read_bytes()).hexdigest()
+            if row.get("personal") and ident!="image-"+fingerprint:
+                raise ValueError("Personal image changed")
+            if row.get("_completed") and (fingerprint in row.get("_excluded_hashes",()) or
+                    (row.get("_image_sha256") and fingerprint!=row["_image_sha256"])):
+                raise ValueError("Archived image changed")
         except (OSError, ValueError, HTTPException):
+            unavailable.append(dict(gallery_id=ident,title=card["title"]))
             continue
         if fingerprint in hashes:
             continue
-        structures.add(structure)
+        structures.add(design)
         hashes.add(fingerprint)
         source = row.get("source") or {}
         source_url = next((url for key in ("original_figure_url", "paper_url", "tutorial_url")
@@ -271,44 +404,114 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
         item = {"gallery_id": ident, "title": card["title"], "structure": list(structure),
             "preview": str(preview), "preview_sha256": fingerprint,
             "personal": bool(row.get("personal")), "simulated": row.get("simulated"),
+            "starred": ident in starred, "rejected": ident in rejected,
             "recommended": not results and not case_id, "input_compatibility": "NOT_ASSESSED",
             "source": source_url,
             "lookup_command": "biofigure find --cards --gallery-dir " + shlex.quote(str(directory)) + " --case-id " + shlex.quote(ident)}
+        item["materials_listed"]=material_listing(row)
+        if row.get("_completed"):
+            item["source_kind"]="project_completed"
+        if row.get("_original"):
+            item["original_gallery_id"]=row["_original"]
+        if row.get("_completion"):
+            item["completed_id"]=row["_completion"]
+            item["local_replay_lookup"]="biofigure find --cards --offline --case-id "+shlex.quote(row["_completion"])+" --handoff"
+        if case_id:
+            from gallery_visual_learning import visual_study
+            study = visual_study(ident, fingerprint)
+            if reviewed_copy:
+                if not study:
+                    continue
+                item["preview_origin"] = "reviewed-local-copy"
+            if study:
+                item["visual_study"] = study
         item["transfer_layers"], item["required_inputs"] = _transfer_details(structure, row)
-        if layout_only:
+        if 'selection_note' in card:
+            for key in ("selection_note","matched","missing","paired_listing"):
+                item[key]=card[key]
+        if card.get('layout_only') and 'volcano' in structure:
+            item["required_inputs"].append("仅作布局参考，图库未注明表达数据，需另核差异表达结果与原图字段")
+        elif card.get('layout_only'):
             item["required_inputs"].append("本次按指定图型找到布局参考，需另核当前矩阵与各图层的数据映射")
         if sample_matrix and "annotated" in structure:
             item["required_inputs"].append("其它注释仅在提供对应列时启用，可先省略")
         if not explicit:
             options = "--cards --offline" if offline else "--cards"
             item["lookup_command"] = f"biofigure find {options} --case-id " + shlex.quote(ident)
-        if case_id:
+        if not item["personal"]:
+            item["handoff_command"] = item["lookup_command"] + " --handoff"
+        if case_id and row.get("_completed"):
+            from gallery_completed import completed_card
+            item.update(completed_card(row, preview))
+        elif case_id:
+            from gallery_handoff import project_resources, is_script, material_status
+            archived = project_resources(directory, ident)
+            mirrors = None
             resources = {}
             for kind in ("code", "data"):
                 resources[kind] = []
+                recovered = {entry["sha256"] for entry in archived.get(kind, [])}
                 for asset in row.get("resources", {}).get(kind, []):
-                    if isinstance(asset, dict) and (location := _asset_location(directory, asset, official_cache)):
+                    if not isinstance(asset, dict):
+                        continue
+                    location = _asset_location(selected_root, asset, official_cache)
+                    if mirror and _https(location) and asset.get("sha256"):
+                        location=_asset_location(mirror,asset,False) or location
+                    raw = asset.get("url")
+                    required = isinstance(raw, str) and not _https(raw) and (kind == "data" or is_script(raw))
+                    if official_cache and required and _https(location) and asset.get("sha256"):
+                        if mirrors is None:
+                            mirrors = project_resources(directory, ident, published=row["resources"])
+                        location = next((a["path"] for a in mirrors.get(kind, [])
+                                         if a["sha256"] == asset["sha256"] and Path(a["path"]).name == Path(raw).name),
+                                        location)
+                    if required and asset.get("sha256") not in recovered and (not location or (offline and _https(location))):
+                        item.setdefault("resource_errors", []).append(f"Missing or invalid local {kind}: {raw}")
+                    if location:
+                        if official_cache and not offline and required and _https(location):
+                            try:
+                                location = str(remote.ensure(asset["url"], timeout=15))
+                            except (OSError, ValueError, HTTPException) as exc:
+                                item.setdefault("resource_errors", []).append(f"{asset['url']}: {exc}")
                         resources[kind].append(location)
+                for asset in archived.get(kind, []):
+                    if asset["path"] not in resources[kind]:
+                        resources[kind].append(asset["path"])
             item["resources"] = resources
+            item["data_in_code"] = bool(row.get("data_in_code"))
+            item["local_scripts"] = [p for p in resources["code"] if Path(p).is_absolute() and is_script(p)]
+            if row.get("editable"):
+                item["editable"] = _editable_sources(mirror or directory, row, remote, offline)
+            item["material_status"] = material_status(item)
         results.append(item)
         if len(results) == limit:
             break
-    local_count = (sum(bool(path.is_file() or _local(directory, by_id[key].get("image")))
-                       for key, path in previews.items()) if official_cache else len(entries))
+    def has_file(ident,path):
+        if path and path.is_file():
+            return True
+        r=by_id[ident]
+        if not official_cache or r.get("personal") or r.get("_completed"):
+            return False
+        return bool(_local(directory,r.get("image")) or
+                    (mirror and any(_local(mirror,r.get(f)) for f in ("thumbnail","image"))))
+    local_count=sum(has_file(key,path) for key,path in previews.items())
     return {"mode": "local-gallery-cards", "id_namespace": "gallery", "query": query,
-        "gallery_directory": str(directory), "indexed_records": len(rows), "candidate_records": len(entries),
-        "previewable_records": local_count,
+        "gallery_directory": str(selected_root), "indexed_records": stats["searchable_designs"], "candidate_records": len(entries),
+        "previewable_records": local_count, "counts": stats, "unavailable_matches":unavailable,
         "sync_status": sync_state,
-        "results": results, "next_action": "selected-gallery-lookup" if case_id else "review-gallery-candidates"}
+        "results": results, "next_action": "selected-gallery-lookup" if case_id else "await-user-selection"}
 
 
 def format_gallery_cards(result):
     warning = "官方图库暂时连不上，当前显示本机已有参考。\n\n" if result.get("sync_status") == "offline" else ""
+    if result.get("unavailable_matches"):
+        warning+="已命中但未能核验预览的图卡有 "+str(len(result["unavailable_matches"]))+" 张。"+ " ".join(r['gallery_id'] for r in result['unavailable_matches'][:3])+"\n"
     if not result["results"]:
         return warning + "本机图库没有匹配且可预览的案例；请换图型或关键词。未开始绘图。"
     lines = []
     for index, card in enumerate(result["results"], 1):
         title = " ".join(card["title"].split()).replace("[", "").replace("]", "")
+        title += "（已星标）" if card.get("starred") else ""
         title += "（推荐）" if card["recommended"] else ""
         lines.extend([f"{index}. {title}", "", f"![{title}]({quote(card['preview'], safe='/:-._~')})", "",
                       "可迁移层：" + "、".join(card["transfer_layers"]) + "。",
@@ -316,16 +519,42 @@ def format_gallery_cards(result):
                       f"图库 ID：`{card['gallery_id']}`。" + ("本机参考图片。" if card["personal"] else
                       "示例数据为模拟数据。" if card["simulated"] else "数据性质按图库记录；当前输入适配待核。"),
                       f"选定后查图码：`{card['lookup_command']}`", ""])
+        if card.get("original_gallery_id"):
+            lines.append("同图正式卡 ID 为 "+card["original_gallery_id"]+"。")
+        if card.get("completed_id") and not card.get("completed_binding"):
+            lines.append("本地成图材料可按同源 ID 核对。"+chr(96)+card["local_replay_lookup"]+chr(96))
+        if card.get("selection_note") and card.get("materials_listed"):
+            lines.append({"paired":"已登记脚本与输入，复用前核验。","embedded":"数据在脚本内，先核实生成方式。",
+                          "preview_only":"当前只有图片，可借用布局。","editable":"已登记可编辑源文件。",
+                          "external_inputs":"需要另核外部输入。","incomplete":"配套材料尚不完整。"}[card["materials_listed"]])
+        if card.get("selection_note"):
+            lines.append("选择依据为"+card["selection_note"]+"。")
+        if card.get("handoff_command") and result["next_action"] != "await-user-selection":
+            lines.append(f"素材交接：`{card['handoff_command']}`。")
+        if card.get("visual_study"):
+            lines.append("逐图学习：" + card["visual_study"]["observation"])
         if card["source"]:
-            lines.extend([f"[图库登记的原始来源]({card['source']})", ""])
+            lines.extend([f"[来源记录（仅溯源）]({card['source']})", ""])
         if card.get("resources") is not None:
+            status = card["material_status"]
+            lines.append({"paired": "本地已有脚本和示例数据，复用前核对字段与连接键。",
+                          "embedded": "数据登记在脚本内，需核实生成方式。",
+                          "external_inputs": "输入仅登记为外链，需核实并补齐实际用表。",
+                          "preview_only": "仅有本地预览，不能确认代码复用。",
+                          "incomplete": "本地素材不完整，先按同一 ID 补取缺件。",
+                          "editable": "可编辑插图，按源文件逐对象核验。"}[status])
+            if status == "editable":
+                for ext, path in card["editable"].items():
+                    lines.append(f"{ext.upper()}：<{path}>")
+                continue
+            lines.extend(card.get("resource_errors", []))
             for kind, label in (("code", "代码"), ("data", "数据")):
                 paths = card["resources"][kind]
                 locations = [f"<{p}>（在线）" if _https(p) else f"<{p}>" for p in paths]
                 lines.append(label + "：" + ("；".join(locations) if locations else "未提供可用文件"))
             lines.append("")
-    if result["next_action"] == "review-gallery-candidates":
-        lines.append("按当前数据择优；需要用户决定时展示编号。选定后核对应代码、数据与字段。")
+    if result["next_action"] == "await-user-selection":
+        lines.append("可按上面的编号选择参考图。选定后按 ID 核对素材，脚本与示例输入齐全时加 --handoff --reuse-dir 新目录。")
     else:
         lines.append("这是图库 ID，不是 learned_method_id；本次仅定位素材，未开始绘图。")
     return warning + "\n".join(lines)

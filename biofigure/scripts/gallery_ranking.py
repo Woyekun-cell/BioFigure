@@ -1,0 +1,392 @@
+"""Rank actual gallery designs. Only explicit graph words can establish geometry.
+Metadata about the experiment helps distinguish designs but cannot create marks.
+"""
+from __future__ import annotations
+from functools import lru_cache
+from collections import Counter
+import json
+import math
+from pathlib import Path
+import re
+import unicodedata
+
+from figure_reference_search import (_tags, _tokens, TYPE_ALIASES, DOMAIN_ALIASES,
+                                     SPECIES_ALIASES)
+
+WEIGHTS = Path(__file__).resolve().parents[1] / "atlas/gallery-ranking.json"
+
+# Chart names are bilingual. Keep these extensions local to gallery discovery:
+# the method index also ingests code and package names, which aren't figure labels.
+MARKS = {
+    'tree': r'系统进化|物种树|系统树|进化树|演化树|发育树|系统发育|谱系树|phylogen\w*|species trees?|evolutionary trees?|time[- ]?trees?',
+    'dendrogram': r'聚类树|树状图|dendrograms?|clustering tree',
+    'heatmap': r'相关矩阵|热力图|热矩阵|heat[- ]?maps?',
+    'pie': r'饼(?:状|形)?(?:图|状|环|块|节点)|扇形比例|甜甜圈|(?<![a-z])(?:pies?|donuts?|doughnuts?)(?![a-z])',
+    'bar': r'柱图|柱轨|条图|柱子|组成条|堆[叠积][条柱]|分组柱|环形柱|横条|条形|棒图|(?<![a-z])bars?(?![a-z])|barplots?',
+    'bubble': r'泡泡(?:糖)?图|大小点|比例点|丰度点|点环|气泡|bubbles?|size[- ]coded dots?|abundance dots?',
+    'scatter': r'原始点|观测点|抖动点|点云|scatter\w*|raw (?:data )?(?:points|dots)|individual (?:observations|points)|jitter\w*',
+    'boxplot':r'箱须|盒须|box[- ]?plots?', 'ridge':r'山峦|山脊|ridgelines?|ridge plots?',
+    'sankey':r'桑葚图|流带图|冲积图|alluvial|sankey', 'upset':r'up[- ]?set(?![a-z])|交集矩阵',
+    'forest':r'森林图?|forest plot|(?<![a-z])forest(?![a-z])',
+    'map':r'地图|地理分布|地理定位|世界分布|(?<![a-z])(?:world|locator|geographic(?:al)?|regional) maps?',
+    'lollipop':r'棒棒糖|棒糖图|lollipops?', 'manhattan':r'曼哈顿|manhattan',
+    'circos':r'circos', 'radar':r'雷达图?|蜘蛛网图|radar|spider chart',
+    'circlink':r'和弦图|chord diagrams?', 'network':r'关系网|互作网|networks?',
+    'calibration':r'校准(?:曲线|图)|概率校准|calibration (?:curve|plot)|reliability diagram',
+    'nmds':r'(?<![a-z])nmds(?![a-z])|非度量多维尺度|non[- ]?metric multidimensional scaling',
+    'sunburst':r'旭日|sunburst', 'synteny':r'同线性|synten\w*|collinearity',
+    'histogram':r'直方图|histograms?', 'density':r'密度图|边[缘际]密度|density',
+    'beeswarm':r'蜂群|bee[- ]?swarm', 'ternary':r'三角坐标|三元|ternary',
+    'trajectory':r'轨迹|trajector(?:y|ies)|拟时序|pseudotime',
+    'curve':r'折线|曲线|line plots?|line charts?|curves?',
+    'survival':r'kaplan[-– ]meier|生存曲线', 'roc':r'受试者工作|receiver operating characteristic|(?<![a-z])roc(?![a-z])',
+    'oncoprint':r'突变谱|突变景观|瀑布突变|oncoprint',
+    'transcript':r'转录本结构|转录本异构|异构体|剪接图|isoforms?|transcript (?:structure|models?)',
+    'gsea':r'富集曲线|gsea|running enrichment',
+    'abstract':r'图形摘要|图文摘要|机制模式图|graphical abstract',
+}
+# Distinguish layouts of the same mark and the scientific purpose.
+DETAILS = {
+    'circular':r'环图|环形|圈图|环状|圆环|圆形|径向|放射[状形]|环绕|外圈|极坐标|圆周|radial|circular|polar|circos|concentric',
+    'rectangular':r'矩形|直角|长方形|rectangular',
+    'multi-track':r'(?:多|双|[两二三四五六七八九十\d])(?:层|圈|环|轨|道)|环带|multi[- ]?(?:track|layer|ring)|(?:two|three|four|five|six|seven|eight)[- ](?:track|layer|ring)',
+    'track':r'轨道|外轨|外圈|外环|多轨|tracks?', 'annotated':r'注释|色带|分组色条|色条|annotat\w*|colou?r strips?',
+    'clustered':r'聚类|树状图|hierarchical|cluster(?:ed|ing)|dendrogram',
+    'within-group':r'组内|分组内|within[- ]group', 'bidirectional':r'双向|行列聚类|行和列|双侧|双边|both axes|two[- ]way|bidirectional|row and column',
+    'grouped':r'分组|按组|组间|grouped|by group|two[- ]group|双组|两组|多组(?!学)|cohort split|group comparison', 'stacked':r'堆[积叠]|叠堆|stack(?:ed|ing)',
+    'faceted':r'分面|小多图|分栏|facets?|faceted|small multiples',
+    'horizontal':r'横向|水平|横排|横着|横条|横版|horizontal', 'paired':r'配对|成对|重复测量|同一.{0,5}(前后|连)|paired|repeated measures',
+    'half':r'半小提琴|半环|半圆|半边|half[- ]|semi[- ]?circular',
+    'split-triangle':r'上下三角|上.{0,15}下半边|split[- ]triangle|above.{0,25}below (?:the )?diagonal',
+    'errorbar':r'误差[线棒条]|标准误|error[- ]?bars?', 'interval':r'置信区间|可信区间|confidence interval|95% ?ci',
+    'broken':r'断轴|截断轴|断开坐标|broken|axis break', 'trends':r'行趋势|row[- ](?:trend|profile)',
+    'binary':r'二[值元]矩阵|二值|存在.{0,2}缺失|有无|presence.{0,6}absence|binary',
+    'module':r'模块|modules?', 'block':r'分块|分区|分段|split|blocked',
+    'marginal':r'边缘|边际|边上|marginal|margin[s ]', 'zoom':r'放大|详图|局部|细节|zoom|detail|inset|close[- ]up',
+    'gradient':r'梯度|渐变|连续色|连续值|gradient|continuous',
+    'outline':r'轮廓|描边|勾边|边界线|outlines?|contours?', 'dashed':r'虚线|dashed|dotted',
+    'leader':r'引线|引导线|leader lines?|callouts?', 'number':r'编号|数字标[注签]|numbered|numeric labels',
+    'blend':r'两种颜色混合|两个基因|混色|双色|双变量|双基因|二[维元]色|blend|bivariate|two genes?|dual[- ]gene',
+    'fit':r'拟合|回归线|回归|fitted|regression|linear fit', 'mirror':r'镜像|镜面|上下对称|mirror',
+    'two':r'双层|两圈|两层|two[- ](?:rings?|tracks?|layers?)',
+    'three':r'三圈|三轨|三层|three[- ](?:rings?|tracks?|layers?)',
+    'four':r'四圈|四层|四轨|four[- ](?:rings?|tracks?|layers?)',
+    'five':r'五圈|五层|五轨|five[- ](?:rings?|tracks?|layers?)',
+    'six':r'六圈|六层|六轨|six[- ](?:rings?|tracks?|layers?)',
+    '3d':r'三维|3d', 'links':r'连线|曲线连接|连起来|connecting|connected|linked',
+    'aligned':r'对齐|共用|共享|同排|同行|同坐标|同一.{0,5}序|aligned|shared|matched',
+    'bipartite':r'二部|二分|两部|bipartite', 'layered':r'分层|层级|层次|hierarch\w*|layered',
+    'contour':r'等高线|contour', 'marker':r'标记基因|marker genes?',
+    'ribbon':r'置信带|阴影带|ribbon|confidence band', 'nested':r'嵌套|nested',
+}
+TOPICS = {
+    'genome':r'染色体|染色质|基因组|基因座|chromosom\w*|genom\w*|chromatin',
+    'abundance':r'丰度|abundance', 'protein':r'蛋白|protein', 'species':r'物种|类群|taxa|species',
+    'composition':r'组成|构成|占比|composition|proportions?', 'communication':r'通讯|通信|配体|受体|ligand|receptor|communication',
+    'dating':r'化石|校准点|分化时间|时间树|定年|fossil|dated|time tree',
+    'clone':r'克隆|clonal|clone',
+    'haplotype':r'单倍[型体]|haplotypes?', 'ancestry':r'祖源|祖先成分|admixture|ancestry',
+    'time':r'时序|时间|阶段|时程|纵向|time[- ]?(?:series|course)|temporal|longitudinal|stages?',
+    'spatial':r'空间|spatial', 'mutation':r'突变|mutations?', 'copynumber':r'拷贝数|copy number|cnv',
+    'contact':r'hi[- ]?c\b|接触|互作|contacts?|interaction', 'splice':r'剪接|splicing|splice',
+    'gene-set':r'基因集|gene[- ]sets?', 'metabolite':r'代谢物|代谢产物|metabolites?',
+    'pathway':r'通路|pathway', 'cooccurrence':r'共现|co[- ]?occurrence',
+    'histology':r'切片|组织图|histology', 'gwas':r'gwas|全基因组关联', 'sampling':r'样本|sample',
+}
+MODIFIERS = {'triangle','upper-triangle','lower-triangle','circular'}
+STRONG = {'tree','roc','calibration','nmds','umap','tsne','pcoa','pca','upset','venn','volcano','sankey','chord','manhattan',
+          'synteny','survival','forest','oncoprint','transcript','gsea','radar','sunburst','network','map'}
+SIMPLE = re.compile(r'简单|简洁|基础|普通|朴素|单层|只要|只画|仅画|单独|simple|plain|basic|minimal|standalone|only\b',re.I)
+RICH = re.compile(r'复杂|组合|丰富|好看|精细|叠加|多[层轨圈]|整合|复合|联合|complex|layered|integrat|composite|overlay',re.I)
+NEG = re.compile(r'(?:不要|去掉|排除|不含|不需要|不带|不用|不加|不想(?:加|用)?|(?<!有)无(?:需)?|(?<![类分别性组])别(?:加|画|带)|\b(?:without|exclude|no|not)\b)\s*([^，,。；;、+！!?]{1,50}?)(?=$|[，,。；;、+！!?]|但是|改为|只要|保留|而要|\bbut\b)',re.I)
+
+def _patterns(d):
+    return {k:re.compile(v) for k,v in d.items()}
+
+P_MARKS,P_DETAILS,P_TOPICS=map(_patterns,(MARKS,DETAILS,TOPICS))
+
+def normalize(s):
+    return ' '.join(unicodedata.normalize('NFKC',s).lower().split())
+
+def parts(text,patterns):
+    return {k for k,pat in patterns.items() if pat.search(text)}
+
+@lru_cache(maxsize=4096)
+def concepts(text):
+    s=normalize(text)
+    if 'error bar' in s or 'error-bar' in s:
+        s0=re.sub(r'error[- ]?bars?', ' ', s)
+    else:
+        s0=s
+    tags=_tags(s0, TYPE_ALIASES) | parts(s0,P_MARKS)
+    if 'roc' in tags or 'calibration' in tags:
+        tags.discard('curve')
+    if ('相关' in s or 'correlation' in s) and ('矩阵' in s or 'matrix' in s):
+        tags.add('heatmap')
+    if 'circlink' in tags:
+        tags.add('chord')
+    tags.difference_update({'circlink','circos'})
+    if 'curve' in tags and 'survival' in tags:
+        tags.discard('curve')
+    if 'beeswarm' in tags and ('violin' in tags or 'boxplot' in tags):
+        tags.add('scatter')
+    if 'sankey' in tags and re.search(r'堆[积叠]|stacked|alluvial composition',s):
+        tags.add('bar')
+    facets=parts(s,P_DETAILS) | (tags & MODIFIERS)
+    if 'split-triangle' in facets:
+        facets.update({'upper-triangle','lower-triangle','triangle'})
+    if 'umap' in tags and not tags & {'heatmap','dendrogram'}:
+        facets.discard('clustered')
+    return frozenset(tags-MODIFIERS),frozenset(facets)
+
+def positive_text(query):
+    return NEG.sub(" ",normalize(query)).strip()
+
+def bilingual(v):
+    if isinstance(v,dict):
+        return ' '.join(str(x) for x in v.values() if isinstance(x,str))
+    if isinstance(v,list):
+        return ' '.join(x for x in v if isinstance(x,str) and len(x)<=60 and '/' not in x)
+    return str(v or '')
+
+@lru_cache(maxsize=2048)
+def _summary(title,intro,keywords):
+    name=normalize(title)
+    evidence=normalize(' '.join((name,intro,keywords)))
+    marks,details=concepts(name)
+    topics=parts(evidence,P_TOPICS) | _tags(evidence,DOMAIN_ALIASES)
+    if 'bubble' in marks and topics & {'expression','enrichment'}:
+        marks=marks | {'dotplot'}
+    return dict(marks=marks,details=details,topics=topics,title=_tokens(name),body=_tokens(evidence),
+                name=name,context=parts(normalize(intro),P_DETAILS)-details)
+
+def describe(row):
+    title=bilingual(row.get('chart') or row.get('title'))
+    if row.get('category')=='graphical-abstracts' or (row.get('personal') and '图形摘要' in str(row.get('keywords'))):
+        title+=' 图形摘要'
+    return _summary(title,
+                    bilingual(row.get('intro')),bilingual(row.get('keywords'))+' '+bilingual(row.get('tags')))
+
+def intent(text):
+    query=positive_text(text)
+    marks,details=concepts(query)
+    denied=set()
+    for clause in NEG.findall(normalize(text)):
+        m,d=concepts(clause)
+        denied.update(m|d)
+    simple=bool(SIMPLE.search(query)) or bool(re.search(r'单模型|单一模型|single (?:roc|model)|one classifier',query))
+    topics=parts(query,P_TOPICS) | _tags(query,DOMAIN_ALIASES)
+    tokens=_tokens(query)
+    return dict(text=query,marks=marks,details=details,topics=topics,tokens=tokens,
+                excluded=denied-(marks|details),simple=simple,rich=not simple and bool(RICH.search(query)),
+                species={en for zh,en in SPECIES_ALIASES.items() if zh in query})
+
+def _overlap(q,field,idf):
+    if not q: return 0.
+    return sum(idf.get(k,1) for k in sorted(q & field)) / sum(idf.get(k,1) for k in sorted(q))
+
+def idf(items):
+    counts=Counter(t for item in items for t in item['body'])
+    return {k:1+math.log((1+len(items))/(1+n)) for k,n in counts.items()}
+
+def features(q,item,freq):
+    marks,details=item['marks'],item['details']
+    mt=q['marks'] & marks
+    dt=q['details'] & details
+    extra=marks-q['marks']-{'dotplot'}
+    # Count complementary design elements, not the number of chart-name synonyms.
+    complexity=min(1.,(len(extra)+.45*len(details-q['details']))/3)
+    return {
+        'geometry':len(mt)/max(1,len(q['marks'])),
+        'detail':len(dt)/max(1,len(q['details'])),
+        'context':len(q['details'] & item['context'])/max(1,len(q['details'])),
+        'topic':len(q['topics'] & item['topics'])/max(1,len(q['topics'])),
+        'title':_overlap(q['tokens'],item['title'],freq),
+        'body':_overlap(q['tokens'],item['body'],freq),
+        'rich':complexity*q['rich'], 'simple':(1-complexity)*q['simple'],
+        'exclusions':-min(1,len(q['excluded'] & (marks|details))),
+    }
+
+def train(site, examples, destination):
+    """Fit a shared pairwise logistic ranker. No chart ID, order, date or votes as features."""
+    rows=json.loads((Path(site)/'gallery.json').read_bytes())['figures']
+    cards={r['id']:describe(r) for r in rows}
+    freq=idf(cards.values())
+    targets=json.loads(examples.read_bytes())
+    diffs=[]
+    for sample in targets:
+        q=intent(sample['query'])
+        assert not set(sample['positive']) & set(sample['negative'])
+        for pos in sample['positive']:
+            a=features(q,cards[pos],freq)
+            for neg in sample['negative']:
+                b=features(q,cards[neg],freq)
+                diffs.append({k:a[k]-b[k] for k in a})
+    weights=dict.fromkeys(diffs[0],0.)
+    log=[]
+    for epoch in range(401):
+        losses=0.; wins=0
+        gradient=dict.fromkeys(weights,0.)
+        for diff in diffs:
+            margin=sum(diff[k]*weights[k] for k in weights)
+            losses+=math.log1p(math.exp(-margin))
+            wins+=margin>0
+            prob=1/(1+math.exp(margin))
+            for k in weights:
+                gradient[k]+=diff[k]*prob
+        if epoch in (0,50,100,200,400):
+            log.append(dict(epoch=epoch,pair_loss=round(losses/len(diffs),6),correct=wins))
+        if epoch<400:
+            for k in weights:
+                weights[k]=max(0.,weights[k]*.996 + gradient[k]/len(diffs))
+    from hashlib import sha256
+    report=dict(schema=1,algorithm="nonnegative pairwise logistic, batch GD, L2 0.004",
+        annotation="AI judgements on bilingual chart labels and descriptions. Training diagnostics only.",
+        examples_sha256=sha256(examples.read_bytes()).hexdigest(),
+        gallery_sha256=sha256((Path(site)/'gallery.json').read_bytes()).hexdigest(),
+        queries=len(targets),pairs=len(diffs),history=log,weights={k:round(v,7) for k,v in weights.items()})
+    destination.write_text(json.dumps(report,indent=2)+'\n')
+
+LABELS={
+    'tree':'系统树','heatmap':'热图','bar':'柱图','pie':'饼图','scatter':'散点','bubble':'气泡',
+    'violin':'小提琴','boxplot':'箱线','ridge':'山脊图','dendrogram':'聚类树','network':'网络',
+    'circular':'环形','grouped':'分组','stacked':'堆叠','annotated':'注释','faceted':'分面',
+    'errorbar':'误差线','horizontal':'横向','paired':'配对','within-group':'组内聚类','clustered':'聚类',
+    'multi-track':'多层轨道','track':'轨道','binary':'二值','blend':'混色','gradient':'渐变','marginal':'边际分布',
+    'outline':'轮廓','density':'密度','upper-triangle':'上三角','lower-triangle':'下三角','triangle':'三角',
+    'zoom':'局部放大','trajectory':'轨迹','upset':'UpSet','forest':'森林图','aligned':'对齐','fit':'拟合',
+    'module':'模块','links':'连线','interval':'区间','half':'半幅','bidirectional':'双向','block':'分块',
+    'expression':'表达','correlation':'相关','enrichment':'富集','protein':'蛋白','species':'物种',
+    'genome':'基因组','composition':'组成','haplotype':'单倍型','communication':'细胞通讯','time':'时间',
+    'sankey':'桑基图','chord':'弦图','rectangular':'矩形','synteny':'共线性','manhattan':'曼哈顿图',
+    'split-triangle':'上下三角对照','two':'两层','three':'三层','four':'四层','five':'五层','six':'六层',
+    'pathway':'通路','gene-set':'基因集','metabolite':'代谢物','curve':'曲线','calibration':'校准曲线',
+    'abstract':'图形摘要','map':'地图','abundance':'丰度','survival':'生存','volcano':'火山图','beeswarm':'蜂群图',
+}
+
+def labels(keys):
+    return '、'.join(LABELS.get(k,k.upper()) for k in sorted(keys))
+
+def _load():
+    try:
+        return json.loads(WEIGHTS.read_bytes())['weights']
+    except FileNotFoundError:
+        return dict(geometry=4.,detail=3.,topic=2.,body=1.,title=2.,simple=2.,rich=1.)
+
+def rank(cards,rows,query,*,starred,sample_matrix=False,temporal=(),matrix_input=False):
+    q=intent(query)
+    items={c['method_id']:describe(rows[c['method_id']]) for c in cards}
+    freq=idf(items.values())
+    weights=_load()
+    wanted=q['marks']
+    specific=q['topics'] & {'expression','correlation','enrichment'}
+    ranked=[]
+    main={'tree':'tree','bar':'bars','heatmap':'heatmap','boxplot':'distribution','violin':'distribution',
+          'ridge':'distribution','scatter':'scatter','umap':'scatter','network':'network','sankey':'flow',
+          'upset':'sets','map':'maps','manhattan':'genome','synteny':'genome','volcano':'difference'}
+    for c in cards:
+        ident=c['method_id']
+        item=items[ident]
+        m,dt,topics=item['marks'],item['details'],item['topics']
+        if q['excluded'] & (m|dt) or (q['species'] and not q['species'] & item['body']):
+            continue
+        if (q['details'] & {'upper-triangle','lower-triangle'}) - dt:
+            continue
+        if 'circular' in q['details'] and 'circular' not in dt:
+            continue
+        if not wanted and not (q['tokens'] & item['body'] or q['details'] & dt or q['topics'] & topics):
+            continue
+        if wanted and not (wanted & m):
+            continue
+        if wanted & STRONG and not (wanted & STRONG & m):
+            continue
+        if wanted=={'bar','sankey'} and 'stacked' in q['details'] and not wanted<=m:
+            continue
+        if q['simple'] and not wanted<=m:
+            continue
+        layout_only=False
+        if specific and not specific & topics and not sample_matrix:
+            if (wanted=={'volcano'} and specific=={'expression'}
+                    and not topics & {'enrichment','correlation','expression'}) or matrix_input:
+                layout_only=True
+            else:
+                continue
+        row=rows[ident]
+        f=features(q,item,freq)
+        score=sum(f[k]*v for k,v in weights.items())
+        matched=(wanted & m)|(q['details'] & dt)
+        missing=wanted-m
+        extra=(m-wanted-{'dotplot'}) | (dt-q['details'])
+        # For open briefs, prefer another useful layer among compatible designs.
+        # Geometry and data gates above cannot be overruled by complexity or stars.
+        if not q['simple']:
+            score+=min(3,len(m-{'dotplot'})+.35*len(dt))*(.40 if q['rich'] else .17)
+        else:
+            score-=.6*min(4,len(extra))
+        if q['details']:
+            score+=2.0*f['detail']
+        if len(wanted)==1 and main.get(next(iter(wanted)))==row.get('category'):
+            score+=.85
+        if q['simple'] and wanted and not extra:
+            score+=1.
+        if q['simple'] and not q['topics']:
+            score-=.22*min(4,len(topics))
+        score+=.65*(ident in starred)
+        resources=row.get('resources') or {}
+        paired=bool(resources.get('code') and (resources.get('data') or row.get('data_in_code')))
+        score+=.18*paired
+        if re.search(r'复现|复用|脚本|代码|reproduc|reuse|code',q['text']):
+            score+=.75*paired
+        if not wanted and not matched and not q['topics'] & topics:
+            # A lone generic Chinese bigram in prose is not a candidate.
+            if not any(len(w)>=3 or w in item['title'] and len(q['tokens'])<=2 for w in q['tokens'] & item['body']):
+                continue
+        if sample_matrix:
+            score+=3*('within-group' in dt)+2*('annotated' in dt)+('clustered' in dt)-2*('module' in dt)
+            score+=2*bool(re.search(r'样本.*注释|sample.*annotat|column.*annotat',item['name']))
+        if ident in temporal: score+=10
+        reasons=[]
+        if matched:reasons.append('命中'+labels(matched))
+        if q['topics'] & topics:reasons.append('涉及'+labels(q['topics'] & topics))
+        if missing:reasons.append('仅作分层参考，未确认'+labels(missing))
+        if layout_only:reasons.append('仅作布局参考')
+        if not missing and not q['simple'] and extra:
+            reasons.append('另有'+labels(sorted(extra)[:3]))
+        if not matched and not q['topics'] & topics:
+            reasons.insert(0,'仅有文字线索，需核实原图')
+        if 'metabolite' in q['topics']-topics:
+            reasons.append('代谢物映射待核')
+        tags=set(m|dt)
+        record=dict(c,score=round(score,5),type_tags=sorted(tags),matched=sorted(matched),
+                    missing=sorted(missing),layout_only=layout_only,selection_note='，'.join(reasons),
+                    source_topics=sorted(topics & q['topics']),paired_listing=paired)
+        ranked.append(record)
+    # A thematic match may be written in either language. Avoid filling the
+    # shortlist with unrelated subjects on the strength of a layout word.
+    scope=q['topics'] & {'genome','communication','haplotype','ancestry','copynumber','clone','cooccurrence','dating','gene-set'}
+    if scope and any(scope & set(c['source_topics']) and not c['missing'] for c in ranked):
+        ranked=[c for c in ranked if scope & set(c['source_topics'])]
+    if any(not c['layout_only'] for c in ranked):
+        ranked=[c for c in ranked if not c['layout_only']]
+    if any(not c['missing'] for c in ranked):
+        ranked=[c for c in ranked if not c['missing']]
+    if q['details'] and ranked and not sample_matrix:
+        # If an exact subtype exists, near misses must not displace it.
+        exact=[c for c in ranked if q['details'] <= set(c['matched'])]
+        if exact:
+            ranked=exact
+    ranked.sort(key=lambda c:(len(c['missing']),-c['score'],bool(rows[c['method_id']].get('simulated')),c['method_id']))
+    if q['simple'] and ranked:
+        complexity={c['method_id']:len(set(c['type_tags'])-wanted-q['details']) for c in ranked}
+        smallest=min(complexity.values())
+        ranked=[c for c in ranked if complexity[c['method_id']]<=smallest+1]
+    return ranked
+
+if __name__=='__main__':
+    import argparse
+    cli=argparse.ArgumentParser(description='Refit the shared gallery ranker on curated same-family comparisons')
+    cli.add_argument('site',type=Path)
+    cli.add_argument('--pairs',type=Path,default=WEIGHTS.parents[1]/'benchmark/gallery-ranking/pairs.json')
+    cli.add_argument('--output',type=Path,default=WEIGHTS)
+    args=cli.parse_args()
+    train(args.site,args.pairs,args.output)

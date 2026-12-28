@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import os
@@ -14,6 +15,7 @@ from pathlib import Path
 
 from figure_reference_search import build_catalog, rank_catalog
 from figure_library_categories import CATEGORY_LABELS
+from library_progress import apply_library_progress
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / 'atlas/learned-method-index.json'
@@ -91,7 +93,7 @@ def _category(value):
 
 
 def list_types(refresh=False):
-    catalog = load_catalog(refresh)
+    catalog = apply_library_progress(load_catalog(refresh))
     return {'mode': 'type-directory', 'indexed_records': len(catalog['cards']),
         'types': [{'type': key, 'label': label,
             'primary_count': sum(c['primary_category'] == key for c in catalog['cards']),
@@ -101,10 +103,10 @@ def list_types(refresh=False):
         'boundary': 'Categories inferred from recorded figure semantics, not visual verification. Cross-category counts overlap.'}
 
 
-def find(query, limit=3, case_id=None, refresh=False, category=None):
+def find(query, limit=3, case_id=None, refresh=False, category=None, unrendered_only=False):
     if not 1 <= limit <= 5:
         raise ValueError('limit must be between 1 and 5')
-    catalog = load_catalog(refresh)
+    catalog = apply_library_progress(load_catalog(refresh), unrendered_only=unrendered_only)
     category = _category(category) if category else None
     search_catalog = dict(catalog, cards=[c for c in catalog['cards'] if category in c['categories']]) if category else catalog
     if category and case_id:
@@ -127,6 +129,7 @@ def find(query, limit=3, case_id=None, refresh=False, category=None):
         item['warnings'] = list(dict.fromkeys(urgent + warnings))[:5]
         item['warnings_count'] = len(warnings)
         item['validation_status'] = 'NOT_VERIFIED'
+        item['reproduction_progress'] = card['reproduction_progress']
         item['input_compatibility'] = 'NOT_ASSESSED'
         item['source_record'] = str((ROOT / card['source_record']).resolve())
         max_files = 5 if case_id else 2
@@ -150,51 +153,74 @@ def main():
     parser.add_argument('--query', default='')
     parser.add_argument('--case-id')
     parser.add_argument('--limit', type=int, default=3)
-    parser.add_argument('--refresh', action='store_true')
-    parser.add_argument('--offline', action='store_true', help='Use cached gallery previews without checking for updates')
-    parser.add_argument('--cards', action='store_true', help='Show up to three distinct local gallery previews')
-    parser.add_argument('--gallery-dir', type=Path, help='Existing gallery.json directory for --cards; no downloads or private-profile merge')
+    parser.add_argument('--refresh', action='store_true', help='With --cards, explicitly check the official gallery online and fetch required files')
+    parser.add_argument('--offline', action='store_true', help='Use local gallery files only (default with --cards)')
     parser.add_argument('--type', dest='category', help='Chinese category label or numbered key from --list-types')
     parser.add_argument('--list-types', action='store_true')
+    parser.add_argument('--unrendered-only', action='store_true', help='Only explicitly unrendered cases; exclude rendered, partial and unresolved records')
+    parser.add_argument('--cards', action='store_true', help='Show up to three distinct local gallery previews')
+    parser.add_argument('--gallery-dir', type=Path, help='Existing gallery.json directory for --cards; no downloads or private-profile merge')
     parser.add_argument('--handoff', action='store_true',
-                        help='Emit prepare request fields for a selected card and its cached local resources')
+                        help='After selection, verify local scripts and inputs and emit prepare fields as JSON (use --refresh to download)')
+    parser.add_argument('--reuse-dir', type=Path,
+                        help='With --handoff, copy verified scripts and example data into a NEW directory, without execution')
+    parser.add_argument('--inventory',action='store_true',help='List all matching card IDs, merged sources and declared materials as JSON')
+    parser.add_argument('--reusable-only',action='store_true',help='Require a listed plotting script and local or embedded data; verify with --handoff')
     args = parser.parse_args()
+    if (args.inventory or args.reusable_only) and (not args.cards or args.case_id or args.handoff):
+        parser.error('--inventory and --reusable-only require --cards without a selected ID')
+    if args.reuse_dir and not args.handoff:
+        parser.error('--reuse-dir requires --cards --case-id ID --handoff')
     if args.handoff and not (args.cards and args.case_id):
         parser.error('--handoff requires --cards --case-id')
     if args.gallery_dir and not args.cards:
         parser.error('--gallery-dir requires --cards')
     if args.offline and (not args.cards or args.refresh):
         parser.error('--offline requires --cards and cannot be combined with --refresh')
-    if args.cards and args.list_types:
-        parser.error('--cards cannot be combined with --list-types')
+    if args.cards and (args.list_types or args.unrendered_only):
+        parser.error('--cards cannot be combined with --list-types or --unrendered-only')
     try:
         if args.cards:
             result = gallery_cards(args.query, args.limit, args.case_id, args.gallery_dir, args.category,
-                                   offline=args.offline, refresh=args.refresh)
+                                   offline=not args.refresh, refresh=args.refresh, inventory=args.inventory, reusable=args.reusable_only)
         elif args.list_types:
             if args.query or args.case_id or args.category:
                 raise ValueError('--list-types cannot be combined with --query, --case-id or --type')
             result = list_types(args.refresh)
         else:
-            result = find(args.query, args.limit, args.case_id, args.refresh, args.category)
+            result = find(args.query, args.limit, args.case_id, args.refresh, args.category, args.unrendered_only)
     except (ValueError, OSError, sqlite3.Error) as exc:
         print(str(exc), file=sys.stderr)
         return 2
     if args.handoff:
         cards = result['results']
         if not cards or cards[0]['personal']:
-            print('Gallery handoff requires a selected catalog card with a local preview', file=sys.stderr)
+            print('Gallery handoff requires a catalog card with a verified preview. For missing official files, retry the same Gallery ID with --refresh.', file=sys.stderr)
             return 2
         card = cards[0]
-        fields = {'gallery_reference_id': card['gallery_id'], 'gallery_handoff': {
-            'catalog': str(Path(result['gallery_directory']) / 'gallery.json'),
-            'figure': card['preview'],
-            **{kind: [path for path in card['resources'][kind] if Path(path).is_absolute()]
-               for kind in ('code', 'data')},
-        }}
+        from gallery_handoff import handoff_fields, stage_reference
+        fields = handoff_fields(result)
+        for error in card.get('resource_errors', []):
+            print(error, file=sys.stderr)
+        status = fields['gallery_handoff']['status']
+        if status not in ('paired', 'embedded'):
+            print(json.dumps(fields, ensure_ascii=False, indent=2))
+            if status == 'editable' and not args.reuse_dir:
+                return 0
+            print(f'Gallery material status: {status}. Script/data reuse requires paired local inputs or embedded data.', file=sys.stderr)
+            return 2
+        if args.reuse_dir:
+            try:
+                preview = stage_reference(fields, args.reuse_dir)
+            except (ValueError, OSError, csv.Error) as exc:
+                print(str(exc), file=sys.stderr)
+                return 2
+            if card.get('preview_origin'):
+                preview['preview_origin'] = card['preview_origin']
+            print(json.dumps(preview, ensure_ascii=False), file=sys.stderr)
         print(json.dumps(fields, ensure_ascii=False, indent=2))
     else:
-        print(format_gallery_cards(result) if args.cards else json.dumps(result, ensure_ascii=False, indent=2))
+        print(format_gallery_cards(result) if args.cards and not args.inventory else json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if args.list_types or result['results'] else 1
 
 

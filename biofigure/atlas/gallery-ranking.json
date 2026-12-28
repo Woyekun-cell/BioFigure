@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "algorithm": "nonnegative pairwise logistic, batch GD, L2 0.004",
+  "annotation": "AI judgements on bilingual chart labels and descriptions. Training diagnostics only.",
+  "examples_sha256": "d3561a29570b8752cf2c2e2d665fa61a9928b8ea44b2cb00bf5814c7366d0fc5",
+  "gallery_sha256": "d0bf68820c106e7c14e837723ec564be298ddd9e59acf974814fe433b71e18b1",
+  "queries": 50,
+  "pairs": 190,
+  "history": [
+    {
+      "epoch": 0,
+      "pair_loss": 0.693147,
+      "correct": 0
+    },
+    {
+      "epoch": 50,
+      "pair_loss": 0.243433,
+      "correct": 176
+    },
+    {
+      "epoch": 100,
+      "pair_loss": 0.218139,
+      "correct": 176
+    },
+    {
+      "epoch": 200,
+      "pair_loss": 0.201703,
+      "correct": 176
+    },
+    {
+      "epoch": 400,
+      "pair_loss": 0.193118,
+      "correct": 176
+    }
+  ],
+  "weights": {
+    "geometry": 2.0889472,
+    "detail": 1.7431786,
+    "context": 0.8227258,
+    "topic": 1.5640182,
+    "title": 1.1437305,
+    "body": 3.1792112,
+    "rich": 0.0,
+    "simple": 2.001807,
+    "exclusions": 0.825942
+  }
+}

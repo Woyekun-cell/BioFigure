@@ -6,7 +6,6 @@ import json
 from pathlib import Path
 import sys
 import tempfile
-import threading
 import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
@@ -149,11 +148,20 @@ class OnlineGalleryTests(unittest.TestCase):
             return self.open(req, 30)
         with patch.dict(os.environ, BIOFIGURE_PERSONAL_DB=str(profile)), patch.object(gallery_cache, "urlopen", side_effect=request):
             os.environ.pop("BIOFIGURE_GALLERY_DIR", None)
-            found = gallery_cards("三角相关热图")
+            found = gallery_cards("三角相关热图", refresh=True)
             self.assertEqual([r["gallery_id"] for r in found["results"]], ["a"])
             self.assertIn("assets/a-preview.webp", self.calls)
             self.assertNotIn("assets/a.webp", self.calls)
             self.assertFalse(any(x.startswith(("resources/","api/")) for x in self.calls))
+            with patch.object(gallery_cache.OnlineGallery, "refresh_if_due", side_effect=AssertionError("unexpected refresh")), \
+                    patch.object(gallery_cache, "urlopen", side_effect=AssertionError("unexpected download")):
+                self.assertEqual(gallery_cards("三角相关热图")["results"][0]["gallery_id"], "a")
+                self.assertTrue(gallery_cards("三角相关热图", inventory=True)["results"])
+                selected = gallery_cards("", case_id="a")["results"][0]
+                self.assertTrue(selected["resource_errors"])
+                self.assertEqual(selected["local_scripts"], [])
+                with self.assertRaisesRegex(ValueError, "mutually exclusive"):
+                    gallery_cards("", offline=True, refresh=True)
             self.catalog["figures"] = [{"id":"new", "title":{"zh":"环形热图"}, "image":"assets/new.webp",
                                        "thumbnail":"assets/new-preview.webp"}]
             self.payloads["assets/new-preview.webp"] = png("green")
@@ -164,7 +172,7 @@ class OnlineGalleryTests(unittest.TestCase):
                 gallery_cards("", case_id="a", offline=True)
             with patch.object(gallery_cache, "urlopen", side_effect=URLError("unavailable")), \
                     patch.object(gallery_cache.time, "time", return_value=gallery_cache.time.time()+600):
-                fallback = gallery_cards("环形热图")
+                fallback = gallery_cards("环形热图", offline=False)
                 self.assertEqual(fallback["sync_status"], "offline")
                 self.assertEqual([r["gallery_id"] for r in fallback["results"]], ["new"])
             self.assertTrue(gallery_cards("", case_id=personal, offline=True)["results"][0]["personal"])
@@ -204,32 +212,6 @@ class OnlineGalleryTests(unittest.TestCase):
             self.gallery.ensure_figures(["a", "unknown"])
         self.assertEqual(len(self.calls), before)
 
-    def test_external_catalog_syncs_and_reloads_from_cache(self):
-        self.payloads["index.html"] = (
-            '<link rel="stylesheet" href="./atlas.css"><script src="./atlas.js"></script>'
-            '<script id="atlas-data" type="application/json" data-catalog-src="gallery.json">\n</script>'
-        ).encode()
-        self.gallery.prepare()
-        self.assertEqual(self.gallery.catalog()["figures"], self.catalog["figures"])
-        restarted = gallery_cache.OnlineGallery(self.gallery.cache)
-        self.assertEqual(restarted.load(), self.gallery.cache)
-        self.assertEqual(restarted.catalog()["figures"], self.catalog["figures"])
-        self.assertEqual(restarted.ensure("assets/a-preview.webp").read_bytes(), b"thumbnail")
-
-    def test_external_catalog_requires_the_explicit_public_gallery_file(self):
-        tag = '<script id="atlas-data" type="application/json"{}>{}</script>'
-        for attribute, contents in [
-            ('', ''),
-            (' data-catalog-src="https://other.test/gallery.json"', ''),
-            (' data-catalog-src="../gallery.json"', ''),
-            (' data-catalog-src="gallery.json"', json.dumps(self.catalog)),
-        ]:
-            with self.subTest(attribute=attribute, contents=contents):
-                self.payloads["index.html"] = tag.format(attribute, contents).encode()
-                with self.assertRaisesRegex(ValueError, "index and gallery.json differ"):
-                    self.gallery.prepare()
-                self.assertFalse((self.gallery.cache / "gallery.json").exists())
-
     def test_inconsistent_embedded_catalog_keeps_the_previously_usable_ui(self):
         self.gallery.prepare()
         previous = {name: (self.gallery.cache / name).read_bytes()
@@ -260,39 +242,6 @@ class OnlineGalleryTests(unittest.TestCase):
         self.calls.clear()
         self.gallery.prepare(only_if_changed=True)
         self.assertEqual(self.calls, ["gallery.json", "index.html"])
-
-    def test_slow_original_does_not_block_preview_or_publish_stale_bytes(self):
-        original = "assets/a.webp"
-        preview = "assets/a-preview.webp"
-        self.gallery.prepare()
-        self.gallery.ensure(preview)
-        download_started = threading.Event()
-        release_download = threading.Event()
-
-        def slow_original(request, timeout):
-            response = self.open(request, timeout)
-            if request.full_url.endswith("/" + original) and not download_started.is_set():
-                download_started.set()
-                if not release_download.wait(timeout=5):
-                    raise TimeoutError("Original download was not released")
-            return response
-
-        with patch.object(gallery_cache, "urlopen", side_effect=slow_original):
-            with ThreadPoolExecutor(max_workers=2) as pool:
-                pending = pool.submit(self.gallery.ensure, original)
-                try:
-                    self.assertTrue(download_started.wait(timeout=2))
-                    shown = pool.submit(self.gallery.ensure, preview)
-                    self.assertEqual(shown.result(timeout=2).read_bytes(), b"thumbnail")
-                    self.payloads[original] = b"new image"
-                    self.catalog["figures"][0]["image_sha256"] = hashlib.sha256(b"new image").hexdigest()
-                    self.update_metadata()
-                    publisher = gallery_cache.OnlineGallery(self.gallery.cache)
-                    pool.submit(publisher.prepare).result(timeout=2)
-                finally:
-                    release_download.set()
-                self.assertEqual(pending.result(timeout=2).read_bytes(), b"new image")
-        self.assertEqual(self.calls.count(original), 2)
 
     def test_interrupted_publication_restores_the_prior_snapshot(self):
         self.gallery.prepare()

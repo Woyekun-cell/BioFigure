@@ -143,8 +143,8 @@ function setLanguage() {
   document.title="BioFigure · "+text().title;
   const shortcut=$("editable-abstracts");
   if(shortcut){
-    shortcut.textContent=lang==="zh"?"可编辑画廊 →":"Editable gallery →";
-    shortcut.search="?view=gallery&lang="+lang;
+    shortcut.textContent=lang==="zh"?"打开可编辑图形摘要 →":"Open editable graphical abstracts →";
+    shortcut.search="?lang="+lang;
   }
   document.querySelectorAll("[data-copy]").forEach(el=>{el.textContent=text()[el.dataset.copy];});
   $("language").textContent=lang==="en"?"中文":"English";
@@ -461,7 +461,7 @@ function publisherLink(url,label) {
   return link;
 }
 function appendEditableLinks(source,row,vector) {
-  const base=(row.personal ? new URL("./",document.baseURI) : new URL("https://woyekun-cell.github.io/BioFigure/"));
+  const base=(row.personal || atlas?.local_editable ? new URL("./",document.baseURI) : new URL("https://woyekun-cell.github.io/BioFigure/"));
   const studio=new URL("figures/graphical-abstracts/",base);
   const resolve=value=>{
     if(typeof value!=="string"||!value.trim())return null;

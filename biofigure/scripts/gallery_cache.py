@@ -1,4 +1,5 @@
-"""Cache the published gallery UI and fetch only requested public figure files."""
+"""Read a local gallery release or explicitly refresh a legacy on-demand cache."""
+import copy
 import hashlib
 from contextlib import closing, contextmanager
 from html.parser import HTMLParser
@@ -18,6 +19,27 @@ from weakref import WeakValueDictionary
 
 
 DEFAULT_BASE = "https://woyekun-cell.github.io/BioFigure/"
+LOCAL_RELEASE = ".installed-gallery.json"
+
+
+def installed_release(folder):
+    """Use local fingerprints only while both the metadata and release match."""
+    try:
+        manifest = folder / LOCAL_RELEASE
+        if not manifest.is_file() or manifest.is_symlink():
+            return None
+        raw = manifest.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != (folder / ".revision").read_text(encoding="ascii"):
+            return None
+        info = json.loads(raw)
+        if (info["schema"] == 1 and isinstance(info["hashes"], dict) and isinstance(info["previews"], dict)
+                and info["gallery_sha256"] == hashlib.sha256((folder / "gallery.json").read_bytes()).hexdigest()):
+            return info
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    return None
+
+
 SYNC_INTERVAL = 300
 MAX_FILE_BYTES = 64 * 1024 * 1024
 UI_FILES = (
@@ -74,6 +96,30 @@ def _relative(value):
     return decoded
 
 
+def linked_resource(url):
+    """Map only this project's immutable GitHub / CDN URLs to local filenames."""
+    match = re.fullmatch(
+        r"https://(?:raw\.githubusercontent\.com/Woyekun-cell/BioFigure/|"
+        r"cdn\.jsdelivr\.net/gh/Woyekun-cell/BioFigure@)([0-9a-f]{40})/(.+)", url or "")
+    if match:
+        return f"resources/linked/{match[1]}/{_relative(match[2])}"
+    return None
+
+
+def catalog_resources(row):
+    for items in row.get("resources", {}).values():
+        for item in items:
+            yield item, "url", item.get("sha256")
+    if isinstance(row.get("png"), dict):
+        yield row["png"], "url", row["png"].get("sha256")
+    if row.get("pdf"):
+        yield row, "pdf", row.get("pdf_sha256")
+    editable = row.get("editable") or {}
+    for key in ("svg", "pptx", "drawio", "original", "attribution", "collection_pptx"):
+        if editable.get(key):
+            yield editable, key, editable.get(key + "_sha256")
+
+
 class OnlineGallery:
     def __init__(self, cache: Path, base=DEFAULT_BASE):
         self.cache = Path(cache).expanduser().resolve()
@@ -115,6 +161,11 @@ class OnlineGallery:
         with self._snapshot_lock():
             self._adopt_published()
             data = json.loads(self._local("gallery.json").read_text(encoding="utf-8"))
+            if self.rows:
+                # Keep the public file byte-identical. Only the local view resolves pinned URLs.
+                data["figures"] = copy.deepcopy(list(self.rows.values()))
+            if "figures/graphical-abstracts/index.html" in self.allowed:
+                data["local_editable"] = True
             data["gallery_revision"] = self.revision
             return data
 
@@ -224,6 +275,17 @@ class OnlineGallery:
                 allowed.add(name)
             elif name in references:
                 raise FileNotFoundError(f"The local gallery is missing a required UI file: {name}")
+        local = installed_release(self.cache)
+        if local:
+            for row in rows.values():
+                for item, key, expected in catalog_resources(row):
+                    relative = linked_resource(item[key])
+                    if relative and expected and local["hashes"].get(relative) == expected:
+                        item[key] = relative
+            # Include the HTML dependencies, responsive previews, PNGs and bound resources.
+            for name, digest in local["hashes"].items():
+                allowed.add(_relative(name))
+                hashes.setdefault(name, digest)
         self.rows, self.allowed, self._hashes = rows, allowed, hashes
         self.warnings = []
         revision_file = self._local(".revision")
@@ -273,6 +335,17 @@ class OnlineGallery:
         warnings = []
         with tempfile.TemporaryDirectory(prefix=".refresh-", dir=self.cache) as staging:
             stage = Path(staging)
+            if (self.cache / LOCAL_RELEASE).exists():
+                # All publishers hold _snapshot_lock. Never downgrade an installed release
+                # to the legacy two-file catalogue, even after an explicit remote check.
+                local = installed_release(self.cache)
+                if not local:
+                    raise ValueError("Local gallery metadata is damaged. Repair with gallery-sync.")
+                for name in ("gallery.json", "index.html"):
+                    self._download(name, stage / name, timeout=timeout)
+                    if hashlib.sha256((stage / name).read_bytes()).hexdigest() != local["hashes"][name]:
+                        raise ValueError("Published gallery differs. Use gallery-sync for the verified release.")
+                return self._load()
             fingerprint = hashlib.sha256()
             previous = {}
             header_file = self._local(".http-validators.json")
@@ -331,7 +404,7 @@ class OnlineGallery:
             self.warnings = warnings
         return self.cache
 
-    def _publish(self, stage, updates):
+    def _publish(self, stage, updates, *, verify=None):
         backups = {}
         for index, relative in enumerate(updates):
             target = self._local(relative)
@@ -345,7 +418,9 @@ class OnlineGallery:
             for relative in updates:
                 (stage / relative).replace(self._local(relative))
                 installed.append(relative)
-        except (OSError, KeyboardInterrupt):
+            if verify:
+                verify()
+        except (Exception, KeyboardInterrupt):
             for relative in reversed(installed):
                 if relative in backups:
                     backups[relative].replace(self._local(relative))
