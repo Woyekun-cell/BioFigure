@@ -19,6 +19,7 @@ from urllib.parse import unquote, urlsplit
 import webbrowser
 
 from personal_style import default_path
+from gallery_sources import curation_state, read_curation
 from gallery_render import RenderJobs
 from agent_host import AgentHost, HOSTS, available_hosts
 
@@ -114,26 +115,6 @@ def sync_gallery(server, *, automatic=False, timeout=30):
                 "revision": store.revision, "sync_status": state}
     finally:
         server.host_lock.release()
-
-
-def curation_state(db):
-    rows = db.execute("SELECT id, hidden, edits FROM cards")
-    hidden, edits = [], {}
-    for key, removed, record in rows:
-        if removed:
-            hidden.append(key)
-        if record:
-            edits[key] = json.loads(record)
-    return {"hidden": hidden, "edits": edits}
-
-
-def read_curation(path):
-    if not path.is_file():
-        return {"hidden": [], "edits": {}}
-    with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)) as db:
-        if db.execute("SELECT 1 FROM sqlite_master WHERE name='cards'").fetchone():
-            return curation_state(db)
-    return {"hidden": [], "edits": {}}
 
 
 def update_curation(server, body):

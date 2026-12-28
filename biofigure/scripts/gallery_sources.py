@@ -1,8 +1,31 @@
 """Resolve visible, separately addressable cards and their default search representatives."""
+from contextlib import closing
 import hashlib
+import json
+import sqlite3
 from pathlib import Path
 
 from personal_style import list_references
+
+
+def curation_state(db):
+    rows = db.execute("SELECT id, hidden, edits FROM cards")
+    hidden, edits = [], {}
+    for key, removed, record in rows:
+        if removed:
+            hidden.append(key)
+        if record:
+            edits[key] = json.loads(record)
+    return {"hidden": hidden, "edits": edits}
+
+
+def read_curation(path):
+    if not path.is_file():
+        return {"hidden": [], "edits": {}}
+    with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)) as db:
+        if db.execute("SELECT 1 FROM sqlite_master WHERE name='cards'").fetchone():
+            return curation_state(db)
+    return {"hidden": [], "edits": {}}
 
 
 def material_listing(row):
@@ -21,7 +44,6 @@ def material_listing(row):
 
 def collect(public,profile,explicit,project,case_id,previews=None):
     from gallery_personal import personal_rows
-    from gallery_web import read_curation
     refs={r["id"]:r for r in list_references(profile)} if profile.is_file() else {}
     no={k for k,v in refs.items() if v.get('rejected')}
     edits,hidden,starred,personal={},set(),set(),[]

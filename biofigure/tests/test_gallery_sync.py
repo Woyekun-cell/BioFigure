@@ -140,6 +140,50 @@ class GallerySyncTests(unittest.TestCase):
         self.assertEqual((self.base / "replay/table.csv").read_bytes(), b"value\n54\n")
         self.requests.assert_not_called()
 
+    def test_search_snapshot_rechecks_files_and_invalidates_edits(self):
+        import sqlite3
+        from contextlib import closing
+        import gallery_reference_cards as cards
+        self.sync()
+        with patch.object(cards,'_open',wraps=cards._open) as prepare:
+            first=gallery_cards('热图')
+            self.assertEqual(first['results'][0]['gallery_id'],'one')
+            self.assertEqual(gallery_cards('热图'),first)
+            self.assertEqual(prepare.call_count,1)
+        # Preserving mtime cannot make changed preview bytes pass validation.
+        for name in ('small.png','image.png'):
+            path=self.cache/name
+            data=path.read_bytes()
+            stamp=path.stat().st_mtime_ns
+            path.write_bytes(data[:-1]+bytes([data[-1]^1]))
+            os.utime(path,ns=(stamp,stamp))
+        self.assertEqual(gallery_cards('热图')['results'],[])
+        self.sync()
+        self.assertEqual(gallery_cards('热图'),first)
+        with closing(sqlite3.connect(self.profile.with_name('private-gallery.sqlite'))) as db:
+            db.execute('PRAGMA journal_mode=WAL')
+            db.execute('CREATE TABLE cards(id TEXT,hidden INTEGER,edits TEXT)')
+            db.execute('INSERT INTO cards VALUES (?,?,?)',('one',1,None))
+            db.commit()
+            self.assertFalse(gallery_cards('热图')['results'])
+            db.execute('UPDATE cards SET hidden=0')
+            db.commit()
+            self.assertEqual(gallery_cards('热图'),first)
+        self.assertEqual(handoff_fields(gallery_cards('',case_id='one'))['gallery_handoff']['status'],'paired')
+        self.requests.assert_not_called()
+
+    def test_search_snapshot_tracks_new_release_and_profile(self):
+        self.sync()
+        self.assertTrue(gallery_cards('热图')['results'])
+        with patch.dict(os.environ,BIOFIGURE_PERSONAL_DB=str(self.base/'other.sqlite')):
+            self.assertFalse(gallery_cards('热图',offline=True)['results'])
+        self.assertTrue(gallery_cards('热图')['results'])
+        self.row['title']={'zh':'分组柱状图','en':'Grouped bar chart'}
+        self.publish()
+        self.sync()
+        self.assertFalse(gallery_cards('热图')['results'])
+        self.assertEqual(gallery_cards('柱状图')['results'][0]['title'],'分组柱状图')
+
     def test_repair_and_new_release_with_revision_adoption(self):
         self.sync()
         reader = OnlineGallery(self.cache)

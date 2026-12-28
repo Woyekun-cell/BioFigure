@@ -14,7 +14,6 @@ import tempfile
 from pathlib import Path
 
 from figure_reference_search import build_catalog, rank_catalog
-from figure_library_categories import CATEGORY_LABELS
 from library_progress import apply_library_progress
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -83,6 +82,7 @@ def _locations(items, limit):
 
 
 def _category(value):
+    from figure_library_categories import CATEGORY_LABELS
     if value in CATEGORY_LABELS:
         return value
     matches = [key for key, label in CATEGORY_LABELS.items()
@@ -93,6 +93,7 @@ def _category(value):
 
 
 def list_types(refresh=False):
+    from figure_library_categories import CATEGORY_LABELS
     catalog = apply_library_progress(load_catalog(refresh))
     return {'mode': 'type-directory', 'indexed_records': len(catalog['cards']),
         'types': [{'type': key, 'label': label,
@@ -150,7 +151,7 @@ def find(query, limit=3, case_id=None, refresh=False, category=None, unrendered_
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--query', default='')
+    parser.add_argument('--query', action='append', help='Repeat with --cards for ordered JSON results from one gallery snapshot')
     parser.add_argument('--case-id')
     parser.add_argument('--limit', type=int, default=3)
     parser.add_argument('--refresh', action='store_true', help='With --cards, explicitly check the official gallery online and fetch required files')
@@ -167,6 +168,11 @@ def main():
     parser.add_argument('--inventory',action='store_true',help='List all matching card IDs, merged sources and declared materials as JSON')
     parser.add_argument('--reusable-only',action='store_true',help='Require a listed plotting script and local or embedded data; verify with --handoff')
     args = parser.parse_args()
+    queries = args.query or ['']
+    args.query = queries[0]
+    if len(queries) > 1 and (not args.cards or args.case_id or args.inventory or args.handoff
+                             or any(not q.strip() for q in queries)):
+        parser.error('Multiple nonempty --query values require --cards without --case-id, --inventory or --handoff')
     if (args.inventory or args.reusable_only) and (not args.cards or args.case_id or args.handoff):
         parser.error('--inventory and --reusable-only require --cards without a selected ID')
     if args.reuse_dir and not args.handoff:
@@ -180,6 +186,13 @@ def main():
     if args.cards and (args.list_types or args.unrendered_only):
         parser.error('--cards cannot be combined with --list-types or --unrendered-only')
     try:
+        if len(queries) > 1:
+            from gallery_reference_cards import gallery_batch
+            results = gallery_batch(queries, args.limit, args.gallery_dir, args.category,
+                                    offline=True if args.offline else None, refresh=args.refresh,
+                                    reusable=args.reusable_only)
+            print(json.dumps(results, ensure_ascii=False))
+            return 0 if any(r['results'] for r in results) else 1
         if args.cards:
             result = gallery_cards(args.query, args.limit, args.case_id, args.gallery_dir, args.category,
                                    offline=True if args.offline else None, refresh=args.refresh, inventory=args.inventory, reusable=args.reusable_only)

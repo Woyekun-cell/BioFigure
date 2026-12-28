@@ -9,7 +9,7 @@ description: Use when choosing a suitable chart from biological data, designing,
 
 ## 图库与本地缓存
 
-新安装首次执行 `biofigure find --cards --query "图型 + 图层"` 或打开桌面图库时自动同步索引。在本机筛选，最多展示三张预览。选定后用 `biofigure find --cards --case-id ID --handoff` 获取该卡的配套脚本和数据。用 `--reuse-dir 新目录` 复制后再改。离线要求加 `--offline`。已有维护者完整安装沿用本地流程。只有用户明确要求全量离线图库时才运行 `biofigure gallery-sync --download-all`。详见[缓存与更新](references/personal-gallery.md#缓存与更新)。
+新安装首次执行 `biofigure find --cards --query "图型 + 图层"` 或打开桌面图库时自动同步索引。在本机筛选，最多展示三张预览。同时检索多个独立图型时，在同一条命令中重复传入 `--query`，按返回的 JSON 数组逐题选卡。选定后用 `biofigure find --cards --case-id ID --handoff` 获取该卡的配套脚本和数据。用 `--reuse-dir 新目录` 复制后再改。离线要求加 `--offline`。已有维护者完整安装沿用本地流程。只有用户明确要求全量离线图库时才运行 `biofigure gallery-sync --download-all`。详见[缓存与更新](references/personal-gallery.md#缓存与更新)。
 
 ## 按请求开始
 

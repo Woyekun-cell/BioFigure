@@ -49,6 +49,25 @@ class GalleryReferenceCardsTests(unittest.TestCase):
     def save(self):
         (self.site / "gallery.json").write_text(json.dumps({"figures": self.rows}), encoding="utf-8")
 
+    def test_batch_order_equivalence_and_no_selection(self):
+        from gallery_reference_cards import gallery_batch, gallery_cards
+        self.add('one', '上三角相关矩阵', 'red')
+        self.add('two', '热图', 'blue')
+        self.save()
+        qs=['热图', '找不到xyz987', '样本表达矩阵热图', '上三角相关矩阵', '热图']
+        expected=[gallery_cards(q, directory=self.site) for q in qs]
+        with patch('gallery_reference_cards.collect', wraps=importlib.import_module('gallery_sources').collect) as resolve:
+            results=gallery_batch(qs, directory=self.site)
+            resolve.assert_called_once()
+        self.assertEqual(results,expected)
+        results[0]['results'][0]['matched'].append('mutated')
+        self.assertEqual(results[-1],expected[-1])
+        cmd=[sys.executable, str(ROOT/'bin/biofigure'), 'find', '--cards', '--offline',
+             '--gallery-dir', str(self.site), *[v for q in qs for v in ('--query',q)]]
+        self.assertEqual(json.loads(subprocess.check_output(cmd)),expected)
+        for flags in (['--case-id','one'],['--inventory'],['--handoff'],['--query','']):
+            self.assertEqual(subprocess.run(cmd+flags,capture_output=True).returncode,2)
+
     def test_cards_cli_preserves_explicit_offline_and_profile_default(self):
         for options in ([], ["--offline"], ["--refresh"]):
             argv = ["find", "--cards", "--inventory", *options]

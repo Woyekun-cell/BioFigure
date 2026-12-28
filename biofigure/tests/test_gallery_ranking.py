@@ -102,6 +102,9 @@ class Retrieval(unittest.TestCase):
         self.assertIn('junction', ranking.intent('剪接覆盖，不画连接弧线')['excluded'])
         self.assertIn('dashed', ranking.intent('UMAP 不要5轨、虚线')['excluded'])
         self.assertIn('heatmap', ranking.intent('不要普通热图，只要堆叠柱图')['excluded'])
+        self.assertIn('number', ranking.intent('UMAP，别编号')['excluded'])
+        self.assertIn('raincloud', ranking.intent('不是单纯的分组雨云图，要差异的那种')['marks'])
+        self.assertNotIn('time-series', ranking.intent('拟时序轨迹')['details'])
         self.assertNotIn('cox', ranking.intent('COX2 基因表达')['details'])
         self.assertNotIn('one', ranking.intent('把柱子围成一圈')['details'])
 
@@ -148,7 +151,7 @@ class Retrieval(unittest.TestCase):
             self.assertEqual(info['linked_completed'],1)
             picked=collect(public,self.profile,False,True,'main')[0]
             self.assertEqual(picked[0]['id'],'main')
-            with patch('gallery_web.read_curation',return_value=dict(hidden=['released'],edits={})):
+            with patch('gallery_sources.read_curation',return_value=dict(hidden=['released'],edits={})):
                 visible=collect(public,self.profile,False,True,None)[0]
                 self.assertEqual([r['id'] for r in visible],['local'])
 
@@ -163,6 +166,11 @@ class Retrieval(unittest.TestCase):
 
     def test_same_family_queries_keep_distinguishing_details(self):
         for q,a,b in [
+            ('剪接轨道，弧线连接外显子','剪接覆盖与连接弧线','转录本结构与剪接轨道'),
+            ('UMAP 标数字，图例放两栏','带编号及双列图例 UMAP','局部编号 UMAP'),
+            ('物种核型和共线性','染色体核型图与共线性','多组学共线性图'),
+            ('比较不同组的时间序列，带阴影带','分组时序与误差带','线性回归与置信带'),
+            ('两个方向展示UpSet图','双向 UpSet 图','基因集合 UpSet 图'),
             ('配对点图分面','分面配对点图','分面配对气泡矩阵'),
             ('Cox 回归按亚组展示森林图','亚组 Cox 森林图','回归系数森林图'),
             ('UMAP时间着色，带边框','黑色轮廓与分时着色 UMAP','双层标注 UMAP'),

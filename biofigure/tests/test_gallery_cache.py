@@ -106,6 +106,31 @@ class OnlineGalleryTests(unittest.TestCase):
                 self.assertEqual(set(self.calls), {'gallery.json', 'index.html', 'assets/a-preview.webp',
                                                    *gallery_cache.UI_FILES})
 
+    def test_search_reuses_recent_catalog_but_observes_expiry(self):
+        from PIL import Image
+        from gallery_reference_cards import gallery_cards
+        import time
+        buf = BytesIO()
+        Image.new('RGB', (8, 8), 'green').save(buf, format='PNG')
+        self.payloads['assets/a-preview.webp'] = buf.getvalue()
+        self.catalog['figures'][0].update(chart={'zh': '分组柱状图'}, category='bars')
+        self.update_metadata()
+        with patch.dict(os.environ, BIOFIGURE_PERSONAL_DB=str(self.root / 'read.sqlite'),
+                        BIOFIGURE_OFFLINE='0', BIOFIGURE_GALLERY_DIR=''), patch.object(
+                gallery_cache, 'urlopen', side_effect=lambda request, timeout: self.open(request, 30)):
+            os.environ.pop('BIOFIGURE_GALLERY_DIR')
+            self.assertTrue(gallery_cards('柱图')['results'])
+            self.calls.clear()
+            for _ in range(2):
+                self.assertTrue(gallery_cards('柱图')['results'])
+            self.assertFalse(self.calls)
+            self.catalog['figures'][0].update(chart={'zh': '热图'}, category='heatmap')
+            self.update_metadata()
+            with patch('gallery_cache.time.time', return_value=time.time()+gallery_cache.SYNC_INTERVAL+1):
+                self.assertFalse(gallery_cards('柱图')['results'])
+            self.assertIn('gallery.json', self.calls)
+            self.assertFalse(any(s.startswith('resources/') for s in self.calls))
+
     def test_checked_snapshot_is_shared_and_conditional_requests_reuse_payloads(self):
         for key in ("gallery.json", "index.html"):
             self.validators[key] = {"ETag": '"v1"'}

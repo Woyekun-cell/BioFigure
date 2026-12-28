@@ -44,7 +44,7 @@ MARKS = {
     'curve':r'折线|曲线|line plots?|line charts?|curves?',
     'survival':r'kaplan[-– ]meier|生存曲线', 'roc':r'受试者工作|receiver operating characteristic|(?<![a-z])roc(?![a-z])',
     'oncoprint':r'突变谱|突变景观|瀑布突变|oncoprint',
-    'transcript':r'剪接(?:覆盖|连接|弧线)|sashimi|splice (?:coverage|junctions?)|转录本结构|转录本异构|异构体|剪接图|isoforms?|transcript (?:structure|models?)',
+    'transcript':r'剪接(?:覆盖|连接|弧线|轨道)|sashimi|splice (?:coverage|junctions?)|转录本结构|转录本异构|异构体|剪接图|isoforms?|transcript (?:structure|models?)',
     'gsea':r'富集曲线|gsea|running enrichment',
     'abstract':r'图形摘要|图文摘要|机制模式图|graphical abstract',
 }
@@ -55,8 +55,8 @@ DETAILS = {
     'multi-track':r'多(?:层|圈|环|轨|道)|(?:双|[两二三四五六七八九十\d])(?:环|道)|环带|multi[- ]?(?:track|layer|ring)',
     'track':r'轨道|外轨|外圈|外环|多轨|tracks?', 'annotated':r'注释|色带|分组色条|色条|annotat\w*|colou?r strips?',
     'clustered':r'聚类|树状图|hierarchical|cluster(?:ed|ing)|dendrogram',
-    'within-group':r'组内|分组内|within[- ]group', 'bidirectional':r'行列(?:都|同时|分别)(?:做)?聚类|向上.{0,4}向下|横纵两个方向|双向|行列聚类|行和列|双侧|双边|both axes|two[- ]way|bidirectional|row and column',
-    'grouped':r'分组|按组|组间|(?:两|多)个组|grouped|by group|two[- ]group|双组|两组|多组(?!学)|cohort split|group comparison', 'stacked':r'堆[积叠]|叠堆|stack(?:ed|ing)',
+    'within-group':r'组内|分组内|within[- ]group', 'bidirectional':r'(?:两个|两种|正反|横纵)(?:轴|方向)|横竖方向|行列(?:都|同时|分别)(?:做)?聚类|向上.{0,4}向下|横纵两个方向|双向|行列聚类|行和列|双侧|双边|both axes|two[- ]way|bidirectional|row and column',
+    'grouped':r'不同组|分组|按组|组间|(?:两|多)个组|grouped|by group|two[- ]group|双组|两组|多组(?!学)|cohort split|group comparison', 'stacked':r'堆[积叠]|叠堆|stack(?:ed|ing)',
     'faceted':r'分面|小多图|分栏|(?:分|拆)(?:成|开|为)(?:几个|多个)?(?:小图|面板)|每组一(?:个|张)(?:图|面板)|facets?|faceted|small multiples',
     'horizontal':r'横向(?!比较|对照)|水平|横排|横着|横条|横版|horizontal', 'paired':r'配对|成对|重复测量|同一.{0,5}(前后|连)|paired|repeated measures',
     'half':r'半小提琴|半环|半圆|半边|half[- ]|semi[- ]?circular',
@@ -70,9 +70,11 @@ DETAILS = {
     'gradient':r'梯度|渐变|连续色|连续值|gradient|continuous',
     'outline':r'圈出|圈起来|框出|轮廓|边框|描边|勾边|边界线|outlines?|contours?', 'dashed':r'虚线|dashed|dotted',
     'leader':r'引线|引导线|leader lines?|callouts?', 'number':r'编号|数字标[注签]|(?:带|用)数字|数字圆|numbered|numeric labels',
-    'two-column':r'双列|(?<![\d十])(?:两|二|2)\s*(?:个)?列|(?<!\d)(?:two|2)[- ]columns?\b',
+    'two-column':r'双[栏列]|(?:两|二|2)栏|(?<![\d十])(?:两|二|2)\s*(?:个)?列|(?<!\d)(?:two|2)[- ]columns?\b',
+    'time-series':r'时间序列|(?<!拟)时序|time[- ](?:series|course)',
     'time-color':r'分时着色|(?:时间|采样日|日期).{0,6}(?:颜色|染色|着色|上色)|(?:day|time)[- ]colou?rs?',
     'contrast':r'差异|differential|contrast plot',
+    'karyotype':r'核型|karyotyp|karyogram',
     'subgroup':r'亚组|sub[- ]?groups?',
     'cox':r'(?<![a-z0-9])cox(?![a-z0-9]|-?[0-9])', 'hazard-ratio':r'风险比|危险比|(?<![a-z])hr(?![a-z])|hazard[- ]ratios?',
     'blend':r'两种颜色混合|两个基因|混色|双色|双变量|双基因|二[维元]色|blend|bivariate|two genes?|dual[- ]gene',
@@ -81,7 +83,7 @@ DETAILS = {
     'aligned':r'same row|对齐|共用|共享|同排|同行|同坐标|同一.{0,5}序|aligned|shared|matched',
     'bipartite':r'二部|二分|两部|bipartite', 'layered':r'分层|层级|层次|hierarch\w*|layered',
     'contour':r'等高线|contour', 'marker':r'标记基因|marker genes?',
-    'junction':r'剪接弧|连接弧|junction arcs?|sashimi', 'ribbon':r'置信带|阴影带|ribbon|confidence band', 'nested':r'嵌套|nested',
+    'junction':r'剪接弧|连接弧|弧线连接|junction arcs?|sashimi', 'ribbon':r'置信带|阴影带|误差带|ribbon|(?:confidence|uncertainty|error) bands?', 'nested':r'嵌套|nested',
 }
 TOPICS = {
     'genome':r'染色体|染色质|基因组|基因座|chromosom\w*|genom\w*|chromatin',
@@ -103,7 +105,7 @@ STRONG = {'tree','roc','calibration','nmds','umap','tsne','pcoa','pca','upset','
 SIMPLE = re.compile(r'简单|简洁|基础|普通|朴素|单层|只要|只画|仅画|单独|只想|conventional|simple|plain|basic|minimal|standalone|only\b',re.I)
 RICH = re.compile(r'复杂|组合|丰富|好看|精细|叠加|多[层轨圈]|整合|复合|联合|complex|layered|integrat|composite|overlay',re.I)
 # The separator 、 continues a list. A comma or an explicit positive verb ends it.
-NEG = re.compile(r'(?:不是|不画|不要|去掉|排除|不含|不需要|不带|不用|不加|不想(?:加|用|要)?|(?<!有)无(?:需)?|(?<![类分别性组])别(?:加|画|带)|\b(?:without|exclude|avoid|leave out|no|not)\b)\s*([^，,。.；;+！!?]{1,80}?)(?=$|[，,。.；;+！!?]|但是|改为|改成|只要|保留|而要|而是|我要|换成|改用|\bbut\b)',re.I)
+NEG = re.compile(r'(?:不是|不画|不要|去掉|排除|不含|不需要|不带|不用|不加|不想(?:加|用|要)?|(?<!有)无(?:需)?|(?<![类分别性组])别(?:加|画|带|用|(?=编号|标号|标数字))|\b(?:without|exclude|avoid|leave out|no|not)\b)\s*([^，,。.；;+！!?]{1,80}?)(?=$|[，,。.；;+！!?]|但是|改为|改成|只要|保留|而要|而是|我要|换成|改用|\bbut\b)',re.I)
 
 def _patterns(d):
     return {k:re.compile(v) for k,v in d.items()}
@@ -180,7 +182,7 @@ def _clauses(query):
                   r'(?:的\s*|\s+)(?=umap|pca|热图|散点|柱|小提琴|箱线|树)', r'\1,', text)
     text = re.sub(r'、(?=要|加上|保留|只画|只用|改成)', ',', text)
     # A request to enrich a plain design still specifies the base mark.
-    text = re.sub(r'(?:不要|不是|不想要)(?:普通|简单|基础)(?:的)?([^,。;]{1,12})(?=,(?!只要|改成|换成|改用|只画|而是)[^。;]*(?:加|还要|叠加|聚类))',
+    text = re.sub(r'(?:不要|不是|不想要)(?:普通|简单|基础|单纯)(?:的)?([^,。;]{1,12})(?=,(?!只要|改成|换成|改用|只画|而是)[^。;]*(?:加|还要|叠加|聚类|要[^,。;]{1,8}的那种))',
                   r'复杂的\1', text)
     text = re.sub(r'(^|[,。;])([^,。;]{1,18}?)(?:就)?(?:不要了|不用了|不需要了)(?=$|[,。;])',
                   r'\1不要\2', text)
@@ -263,9 +265,9 @@ def intent(text):
                 excluded=denied-(marks|details),simple=simple,rich=not simple and bool(RICH.search(query)),
                 species={en for zh,en in SPECIES_ALIASES.items() if zh in query})
 
-def _overlap(q,field,idf):
+def _overlap(q,field,idf,total):
     if not q: return 0.
-    return sum(idf.get(k,1) for k in sorted(q & field)) / sum(idf.get(k,1) for k in sorted(q))
+    return sum(idf.get(k,1) for k in sorted(q & field)) / total
 
 def idf(items):
     return _idf(tuple(frozenset(item['body']) for item in items))
@@ -277,7 +279,9 @@ def _idf(items):
     counts=Counter(t for tokens in items for t in tokens)
     return {k:1+math.log((1+len(items))/(1+n)) for k,n in counts.items()}
 
-def features(q,item,freq):
+def features(q,item,freq,total=None):
+    if total is None:
+        total=sum(freq.get(k,1) for k in sorted(q['tokens']))
     marks,details=item['marks'],item['details']
     mt=q['marks'] & marks
     dt=q['details'] & details
@@ -292,8 +296,8 @@ def features(q,item,freq):
         'detail':len(dt)/max(1,len(q['details'])),
         'context':context/max(1,len(q['details'])),
         'topic':len(q['topics'] & item['topics'])/max(1,len(q['topics'])),
-        'title':_overlap(q['tokens'],item['title'],freq),
-        'body':_overlap(q['tokens'],item['body'],freq),
+        'title':_overlap(q['tokens'],item['title'],freq,total),
+        'body':_overlap(q['tokens'],item['body'],freq,total),
         'rich':complexity*q['rich'], 'simple':(1-complexity)*q['simple'],
         'exclusions':-min(1,len(q['excluded'] & (marks|details))),
     }
@@ -347,7 +351,7 @@ LABELS={
     'outline':'轮廓','density':'密度','upper-triangle':'上三角','lower-triangle':'下三角','triangle':'三角',
     'zoom':'局部放大','trajectory':'轨迹','upset':'UpSet','forest':'森林图','aligned':'对齐','fit':'拟合',
     'module':'模块','links':'连线','interval':'区间','half':'半幅','bidirectional':'双向','block':'分块',
-    'two-column':'双列','time-color':'按时间着色','contrast':'差异','subgroup':'亚组','hazard-ratio':'风险比',
+    'time-series':'时序','karyotype':'核型','two-column':'双列','time-color':'按时间着色','contrast':'差异','subgroup':'亚组','hazard-ratio':'风险比',
     'brain-section':'脑切片','categorical':'分类着色','junction':'剪接弧线','transcript':'转录本结构',
     'expression':'表达','correlation':'相关','enrichment':'富集','protein':'蛋白','species':'物种',
     'genome':'基因组','composition':'组成','haplotype':'单倍型','communication':'细胞通讯','time':'时间',
@@ -367,50 +371,105 @@ def _load():
     except FileNotFoundError:
         return dict(geometry=4.,detail=3.,topic=2.,body=1.,title=2.,simple=2.,rich=1.)
 
-def rank(cards,rows,query,*,starred,sample_matrix=False,temporal=(),matrix_input=False):
-    q=intent(query)
+class SearchIndex:
+    """Precompute the query-independent part of a particular visible catalogue."""
+    def __init__(self, cards, rows):
+        self.cards=cards
+        self.items={c['method_id']:describe(rows[c['method_id']]) for c in cards}
+        self.freq=idf(self.items.values())
+        self.weights=_load()
+        self.all=set(self.items)
+        self.by_id={c['method_id']:c for c in cards}
+        self.marks, self.details, self.topics = {}, {}, {}
+        for ident,item in self.items.items():
+            for name, index in (('marks',self.marks), ('details',self.details), ('topics',self.topics)):
+                for key in item[name]:
+                    index.setdefault(key,set()).add(ident)
+
+    @staticmethod
+    def _any(index,keys):
+        return set().union(*(index[k] for k in keys if k in index))
+
+    def candidates(self,q,sample_matrix,matrix_input):
+        # Apply mandatory geometry and subject gates before computing scores.
+        marks,details,topics=q['marks'],q['details'],q['topics']
+        counts=details & COUNTS
+        any_of=self._any
+        ids=any_of(self.marks,marks & STRONG or marks) if marks else self.all.copy()
+        for tag in details & {'upper-triangle','lower-triangle','circular'}:
+            ids.intersection_update(self.details.get(tag,()))
+        if counts:
+            ids -= any_of(self.details,COUNTS-counts) - any_of(self.details,counts)
+        if q['excluded']:
+            ids -= any_of(self.marks,q['excluded']) | any_of(self.details,q['excluded'])
+        if q['species']:
+            ids={i for i in ids if q['species'] & self.items[i]['body']}
+        if not marks:
+            # A lone generic Chinese bigram in prose is not a candidate.
+            matches=any_of(self.details,details) | any_of(self.topics,topics)
+            tokens=q['tokens']
+            for i in ids-matches:
+                item=self.items[i]
+                if any(len(t)>=3 or t in item['title'] and len(tokens)<=2 for t in tokens & item['body']):
+                    matches.add(i)
+            ids &= matches
+        complete=ids.copy()
+        for mark in marks:
+            complete.intersection_update(self.marks.get(mark,()))
+        if q['simple'] or (marks=={'bar','sankey'} and 'stacked' in details):
+            ids=complete.copy()
+        layout=set()
+        specific=topics & {'expression','correlation','enrichment'}
+        if specific and not sample_matrix:
+            layout=ids-any_of(self.topics,specific)
+            if not matrix_input:
+                if marks=={'volcano'} and specific=={'expression'}:
+                    ids -= layout & any_of(self.topics,{'enrichment','correlation'})
+                else:
+                    ids -= layout
+        scope=topics & {'genome','communication','haplotype','ancestry','copynumber','clone','cooccurrence','dating','gene-set'}
+        if scope:
+            relevant=any_of(self.topics,scope)
+            if ids & relevant & complete:
+                ids &= relevant
+        ids = (ids-layout or ids) if layout else ids
+        ids = ids & complete or ids
+        if 'transcript' in marks and 'junction' in details:
+            # A splice junction arc is more specific than a generic track.
+            ids = ids.intersection(self.details.get('junction',())) or ids
+        if details and not sample_matrix:
+            exact=ids.copy()
+            for key in details:
+                exact.intersection_update(self.details.get(key,()))
+            ids=exact or ids
+        if counts:
+            confirmed=ids.copy()
+            for key in counts:
+                confirmed.intersection_update(self.details.get(key,()))
+            ids=confirmed or ids
+        return ids,layout
+
+
+def rank(cards,rows,query,*,starred,sample_matrix=False,temporal=(),matrix_input=False,index=None,parsed=None):
+    q=parsed or intent(query)
     literal=normalize(query)
-    items={c['method_id']:describe(rows[c['method_id']]) for c in cards}
-    freq=idf(items.values())
-    weights=_load()
+    index=index or SearchIndex(cards,rows)
+    items,freq,weights=index.items,index.freq,index.weights
     wanted=q['marks']
-    specific=q['topics'] & {'expression','correlation','enrichment'}
+    total=sum(freq.get(k,1) for k in sorted(q['tokens']))
     counts=q['details'] & COUNTS
     ranked=[]
     main={'tree':'tree','bar':'bars','heatmap':'heatmap','boxplot':'distribution','violin':'distribution',
           'ridge':'distribution','scatter':'scatter','umap':'scatter','network':'network','sankey':'flow',
           'upset':'sets','map':'maps','manhattan':'genome','synteny':'genome','volcano':'difference'}
-    for c in cards:
-        ident=c['method_id']
+    candidates,layout=index.candidates(q,sample_matrix,matrix_input)
+    for ident in candidates:
+        c=index.by_id[ident]
         item=items[ident]
         m,dt,topics=item['marks'],item['details'],item['topics']
-        if q['excluded'] & (m|dt) or (q['species'] and not q['species'] & item['body']):
-            continue
-        if (q['details'] & {'upper-triangle','lower-triangle'}) - dt:
-            continue
-        if counts and dt & COUNTS and not counts & dt:
-            continue
-        if 'circular' in q['details'] and 'circular' not in dt:
-            continue
-        if not wanted and not (q['tokens'] & item['body'] or q['details'] & dt or q['topics'] & topics):
-            continue
-        if wanted and not (wanted & m):
-            continue
-        if wanted & STRONG and not (wanted & STRONG & m):
-            continue
-        if wanted=={'bar','sankey'} and 'stacked' in q['details'] and not wanted<=m:
-            continue
-        if q['simple'] and not wanted<=m:
-            continue
-        layout_only=False
-        if specific and not specific & topics and not sample_matrix:
-            if (wanted=={'volcano'} and specific=={'expression'}
-                    and not topics & {'enrichment','correlation','expression'}) or matrix_input:
-                layout_only=True
-            else:
-                continue
+        layout_only=ident in layout
         row=rows[ident]
-        f=features(q,item,freq)
+        f=features(q,item,freq,total)
         score=sum(f[k]*v for k,v in weights.items())
         matched=(wanted & m)|(q['details'] & dt)
         missing=wanted-m
@@ -435,10 +494,6 @@ def rank(cards,rows,query,*,starred,sample_matrix=False,temporal=(),matrix_input
         score+=.18*paired
         if re.search(r'复现|复用|脚本|代码|reproduc|reuse|code',q['text']):
             score+=.75*paired
-        if not wanted and not matched and not q['topics'] & topics:
-            # A lone generic Chinese bigram in prose is not a candidate.
-            if not any(len(w)>=3 or w in item['title'] and len(q['tokens'])<=2 for w in q['tokens'] & item['body']):
-                continue
         if sample_matrix:
             score+=3*('within-group' in dt)+2*('annotated' in dt)+('clustered' in dt)-2*('module' in dt)
             score+=2*bool(re.search(r'样本.*注释|sample.*annotat|column.*annotat',item['name']))
@@ -461,24 +516,6 @@ def rank(cards,rows,query,*,starred,sample_matrix=False,temporal=(),matrix_input
                     missing=sorted(missing),layout_only=layout_only,selection_note='，'.join(reasons),
                     source_topics=sorted(topics & q['topics']),paired_listing=paired)
         ranked.append(record)
-    # A thematic match may be written in either language. Avoid filling the
-    # shortlist with unrelated subjects on the strength of a layout word.
-    scope=q['topics'] & {'genome','communication','haplotype','ancestry','copynumber','clone','cooccurrence','dating','gene-set'}
-    if scope and any(scope & set(c['source_topics']) and not c['missing'] for c in ranked):
-        ranked=[c for c in ranked if scope & set(c['source_topics'])]
-    if any(not c['layout_only'] for c in ranked):
-        ranked=[c for c in ranked if not c['layout_only']]
-    if any(not c['missing'] for c in ranked):
-        ranked=[c for c in ranked if not c['missing']]
-    if q['details'] and ranked and not sample_matrix:
-        # If an exact subtype exists, near misses must not displace it.
-        exact=[c for c in ranked if q['details'] <= set(c['matched'])]
-        if exact:
-            ranked=exact
-    if counts:
-        confirmed=[c for c in ranked if counts.issubset(c['matched'])]
-        if confirmed:
-            ranked=confirmed
     ranked.sort(key=lambda c:(len(c['missing']),-c['score'],bool(rows[c['method_id']].get('simulated')),c['method_id']))
     if q['simple'] and ranked:
         complexity={c['method_id']:len(set(c['type_tags'])-wanted-q['details']) for c in ranked}

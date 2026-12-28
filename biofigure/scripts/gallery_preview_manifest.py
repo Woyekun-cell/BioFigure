@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from stat import S_ISREG
 
 from gallery_cache import MAX_FILE_BYTES, OnlineGallery, _relative, installed_release
 
@@ -86,6 +87,11 @@ class _Fallback:
             pass
 
     def __call__(self, row, field):
+        verified = self.read_verified(row, field)
+        return verified[0] if verified else None
+
+    def read_verified(self, row, field):
+        """Return the actual bytes checked, avoiding a second open after validation."""
         if field not in FIELDS or not isinstance(row, dict):
             return None
         try:
@@ -98,11 +104,15 @@ class _Fallback:
             path = _file(self.directory, raw)
             # Only missing bytes may fall back to the mirror. A mismatch blocks
             # that asset instead of hiding a failed local integrity check.
-            if not path.exists() and self.mirror is not None:
+            if self.mirror is not None and not path.exists():
                 if _stamp(self.mirror) != self.mirror_stamp:
                     return None
                 path = _file(self.mirror, raw)
-            return path if _digest(path) == digest else None
+            info = path.stat()
+            if not S_ISREG(info.st_mode) or not 0 < info.st_size <= MAX_FILE_BYTES:
+                return None
+            data = path.read_bytes()
+            return (path, data, digest) if hashlib.sha256(data).hexdigest() == digest else None
         except (KeyError, OSError, RuntimeError, TypeError, ValueError):
             return None
 

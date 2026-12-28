@@ -6,9 +6,6 @@ import re
 from functools import lru_cache
 from pathlib import PurePosixPath
 
-from figure_library_categories import classify_card
-
-
 TYPE_ALIASES = {
     'pca': ('pca', 'principal component', '主成分'),
     'pcoa': ('pcoa', 'principal coordinate', '主坐标'),
@@ -276,6 +273,7 @@ def build_catalog(full_index, *, classify_all=True):
         # Gallery ranking only needs the generic category as a fallback for
         # cards without a geometry tag. Full indexes and --type always classify.
         if classify_all or not types:
+            from figure_library_categories import classify_card
             card.update(classify_card(card, entry))
             card['warnings'] = list(dict.fromkeys(card.get('classification_warnings', []) + card['warnings']))
         cards.append(card)

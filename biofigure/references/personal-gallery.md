@@ -9,6 +9,8 @@
 
 ## 日常命令
 
+一次要找多种图时可重复传入 `--query`，例如 `biofigure find --cards --query "环形系统树" --query "分面配对点图"`。返回按提问顺序排列的 JSON 数组，每题最多三张预览，未命中保留空结果。整批共用一次图库快照，选定后仍按单个 ID 获取代码与数据。单次查询的命令和展示方式不变。
+
 `biofigure` 是可选 PATH 快捷命令，下列示例也可用 Skill 根下的 `bin/biofigure`。图片、请求文件和输出目录均相对于调用者当前目录。命令通过共享的个人 SQLite 协作；默认位于 `~/.local/share/biofigure/personal.sqlite`，主动收藏的图片保存在该文件旁边的 `personal.sqlite.images/`。备份个人图库时保留两者。按项目或用户隔离时，给各宿主设置相同的 `BIOFIGURE_PERSONAL_DB` 绝对路径。
 
 | 意图 | 调用 |

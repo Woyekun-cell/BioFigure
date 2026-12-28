@@ -1,14 +1,23 @@
 """Offer existing local gallery images; selection never starts a drawing job."""
 import json
 import os
+import re
+import shlex
+import threading
+from io import BytesIO
+from types import SimpleNamespace
 from hashlib import sha256
 from http.client import HTTPException
 from pathlib import Path, PurePosixPath
-import re
-import shlex
 from urllib.parse import quote, urlsplit
 
 from PIL import Image
+# Most Gallery thumbnails use WebP. Register it ahead of Pillow's all-format
+# plugin scan. The normal Image.open and verify checks still run.
+try:
+    from PIL import WebPImagePlugin
+except ImportError:
+    pass
 
 from figure_reference_search import build_catalog, TYPE_ALIASES, _tags
 import gallery_ranking as ranking
@@ -210,18 +219,7 @@ def _temporal_correlation(row):
             and re.search(CORRELATION, title + " " + description, re.I))
 
 
-def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *, offline=None, refresh=False, inventory=False, reusable=False, preview_only=False):
-    """Rank locally, with automatic index checks for on-demand installations."""
-    from gallery_cache import local_only
-    profile = default_path().resolve()
-    cache = profile.parent / "gallery" / profile.stem
-    if offline is None:
-        offline = not refresh and (directory is not None or bool(os.getenv("BIOFIGURE_GALLERY_DIR"))
-                                   or local_only(cache) or bool(case_id and case_id.startswith(("image-", "BENCH-"))))
-    if offline and refresh:
-        raise ValueError("Offline lookup and official refresh are mutually exclusive")
-    if not 1 <= limit <= 3:
-        raise ValueError("gallery cards limit must be between 1 and 3")
+def _open(profile, cache, directory, category, case_id, offline, refresh, inventory, reusable):
     if directory is None and not refresh and not os.environ.get('BIOFIGURE_GALLERY_DIR') and case_id:
         from protein_design import directory_for
         directory = directory_for(case_id)
@@ -274,8 +272,6 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
     mirror = fallback.mirror if fallback else None
     rows,starred,rejected,stats=collect(rows,profile,explicit,project,case_id,
                                       fallback.previews if fallback else None)
-    selected_root=directory
-    selected = bool(case_id and not (preview_only and official_cache and not offline))
     if reusable:
         rows=[r for r in rows if material_listing(r) in {"paired","embedded"}]
     if not case_id and not inventory:
@@ -298,40 +294,160 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
             preview = _local(directory, row.get("image")) or _local(directory, row.get("thumbnail"))
         ident = row["id"]
         by_id[ident], previews[ident] = row, preview
-        entries.append({"method_id": ident, "title": _text(row.get("chart") or row.get("title")),
+        title = _text(row.get("chart") or row.get("title"))
+        if not category:
+            entries.append(dict(method_id=ident, title=title, primary_category=row.get("category", "")))
+            continue
+        entries.append({"method_id": ident, "title": title,
             "source_record": "gallery.json", "collection": "local-gallery",
             "learned_contract": {"chart": _chart_text(row),
                 "intent": _bilingual(row.get("intro", {})), "category": row.get("category", ""),
                 "local_reference_image": str(preview)}})
-    if category:
-        catalog = build_catalog({"entries": entries})
-    else:
-        catalog = {"cards":[dict(method_id=e["method_id"],title=e["title"],
-                       primary_category=e["learned_contract"]["category"]) for e in entries]}
+    cards = entries
     if category:
         from find_figure_reference import _category
         key = _category(category)
-        catalog["cards"] = [c for c in catalog["cards"] if key in c["categories"]]
-    if case_id and case_id not in {c["method_id"] for c in catalog["cards"]}:
+        cards = [c for c in build_catalog({"entries": entries})["cards"] if key in c["categories"]]
+    if case_id and case_id not in {c["method_id"] for c in cards}:
         raise ValueError("unknown gallery ID or no local preview: " + case_id)
-    search=ranking.positive_text(query)
+    return SimpleNamespace(cards=cards, by_id=by_id, previews=previews, stats=stats,
+                           remote=remote, sync_state=sync_state, offline=offline, explicit=explicit,
+                           directory=directory, fallback=fallback, mirror=mirror, starred=starred,
+                           rejected=rejected, indexes={}, rankings={}, verified=set(), local_count=None)
+
+
+def _ranked(state, query, case_id):
+    cards, by_id = state.cards, state.by_id
+    if query in state.rankings:
+        return state.rankings[query]
+    intent=ranking.intent(query) if query.strip() and not case_id else None
+    search=intent["text"] if intent else ""
     marks,details=ranking.concepts(search)
     temporal_query = (not case_id and "heatmap" in marks
                       and re.search(TEMPORAL, search, re.I) and re.search(CORRELATION, search, re.I))
     matrix_input = not case_id and "heatmap" in marks and _sample_matrix(search)
     sample_matrix = matrix_input and marks == {"heatmap"} and "circular" not in details
-    if matrix_input:
+    if matrix_input and sample_matrix not in state.indexes:
         incompatible = EXTRA_MATRIX_RESULTS + (r"|环形|circular|circos" if sample_matrix else "")
-        catalog["cards"] = [c for c in catalog["cards"]
-                            if not re.search(incompatible, _chart_text(by_id[c["method_id"]]), re.I)]
+        cards = [c for c in cards
+                 if not re.search(incompatible, _chart_text(by_id[c["method_id"]]), re.I)]
     if case_id or not query.strip():
         ranked = [dict(c,score=0,type_tags=sorted(set().union(*ranking.concepts(_chart_text(by_id[c["method_id"]])))))
-                  for c in catalog["cards"]]
+                  for c in cards]
     else:
-        preferred = {c["method_id"] for c in catalog["cards"]
-                     if temporal_query and _temporal_correlation(by_id[c["method_id"]])}
-        ranked = rank_catalog(catalog["cards"],by_id,query,starred=starred,sample_matrix=sample_matrix,
+        variant = sample_matrix if matrix_input else None
+        if variant not in state.indexes:
+            state.indexes[variant] = ranking.SearchIndex(cards, by_id)
+        index = state.indexes[variant]
+        preferred = {c["method_id"] for c in index.cards
+                     if _temporal_correlation(by_id[c["method_id"]])} if temporal_query else ()
+        ranked = rank_catalog(index.cards,by_id,query,starred=state.starred,index=index,parsed=intent,sample_matrix=sample_matrix,
                               temporal=preferred,matrix_input=matrix_input)
+    if not case_id and len(ranked) <= 64:
+        if len(state.rankings) >= 256:
+            state.rankings.pop(next(iter(state.rankings)))
+        state.rankings[query] = (ranked, sample_matrix)
+    return ranked, sample_matrix
+
+
+_last = threading.local()
+
+
+def _stamp(paths):
+    result = []
+    for path in paths:
+        try:
+            st = os.lstat(path)
+        except FileNotFoundError:
+            result.append(None)
+        else:
+            result.append((st.st_dev, st.st_ino, st.st_size, st.st_ctime_ns, st.st_mtime_ns))
+    return result
+
+
+def _published(profile, cache, reusable, offline):
+    """Reuse one public-only local search per thread. Never cache selected materials."""
+    from gallery_cache import LOCAL_RELEASE, UI_FILES
+    from gallery_preview_manifest import MANIFEST
+    previous = getattr(_last, 'search', None)
+    key = (profile, cache, reusable, offline)
+    if previous and previous.key == key and _stamp(previous.watch) == previous.version:
+        if offline:
+            return previous
+        # Preserve the shared online check interval and revision adoption.
+        status = previous.remote.refresh_if_due()
+        if (previous.remote.revision == previous.revision
+                and _stamp(previous.watch) == previous.version):
+            previous.sync_state = status
+            previous.offline = status == 'offline'
+            return previous
+    _last.search = None
+    curation = profile.with_name(profile.stem + '-gallery.sqlite')
+    watch = [cache / s for s in ('gallery.json','index.html','.revision',LOCAL_RELEASE,*UI_FILES)]
+    watch.extend((cache.parent, ranking.WEIGHTS, MANIFEST))
+    watch = [str(path) for path in watch]
+    for db in (profile, curation):
+        watch.append(str(db))
+        if db.is_file():
+            watch.extend((str(db)+'-wal', str(db)+'-journal'))
+    version = _stamp(watch)
+    state = _open(profile, cache, None, None, None, offline, False, False, reusable)
+    if (state.remote and not state.mirror and not state.stats['personal_images']
+            and not state.stats['project_completed'] and _stamp(watch) == version
+            and not any(os.path.islink(path) for path in watch)):
+        state.watch, state.version, state.key = watch, version, key
+        state.revision = state.remote.revision
+        _last.search = state
+    return state
+
+
+def _prepare(limit, case_id, directory, category, offline, refresh, inventory, reusable):
+    """Rank locally, with automatic index checks for on-demand installations."""
+    from gallery_cache import local_only
+    profile = default_path().resolve()
+    cache = profile.parent / "gallery" / profile.stem
+    if offline is None:
+        offline = not refresh and (directory is not None or bool(os.getenv("BIOFIGURE_GALLERY_DIR"))
+                                   or local_only(cache) or bool(case_id and case_id.startswith(("image-", "BENCH-"))))
+    if offline and refresh:
+        raise ValueError("Offline lookup and official refresh are mutually exclusive")
+    if not 1 <= limit <= 3:
+        raise ValueError("gallery cards limit must be between 1 and 3")
+    if (directory is None and not (refresh or case_id or inventory or category or os.getenv('BIOFIGURE_GALLERY_DIR'))
+            and (cache / 'gallery.json').is_file()
+            and not (ROOT.parent/'docs/reproductions/catalog.json').exists()):
+        state = _published(profile, cache, reusable, offline)
+    else:
+        state = _open(profile, cache, directory, category, case_id, offline, refresh, inventory, reusable)
+    return state
+
+
+def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *, offline=None, refresh=False, inventory=False, reusable=False, preview_only=False):
+    state = _prepare(limit, case_id, directory, category, offline, refresh, inventory, reusable)
+    return _lookup(state, query, limit, case_id, inventory, preview_only)
+
+
+def gallery_batch(queries, limit=3, directory=None, category=None, *, offline=None, refresh=False, reusable=False):
+    """Use one snapshot for a group of independent searches. Never open a selected card."""
+    state = _prepare(limit, None, directory, category, offline, refresh, False, reusable)
+    revision = state.remote.revision if state.remote else None
+    results = [_lookup(state, query, limit) for query in queries]
+    if state.remote and state.remote.revision != revision:
+        raise ValueError("Gallery changed during batch search. Retry with the new catalogue.")
+    return results
+
+
+def _lookup(state, query, limit, case_id=None, inventory=False, preview_only=False):
+    by_id, previews = state.by_id, state.previews
+    directory, explicit = state.directory, state.explicit
+    remote, offline, sync_state = state.remote, state.offline, state.sync_state
+    official_cache = remote is not None
+    fallback, mirror = state.fallback, state.mirror
+    starred, rejected = state.starred, state.rejected
+    selected_root = directory
+    selected = bool(case_id and not (preview_only and official_cache and not offline))
+    ranked, sample_matrix = _ranked(state, query, case_id)
+    stats = state.stats.copy()
     stats["matched"]=len(ranked)
     if inventory:
         from collections import Counter
@@ -358,13 +474,15 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
             continue
         preview = previews[ident]
         reviewed_copy = False
+        verified = None
         try:
             if official_cache and not (row.get("personal") or row.get("_completed")):
                 fields = ("image", "thumbnail") if selected else ("thumbnail", "image")
                 preview = None
                 for field in fields:
                     if ident in fallback.previews:
-                        preview=fallback(row,field)
+                        verified = fallback.read_verified(row,field)
+                        preview = verified[0] if verified else None
                     else:
                         try:
                             preview=remote.ensure(row[field],download=False)
@@ -395,9 +513,16 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
                     selected_root=mirror
             if not preview:
                 raise FileNotFoundError("No local preview")
-            with Image.open(preview) as image:
-                image.verify()
-            fingerprint = sha256(preview.read_bytes()).hexdigest()
+            if verified and preview == verified[0] and not case_id:
+                _, data, fingerprint = verified
+                if fingerprint not in state.verified:
+                    with Image.open(BytesIO(data)) as image:
+                        image.verify()
+                    state.verified.add(fingerprint)
+            else:
+                with Image.open(preview) as image:
+                    image.verify()
+                fingerprint = sha256(preview.read_bytes()).hexdigest()
             if row.get("personal") and ident!="image-"+fingerprint:
                 raise ValueError("Personal image changed")
             if row.get("_completed") and (fingerprint in row.get("_excluded_hashes",()) or
@@ -440,7 +565,7 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
         item["transfer_layers"], item["required_inputs"] = _transfer_details(structure, row)
         if 'selection_note' in card:
             for key in ("selection_note","matched","missing","paired_listing"):
-                item[key]=card[key]
+                item[key]=list(card[key]) if isinstance(card[key],list) else card[key]
         if card.get('layout_only') and 'volcano' in structure:
             item["required_inputs"].append("仅作布局参考，图库未注明表达数据，需另核差异表达结果与原图字段")
         elif card.get('layout_only'):
@@ -504,11 +629,26 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
         r=by_id[ident]
         if not official_cache or r.get("personal") or r.get("_completed"):
             return False
-        return bool(_local(directory,r.get("image")) or
+        return bool(((directory / _relative(r["image"])).is_file() and _local(directory,r["image"])) or
                     (mirror and any(_local(mirror,r.get(f)) for f in ("thumbnail","image"))))
-    local_count=sum(has_file(key,path) for key,path in previews.items())
+    # Recount availability after additions/deletions. Content and hashes of
+    # returned previews are always checked above, regardless of these counts.
+    if state.local_count is not None and _stamp(state.folders) == state.folder_version:
+        local_count = state.local_count
+    else:
+        state.local_count = None
+        cache_count = (official_cache and not mirror and not case_id
+                       and not stats["personal_images"] and not stats["project_completed"])
+        if cache_count:
+            if not hasattr(state, 'folders'):
+                state.folders = {str((directory / _relative(r[k])).parent)
+                                 for r in by_id.values() for k in ('thumbnail', 'image')}
+            before = _stamp(state.folders)
+        local_count = sum(has_file(key,path) for key,path in previews.items())
+        if cache_count and before == _stamp(state.folders) and not any(os.path.islink(p) for p in state.folders):
+            state.folder_version, state.local_count = before, local_count
     return {"mode": "local-gallery-cards", "id_namespace": "gallery", "query": query,
-        "gallery_directory": str(selected_root), "indexed_records": stats["searchable_designs"], "candidate_records": len(entries),
+        "gallery_directory": str(selected_root), "indexed_records": stats["searchable_designs"], "candidate_records": len(by_id),
         "previewable_records": local_count, "counts": stats, "unavailable_matches":unavailable,
         "sync_status": sync_state,
         "results": results, "next_action": "selected-gallery-lookup" if selected else "await-user-selection"}
