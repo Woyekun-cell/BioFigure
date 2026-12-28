@@ -18,7 +18,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from reference_modes import (design_reference_mode, receipt_reference_mode,
-                             mode_binding_errors, code_gate, ORIGINAL_MATERIAL)
+                             mode_binding_errors, code_gate, ORIGINAL_MATERIAL,
+                             PRIMARY_REPRODUCTION_MATERIAL, uses_specified_reproduction_source)
 from reference_paths import resolve_reference_path, resolve_project_root
 _text_spec = importlib.util.spec_from_file_location("biofigure_cp_text_policy", ROOT / "scripts/figure_text_policy.py")
 _text_module = importlib.util.module_from_spec(_text_spec)
@@ -29,7 +30,8 @@ _cell_module = importlib.util.module_from_spec(_cell_spec)
 _cell_spec.loader.exec_module(_cell_module)
 DEFINITION = ROOT / "checkpoints/checkpoints.yaml"
 SHA256 = re.compile(r"^[0-9a-f]{64}$")
-DETECTED_KEYS = {"overlap", "clipping", "missing_glyph", "font_fallback", "legend_overlap",
+LAYOUT_DEFECT_KEYS = {"duplicate_legends", "excessive_whitespace", "heading_clutter", "label_clutter"}
+DETECTED_KEYS = LAYOUT_DEFECT_KEYS | {"overlap", "clipping", "missing_glyph", "font_fallback", "legend_overlap",
                  "non_white_background", "unrequested_text", "small_text", "text_position",
                  "label_overlap", "panel_misalignment", "figure_text_proportion", "footer_text"}
 REPRO_CORPUS = ROOT / "atlas/reproduction-derived-corpus.json"
@@ -74,6 +76,8 @@ def validate_inspection_evidence(document: dict, heatmap_design: dict | None = N
                                  render_receipt_path: Path | None = None) -> list[str]:
     """Validate artifact-bound CP3/CP4 inspection evidence fields."""
     errors, _ = validate_inspection_render_binding(document, render_receipt_path)
+    if 'visual_feedback_contract' in (heatmap_design or {}) or 'visual_feedback_receipt' in document:
+        errors.append('visual feedback workflow retired; run a fresh normal prepare/CP2 and current-artifact inspection. Audit historical evidence with its frozen runtime.')
     required = ('artifact_sha256', 'first_render_sha256', 'target_size', 'reviewer_type',
                 'reviewer_id', 'judgment', 'artifact_path', 'first_render_path',
                 'defect_coordinates', 'viewer_method', 'revision_count', 'final_size_checks')
@@ -145,12 +149,85 @@ def validate_inspection_evidence(document: dict, heatmap_design: dict | None = N
         color = (final_checks.get('checks') or {}).get('semantic_color', {})
         if not isinstance(color, dict) or color.get('colored_data_marks') is not True:
             errors.append('semantic_color.colored_data_marks must be true: monochrome or decorative-only color cannot receive visual PASS')
+    request = (heatmap_design or {}).get('reference_evidence', {}).get('preparation_request', {})
+    if document.get('judgment') == 'PASS' and request.get('gallery_reference_id'):
+        from gallery_handoff import validate_visual_comparison
+        errors.extend(validate_visual_comparison(request, document.get('gallery_visual_comparison')))
+    if document.get('judgment') == 'PASS' and 'transfer_comparison' in request:
+        from transfer_comparison import inspect
+        errors.extend(inspect(request['transfer_comparison'], document.get('reader_comparison')))
     if _cell_module.requires_cell_geometry(heatmap_design or {}):
         errors.extend(_cell_module.validate_cell_metrics(document.get('heatmap_cells'), heatmap_design))
         cell_check = ((final_checks or {}).get('checks') or {}).get('cell_geometry', {})
         if (not isinstance(cell_check, dict) or cell_check.get('status') != 'PASS'
                 or not str(cell_check.get('evidence', '')).strip()):
             errors.append('final_size_checks.cell_geometry requires actual final-size cell observation before PASS')
+    return errors
+
+
+def validate_independent_reproduction(receipt: dict, source_root: Path,
+                                     reference_mode: str | None) -> list[str]:
+    """Permit a missing author renderer only with a source-bound public-code audit."""
+    errors = []
+    contract = receipt.get('independent_reproduction')
+    required = {'code_availability', 'author_renderer_executed', 'scope', 'limitation'}
+    if not isinstance(contract, dict) or set(contract) != required:
+        errors.append('independent_reproduction requires exactly code_availability, author_renderer_executed, scope and limitation')
+    elif (contract['code_availability'] != 'not_found_in_audited_public_sources'
+          or contract['author_renderer_executed'] is not False
+          or contract['scope'] != 'source-data-visual-reimplementation'
+          or not isinstance(contract['limitation'], str) or not contract['limitation'].strip()):
+        errors.append('independent_reproduction contract values invalid; author renderer must not be claimed executed')
+    if receipt.get('reference_mode') != 'reproduction' or reference_mode not in {None, 'reproduction'}:
+        errors.append('independent_reproduction is restricted to explicit reference_mode reproduction')
+    files = receipt.get('source_files')
+    files = files if isinstance(files, list) else []
+    roles = {item.get('role') for item in files if isinstance(item, dict) and isinstance(item.get('role'), str)}
+    if not {'figure_asset', 'source_data', 'code_search_evidence'}.issubset(roles):
+        errors.append('independent_reproduction must bind figure_asset, source_data and code_search_evidence')
+    if 'author_code' in roles:
+        errors.append('independent_reproduction cannot bind author_code while claiming its renderer was not found')
+    paper = receipt.get('primary_source', {})
+    audit_items = [item for item in files if isinstance(item, dict) and item.get('role') == 'code_search_evidence']
+    if len(audit_items) != 1:
+        errors.append('independent_reproduction requires one code_search_evidence file')
+        return errors
+    item = audit_items[0]
+    path = (source_root / str(item.get('path') or '')).resolve()
+    if (source_root not in path.parents or not path.is_file()
+            or not SHA256.fullmatch(str(item.get('sha256') or '')) or digest(path) != item['sha256']):
+        errors.append('independent_reproduction code_search_evidence missing or hash changed')
+        return errors
+    try:
+        audit = json.loads(path.read_text(encoding='utf-8'))
+    except (ValueError, OSError):
+        errors.append('independent_reproduction code_search_evidence must be readable JSON')
+        return errors
+    if not isinstance(audit, dict):
+        errors.append('independent_reproduction code_search_evidence must be a JSON mapping')
+        return errors
+    if audit.get('finding') != 'figure_renderer_not_found':
+        errors.append('independent_reproduction audit finding must be figure_renderer_not_found')
+    identity = audit.get('paper')
+    if (not isinstance(identity, dict) or not all(isinstance(identity.get(key), str) and identity[key].strip()
+            and identity[key] == paper.get(key) for key in ('doi', 'title'))):
+        errors.append('independent_reproduction audit paper must match primary_source doi and title')
+    if audit.get('figure_panel') != {'figure': paper.get('figure'), 'panel': paper.get('panel')}:
+        errors.append('independent_reproduction audit figure_panel must match primary_source figure and panel')
+    sources = audit.get('audited_sources')
+    if not isinstance(sources, list) or not sources:
+        errors.append('independent_reproduction audit requires nonempty audited_sources')
+    else:
+        for source in sources:
+            if not isinstance(source, dict):
+                errors.append('independent_reproduction audited_source must be a mapping')
+                continue
+            url, revision, searched = (source.get(key) for key in ('url', 'revision', 'searched_paths_or_count'))
+            valid_search = (type(searched) is int and searched > 0) or (
+                isinstance(searched, list) and bool(searched) and all(isinstance(p, str) and p.strip() for p in searched))
+            if (not isinstance(url, str) or not re.fullmatch(r'https?://[^/\s]+(?:/[^\s]*)?', url)
+                    or not isinstance(revision, str) or not revision.strip() or not valid_search):
+                errors.append('independent_reproduction audited_source requires url, revision and positive count or nonempty searched paths')
     return errors
 
 
@@ -163,6 +240,8 @@ def validate_reproduction_receipt(receipt_path: str, corpus: Path = REPRO_CORPUS
         receipt = json.loads(resolved_receipt.read_text(encoding='utf-8'))
         if receipt.get('schema_version') != 1 or not str(receipt.get('query','')).strip():
             errors.append('reproduction receipt version/query invalid')
+        if 'independent_reproduction' in receipt and receipt.get('kind') != 'primary-source-lock':
+            errors.append('independent_reproduction requires a primary-source-lock')
         if receipt.get('kind') == 'primary-source-lock':
             locked_mode = receipt.get('reference_mode')
             if locked_mode is not None and locked_mode not in {'reference-guided', 'reproduction'}:
@@ -209,12 +288,15 @@ def validate_reproduction_receipt(receipt_path: str, corpus: Path = REPRO_CORPUS
                     errors.append(f'primary-source lock path escapes project root: {rel}')
                 elif not path.is_file() or not SHA256.fullmatch(str(claimed or '')) or digest(path)!=claimed:
                     errors.append(f'primary-source lock file missing or hash changed: {rel}')
+            independent = 'independent_reproduction' in receipt
+            if independent:
+                errors.extend(validate_independent_reproduction(receipt, source_root, reference_mode))
             adopted = receipt.get('adopted_roles')
             if guided:
                 if (not isinstance(adopted, list) or not adopted or not all(isinstance(role, str) for role in adopted)
                         or len(set(adopted)) != len(adopted) or 'figure_asset' not in adopted or not set(adopted).issubset(roles)):
                     errors.append('reference-guided source lock must hash every declared adopted_role including figure_asset')
-            elif not {'figure_asset','author_code','source_data'}.issubset(roles):
+            elif not independent and not {'figure_asset','author_code','source_data'}.issubset(roles):
                 errors.append('primary-source lock must bind figure_asset, author_code and source_data')
             mappings = receipt.get('source_mapping')
             mapping_required = not guided or (isinstance(adopted, list) and 'source_data' in adopted)
@@ -222,7 +304,13 @@ def validate_reproduction_receipt(receipt_path: str, corpus: Path = REPRO_CORPUS
                 errors.append('primary-source lock source_mapping required')
             elif mappings:
                 for mapping in mappings:
-                    if not isinstance(mapping,dict) or not mapping.get('panel') or mapping.get('author_code') not in roles or mapping.get('source_data') not in roles:
+                    if independent:
+                        if (not isinstance(mapping, dict) or mapping.get('panel') != paper.get('panel')
+                                or mapping.get('source_data') != 'source_data' or 'source_data' not in roles
+                                or mapping.get('implementation') != 'independent' or 'author_code' in mapping):
+                            errors.append('independent_reproduction mapping must bind the source panel and source_data to independent implementation without author_code')
+                            break
+                    elif not isinstance(mapping,dict) or not mapping.get('panel') or mapping.get('author_code') not in roles or mapping.get('source_data') not in roles:
                         errors.append('primary-source lock mapping must bind a panel to author code and source data')
                         break
             if receipt.get('inspection',{}).get('original_figure_opened') is not True:
@@ -257,18 +345,23 @@ def validate_preparation_receipt(receipt_path: str, design_spec: dict) -> list[s
         reference_mode = receipt_reference_mode(receipt)
         errors.extend(mode_binding_errors(receipt, design_spec))
         request = receipt.get('request', {})
+        if 'transfer_comparison' in request or 'transfer_comparison' in receipt:
+            from transfer_comparison import resolve as resolve_comparison
+            if resolve_comparison(request.get('transfer_comparison')) != receipt.get('transfer_comparison'):
+                errors.append('comparison input changed since preparation')
         if 'gallery_reference_id' in request or 'gallery_handoff' in request or 'gallery_selection' in receipt:
             from gallery_handoff import resolve, validate as validate_gallery
             selection = resolve(request)
             if selection is None or selection != receipt.get('gallery_selection'):
                 errors.append('Gallery selection or material changed since CP0; prepare again')
             errors.extend(validate_gallery(selection, design_spec))
-            if 'scripts/gallery_handoff.py' not in receipt.get('source_hashes', {}):
-                errors.append('Gallery selection must bind the handoff validator source')
+        specified_source = receipt.get('route', {}).get('reference_resolution') == 'specified-source'
+        if specified_source and not uses_specified_reproduction_source(request, reference_mode):
+            errors.append('specified-source receipt requires a direct reproduction request')
         if reference_mode == 'original':
             from design_discovery import validate_review
             errors.extend(validate_review(receipt.get('design_discovery'), design_spec))
-        if reference_mode != 'original':
+        if reference_mode != 'original' and not specified_source:
             from reuse_templates import validate_binding
             errors.extend(validate_binding(receipt, design_spec))
             from retrieve_learned_methods import validate_binding as validate_learning
@@ -310,6 +403,8 @@ def validate_preparation_receipt(receipt_path: str, design_spec: dict) -> list[s
         }
         if reference_mode == 'original':
             required_material = ORIGINAL_MATERIAL
+        elif specified_source:
+            required_material = PRIMARY_REPRODUCTION_MATERIAL
         elif 'reference_mode' in receipt:
             required_material.update({'scripts/reference_modes.py', 'scripts/reference_paths.py'})
         if not isinstance(material, dict) or receipt.get('missing_material') or not required_material.issubset(material):
@@ -323,11 +418,10 @@ def validate_preparation_receipt(receipt_path: str, design_spec: dict) -> list[s
                     errors.append(f'preparation receipt source changed or missing: {name}')
             if not set(receipt.get('route', {}).get('modules', [])) <= set(material):
                 errors.append('preparation receipt does not hash every routed module')
-        expected_sources = set() if reference_mode == 'original' else {'reproduction', 'top_journal', 'scidraw'}
+        expected_sources = set() if reference_mode == 'original' or specified_source else {'reproduction', 'top_journal', 'scidraw'}
         loaded_sources = set(receipt.get('route', {}).get('reference_evidence_layers', {}))
         if not expected_sources.issubset(loaded_sources):
             errors.append('preparation receipt omits mandatory reference sources')
-        request = receipt.get('request', {})
         spec_reference = design_spec.get('reference_evidence', {})
         if spec_reference.get('preparation_id') != claimed_id:
             errors.append('Design Spec preparation_id does not match CP2 preparation receipt')
@@ -353,8 +447,7 @@ def validate_preparation_receipt(receipt_path: str, design_spec: dict) -> list[s
             errors.append('preparation receipt primary_role differs from Design Spec')
         if request.get('figure_family') and request.get('figure_family') != design_spec.get('reference_analysis', {}).get('figure_family'):
             errors.append('preparation receipt figure_family differs from Design Spec reference analysis')
-        targets = {'quick-png': ['png'], 'paper-pdf': ['pdf', 'png'], 'paper-composite': ['pdf', 'svg', 'png'],
-                   'editable-vector': ['svg', 'pdf', 'png'], 'tiff-submission': ['tiff', 'png']}
+        targets = load(ROOT / 'schemas/figure-design-spec.schema.yaml')['deliverable_formats']
         requested_target = request.get('deliverable')
         contract = design_spec.get('deliverable_contract', {})
         expected_formats = targets.get(requested_target)
@@ -587,6 +680,36 @@ def validate_render_receipt(receipt_path: str, artifact: Path, design_spec: Path
     return errors
 
 
+def validate_export_binding(receipt: dict, path: Path, claimed: str) -> list[str]:
+    """Match a checked companion export to the inspected render, not just its filename."""
+    fmt = path.suffix.lower().lstrip('.')
+    def matches(record, expected_path, expected_hash):
+        return (isinstance(record, dict) and record.get('sha256') == expected_hash
+                and isinstance(record.get('path'), str)
+                and Path(record['path']).expanduser().resolve() == expected_path.resolve())
+
+    if 'exports' in receipt:
+        exports = receipt['exports']
+        if isinstance(exports, list) and any(
+                matches(item, path, claimed) and item.get('format') == fmt for item in exports):
+            return []
+        return [f'CP4 {fmt} export differs from the inspected render receipt: {path}']
+    # Older R renderers wrote the companion hash and its exact source PNG in a sidecar.
+    if receipt.get('backend') == 'R':
+        try:
+            sidecar = json.loads(Path(str(path) + '.export.json').read_text(encoding='utf-8'))
+            png = receipt['artifact']
+            if (isinstance(sidecar, dict) and sidecar.get('backend', 'R') == 'R'
+                    and matches(sidecar.get('artifact'), path, claimed)
+                    and matches(sidecar.get('source_png'), Path(png['path']), png['sha256'])
+                    and ('authorization_id' not in sidecar or
+                         sidecar['authorization_id'] == receipt['authorization_consumption']['authorization_id'])):
+                return []
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+    return [f'CP4 {fmt} needs a current render export record or matching R .export.json with artifact and source_png: {path}']
+
+
 def validate(ledger: dict, definition: dict) -> list[str]:
     errors: list[str] = []
     if not isinstance(ledger, dict):
@@ -709,10 +832,15 @@ def validate(ledger: dict, definition: dict) -> list[str]:
             if evidence.get("target_size_checked") is not True:
                 errors.append("CP3 target_size_checked must be true")
             detected = evidence.get("detected")
-            if not isinstance(detected, dict) or not DETECTED_KEYS <= set(detected):
-                errors.append("CP3 detected fields incomplete")
-            elif any(detected[key] is not False for key in DETECTED_KEYS):
-                errors.append("CP3 cannot PASS with a detected hard failure")
+            if not isinstance(detected, dict):
+                errors.append("CP3 detected must be a mapping")
+            else:
+                missing = sorted(key for key in DETECTED_KEYS if type(detected.get(key)) is not bool)
+                if missing:
+                    errors.append("CP3 detected fields require explicit booleans: " + ", ".join(missing))
+                defects = sorted(key for key in DETECTED_KEYS if detected.get(key) is True)
+                if defects:
+                    errors.append("CP3 cannot PASS with detected hard failures: " + ", ".join(defects))
         if checkpoint_id == "CP4":
             spec_doc = {}
             cp2 = entries[2].get('evidence', {})
@@ -777,6 +905,7 @@ def validate(ledger: dict, definition: dict) -> list[str]:
             else:
                 observed = set()
                 observed_formats = set()
+                render = None
                 for item in deliverables:
                     if not isinstance(item, dict):
                         errors.append("CP4 deliverable must be a mapping")
@@ -789,7 +918,14 @@ def validate(ledger: dict, definition: dict) -> list[str]:
                         errors.append(f"CP4 deliverable hash mismatch: {path}")
                     else:
                         observed.add(claimed)
-                        observed_formats.add(path.suffix.lower().lstrip('.'))
+                        observed_formats.add('tiff' if path.suffix.lower() == '.tif' else path.suffix.lower().lstrip('.'))
+                        if path.suffix.lower() in {'.pdf', '.svg', '.tiff', '.tif'}:
+                            try:
+                                if render is None:
+                                    render = json.loads(Path(cp3['render_receipt']).expanduser().read_text(encoding='utf-8'))
+                                errors.extend(validate_export_binding(render, path, claimed))
+                            except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+                                errors.append(f'CP4 export binding unreadable: {exc}')
                 if cp3_digest and cp3_digest not in observed:
                     errors.append("CP4 deliverables do not include the inspected artifact")
                 required_formats = set(spec_doc.get('deliverable_contract', {}).get('required_formats', []))
@@ -804,24 +940,37 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("ledger", type=Path)
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args(argv)
-    current_inspection = False
     try:
         ledger = load(args.ledger)
         errors = validate(ledger, load(DEFINITION))
         if not errors and not all(entry.get('status') == 'PASS' for entry in ledger['checkpoints']):
             errors.append('ledger is structurally valid but release is blocked; all checkpoints must PASS')
-        if not errors:
-            entries = ledger['checkpoints']
-            document = load(Path(entries[4]['evidence']['inspection_evidence']).expanduser())
-            binding_errors, current_inspection = validate_inspection_render_binding(
-                document, Path(entries[3]['evidence']['render_receipt']).expanduser())
-            errors.extend(f'inspection evidence: {item}' for item in binding_errors)
     except Exception as exc:
         errors = [str(exc)]
+    current_inspection = False
+    if not errors:
+        entries = ledger['checkpoints']
+        document = load(Path(entries[4]['evidence']['inspection_evidence']).expanduser())
+        _, current_inspection = validate_inspection_render_binding(
+            document, Path(entries[3]['evidence']['render_receipt']).expanduser())
     payload = {"status": "PASS" if not errors else "FAIL", "errors": errors,
                "current_render_inspection_verified": current_inspection,
                "inspection_scope": "current-render receipt binding" if current_inspection else
                    "legacy artifact-only or failed audit; current-render inspection not verified"}
+    if not errors and current_inspection:
+        # Rendering history is advisory only and never changes the validation result.
+        try:
+            from color_history import remember_render
+            spec = load(Path(entries[2]['evidence']['design_spec']).expanduser())
+            prep = load(Path(entries[2]['evidence']['preparation_receipt']).expanduser())
+            request = prep['request']
+            family = request.get('figure_family') or spec.get('reference_analysis',{}).get('figure_family','other')
+            artifact = Path(entries[3]['evidence']['artifact']).expanduser()
+            if artifact.suffix.lower() in ('.png','.tif','.tiff'):
+                payload['color_candidates'] = remember_render(family,request.get('task_id') or prep.get('request_id'),
+                                                               artifact,spec,prep.get('palette_decision'))
+        except (OSError, ValueError, KeyError, TypeError, ImportError) as exc:
+            payload['color_history_warning'] = str(exc)
     print(json.dumps(payload, ensure_ascii=False, indent=2) if args.json else ("CHECKPOINTS_OK" if not errors else "CHECKPOINTS_FAIL\n" + "\n".join(errors)))
     return 0 if not errors else 1
 

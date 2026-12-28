@@ -70,7 +70,7 @@ def prepare(rows, design):
     return groups, adjacent
 
 
-def render(input_dir, output_dir, style=None, requested=None, task_id=None):
+def render(input_dir, output_dir, style=None, requested=None, task_id=None, palette=None):
     data, spec = input_dir/"plot_data.csv", input_dir/"design.json"
     design = read_json(spec)
     rows = read_rows(data)
@@ -80,7 +80,7 @@ def render(input_dir, output_dir, style=None, requested=None, task_id=None):
     with tempfile.TemporaryDirectory(prefix="trial-", dir=output_dir) as scratch:
         tmp = Path(scratch)
         effective = dict(design)
-        defaults = {"point_emphasis":"balanced", "grid":"light", "legend_position":"top"}
+        defaults = {"point_emphasis":"balanced", "grid":"none", "legend_position":"top"}
         chosen = {"point_emphasis":style} if isinstance(style,str) else (style or {})
         requested = requested or {}
         origins = {}
@@ -97,6 +97,16 @@ def render(input_dir, output_dir, style=None, requested=None, task_id=None):
                 effective[feature] = fallback
                 origins[feature] = "template"
             taste.validate(feature,effective[feature])
+        if palette is not None:
+            from palette_select import color
+            choice = palette.get('palette_decision', palette)
+            mapping = choice.get('mapping', {})
+            require(choice.get('kind') == 'categorical' and set(mapping) == set(design['groups']),
+                    'Palette must match the exact time response groups')
+            require(choice.get('alpha',1)==1 and choice.get('background','#FFFFFF')=='#FFFFFF',
+                    'This preview requires opaque group colors on white')
+            effective['group_colors'] = {g:color(mapping[g]) for g in design['groups']}
+            require(len(set(effective['group_colors'].values()))==len(mapping), 'Duplicate group colors')
         write_json(tmp/"effective.json", effective)
         subprocess.run(["Rscript","--vanilla",str(LIB/"render.R"),str(data),str(tmp/"effective.json"),str(tmp)], cwd=tmp,check=True)
         summary = read_rows(tmp/"summary.csv")
@@ -132,6 +142,12 @@ def render(input_dir, output_dir, style=None, requested=None, task_id=None):
                 identity.update(json.dumps([row[key] for key in FIELDS]).encode())
             task = "data-" + identity.hexdigest()
         record["task_id"] = task
+        record["group_colors"] = effective["group_colors"]
+        record["figure_legend"] = (
+            ("Simulated data. " if design.get("source") == "synthetic" else "") +
+            "Upper panel: group means. Lower panels: individual observations and interquartile ranges. " +
+            ("Lines connect consecutive planned visits of the same individual." if adjacent else
+             "No individual connections are shown."))
         record["visual_style"] = {feature:effective[feature] for feature in defaults}
         record["style_origins"] = origins
         write_json(tmp/"checks.json", record)
@@ -140,7 +156,7 @@ def render(input_dir, output_dir, style=None, requested=None, task_id=None):
         return record
 
 
-def apply(input_dir, output_dir, gallery_path, *, requested=None, task_id=None, save=False):
+def apply(input_dir, output_dir, gallery_path, *, requested=None, task_id=None, save=False, palette=None):
     requested = requested or {}
     for feature, value in requested.items():
         taste.validate(feature, value)
@@ -151,7 +167,7 @@ def apply(input_dir, output_dir, gallery_path, *, requested=None, task_id=None, 
         try:
             require(all(entry == lock for entry in output_dir.iterdir()), "Choose an empty output folder")
             style = taste.snapshot(FAMILY, gallery_path)["defaults"]
-            result = render(input_dir.resolve(), output_dir, style, requested, task_id)
+            result = render(input_dir.resolve(), output_dir, style, requested, task_id, palette)
             signals = {feature: source for feature,source in result["style_origins"].items()
                        if source in ("request", "output")}
             key = None
@@ -161,7 +177,11 @@ def apply(input_dir, output_dir, gallery_path, *, requested=None, task_id=None, 
                         taste.observe(db, FAMILY, result["task_id"], feature, result["visual_style"][feature], source)
                     if save:
                         key = taste.collect(db, output_dir/"preview.png", title=output_dir.name, family=FAMILY, origin="preview-time")
-            return dict(gallery_id=key, **result)
+            from color_history import remember
+            actual = dict((palette or {}).get('palette_decision',palette or {}))
+            actual.update(kind='categorical',mapping=result['group_colors'],mark='line',color_by='group')
+            candidate_ids = remember(FAMILY,result["task_id"],actual,output_dir/"preview.png",profile=gallery_path)
+            return dict(gallery_id=key,candidate_ids=candidate_ids, **result)
         finally:
             lock.unlink()
 
@@ -174,10 +194,11 @@ def main():
     parser.add_argument("--gallery", type=Path, default=taste.default_path())
     parser.add_argument("--task-id", help="reuse the same ID for revisions of one drawing")
     parser.add_argument("--request", nargs=2, action="append", default=[], metavar=("FEATURE","VALUE"))
+    parser.add_argument("--palette", type=Path, help="explicit palette decision JSON from agent plan, palette or prepare")
     parser.add_argument("--save", action="store_true", help="explicitly collect the verified PNG in the personal gallery")
     args = parser.parse_args()
     result = apply(args.input, args.output_dir, args.gallery, requested=dict(args.request),
-                   task_id=args.task_id, save=args.save)
+                   task_id=args.task_id, save=args.save, palette=read_json(args.palette) if args.palette else None)
     print(json.dumps(result, ensure_ascii=False))
 
 

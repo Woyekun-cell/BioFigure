@@ -1,0 +1,69 @@
+case	layout	brief	en
+GA-001	zoom	从全身标出腹部位置再放大组织分层	locate the tissue in a body and zoom into its layers
+GA-002	focus	一个半透明脂滴同时看外壳和内部	single lipid droplet cutaway with surface and core
+GA-003	paired	同一上皮环左右对比两种细胞命运	compare two states within a shared epithelial ring
+GA-004	branches	从同一只动物分出神经和行为等独立读出	branch from one animal to multiple outcomes
+GA-005	sequence	花发育每个阶段上下对齐两个品系	align two strains across developmental stages
+GA-006	zoom	从整株定位到叶片内的叶绿体	locate a chloroplast inside a magnified leaf
+GA-007	paired	比较两种转录情景中的共同结构	compare transcription under two conditions
+GA-008	evidence	从细胞样本到形态空间再看分类结果	map cell morphology to a feature space and readouts
+GA-009	zoom	细长探针上选取感兴趣区域做局部特写	zoom into the active area on a long probe
+GA-010	paired	激素高低两端按器官逐层对照	compare high and low hormone conditions across organs
+GA-011	evidence	形态鉴定并列分子证据展示物种区分	species identification workflow with independent evidence
+GA-012	zoom	从核内定位框放大到核斑分子细节	zoom from nucleus to nuclear speckle
+GA-013	zoom	整株上标出根的位置再放大横切面	plant overview and root cross section inset
+GA-014	circuit	转录调控强弱与脉冲读出分层	display transcriptional regulation and pulse readout
+GA-015	paired	两种环境并排比较同类结构与相同读数	two matched environments with the same readout
+GA-016	focus	以一片翅膀为主体展示不同视角	single wing at several viewing angles
+GA-017	sequence	两条示踪轨道对齐再生阶段	align two tracing tracks along regeneration stages
+GA-018	paired	年龄组并排比较相同部位的转移情况	young versus aged along the same route
+GA-019	focus	昆虫主体配局部功能分镜	one insect silhouette with short detail views
+GA-020	evidence	感官输入与空间响应的证据分开排	sensory map and spatial response evidence
+GA-021	zoom	在组织原位放大细胞邻域和局部变化	tissue map and magnified cell neighborhood
+GA-022	branches	两个来源汇合成类器官再分多处观察	two origins converge on an organoid with parallel readouts
+GA-023	sequence	按稳态急性和晚期排列同一神经突触	synapse across steady acute and late stages
+GA-024	zoom	肝脏轮廓定位并放大细胞器	zoom from liver to organelles
+GA-025	traffic	按肌肉血液脂肪分层画组织间分泌运输	interorgan transport from muscle through blood to fat
+GA-026	paired	对照体内与体外的神经心脏连接	compare in vivo and in vitro tissue contacts
+GA-027	circuit	肠上皮与免疫细胞之间的双向正反馈	positive feedback between immune and epithelial cells
+GA-028	branches	同一供体器官的评估和治疗两条支路	parallel assessment and treatment branches
+GA-029	paired	两种剂量下对齐膜蛋白和线粒体	matched membrane and mitochondria across doses
+GA-030	branches	从同一器官分出多条独立证据支线	one origin branches into distinct readouts
+GA-031	zoom	动物全身标出区域再放大细胞器	animal silhouette to organelle inset
+GA-032	sequence	心脏发育早晚两个阶段平行看两层组织	early to late heart development in two layers
+GA-033	focus	鱼体轮廓外显示电场线分布	single fish silhouette with field lines
+GA-034	evidence	形态空间接多维测量和功能解释	morphology workflow with quantitative readouts
+GA-035	branches	卵形卵数与多个性状的关系分支	branching relations among traits and outcomes
+GA-036	branches	共同形态起点分出两种构型	one origin diverges into two variants
+GA-037	focus	围绕一个核孔展示染色质的空间架构	single nuclear pore and chromatin architecture
+GA-038	evidence	地图和谱系证据放在同一研究流程	population workflow with map and pedigree evidence
+GA-039	sequence	发育前沿与时间脉冲分开对齐	align developmental stages and time course
+GA-040	circuit	画生物钟的调控环和光周期输入	circadian regulatory circuit with light input
+GA-041	zoom	从器官图案放大局部细胞排列	organ to cell scale zoom
+GA-042	traffic	细胞在肿瘤和淋巴结间迁移	cell migration between tissue and lymph node
+GA-043	focus	凝聚体单主体剖视显示内外结构	single condensate cutaway and internal structure
+GA-044	zoom	肠壁分层剖面和局部组织定位	cross section of gut layers and local inset
+GA-045	traffic	细胞器沿骨架运输的方向	organelle transport along a cytoskeletal track
+GA-046	paired	缺失正常和过量三状态并排	compare loss normal and excess states
+GA-047	paired	野生型与缺失组血管剖面对齐	wild type versus knockout vessel comparison
+GA-048	circuit	核膜调控转录与胁迫表型	diagram transcriptional regulation under stress
+GA-049	circuit	代谢环路中两种底物的不同去向	regulatory circuit with alternative metabolic routes
+GA-050	sequence	上下两组再生过程共享时间线	two regeneration tracks with aligned stages
+GA-061	zoom	细胞到线粒体双膜的定位放大	zoom from cell to mitochondrial membranes
+GA-062	paired	对比冷和热两种条件并排列验证结果	cold versus warm conditions and matched results
+GA-063	paired	甲基化两状态共享相同结构	compare two methylation states
+GA-064	evidence	植物声波采集与分类工作流	signal acquisition and classification pipeline
+GA-065	evidence	多组学证据整合后展示表型	multi omics analysis pipeline and phenotype
+GA-066	paired	同样干预下跨物种对照结局	matched intervention outcomes across species
+GA-067	paired	清醒和睡眠两组对齐血管位置	awake versus asleep matched vascular geometry
+GA-068	paired	两种饮食处理上下排列比较免疫读出	compare immune responses between two diets
+GA-071	paired	温度两端并排对应货物运动差异	compare cold and warm states and motor behavior
+GA-072	zoom	皮肤伤口剖面局部放大细胞信号	zoom into a cell in a wound cross section
+GA-073	evidence	从动物行为追踪到分类结果的流程	behavior tracking and classification pipeline
+GA-074	sequence	绒毛发育依次出现的组织形态	successive stages of tissue development
+GA-075	zoom	行为场景逐级定位到感觉器官和神经	zoom from animal behavior into sensory anatomy
+GA-076	branches	两路感觉输入汇合到一个共同靶点	two sensory pathways converge on a common target
+GA-077	traffic	物质从不同来源汇入肠道再分流到宿主	transport of products from gut to host
+GA-078	branches	中心资源连接多条并行应用支路	parallel applications branch from a central resource
+GA-079	sequence	复制前新生和成熟三个连续时期	chromatin before during and after replication
+GA-080	evidence	从取样测序到群体读出与变异特征	sample sequencing and analysis workflow

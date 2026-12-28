@@ -25,3 +25,17 @@ Pattern 不是固定模板：它定义 primary/secondary 信息、布局、标�
 通用精修：按密度安排尺寸，明确视觉重点，精简冗余图例，保留必要轴和标签，检查遮挡/裁切/符号含义，再按最终尺寸看图。方格要求仅在离散矩阵适用。
 
 依据：[图形设计方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC4161295/)。
+
+## 数据画像与首稿命令
+
+**未指定图卡，且明确需要内置首稿时**先查数据字典、研究问题与独立实验单位。对一行一个独立观测、列为可比较测量的宽表，运行 `biofigure draft 表.csv --plan`，直接展示返回的真实图卡、字段映射和拟改变的指标。自动识别不了的列由 Agent 按用户元数据补 `--unit/--group/--time`。混合元数据时显式重复 `--feature`。用途与数据吻合后，以相同参数加 `--output 新目录` 替换 `--plan`，生成本次可编辑的 `render.R`、中间矩阵和 PDF/PNG。打开实际首稿，核值、图例、缺测与终尺寸。自动路由当前覆盖分组样本注释热图和两组时间轨迹＋双三角相关矩阵。只有唯一行 ID 不足以证明独立，纵向或嵌套采样需另行设计。
+
+**已选图卡先复用原脚本**。已知 ID 直接走[图库参考交接](workflow.md#图库参考交接)，跳过通用首稿。未选图时，用 `biofigure draft 表.tsv --query "图型和目的" --plan` 拿到真实画像和候选，展示参考。按选中的 ID 再加 `--case-id ID --output 新目录`，回执包含该卡的图片、源码/数据位置。将回执的 `prepare_fields` 合入请求；优先把新数据映射到原表，保持绘图段，按既有 prepare/CP2–CP4 出图。`HOST_ADAPTATION_REQUIRED` 表示还需读码适配和渲染。指定“复现原图”时直接走版本与输入绑定的 reproduction。新数据没有原指标时说明差别，不以另一项相关系数冒充原指标。
+
+新表要比较组间响应时，从数据字典映射响应值、实验单位和分组，运行 `biofigure profile 数据.csv --value 响应列 --group 条件列 --unit 单位列 --sampling independent`。重复测量用 `repeated` 并把访视列也列入 `--group`。只有汇总值用 `summary`。按返回的 `chart_decision` 核对研究目的再用 `gallery_query` 检索。`needs_context` 先解决列出的冲突。选图请求也可直接传 `comparison_data: {table: 绝对路径, value: 响应列, groups: [条件列], unit: 单位列, sampling: independent}`。矩阵、空间图和多组学继续用各自的输入合同。
+
+## 同输入复跑
+
+要求图库同款、同输入时，已登记的 Fig. 6b (`cc93616437c3e7145a41`) 用 `biofigure replay-gallery cc93616437c3e7145a41 --output 新目录`。从本机绑定表按哈希取原输入与复现脚本，在隔离目录重新签发渲染授权，比对实际像素、矩阵内容、行序和几何。缺归档或环境变化导致不符时报告差异，不退回另一套指标的适配图。
+
+流向与堆积组成图固定使用 `biofigure replay-gallery 2eb71071699bc702458b --output 新目录`。

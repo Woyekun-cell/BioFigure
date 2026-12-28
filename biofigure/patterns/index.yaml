@@ -1,5 +1,23 @@
 schema_version: '1.0'
 patterns:
+- pattern_id: FIGYA-LEGO-3D-001
+  path: composition/mutation-lego-3d.yaml
+  domain: genomics
+  task: mutation-context-composition
+  message_type: mutation-context-counts
+  tags: [mutation, lego, three-dimensional, context]
+- pattern_id: FIGYA-TERNARY-001
+  path: composition/ternary-frequency.yaml
+  domain: genomics
+  task: three-group-frequency-balance
+  message_type: three-component-frequency
+  tags: [ternary, triangle, frequency, mutation]
+- pattern_id: FIGYA-CIRC-VENN-001
+  path: circular/concentric-venn.yaml
+  domain: genomics
+  task: multi-set-region-counts
+  message_type: membership-region-counts
+  tags: [venn, circular, concentric, intersection]
 - pattern_id: PHYLO-TREE-001
   path: genome/phylogeny.yaml
   domain: comparative-genomics

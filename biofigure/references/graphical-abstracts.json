@@ -1,0 +1,1707 @@
+{
+  "scope": "出版方图形摘要，供构图与插画学习。已核看原图。画法有待在新素材上验证。",
+  "cases": [
+    {
+      "id": "GA-001",
+      "title": "人体定位与组织放大",
+      "journal": "Cell Metabolism",
+      "year": 2026,
+      "doi": "10.1016/j.cmet.2025.12.008",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S155041312500539X-fx1_lrg.jpg",
+      "local_file": "GA-001 人体定位与组织放大.jpg",
+      "sha256": "98cab6dd2fbe8df307466d54f0dc51b0ec1846c0b1decee7001f01039733a702",
+      "tags": [
+        "跨尺度",
+        "解剖定位",
+        "透明放大"
+      ],
+      "lesson": "用灰色全身轮廓定位，让同一暖橙色从腹部延续到放大图。保留腔面与组织边界，让读者知道看的是哪一层。",
+      "applicability": "适合需要从器官位置定位到局部组织的图。放大框应指向明确区域，局部关系须有证据。"
+    },
+    {
+      "id": "GA-002",
+      "title": "脂滴的半立体剖面",
+      "journal": "Cell Reports",
+      "year": 2025,
+      "doi": "10.1016/j.celrep.2025.116100",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S221112472500871X-fx1_lrg.jpg",
+      "local_file": "GA-002 脂滴的半立体剖面.jpg",
+      "sha256": "2f53dc64ae25b874a71e82820df2cd003b8acdb3fbb932ba30cfeec5d486bb0d",
+      "tags": [
+        "单主体",
+        "半透明",
+        "曲面网格"
+      ],
+      "lesson": "用一个半透明脂滴撑起整图，在同一球体的两侧分别呈现表面分子与曲面网格。分子和公式退居第二层级。",
+      "applicability": "适合用一个器官或颗粒连接机制和几何属性。光影可单独成图层，分区、分子和标签保留为编辑对象。"
+    },
+    {
+      "id": "GA-003",
+      "title": "环形上皮中的细胞命运",
+      "journal": "Developmental Cell",
+      "year": 2025,
+      "doi": "10.1016/j.devcel.2024.12.003",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1534580724007251-fx1_lrg.jpg",
+      "local_file": "GA-003 环形上皮中的细胞命运.jpg",
+      "sha256": "bee51130e8ebaa880b3dda52632be76c2b48a37606230ff7a586f6d1043d2cdb",
+      "tags": [
+        "共同轮廓",
+        "状态对照",
+        "局部高亮"
+      ],
+      "lesson": "让一个连续上皮环横跨浅绿和浅粉背景，紫色维持共同结构，红色只标发生变化的细胞。",
+      "applicability": "适合拓扑保持一致的两状态对照。结构真正改变时，应画出变化，不能沿用同一轮廓暗示结构相同。"
+    },
+    {
+      "id": "GA-004",
+      "title": "小鼠与三条结果支线",
+      "journal": "Neuron",
+      "year": 2025,
+      "doi": "10.1016/j.neuron.2025.04.014",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0896627325002971-fx1_lrg.jpg",
+      "local_file": "GA-004 小鼠与三条结果支线.jpg",
+      "sha256": "a33c5c8f33b2df60268e0fbe90f43b3e01f1d8451c8d19300466e0248f8db46f",
+      "tags": [
+        "共同起点",
+        "分支",
+        "暖灰底"
+      ],
+      "lesson": "先用小鼠和半透明脑建立主体，再用细线将树突棘、神经元和行为结果拉开。小曲线只承担各支线的证据。",
+      "applicability": "适合从同一实验对象分出多个读出。支线表示读图路径，画因果箭头需有相应证据。"
+    },
+    {
+      "id": "GA-005",
+      "title": "花发育的渐变时间带",
+      "journal": "Current Biology",
+      "year": 2025,
+      "doi": "10.1016/j.cub.2025.10.076",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225014575-fx1_lrg.jpg",
+      "local_file": "GA-005 花发育的渐变时间带.jpg",
+      "sha256": "6090ddd173e41d3f25cf588421c6938497cee54e9ae9a0c1117b2d97c4266027",
+      "tags": [
+        "发育时序",
+        "对齐",
+        "重复单元"
+      ],
+      "lesson": "用一条紫到蜜桃色的时间带统领列。同尺寸花芽逐列排列，用细虚线对齐，上下条件共用视觉尺度，右侧用成花收尾。",
+      "applicability": "适合少量可配准的阶段比较。若阶段间隔未知，时间带只表达阶段顺序。"
+    },
+    {
+      "id": "GA-006",
+      "title": "水滴聚光与叶绿体响应",
+      "journal": "Current Biology",
+      "year": 2025,
+      "doi": "10.1016/j.cub.2025.04.065",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225005627-fx1_lrg.jpg",
+      "local_file": "GA-006 水滴聚光与叶绿体响应.jpg",
+      "sha256": "bd0a78a53dff4bbcd09946dd99ee8855f8e20ae3d6435233490efee0e506b6ca",
+      "tags": [
+        "环境刺激",
+        "三角构图",
+        "局部放大"
+      ],
+      "lesson": "以太阳、植物和叶绿体组织三角构图。用半透明区域把受光叶片接到细胞器，底部的小曲线保持低对比。",
+      "applicability": "适合从外部刺激过渡到局部响应。光束和色块可指示位置，强度或方向需要测量或来源。"
+    },
+    {
+      "id": "GA-007",
+      "title": "DNA 拓扑与 RNA 聚合酶",
+      "journal": "Molecular Cell",
+      "year": 2026,
+      "doi": "10.1016/j.molcel.2026.04.013",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1097276526002674-fx1_lrg.jpg",
+      "local_file": "GA-007 DNA 拓扑与 RNA 聚合酶.jpg",
+      "sha256": "0e5e0d12080bb9007a6e6c80de3aacb9a2bfdd53fdae2928a5f0fd422b561e31",
+      "tags": [
+        "分子机制",
+        "一致编码",
+        "情景对照"
+      ],
+      "lesson": "让灰色 DNA、紫色聚合酶和橙色 RNA 在不同情景保持同一编码。先给一幅总图，再将局部机制和结构证据对齐。",
+      "applicability": "适合同一组分子在多个条件下重复出现的机制图。示意与真实结构证据保留各自标签。"
+    },
+    {
+      "id": "GA-008",
+      "title": "细胞剪影与形态空间",
+      "journal": "Cell Systems",
+      "year": 2026,
+      "doi": "10.1016/j.cels.2026.101589",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S2405471226000712-fx1_lrg.jpg",
+      "local_file": "GA-008 细胞剪影与形态空间.jpg",
+      "sha256": "4f9afe3a64674ad2cf78ae989ef72615c852407979796a30fd4cfbc46ce4b1a6",
+      "tags": [
+        "形态空间",
+        "线稿",
+        "示意加数据"
+      ],
+      "lesson": "用低饱和细胞剪影过渡到中心的蓝色等高线，右侧三个小读出共用同一竖线，统一示意和统计图的线条粗细。",
+      "applicability": "适合形态测量或降维流程。坐标、轮廓与密度须对应实际特征或明确标为示意。"
+    },
+    {
+      "id": "GA-009",
+      "title": "细长探针与局部放大",
+      "journal": "Neuron",
+      "year": 2025,
+      "doi": "10.1016/j.neuron.2025.08.030",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0896627325006658-fx1_lrg.jpg",
+      "local_file": "GA-009 细长探针与局部放大.jpg",
+      "sha256": "47a7b090f2fbfd4fd5f64e22626eaca16ffa66b3cce7b69aba3463de4f4201a8",
+      "tags": [
+        "仪器",
+        "局部放大",
+        "并排对照"
+      ],
+      "lesson": "用一根窄灰探针支撑左侧版式，两根虚线引出高密电极区。右侧以少量小图承接结果，最明显的颜色留给神经元类别。",
+      "applicability": "适合细长仪器、取样线或传感器的全局与局部比较。需要表达尺寸时保留真实比例尺。"
+    },
+    {
+      "id": "GA-010",
+      "title": "激素梯度与跨尺度对照",
+      "journal": "Cell",
+      "year": 2024,
+      "doi": "10.1016/j.cell.2024.07.041",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867424008353-fx1_lrg.jpg",
+      "local_file": "GA-010 激素梯度与跨尺度对照.jpg",
+      "sha256": "4938c84bbe8120b3a90dd7d70f3eebae0f86fd3533de8a0c3ea092160a12b1b5",
+      "tags": [
+        "梯度",
+        "多尺度",
+        "对齐"
+      ],
+      "lesson": "在顶部用楔形梯度定好方向，下方各层都沿同一横向轴排列两种状态。用人体、神经元及小鼠建立自然的尺度层级。",
+      "applicability": "适合多层指标共用同一个比较方向。仅有两组观测时可保留两列对照，连续渐变要有明确语义。"
+    },
+    {
+      "id": "GA-011",
+      "title": "标本照片与分子鉴定线稿",
+      "journal": "Current Biology",
+      "year": 2024,
+      "doi": "10.1016/j.cub.2024.07.100",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982224010716-fx1_lrg.jpg",
+      "local_file": "GA-011 标本照片与分子鉴定线稿.jpg",
+      "sha256": "d9b65c24f3cdd6e3bc988aeeb84f4e7853067eba4c040615d65e665d9d9df925",
+      "tags": [
+        "标本摄影",
+        "跨层配色",
+        "双列对照"
+      ],
+      "lesson": "把开花植株和馆藏标本并排占据上部。下方把试管、短序列与昆虫图标排成同一行，用图标颜色把照片和鉴定结果串起来。",
+      "applicability": "适合把实物或标本和分子读出并排时使用。图区分物种示意与已实测的采样位置。",
+      "en": {
+        "title": "Herbarium photography and molecular ID",
+        "tags": [
+          "Herbarium photography",
+          "Color continuity",
+          "Paired columns"
+        ],
+        "lesson": "Pair a living plant with its herbarium specimen across the upper half. Below them, line up tubes, short sequences, and insect icons. Carry icon colors across both levels to connect the specimens to the identifications.",
+        "applicability": "For pairing specimen photography with molecular readouts. Distinguish decorative species markers from measured sampling locations."
+      }
+    },
+    {
+      "id": "GA-012",
+      "title": "从细胞核总览放大到核斑",
+      "journal": "Molecular Cell",
+      "year": 2026,
+      "doi": "10.1016/j.molcel.2026.03.031",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1097276526002078-fx1_lrg.jpg",
+      "local_file": "GA-012 从细胞核总览放大到核斑.jpg",
+      "sha256": "ae0becc9dad133d28f8fe47fa28de367d1137d50e2c0c07f2357631ab7d09b96",
+      "tags": [
+        "层级放大",
+        "分子招募",
+        "灰底高亮"
+      ],
+      "lesson": "让灰色染色质在各尺度保持同一线条语言。先从左上的核内总览截取一个局部，再用深蓝弧线连接彩色组分逐步聚集的状态。",
+      "applicability": "适合把亚细胞定位和多个分子步骤装进同一画面。放大标记和机制箭头使用不同线型。",
+      "en": {
+        "title": "From nuclear overview to a speckle",
+        "tags": [
+          "Hierarchical inset",
+          "Molecular recruitment",
+          "Selective color"
+        ],
+        "lesson": "Draw chromatin in the same muted gray at every scale. Magnify one region of the nuclear overview, then use dark blue arcs to connect successive states of the colored components.",
+        "applicability": "For combining subcellular localization with several molecular steps. Use a distinct line style for magnification and for mechanistic arrows."
+      }
+    },
+    {
+      "id": "GA-013",
+      "title": "整株植物与根部剖面",
+      "journal": "Cell Reports",
+      "year": 2025,
+      "doi": "10.1016/j.celrep.2025.115648",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S221112472500419X-fx1_lrg.jpg",
+      "local_file": "GA-013 整株植物与根部剖面.jpg",
+      "sha256": "429a16ad0c21ec42158417f90f59bf871fb0e2bc80aedbe6921ff3fb77e8c76f",
+      "tags": [
+        "根部剖面",
+        "植物插画",
+        "组织定位"
+      ],
+      "lesson": "用完整植株的叶冠定住轮廓，把剖面放在土层和根系交界。根与地上部的模块沿左侧排列，蓝色菌丝贯穿局部剖面。",
+      "applicability": "适合在一张图合并器官定位与局部相互作用。保持整体轮廓，放大框只选有信息的部位。",
+      "en": {
+        "title": "A whole plant with a root cutaway",
+        "tags": [
+          "Root cutaway",
+          "Botanical illustration",
+          "Tissue context"
+        ],
+        "lesson": "Anchor the illustration with the leaf canopy and place the cutaway where soil meets roots. Stack the root and shoot callouts on the left and carry blue hyphae into the inset.",
+        "applicability": "For joining organ context and local interactions in one illustration. Keep the whole-plant silhouette and magnify only an informative region."
+      }
+    },
+    {
+      "id": "GA-014",
+      "title": "从单个转录主体到脉冲轨迹",
+      "journal": "Molecular Cell",
+      "year": 2025,
+      "doi": "10.1016/j.molcel.2025.01.022",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1097276525000565-fx1_lrg.jpg",
+      "local_file": "GA-014 从单个转录主体到脉冲轨迹.jpg",
+      "sha256": "71c748013e6243acdc2885153659f29ffb22e83cef1867e34cd7fc55f465b5fe",
+      "tags": [
+        "单主体",
+        "视觉权重",
+        "时序小图"
+      ],
+      "lesson": "把转录复合物留在中央上方，暖灰底降低背景存在感。用两侧弧线的深浅区分强调程度，底部只留一条简洁的脉冲轨迹。",
+      "applicability": "适合一个机制主体配一个动态读出。箭线深浅只表示视觉强调，量化差异用数据和明确的轴表达。",
+      "en": {
+        "title": "One transcription scene above a pulse trace",
+        "tags": [
+          "Single focal scene",
+          "Visual weight",
+          "Time trace"
+        ],
+        "lesson": "Center the transcriptional complex on a warm gray field. Use the two arcs to guide reading, with stronger contrast on the emphasized side. Keep one simple pulse trace below.",
+        "applicability": "For one mechanism paired with a dynamic readout. Use contrast to guide attention, and reserve quantitative differences for the plotted data and labeled axes."
+      }
+    },
+    {
+      "id": "GA-015",
+      "title": "蛛网示意与同轴小图",
+      "journal": "Current Biology",
+      "year": 2025,
+      "doi": "10.1016/j.cub.2025.02.041",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225002052-fx1_lrg.jpg",
+      "local_file": "GA-015 蛛网示意与同轴小图.jpg",
+      "sha256": "4f42d4144607626d8b06c1aaee3f847882246b6250563158ec77a331a6aa132a",
+      "tags": [
+        "同轴小图",
+        "配对构图",
+        "观察位置"
+      ],
+      "lesson": "上排两个等大的圆形场景，下面各配同范围坐标。橙色和青绿从场景延续到曲线与高亮区间，粗实线让目标结果脱颖而出。",
+      "applicability": "适合两组条件各有一个示意图和一组关联读出。只有单位和含义一致时共用坐标尺度。",
+      "en": {
+        "title": "Web diagrams above matched axes",
+        "tags": [
+          "Matched axes",
+          "Paired layout",
+          "Observation points"
+        ],
+        "lesson": "Place two circular scenes above plots with matching axes. Carry orange and teal into each curve and highlighted interval, and use a thicker line to identify the result of interest.",
+        "applicability": "For two conditions, each with a schematic and a readout. Share axis scales when the units and quantities match."
+      }
+    },
+    {
+      "id": "GA-016",
+      "title": "扇形视角组织实物图",
+      "journal": "Current Biology",
+      "year": 2025,
+      "doi": "10.1016/j.cub.2025.01.029",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225000594-fx1_lrg.jpg",
+      "local_file": "GA-016 扇形视角组织实物图.jpg",
+      "sha256": "4812b79e5d6ebdf15859d8e53e55c6ce5f14a9054ddcc80e058daf0750b97e30",
+      "tags": [
+        "角度对照",
+        "实物图",
+        "径向构图"
+      ],
+      "lesson": "把三张翅面照片沿扇区排列，让视角变化直接决定图的位置。只给关键角度铺紫色，橙色弧线交代旋转方向。",
+      "applicability": "适合观察角度或扫描方向本身就是变量的图。量化角度需要保留实测值与参照方向。",
+      "en": {
+        "title": "A fan layout for changes in viewing angle",
+        "tags": [
+          "Angle comparison",
+          "Specimen photography",
+          "Radial layout"
+        ],
+        "lesson": "Arrange wing photographs in a fan so position carries the change in angle. Give the key sector a violet background and use orange arcs to show rotation.",
+        "applicability": "For figures in which viewing or scanning direction is a variable. Use measured angles and a stated reference direction when the sectors are quantitative."
+      }
+    },
+    {
+      "id": "GA-017",
+      "title": "植物再生的两条示踪轨道",
+      "journal": "Developmental Cell",
+      "year": 2025,
+      "doi": "10.1016/j.devcel.2024.10.023",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1534580724006634-fx1_lrg.jpg",
+      "local_file": "GA-017 植物再生的两条示踪轨道.jpg",
+      "sha256": "17cca6f702453b3ba2e7df00b419f84338cd4db129af3c38190336cf1bcd8942",
+      "tags": [
+        "多轨流程",
+        "分子条形码",
+        "显微图"
+      ],
+      "lesson": "顶行用根到植株的轮廓串起再生过程。把 DNA 条形码和荧光示踪放入两条浅蓝轨道，实拍显微图用同形窗口收尾。",
+      "applicability": "适合把两种示踪手段对齐到同一过程。样本或阶段无法一一对应时，在轨道上明确标注。",
+      "en": {
+        "title": "Two lineage-tracing tracks for plant regeneration",
+        "tags": [
+          "Parallel tracks",
+          "DNA barcoding",
+          "Micrographs"
+        ],
+        "lesson": "Use root-to-plant silhouettes to introduce regeneration. Give DNA barcodes and fluorescence tracing separate pale-blue tracks, and end with micrographs in matching windows.",
+        "applicability": "For aligning two tracing methods to one process. Mark where samples or stages lack direct correspondence."
+      }
+    },
+    {
+      "id": "GA-018",
+      "title": "两种条件共用转移路线",
+      "journal": "Cancer Cell",
+      "year": 2025,
+      "doi": "10.1016/j.ccell.2025.04.001",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1535610825001382-fx1_lrg.jpg",
+      "local_file": "GA-018 两种条件共用转移路线.jpg",
+      "sha256": "a7282a861dac9530a0d5dab0f6087499b481c8e8533fed07743e7afd0aa89327",
+      "tags": [
+        "双行对照",
+        "器官轮廓",
+        "重复视觉语法"
+      ],
+      "lesson": "上下两行用同一套脂肪细胞、肿瘤、血管和器官轮廓。保持各列位置一致，用淡色栏头和器官内的局部差异标明条件。",
+      "applicability": "适合相同过程的两种环境对照。保留共享路线，突出证据支持的变化位置。",
+      "en": {
+        "title": "A shared metastasis route for two conditions",
+        "tags": [
+          "Two-row comparison",
+          "Organ silhouettes",
+          "Repeated visual grammar"
+        ],
+        "lesson": "Repeat adipocytes, tumor, vessels, and organ silhouettes in the same positions in both rows. Use quiet headers for conditions and show the contrast inside the organ shapes.",
+        "applicability": "For comparing two environments along the same process. Keep the shared route aligned and emphasize changes at the locations supported by evidence."
+      }
+    },
+    {
+      "id": "GA-019",
+      "title": "封面式主体与机制分镜",
+      "journal": "Current Biology",
+      "year": 2026,
+      "doi": "10.1016/j.cub.2026.02.060",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982226002472-fx1_lrg.jpg",
+      "local_file": "GA-019 封面式主体与机制分镜.jpg",
+      "sha256": "d13bf45221294c44cbd576f1c4d277fa5a48c07a9f7a18db367a23db6adc8c96",
+      "tags": [
+        "封面式构图",
+        "冷暖对比",
+        "并列小图"
+      ],
+      "lesson": "用冷蓝冰面包住暖橙色昆虫，把主体留在左侧大画幅。右侧三个小图按同一宽度叠放，分担主画面放不下的机制细节。",
+      "applicability": "适合主体辨识度高、需要少量并列分镜的图。小图各讲一个有证据的变化，标题可以留在图外。",
+      "en": {
+        "title": "A cover-style subject with mechanism insets",
+        "tags": [
+          "Cover-style layout",
+          "Warm–cool contrast",
+          "Parallel insets"
+        ],
+        "lesson": "Set a warm orange insect against cool blue ice, using the large left field for the subject. Stack three equal-width inset panels on the right for the mechanistic details.",
+        "applicability": "For a recognizable subject with a few parallel mechanism panels. Give each inset one supported change, and keep the title outside the figure when appropriate."
+      }
+    },
+    {
+      "id": "GA-020",
+      "title": "感官地图与空间响应曲线",
+      "journal": "Neuron",
+      "year": 2026,
+      "doi": "10.1016/j.neuron.2026.03.008",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S089662732600173X-fx1_lrg.jpg",
+      "local_file": "GA-020 感官地图与空间响应曲线.jpg",
+      "sha256": "f1c918796473c86a46a708bea00fe2cae69f596fa08261b2311f7fafc6ec96f6",
+      "tags": [
+        "语义配色",
+        "轴线对齐",
+        "示意加曲线"
+      ],
+      "lesson": "左边用少量绿、紫和灰色块标出不同脑区与信息来源。右边和下方沿统一的横向位置轴排列黑色曲线，彩色小标记只负责指路。",
+      "applicability": "适合用示意图解释多条同尺度响应曲线。不同感官沿用统一颜色编码，并分别标明实测曲线和概念示意。",
+      "en": {
+        "title": "Sensory maps and spatial response curves",
+        "tags": [
+          "Semantic color",
+          "Aligned axes",
+          "Schematic and traces"
+        ],
+        "lesson": "Use a small set of green, violet, and gray shapes to identify brain regions and sensory inputs. Align the response traces to a shared horizontal position axis and reserve color for their cues.",
+        "applicability": "For using a schematic to explain multiple responses on comparable axes. Keep sensory colors consistent and label measured traces separately from conceptual curves."
+      }
+    },
+    {
+      "id": "GA-021",
+      "title": "纤维化组织中的局部机制",
+      "journal": "Cancer Cell",
+      "year": 2026,
+      "doi": "10.1016/j.ccell.2026.03.022",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1535610826001765-fx1_lrg.jpg",
+      "local_file": "GA-021 纤维化组织中的局部机制.jpg",
+      "sha256": "d6daf071d5734400cf39d01ccfe29b270afbf30bad3ce2011ad6e241c49b36e7",
+      "tags": [
+        "组织背景",
+        "分步机制",
+        "局部高亮"
+      ],
+      "lesson": "用浅灰组织切面作背景，紫色标肿瘤细胞，蓝色标巨噬细胞。把四步事件放在各自发生的位置，少量彩色小点提示信号和反应产物。",
+      "applicability": "适合局部事件分布在同一组织内的机制图。把步骤编号放在对应位置，细胞与颜色在全图保持一致。",
+      "en": {
+        "title": "Local mechanisms in fibrotic tissue",
+        "tags": [
+          "Tissue context",
+          "Sequence of events",
+          "Selective color"
+        ],
+        "lesson": "Use a light gray tissue section as the backdrop. Keep tumor cells violet and macrophages blue, and place the four events where they occur. Use small colored marks for signals and reaction products.",
+        "applicability": "For mechanisms distributed across one tissue. Place step labels next to the events and keep cell colors consistent throughout."
+      }
+    },
+    {
+      "id": "GA-022",
+      "title": "肾类器官的分支与三处放大",
+      "journal": "Cell Stem Cell",
+      "year": 2025,
+      "doi": "10.1016/j.stem.2025.04.008",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1934590925001432-fx1_lrg.jpg",
+      "local_file": "GA-022 肾类器官的分支与三处放大.jpg",
+      "sha256": "65d4623fb2a9e71e773822d73045e9f421ec247ad49abe06d8a2f6ee841ff4ed",
+      "tags": [
+        "分支结构",
+        "局部放大",
+        "同色追踪"
+      ],
+      "lesson": "用绿色主干和灰色肾单位保留集合系统的轮廓。三个放大框从主图锚点引出，局部沿用绿色和灰色，使分段与接合位置容易对应。",
+      "applicability": "适合在分支器官上比较多个接合点或发育部位。让放大引线指向具体结构。",
+      "en": {
+        "title": "A kidney organoid with three magnified sites",
+        "tags": [
+          "Branching structure",
+          "Magnified sites",
+          "Color continuity"
+        ],
+        "lesson": "Anchor the layout with a green collecting duct and gray nephrons. Draw three insets from their positions on the overview, using the same colors to make segments and junctions easy to match.",
+        "applicability": "For comparing junctions or developmental sites within a branching organ. Anchor each inset to the exact structure it shows."
+      }
+    },
+    {
+      "id": "GA-023",
+      "title": "神经炎症的三阶段对照",
+      "journal": "Neuron",
+      "year": 2026,
+      "doi": "10.1016/j.neuron.2025.11.006",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0896627325008530-fx1_lrg.jpg",
+      "local_file": "GA-023 神经炎症的三阶段对照.jpg",
+      "sha256": "03f1c694ebec4c14e0f2e13dc64050c07729ba6396ed0e49b77c18962601c692",
+      "tags": [
+        "阶段对照",
+        "重复视觉单元",
+        "时间带"
+      ],
+      "lesson": "三列在同一高度重复神经元、细胞核和转录示意。顶部曲线与淡色分区标出稳态、急性期和后期，变化集中在每列同一层。",
+      "applicability": "适合把同一结构的状态变化对齐比较。概念性阶段曲线标为示意，定量轨迹保留单位与时间点。",
+      "en": {
+        "title": "Three aligned stages of neuroinflammation",
+        "tags": [
+          "Stage comparison",
+          "Repeated visual units",
+          "Time strip"
+        ],
+        "lesson": "Repeat the neuron, nucleus, and transcription schematic at the same heights across three columns. Use a top trace and pale backgrounds to mark the steady, acute, and late stages, then show changes on the corresponding rows.",
+        "applicability": "For aligned comparisons of one structure across stages. Label conceptual traces as schematics and retain units and time points for quantitative traces."
+      }
+    },
+    {
+      "id": "GA-024",
+      "title": "肝脏轮廓中的细胞器放大",
+      "journal": "Cell Metabolism",
+      "year": 2024,
+      "doi": "10.1016/j.cmet.2024.01.011",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1550413124000111-fx1_lrg.jpg",
+      "local_file": "GA-024 肝脏轮廓中的细胞器放大.jpg",
+      "sha256": "1ba76567dc58abd2111db9f69ecbdd770390adcb6d383a3623ba7e2d8df7e751",
+      "tags": [
+        "器官轮廓",
+        "负空间",
+        "膜结构对照"
+      ],
+      "lesson": "让柔和的肝轮廓框住整张图。用同一个浅底放大框分层排布内质网、高尔基体和细胞核，脂滴留在放大框外的器官轮廓内。",
+      "applicability": "适合器官只需交代定位、机制集中在少量亚细胞结构的图。把最密的箭头限制在局部框内。",
+      "en": {
+        "title": "An organelle inset inside a liver silhouette",
+        "tags": [
+          "Organ silhouette",
+          "Negative space",
+          "Membrane comparison"
+        ],
+        "lesson": "Use the soft liver silhouette to contain the scene. Stack the ER, Golgi, and nucleus inside one light inset, keeping lipid droplets in the organ silhouette outside the inset.",
+        "applicability": "For mechanisms concentrated in a few subcellular structures, with the organ as context. Keep dense arrows inside the inset."
+      }
+    },
+    {
+      "id": "GA-025",
+      "title": "肌肉、血液与脂肪的横向分层",
+      "journal": "Cell Metabolism",
+      "year": 2025,
+      "doi": "10.1016/j.cmet.2025.02.007",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1550413125000658-fx1_lrg.jpg",
+      "local_file": "GA-025 肌肉、血液与脂肪的横向分层.jpg",
+      "sha256": "123e07e476d9722aa2a5ac679fc9fbd6f75ad15eff4f84c8ab00547a0d911316",
+      "tags": [
+        "跨组织信号",
+        "分层带",
+        "时间提示"
+      ],
+      "lesson": "用一条贯穿中部的血管带把肌肉和脂肪分开，使跨组织信号有明确通道。小钟表在相近位置重复出现，把时间提示与机制箭头分开。",
+      "applicability": "适合多个组织通过同一循环系统连接的图。空间带表示所在组织，时序由单独符号表达。",
+      "en": {
+        "title": "Layering muscle, blood, and adipose tissue",
+        "tags": [
+          "Inter-tissue signaling",
+          "Layered bands",
+          "Timing cues"
+        ],
+        "lesson": "Use a blood vessel running across the center to separate muscle and adipose tissue and give cross-tissue signals a visible route. Repeat small clocks at relevant positions so timing cues stay distinct from mechanistic arrows.",
+        "applicability": "For tissues linked by a common circulation route. Use bands for location and separate symbols for timing."
+      }
+    },
+    {
+      "id": "GA-026",
+      "title": "交感神经与心脏的双尺度配对",
+      "journal": "Cell Stem Cell",
+      "year": 2026,
+      "doi": "10.1016/j.stem.2025.11.003",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1934590925004102-fx1_lrg.jpg",
+      "local_file": "GA-026 交感神经与心脏的双尺度配对.jpg",
+      "sha256": "e2c88f6655f5596ede1a4efee00d2c41e1fcb0787d5fd82e018247cd991a3122",
+      "tags": [
+        "器官配对",
+        "体内与体外对照",
+        "汇聚流程"
+      ],
+      "lesson": "用蓝色神经节和粉色心脏建立一对可重复的轮廓。上部展示体内关系，下部用同色的简化类器官让两条培养线汇合，功能读出放在旁边。",
+      "applicability": "适合把体内系统和体外重建模型放在同一张图。保持对应器官编码，明确标出每一层的模型范围。",
+      "en": {
+        "title": "Pairing sympathetic ganglia with the heart",
+        "tags": [
+          "Organ pairing",
+          "In vivo and in vitro",
+          "Converging workflows"
+        ],
+        "lesson": "Establish a repeatable pair with a blue ganglion and a pink heart. Show their in vivo relationship above, then converge the two culture paths on similarly colored organoids below, with readouts beside the model.",
+        "applicability": "For showing an in vivo system alongside its in vitro model. Keep organ colors consistent and label what each model represents."
+      }
+    },
+    {
+      "id": "GA-027",
+      "title": "肠道耐受中的双向反馈与状态开关",
+      "journal": "Immunity",
+      "year": 2024,
+      "doi": "10.1016/j.immuni.2024.06.001",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1074761324003054-fx1_lrg.jpg",
+      "local_file": "GA-027 肠道耐受中的双向反馈与状态开关.jpg",
+      "sha256": "d744c443a491ff2cdd72d9b13ac502a29cb2e6f1ccd9639724db5774b8ec539c",
+      "tags": [
+        "反馈回路",
+        "细胞间通信",
+        "状态开关"
+      ],
+      "lesson": "把上皮细胞和巨噬细胞放在两侧，用两根反向箭头标清信号去向。中心只留一个代谢小环，底部用小开关归纳两种状态。",
+      "applicability": "适合两种细胞之间的反馈机制。各方向分别对应自己的证据，开关图标用于概括已有状态。",
+      "en": {
+        "title": "Feedback and a state switch in gut tolerance",
+        "tags": [
+          "Feedback loop",
+          "Cell-to-cell signaling",
+          "State switch"
+        ],
+        "lesson": "Place the epithelial cell and macrophage on opposite sides, with two arrows tracing the opposing signals. Keep one metabolic loop in the middle and use a small switch to summarize the two states.",
+        "applicability": "For feedback between two cell types. Tie each arrow to its own evidence and use the switch to summarize the observed states."
+      }
+    },
+    {
+      "id": "GA-028",
+      "title": "供肺评估与修复的双支路",
+      "journal": "Med",
+      "year": 2025,
+      "doi": "10.1016/j.medj.2025.100644",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S2666634025000716-fx1_lrg.jpg",
+      "local_file": "GA-028 供肺评估与修复的双支路.jpg",
+      "sha256": "2b53745337d3755829e7a7b67b20e52acae331df2168bd107c62d0ca43aad425",
+      "tags": [
+        "临床工作流",
+        "器官中心构图",
+        "双支路"
+      ],
+      "lesson": "把肺固定在画面中心。上方从损伤分流到诊断与干预两侧，再用下方弧线汇合到修复评估。核心示意放大，成组的小图标放两边。",
+      "applicability": "适合需要并列呈现检测和干预的实验流程。标清每条支路是测量、操作还是观察结果。",
+      "en": {
+        "title": "Two paths for donor lung assessment and repair",
+        "tags": [
+          "Clinical workflow",
+          "Organ-centered layout",
+          "Parallel paths"
+        ],
+        "lesson": "Place the lungs at the center. Split the injury pathway into assessment and intervention on either side, then reconnect them at recovery below. Keep the central organ large and align smaller icons by role.",
+        "applicability": "For workflows that pair measurements with interventions. Label each branch by whether it represents a measurement, an action, or an observed outcome."
+      }
+    },
+    {
+      "id": "GA-029",
+      "title": "剂量对照中对齐膜与线粒体",
+      "journal": "Cell Reports Medicine",
+      "year": 2025,
+      "doi": "10.1016/j.xcrm.2025.101941",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S266637912500014X-fx1_lrg.jpg",
+      "local_file": "GA-029 剂量对照中对齐膜与线粒体.jpg",
+      "sha256": "76ce381fcbf0dfc1b1a283c2cf2f3079527f6c0e70bf18e22b3e7085b87c4b19",
+      "tags": [
+        "剂量对照",
+        "跨条件对齐",
+        "重复结构"
+      ],
+      "lesson": "淡蓝和淡粉分出两列，膜线保持同一高度。转运体、激酶、线粒体逐层在同一位置出现，高饱和颜色只标需要比较的反应节点。",
+      "applicability": "适合两种干预条件共用一套机制结构。剂量标签保留研究原义，版式对齐用于辅助比较。",
+      "en": {
+        "title": "Aligned membranes and mitochondria in a dose comparison",
+        "tags": [
+          "Dose comparison",
+          "Cross-condition alignment",
+          "Repeated structures"
+        ],
+        "lesson": "Use pale blue and pink for the two columns while keeping the membrane at one height. Align transporters, kinases, and mitochondria across conditions, and reserve saturated color for the reaction nodes being compared.",
+        "applicability": "For two interventions that share the same mechanistic scaffold. Preserve the original dose definitions and let alignment support comparison."
+      }
+    },
+    {
+      "id": "GA-030",
+      "title": "肠道示意连接脂质结构和多种读出",
+      "journal": "Cell",
+      "year": 2025,
+      "doi": "10.1016/j.cell.2025.05.016",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867425005665-fx1_lrg.jpg",
+      "local_file": "GA-030 肠道示意连接脂质结构和多种读出.jpg",
+      "sha256": "f181329873c5b8233c9bc3d6da9348368cf91d473de09a2003e3dd7637018a6f",
+      "tags": [
+        "器官到分子",
+        "分析小图",
+        "层级阅读"
+      ],
+      "lesson": "以左下肠道插画作为定位起点，向右放大到细胞膜。小型质谱、响应曲线和热图围绕放大区排列，图形空间让机制与实验读出分层。",
+      "applicability": "适合机制图需要同时保留多种读出的情况。小图保留能读懂的单位与标签，示意和定量结果各自有清晰位置。",
+      "en": {
+        "title": "A gut overview linking lipid structure to multiple readouts",
+        "tags": [
+          "Organ to molecule",
+          "Small analytical plots",
+          "Reading hierarchy"
+        ],
+        "lesson": "Start with the gut illustration at lower left and move right to a membrane inset. Arrange the mass spectrum, response curves, and heatmap around the enlarged region so the mechanism and readouts are easy to locate.",
+        "applicability": "For mechanisms that need several experimental readouts. Keep units and labels legible, and give schematics and quantitative results distinct positions."
+      }
+    },
+    {
+      "id": "GA-031",
+      "title": "从海蛞蝓整体放大到叶绿体",
+      "journal": "Cell",
+      "year": 2025,
+      "doi": "10.1016/j.cell.2025.06.003",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867425006373-fx1_lrg.jpg",
+      "local_file": "GA-031 从海蛞蝓整体放大到叶绿体.jpg",
+      "sha256": "bc201f174c6ae92d25efe59129caafe8df393f404de4295ad7959b7aac48c42a",
+      "tags": [
+        "生物插画",
+        "局部放大",
+        "跨尺度叙事"
+      ],
+      "lesson": "画面上半部先用海蛞蝓和水下光线建立场景，再用两处圆形放大连接到细胞内结构。下半部换成浅底线稿，分别交代生理和演化问题。",
+      "applicability": "适合生物主体辨识度高、细胞结构难以直接显示的图。各放大窗标清来源位置和尺度。",
+      "en": {
+        "title": "From a whole sea slug to its chloroplasts",
+        "tags": [
+          "Organism illustration",
+          "Magnified views",
+          "Cross-scale narrative"
+        ],
+        "lesson": "Open with a sea slug in an underwater setting. Use two circular insets to introduce intracellular structures, then switch to small illustrations on a light ground for the physiological and evolutionary questions.",
+        "applicability": "For a recognizable organism whose cellular structures need enlargement. Give each inset a clear location and scale."
+      }
+    },
+    {
+      "id": "GA-032",
+      "title": "斑马鱼心脏的早晚发育对照",
+      "journal": "Developmental Cell",
+      "year": 2025,
+      "doi": "10.1016/j.devcel.2025.07.011",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S153458072500468X-fx1_lrg.jpg",
+      "local_file": "GA-032 斑马鱼心脏的早晚发育对照.jpg",
+      "sha256": "bb73d98e2202537b3560ab1a7b70a28122deb74812e60cc8596a26c04bb795c5",
+      "tags": [
+        "发育阶段",
+        "分层结构",
+        "示意配曲线"
+      ],
+      "lesson": "用左右两列对齐早期和晚期，在上下两行分别画心肌小梁层与致密层。机制箭头集中在中间，下方小曲线放在需要说明的转折位置。",
+      "applicability": "适合组织分层随时间变化的研究。每一行使用相同视角，曲线注明是测量还是概念示意。",
+      "en": {
+        "title": "Early and late stages of zebrafish heart development",
+        "tags": [
+          "Developmental stages",
+          "Tissue layers",
+          "Schematic with a curve"
+        ],
+        "lesson": "Align early and late stages in two columns. Give the trabecular and compact layers their own rows, route the mechanistic arrows through the center, and place the small curve beside the turning point it explains.",
+        "applicability": "For changes in tissue layers over time. Keep viewing orientation consistent within each row and label the curve as measured or schematic."
+      }
+    },
+    {
+      "id": "GA-033",
+      "title": "鱼体轮廓与电场线",
+      "journal": "Current Biology",
+      "year": 2025,
+      "doi": "10.1016/j.cub.2025.03.074",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225003902-fx1_lrg.jpg",
+      "local_file": "GA-033 鱼体轮廓与电场线.jpg",
+      "sha256": "aaa04422bc04b91c7d7be33108bbeb7527ff34602d7f12c041115a2cb3b9d0b3",
+      "tags": [
+        "感官生物学",
+        "场线",
+        "模型示意"
+      ],
+      "lesson": "用黑白鱼体轮廓托住电场线，少量蓝色区分感受器区域。波形放在鱼头旁，计算模型用单独的橙框接在下方，视觉层级清楚。",
+      "applicability": "适合用物理场解释感受过程的图。场线、信息流和模型连线使用可区分的线型。",
+      "en": {
+        "title": "Electric field lines around a fish",
+        "tags": [
+          "Sensory biology",
+          "Field lines",
+          "Model schematic"
+        ],
+        "lesson": "Use a black-and-white fish outline to anchor the field lines and a little blue to locate the sensory region. Put the waveform near the head and connect a separate orange-outlined model below.",
+        "applicability": "For explaining a sensory process using a physical field. Give field lines, information flow, and model connections distinct visual styles."
+      }
+    },
+    {
+      "id": "GA-034",
+      "title": "鸟类形态空间的三个功能顶点",
+      "journal": "Current Biology",
+      "year": 2025,
+      "doi": "10.1016/j.cub.2025.02.015",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225001496-fx1_lrg.jpg",
+      "local_file": "GA-034 鸟类形态空间的三个功能顶点.jpg",
+      "sha256": "85031ff3ae56e082899ca93355ea1e7bc1cce456a0f071399cd026919c089e97",
+      "tags": [
+        "形态空间",
+        "功能权衡",
+        "示意与密度图"
+      ],
+      "lesson": "先用浅灰点云显示整个形态空间，在边缘加鸟类小插画帮助辨认不同功能端。下方再展开功能区与密度，三段之间保留足够留白。",
+      "applicability": "适合解释多变量性状空间。给代表物种清晰标签，并让颜色与分析定义一致。",
+      "en": {
+        "title": "Three functional vertices in avian morphospace",
+        "tags": [
+          "Morphospace",
+          "Functional trade-offs",
+          "Illustration and density"
+        ],
+        "lesson": "Begin with a pale point cloud and add small bird illustrations at the edges as functional landmarks. Show the functional regions and density separately below, leaving white space between the three steps.",
+        "applicability": "For explaining a multivariate trait space. Label representative species and keep color consistent with the analysis definitions."
+      }
+    },
+    {
+      "id": "GA-035",
+      "title": "竹节虫卵的实物阵列与性状关系",
+      "journal": "Current Biology",
+      "year": 2024,
+      "doi": "10.1016/j.cub.2024.05.042",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982224006857-fx1_lrg.jpg",
+      "local_file": "GA-035 竹节虫卵的实物阵列与性状关系.jpg",
+      "sha256": "fc3e58ebfbc56247d6a349b7530bd3852088c03c6586ad33f4077b68361410f1",
+      "tags": [
+        "标本阵列",
+        "形态多样性",
+        "性状关系"
+      ],
+      "lesson": "上部把外形各异的卵排成标本阵列，让读者先看清差异。下部改用灰色小剪影和少量双色箭头，组织体型、产卵方式和卵性状之间的关系。",
+      "applicability": "适合将标本多样性与性状关系放在同一图。实物图承担形态展示，尺寸比较时保留比例尺。",
+      "en": {
+        "title": "An egg specimen array and trait relationships",
+        "tags": [
+          "Specimen array",
+          "Morphological diversity",
+          "Trait relationships"
+        ],
+        "lesson": "Use an array of egg photographs to establish the range of forms. Below, switch to grayscale silhouettes and arrows in two colors for body size, oviposition strategy, and egg traits.",
+        "applicability": "For pairing specimen diversity with trait relationships. Let the photographs show form and include a scale when comparing size."
+      }
+    },
+    {
+      "id": "GA-036",
+      "title": "蕨类叶序与维管结构的两条分支",
+      "journal": "Current Biology",
+      "year": 2025,
+      "doi": "10.1016/j.cub.2025.09.064",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225012643-fx1_lrg.jpg",
+      "local_file": "GA-036 蕨类叶序与维管结构的两条分支.jpg",
+      "sha256": "4ab36172f51ad1a104d3c6d8588bf796d0f74c53d4e8644f10138bae5695f9f3",
+      "tags": [
+        "演化发育",
+        "分支对照",
+        "横切面"
+      ],
+      "lesson": "顶部只放一个共享的蕨类模型。下方两支用淡色背景分区，重复叶片和茎横切面轮廓，分别把视线引到叶片数量和位置。",
+      "applicability": "适合从同一结构比较两个形态变量。标明哪一维在变化，并让其它轮廓保留相同编码。",
+      "en": {
+        "title": "Two routes from fern leaves to vascular architecture",
+        "tags": [
+          "Evolutionary development",
+          "Branching comparison",
+          "Cross-sections"
+        ],
+        "lesson": "Start with one shared fern model. Give each branch a light background, then repeat the leaf and stem cross-section outlines to direct attention to leaf number or position.",
+        "applicability": "For comparing two morphological variables from one baseline. Label the dimension that changes and keep the other outlines encoded consistently."
+      }
+    },
+    {
+      "id": "GA-037",
+      "title": "染色质与核孔的单主体结构图",
+      "journal": "Molecular Cell",
+      "year": 2025,
+      "doi": "10.1016/j.molcel.2025.02.013",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1097276525001443-fx1_lrg.jpg",
+      "local_file": "GA-037 染色质与核孔的单主体结构图.jpg",
+      "sha256": "5c20587f0a558e41984c424fcd6c69fa9d95f7ad5ea3385cdb4529fd2566c7c1",
+      "tags": [
+        "分子结构",
+        "低饱和骨架",
+        "连续对象"
+      ],
+      "lesson": "用灰色核孔和 DNA 形成稳定骨架，把颜色集中给参与对接的分子。上下重复同一个 DNA 元件，中间留白和细虚线让读者看到两处状态的对应关系。",
+      "applicability": "适合用结构作为视觉锚点讲一个分子事件。示意连接和实测结构各自标清。",
+      "en": {
+        "title": "A focused structural view of chromatin at a nuclear pore",
+        "tags": [
+          "Molecular structure",
+          "Muted scaffold",
+          "Object continuity"
+        ],
+        "lesson": "Build the scene around a gray nuclear pore and DNA scaffold, reserving color for the docking participants. Repeat the DNA element in both states, using white space and fine dashed lines to show correspondence.",
+        "applicability": "For a molecular event with a structural anchor. Label schematic connectors and experimentally determined structures separately."
+      }
+    },
+    {
+      "id": "GA-038",
+      "title": "同一画布中的海带种群地图与系谱",
+      "journal": "Current Biology",
+      "year": 2025,
+      "doi": "10.1016/j.cub.2024.12.025",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982224016932-fx1_lrg.jpg",
+      "local_file": "GA-038 同一画布中的海带种群地图与系谱.jpg",
+      "sha256": "38e544f8991890df808fad8017c9a36bb93a86a763bda3502b8bef828e1bc6f8",
+      "tags": [
+        "种群基因组",
+        "地图与系谱",
+        "重复图标"
+      ],
+      "lesson": "上部并排地图、海带剪影和系谱，先建立空间和遗传层级。下部复用同一套种群与家系图标，沿两行比较种群规模与繁殖方式。",
+      "applicability": "适合把地理分布与家系模型放在同一张图。明确哪些符号代表实测地点，哪些代表概念场景。",
+      "en": {
+        "title": "Kelp population maps and pedigrees on one page",
+        "tags": [
+          "Population genomics",
+          "Map and pedigrees",
+          "Repeated icons"
+        ],
+        "lesson": "Place the map, kelp silhouettes, and pedigrees side by side to establish spatial and genetic context. Reuse the population and family icons below in two rows to compare group size and mating strategy.",
+        "applicability": "For combining geographic distribution and pedigree models. Identify which symbols represent sampled locations and which represent conceptual scenarios."
+      }
+    },
+    {
+      "id": "GA-039",
+      "title": "果蝇眼发育的空间前沿与时间脉冲",
+      "journal": "Developmental Cell",
+      "year": 2026,
+      "doi": "10.1016/j.devcel.2025.10.007",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1534580725006379-fx1_lrg.jpg",
+      "local_file": "GA-039 果蝇眼发育的空间前沿与时间脉冲.jpg",
+      "sha256": "34de636b335c8070d7ed1a8e8fbccb38b7a79682b4f3e463243d5a2efee67ea9",
+      "tags": [
+        "空间前沿",
+        "动态曲线",
+        "细胞命运"
+      ],
+      "lesson": "左上是分化前沿，右上是表达脉冲。两处复用红色与紫红色承接变量含义，底部再用等大的细胞示意说明有序图案怎样形成。",
+      "applicability": "适合把空间分布、时间动态和细胞命运放在一起。用一致颜色对应同一变量，并分别标注空间与时间轴。",
+      "en": {
+        "title": "A spatial front and temporal pulses in fly eye development",
+        "tags": [
+          "Spatial front",
+          "Dynamic traces",
+          "Cell fate"
+        ],
+        "lesson": "Pair the differentiation front at upper left with the expression pulses at upper right. Reuse red and magenta for the corresponding variables, then use equally sized cell drawings below to explain pattern formation.",
+        "applicability": "For relating spatial distribution, temporal dynamics, and cell fate. Keep the variable colors consistent and label the space and time axes separately."
+      }
+    },
+    {
+      "id": "GA-040",
+      "title": "季节日长带与生物钟模型",
+      "journal": "Current Biology",
+      "year": 2026,
+      "doi": "10.1016/j.cub.2026.01.012",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982226000126-fx1_lrg.jpg",
+      "local_file": "GA-040 季节日长带与生物钟模型.jpg",
+      "sha256": "23ba04be968d75a5767e2a91361e1da1ae0f7ff3a5371a61089f294ccb0dc404",
+      "tags": [
+        "昼夜节律",
+        "光暗编码",
+        "模型对照"
+      ],
+      "lesson": "顶部用一排明暗条的长度表示季节日长。中部放两种节律模型和各自的相位示意，底部按条件并列结果，光暗编码沿用同一规则。",
+      "applicability": "适合周期性环境驱动与模型输出并排的图。时间尺度不同时分开标注。",
+      "en": {
+        "title": "Seasonal day-length bands and clock models",
+        "tags": [
+          "Circadian rhythm",
+          "Light-dark encoding",
+          "Model comparison"
+        ],
+        "lesson": "Use a row of light and dark bars to show seasonal day length. Place the two oscillator models and their phase diagrams in the middle, then compare the outputs by condition below using the same light-dark encoding.",
+        "applicability": "For pairing a periodic environmental input with model outputs. Label different time scales separately."
+      }
+    },
+    {
+      "id": "GA-041",
+      "title": "跨尺度组织图案",
+      "journal": "Cell",
+      "year": 2026,
+      "doi": "10.1016/j.cell.2026.06.009",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13502998.1/ga1.webp",
+      "local_file": "GA-041 肠上皮从细胞差异到组织图案.jpg",
+      "sha256": "f9a4d5b8afb78ad02797258e0d12f444240cbac41474f65d6ae765751bb67f67",
+      "tags": [
+        "细胞命运",
+        "Tissue patterning"
+      ],
+      "lesson": "左侧用两块相同尺度的上皮拼图对照变化，右侧把组织力学、单细胞状态和邻近细胞间的信号逐层展开。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "original_illustrator": "Zuzana Nascakova"
+    },
+    {
+      "id": "GA-042",
+      "title": "肿瘤与淋巴结迁移示意",
+      "journal": "Cancer Cell",
+      "year": 2026,
+      "doi": "10.1016/j.ccell.2026.04.005",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13430408.1/nihms-2192170-f0001.jpg",
+      "local_file": "GA-042 胰腺肿瘤与引流淋巴结.jpg",
+      "sha256": "f68ebacd9801d2f27f371caf23f12ec250aa2d22a57142fab1b9ca30ca6f0165",
+      "tags": [
+        "免疫细胞迁移",
+        "Immune cell migration"
+      ],
+      "lesson": "两块组织分居左上和右下，弧形箭头从留白处经过。两处的同类免疫细胞沿用同一颜色，读者可以跟着细胞走。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GA-043",
+      "title": "凝聚体双侧放大图",
+      "journal": "Nucleic Acids Research",
+      "year": 2026,
+      "doi": "10.1093/nar/gkag050",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12884084.1/gkag050figgra1.jpg",
+      "local_file": "GA-043 核小体凝聚体的双侧放大.jpg",
+      "sha256": "8a830c417da703f9175917f105ce64a4b9cb3db6f24eafe776c37d37f7433e76",
+      "tags": [
+        "核小体凝聚体",
+        "Nucleosome condensates"
+      ],
+      "lesson": "一个圆被中线分成两个局部视野，粉色 DNA 在两侧保持连续。下方液滴解释上方结构在更大尺度的表现。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GA-044",
+      "title": "肠壁分层剖面图",
+      "journal": "Neuron",
+      "year": 2026,
+      "doi": "10.1016/j.neuron.2025.11.030",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12832054.1/nihms-2127627-f0001.jpg",
+      "local_file": "GA-044 肠壁分层与胶质细胞定位.jpg",
+      "sha256": "2c450aa38f2b14e7e1fb01081b795b700c9b735a20dfe7ea52ef477608c6581f",
+      "tags": [
+        "肠神经胶质细胞",
+        "Enteric glia"
+      ],
+      "lesson": "黏膜褶皱和肌层按解剖位置排开。绿色胶质细胞在各层重复出现，右侧两块小图分别展开其发育与稳态功能。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "id": "GA-045",
+      "title": "肌纤维时序与局部放大",
+      "journal": "Developmental Cell",
+      "year": 2025,
+      "doi": "10.1016/j.devcel.2025.06.033",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1534580725004113-fx1_lrg.jpg",
+      "local_file": "GA-045 肌纤维内的线粒体运输.jpg",
+      "sha256": "713b7d24f0866a37c270a6eac2980bd05516a8722d1f9f2d7b439ac1e5e3883e",
+      "tags": [
+        "线粒体运输",
+        "Mitochondrial transport"
+      ],
+      "lesson": "上方三幅按发育顺序排列，中部两级放大带到马达蛋白。绿色线粒体和品红微管在组织与局部放大图中都很好认。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GA-046",
+      "title": "胚胎核斑三状态对照",
+      "journal": "Nucleic Acids Research",
+      "year": 2026,
+      "doi": "10.1093/nar/gkaf1469",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12784972.1/gkaf1469figgra1.jpg",
+      "local_file": "GA-046 胚胎核斑的三种状态.jpg",
+      "sha256": "75a740e887991d8f50bdd67baeb8f7b9f4e1a60b7fd10e681d34a713041a09cd",
+      "tags": [
+        "胚胎核斑",
+        "Nuclear speckles"
+      ],
+      "lesson": "左中右采用同一种胚胎轮廓和放大倍率。颜色标识核内成分，位置标识条件，可以直接比较哪些成分变了。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GA-047",
+      "title": "血管双状态剖面对照",
+      "journal": "Immunity",
+      "year": 2026,
+      "doi": "10.1016/j.immuni.2026.06.020",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13574368.1/ga1.webp",
+      "local_file": "GA-047 高内皮微静脉的双状态剖面.jpg",
+      "sha256": "ad9c9f44ab3886681cedd68fdd2a37103ab85ec9591dacccb35c8d2c0ecef08d",
+      "tags": [
+        "高内皮微静脉",
+        "High endothelial venules"
+      ],
+      "lesson": "用一条中线分隔两种条件，共享同一皮肤和淋巴结剖面。左右放大框朝向一致，方便逐项比较内皮细胞的变化。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "GA-048",
+      "title": "核膜与幼苗表型对照",
+      "journal": "Developmental Cell",
+      "year": 2025,
+      "doi": "10.1016/j.devcel.2025.07.008",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S1534580725004460-fx1_lrg.jpg",
+      "local_file": "GA-048 沿核膜对照植物胁迫响应.jpg",
+      "sha256": "7bdc6f98cb8660c1df843dc3c078805b289f9cd653f95e2b55e31be21b4b1ae8",
+      "tags": [
+        "植物核纤层",
+        "Plant nuclear lamina"
+      ],
+      "lesson": "一段弧形核膜贯穿上下两种状态。右侧六株幼苗共用轮廓，用颜色区分表型，能把分子过程和整株结果接在一起。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GA-049",
+      "title": "发育时间线与代谢环路",
+      "journal": "Cell Stem Cell",
+      "year": 2026,
+      "doi": "10.1016/j.stem.2026.04.004",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13174499.1/fx1.jpg",
+      "local_file": "GA-049 胚胎发育与双侧代谢回路.jpg",
+      "sha256": "3f9c35af768ace2dfc8794bc3d7806e6a200dd4c0d22c4ad448c05a04be05d6a",
+      "tags": [
+        "三羧酸循环",
+        "TCA cycle"
+      ],
+      "lesson": "上半幅用胚胎时序和逐渐变宽或变窄的色带交代阶段。下半幅沿用青、紫两色组织两侧代谢通路。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GA-050",
+      "title": "再生过程双行时序图",
+      "journal": "Current Biology",
+      "year": 2025,
+      "doi": "10.1016/j.cub.2025.10.061",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982225014083-fx1_lrg.jpg",
+      "local_file": "GA-050 海葵再生的双行时序对照.jpg",
+      "sha256": "b04f7cbba97db8540745c801be352e61f86957ce2443dedf51464a5fe77b7c0e",
+      "tags": [
+        "海葵再生",
+        "Sea anemone regeneration"
+      ],
+      "lesson": "上下两行沿同一方向阅读，起始轮廓和切断位置相同。看末端长出足还是触手，就能读出两种结局。",
+      "applicability": "适合按原图位置和颜色恢复可独立编辑的科研对象。",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GA-061",
+      "title": "细胞到线粒体膜的局部放大",
+      "journal": "Cell",
+      "year": 2024,
+      "doi": "10.1016/j.cell.2024.01.030",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867424000679-fx1_lrg.jpg",
+      "local_file": "GA-061.jpg",
+      "sha256": "cd7979f7ee21215cf8d2510c95e19f049f932fbd85611a0bf3e2e43ab48e534e",
+      "tags": [
+        "铁死亡",
+        "图形摘要",
+        "分组 SVG",
+        "可编辑 PPT"
+      ],
+      "lesson": "这张图把双多不饱和脂酰链磷脂、铁死亡细胞和线粒体膜放大图串成两层。内外膜的蓝灰色磷脂作参照，含多不饱和脂酰链的膜区用珊瑚红强调；只有 ROS 用高饱和深红爆发符号，复合体 I 用黄色。因果方向以原图为限，两排圆头脂质为机制示意，不代表实测分子计数。",
+      "applicability": "铁死亡；可移用构图与分组，原图科学结论仅适用于原研究。",
+      "license": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    },
+    {
+      "id": "GA-062",
+      "title": "冷热双条件与分栏验证图",
+      "journal": "Cell",
+      "year": 2023,
+      "doi": "10.1016/j.cell.2023.05.004",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867423005238-fx1_lrg.jpg",
+      "local_file": "GA-062.jpg",
+      "sha256": "26638a8e194232eea136cdab2a6a83f9fe6e638caafc2d0feaea9a189cd03668",
+      "tags": [
+        "章鱼 RNA 编辑",
+        "图形摘要",
+        "分组 SVG",
+        "可编辑 PPT"
+      ],
+      "lesson": "上下两个温度处理共用章鱼、神经元和序列矩阵三种图形。饼图给出事件数；下排将时间响应、蛋白功能改变和野外验证分别成栏，暖冷色在温度计与时间曲线之间保持一致。图中每种蛋白模型及对应读出分别处理。",
+      "applicability": "章鱼 RNA 编辑；可移用构图与分组，原图科学结论仅适用于原研究。",
+      "license": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    },
+    {
+      "id": "GA-063",
+      "title": "地理分布与甲基化状态对照",
+      "journal": "Cell",
+      "year": 2025,
+      "doi": "10.1016/j.cell.2025.04.036",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867425005069-fx1_lrg.jpg",
+      "local_file": "GA-063.jpg",
+      "sha256": "4295873a1dd08d39c45104b7634dc37411212f2bed174ca010cd7f4321d2b7b7",
+      "tags": [
+        "水稻耐寒",
+        "图形摘要",
+        "分组 SVG",
+        "可编辑 PPT"
+      ],
+      "lesson": "上半幅把 ACT1 甲基化状态的比例叠加到东亚地图上，旁边分别解释饼图的两类扇区和栽培扩张的方向。下半幅将高甲基化与低甲基化两条状态平行排布，基因调控符号、稻株表型和籽粒放大图逐行对应。图中冷敏感／耐冷是水稻表型。\nGraphical abstract by Xianwei Song, Shanjie Tang, Hui Liu, Ying Meng, Haofei Luo, Bao Wang, Xiu-Li Hou, Bin Yan, Chao Yang, Zhenhua Guo, Lizhi Wang, Shukun Jiang, Xian Deng, Xiaofeng Cao. Inheritance of acquired adaptive cold tolerance in rice through DNA methylation. Cell, 2025. https://doi.org/10.1016/j.cell.2025.04.036. Original and this adaptation: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adaptation: redrawn as grouped, editable vector objects and live labels for BioFigure.",
+      "applicability": "水稻耐寒；可移用构图与分组，原图科学结论仅适用于原研究。",
+      "license": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GA-064",
+      "title": "声波采集与分类流程图",
+      "journal": "Cell",
+      "year": 2023,
+      "doi": "10.1016/j.cell.2023.03.009",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867423002623-fx1_lrg.jpg",
+      "local_file": "GA-064.jpg",
+      "sha256": "73e96a5607807a317236cba7d777790814194b2ee649962544ef560c106feea2",
+      "tags": [
+        "植物超声",
+        "图形摘要",
+        "分组 SVG",
+        "可编辑 PPT"
+      ],
+      "lesson": "缺水、剪切、对照在上方并排，以符号和不同颜色的声波标明条件。声音汇入共同分类器后，三个分支再次画出输入条件；颜色编码的是处理类别，波形是示意，不是可读出声压的测量曲线。\nGraphical abstract by Itzhak Khait, Ohad Lewin-Epstein, Raz Sharon, Kfir Saban, Revital Goldstein, Yehuda Anikster, Yarden Zeron, Chen Agassy, Shaked Nizan, Gayl Sharabi, Ran Perelman, Arjan Boonman, Nir Sade, Yossi Yovel, Lilach Hadany. Sounds emitted by plants under stress are airborne and informative. Cell, 2023. https://doi.org/10.1016/j.cell.2023.03.009. Original and this adaptation: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adaptation: redrawn as grouped, editable vector objects and live labels for BioFigure.",
+      "applicability": "植物超声；可移用构图与分组，原图科学结论仅适用于原研究。",
+      "license": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GA-065",
+      "title": "组学三角与果实育种路径",
+      "journal": "Cell",
+      "year": 2018,
+      "doi": "10.1016/j.cell.2017.12.019",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S009286741731499X-fx1_lrg.jpg",
+      "local_file": "GA-065.jpg",
+      "sha256": "e3d6887218c42a1204e24ab20778a477252b38f29d7b2de86910a4411f12e9f5",
+      "tags": [
+        "番茄育种",
+        "图形摘要",
+        "分组 SVG",
+        "可编辑 PPT"
+      ],
+      "lesson": "左侧三个圆分别承载变异组、代谢组和转录组，以三角形标出三种关联分析。右侧纵向用果实和箭头串联驯化、改良；底部横向加入渐渗与分化。箭头旁保留位点、代谢物数及果重，避免把不同指标混读。",
+      "applicability": "番茄育种；可移用构图与分组，原图科学结论仅适用于原研究。",
+      "license": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    },
+    {
+      "id": "GA-066",
+      "title": "跨物种处理与结局对照",
+      "journal": "Cell",
+      "year": 2020,
+      "doi": "10.1016/j.cell.2020.04.049",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867420305559-fx1_lrg.jpg",
+      "local_file": "GA-066.jpg",
+      "sha256": "ed1afcb65410faede8e88d02b4eadd158ca1a94951fcde63d0e7f6534d93e151",
+      "tags": [
+        "睡眠和活性氧",
+        "图形摘要",
+        "分组 SVG",
+        "可编辑 PPT"
+      ],
+      "lesson": "图中把睡眠剥夺、肠道活性氧（ROS）、生存结局分成三行。上两行同时出现小鼠和果蝇，抗氧化剂干预及底行的死亡／存活比较画的是果蝇。用相同的肠道轮廓和红色叠加，把器官位置、氧化应激及干预结果联系起来。",
+      "applicability": "睡眠和活性氧；可移用构图与分组，原图科学结论仅适用于原研究。",
+      "license": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    },
+    {
+      "id": "GA-067",
+      "title": "双状态血管与信号曲线",
+      "journal": "Cell",
+      "year": 2025,
+      "doi": "10.1016/j.cell.2024.11.027",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867424013436-fx1_lrg.jpg",
+      "local_file": "GA-067.jpg",
+      "sha256": "5d8f651f7bdbb1e8ea1d68b8b0d763e023828364303034c44d86bb23e58c59c6",
+      "tags": [
+        "睡眠与脑脊液",
+        "图形摘要",
+        "分组 SVG",
+        "可编辑 PPT"
+      ],
+      "lesson": "清醒与非快速眼动睡眠按两列对齐。绿色曲线表示去甲肾上腺素水平，并排的血管轮廓与流向箭头表现血管口径和血管周围脑脊液流动。底部脑切面把局部流动联系到整脑尺度；图中波形为示意，不给出个体原始测量。",
+      "applicability": "睡眠与脑脊液；可移用构图与分组，原图科学结论仅适用于原研究。",
+      "license": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    },
+    {
+      "id": "GA-068",
+      "title": "双饮食干预与免疫结果对照",
+      "journal": "Cell",
+      "year": 2021,
+      "doi": "10.1016/j.cell.2021.06.019",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867421007546-fx1_lrg.jpg",
+      "local_file": "GA-068.jpg",
+      "sha256": "53a6af313865e756f04f80b0cd9757660a99cf04da6942be161e956a509d3bbd",
+      "tags": [
+        "肠道微生物",
+        "图形摘要",
+        "分组 SVG",
+        "可编辑 PPT"
+      ],
+      "lesson": "高纤维和高发酵食品两组用底色和人物配色贯穿，保留高纤维组因基线菌群不同而呈现的个体化免疫反应，以及发酵食品组菌群多样性上升、炎症信号降低两项不同观察。",
+      "applicability": "肠道微生物；可移用构图与分组，原图科学结论仅适用于原研究。",
+      "license": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    },
+    {
+      "id": "GA-071",
+      "title": "双条件分支对照图",
+      "journal": "Cell",
+      "year": "2023",
+      "doi": "10.1016/j.cell.2023.04.032",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S009286742300466X-fx1_lrg.jpg",
+      "local_file": "GA-071.jpg",
+      "sha256": "8e6a4ce1b8993498436d81f5c6179d1c04f97a98f220221ac8dbd04aa4e114f8",
+      "tags": [
+        "鱿鱼与海水温度",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "从顶部的蓝橙温度条向两侧看。蓝色和橙色一路跟到编辑位点和微管上的马达，两个条件下的结构摆在同一高度，便于逐项比较。",
+      "applicability": "Kavita J. Rangan et al. · CC BY 4.0 · BioFigure 矢量改编。两侧的颜色对应温度和马达变体，箭头长短无定量标尺。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "RNA recoding in cephalopods tailors microtubule motor protein function.",
+      "authors": "Kavita J. Rangan, Samara L. Reck-Peterson",
+      "copyright": "© 2023 The Author(s). Published by Elsevier Inc.",
+      "credit": "Kavita J. Rangan, Samara L. Reck-Peterson. [Graphical abstract · RNA recoding in cephalopods tailors microtubule motor protein function](https://doi.org/10.1016/j.cell.2023.04.032). Cell 186(12), 2531–2543.e11 (2023). © 2023 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "鱿鱼与海水温度",
+        "Squid RNA editing",
+        "鱿鱼",
+        "头足类",
+        "海水温度",
+        "RNA",
+        "编辑",
+        "驱动蛋白",
+        "kinesin"
+      ],
+      "public_id": "ga-071"
+    },
+    {
+      "id": "GA-072",
+      "title": "组织剖面与细胞局部放大图",
+      "journal": "Cell",
+      "year": "2023",
+      "doi": "10.1016/j.cell.2023.03.031",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867423003288-fx1_lrg.jpg",
+      "local_file": "GA-072.jpg",
+      "sha256": "bb167c3d656eba2ef3365257217817f097fec16ab2cb3520d6a01e6a58854ed7",
+      "tags": [
+        "皮肤伤口修复",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "先用剖面定位伤口，再用虚线把创缘细胞接到右下角的放大图。暖橙色同时标出产生信号的细胞和 IL-24，读者能顺着颜色找到分子的来源。",
+      "applicability": "Siqi Liu et al. · CC BY 4.0 · BioFigure 矢量改编。创缘细胞和放大框之间保留两条虚线，避免把分泌和细胞内调控混为一层。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "A tissue injury sensing and repair pathway distinct from host pathogen defense.",
+      "authors": "Siqi Liu, Yun Ha Hur, Xin Cai, Qian Cong, Yihao Yang, Chiwei Xu, Angelina M. Bilate, Kevin Andrew Uy Gonzales, S. Martina Parigi, Christopher J. Cowley, Brian Hurwitz, Ji-Dung Luo, Tiffany Tseng, Shiri Gur-Cohen, Megan Sribour, Tatiana Omelchenko, John Levorse, Hilda Amalia Pasolli, Craig B. Thompson, Daniel Mucida, Elaine Fuchs",
+      "copyright": "© 2023 The Authors. Published by Elsevier Inc.",
+      "credit": "Siqi Liu, Yun Ha Hur, Xin Cai, Qian Cong, Yihao Yang, Chiwei Xu, Angelina M. Bilate, Kevin Andrew Uy Gonzales, S. Martina Parigi, Christopher J. Cowley, Brian Hurwitz, Ji-Dung Luo, Tiffany Tseng, Shiri Gur-Cohen, Megan Sribour, Tatiana Omelchenko, John Levorse, Hilda Amalia Pasolli, Craig B. Thompson, Daniel Mucida, Elaine Fuchs. [Graphical abstract · A tissue injury sensing and repair pathway distinct from host pathogen defense](https://doi.org/10.1016/j.cell.2023.03.031). Cell 186(10), 2127–2143.e22 (2023). © 2023 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "皮肤伤口修复",
+        "Wound repair",
+        "皮肤",
+        "创伤",
+        "愈合",
+        "上皮干细胞",
+        "伤口修复",
+        "IL-24"
+      ],
+      "public_id": "ga-072"
+    },
+    {
+      "id": "GA-073",
+      "title": "姿态追踪与行为分层图",
+      "journal": "Cell",
+      "year": "2025",
+      "doi": "10.1016/j.cell.2025.01.044",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867425001540-fx1_lrg.jpg",
+      "local_file": "GA-073.jpg",
+      "sha256": "78e4d409b2a4c327893a1f2b3090cdebb652a53124247ea8e895e9652d1511b7",
+      "tags": [
+        "鼠类社交行为",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "上半部把动物、骨架和时间曲线一一连起来。下半部保留同样的骨架符号，用淡蓝、淡粉、淡绿区分单体行为、互动和表型比较。",
+      "applicability": "Ugne Klibaite et al. · CC BY 4.0 · BioFigure 矢量改编。每个姿势和曲线颜色对应。无原始轨迹时不得把线形复原当作实验曲线数据。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "Mapping the landscape of social behavior.",
+      "authors": "Ugne Klibaite, Tianqing Li, Diego Aldarondo, Jumana F. Akoad, Bence P. Ölveczky, Timothy W. Dunn",
+      "copyright": "© 2025 The Author(s). Published by Elsevier Inc.",
+      "credit": "Ugne Klibaite, Tianqing Li, Diego Aldarondo, Jumana F. Akoad, Bence P. Ölveczky, Timothy W. Dunn. [Graphical abstract · Mapping the landscape of social behavior](https://doi.org/10.1016/j.cell.2025.01.044). Cell 188(8), 2249–2266.e23 (2025). © 2025 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "鼠类社交行为",
+        "Rodent social behavior",
+        "鼠类",
+        "社交行为",
+        "追踪",
+        "姿态",
+        "接触",
+        "大鼠",
+        "小鼠",
+        "rat",
+        "mouse"
+      ],
+      "public_id": "ga-073"
+    },
+    {
+      "id": "GA-074",
+      "title": "跨尺度发育序列图",
+      "journal": "Cell",
+      "year": "2024",
+      "doi": "10.1016/j.cell.2024.04.039",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867424004653-fx1_lrg.jpg",
+      "local_file": "GA-074.jpg",
+      "sha256": "a8df12c39ecf7ade0a5f99dd99b41ac4cab51f9e1fc224599eddc6e0aaa3bba6",
+      "tags": [
+        "小肠绒毛发育",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "先看最上方的液滴，再把组织和细胞两行竖着对照。每一列对应相近的发育阶段，绿色始终指向聚集的细胞，粉色保留给上皮。",
+      "applicability": "Tyler R. Huycke et al. · CC BY 4.0 · BioFigure 矢量改编。同一列沿发育时序对齐。分开处理组织折叠、细胞聚集与重建实验。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "Patterning and folding of intestinal villi by active mesenchymal dewetting.",
+      "authors": "Tyler R. Huycke, Teemu J. Häkkinen, Hikaru Miyazaki, Vasudha Srivastava, Emilie Barruet, Christopher S. McGinnis, Ali Kalantari, Jake Cornwall-Scoones, Dedeepya Vaka, Qin Zhu, Hyunil Jo, Roger Oria, Valerie M. Weaver, William F. DeGrado, Matt Thomson, Krishna Garikipati, Dario Boffelli, Ophir D. Klein, Zev J. Gartner",
+      "copyright": "© 2024 The Authors. Published by Elsevier Inc.",
+      "credit": "Tyler R. Huycke, Teemu J. Häkkinen, Hikaru Miyazaki, Vasudha Srivastava, Emilie Barruet, Christopher S. McGinnis, Ali Kalantari, Jake Cornwall-Scoones, Dedeepya Vaka, Qin Zhu, Hyunil Jo, Roger Oria, Valerie M. Weaver, William F. DeGrado, Matt Thomson, Krishna Garikipati, Dario Boffelli, Ophir D. Klein, Zev J. Gartner. [Graphical abstract · Patterning and folding of intestinal villi by active mesenchymal dewetting](https://doi.org/10.1016/j.cell.2024.04.039). Cell 187(12), 3072–3089.e20 (2024). © 2024 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "小肠绒毛发育",
+        "Intestinal villus development",
+        "肠绒毛",
+        "小肠",
+        "间充质",
+        "上皮折叠",
+        "去润湿",
+        "dewetting"
+      ],
+      "public_id": "ga-074"
+    },
+    {
+      "id": "GA-075",
+      "title": "群体行为与神经结构逐级放大图",
+      "journal": "Cell",
+      "year": "2023",
+      "doi": "10.1016/j.cell.2023.05.025",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867423005445-fx1_lrg.jpg",
+      "local_file": "GA-075.jpg",
+      "sha256": "dbd3c078f27b475e5544d6b7cff2b8a943873435511a6442967511cdcbf052c1",
+      "tags": [
+        "蚂蚁的警报信号",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "从左上角蚁群看到右侧单只蚂蚁，再沿蓝色虚线进入触角叶。下方用绿色标出共同响应的嗅小球，读者能把群体行为追溯到一个具体位置。",
+      "applicability": "Taylor Hart et al. · CC BY 4.0 · BioFigure 矢量改编。框色标识放大层级。分清三种引起警报的刺激与第四种的响应。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "Sparse and stereotyped encoding implicates a core glomerulus for ant alarm behavior.",
+      "authors": "Taylor Hart, Dominic D. Frank, Lindsey E. Lopes, Leonora Olivos-Cisneros, Kip D. Lacy, Waring Trible, Amelia Ritger, Stephany Valdés-Rodríguez, Daniel J.C. Kronauer",
+      "copyright": "© 2023 The Author(s). Published by Elsevier Inc.",
+      "credit": "Taylor Hart, Dominic D. Frank, Lindsey E. Lopes, Leonora Olivos-Cisneros, Kip D. Lacy, Waring Trible, Amelia Ritger, Stephany Valdés-Rodríguez, Daniel J.C. Kronauer. [Graphical abstract · Sparse and stereotyped encoding implicates a core glomerulus for ant alarm behavior](https://doi.org/10.1016/j.cell.2023.05.025). Cell 186(14), 3079–3094.e17 (2023). © 2023 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "蚂蚁的警报信号",
+        "Ant alarm pheromones",
+        "蚂蚁",
+        "警报信息素",
+        "触角叶",
+        "嗅小球",
+        "嗅觉"
+      ],
+      "public_id": "ga-075"
+    },
+    {
+      "id": "GA-076",
+      "title": "双通路汇合与波形对照图",
+      "journal": "Cell",
+      "year": "2025",
+      "doi": "10.1016/j.cell.2024.11.014",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S009286742401331X-fx1_lrg.jpg",
+      "local_file": "GA-076.jpg",
+      "sha256": "d24d4a3b8dbb6be3441bdac03ebb8e24e7d3ec8365ac14702c22f5a9fee86ce4",
+      "tags": [
+        "触觉与听觉",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "上半部用波形疏密和两种颜色区分振动频率。下半部沿用绿色追踪高频触觉输入，再用洋红色加入听觉通路，两条路径在同一个脑区相遇。",
+      "applicability": "Erica L. Huey et al. · CC BY 4.0 · BioFigure 矢量改编。区分频率与来源。沿用高频触觉的绿色，听觉支路用另一颜色，汇合处不画成单向因果。波形按原图的频率和包络关系示意，鼠脑细小分区不作为解剖边界数据。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "The auditory midbrain mediates tactile vibration sensing.",
+      "authors": "Erica L. Huey, Josef Turecek, Michelle M. Delisle, Ofer Mazor, Gabriel E. Romero, Malvika Dua, Zoe K. Sarafis, Alexis Hobble, Kevin T. Booth, Lisa V. Goodrich, David P. Corey, David D. Ginty",
+      "copyright": "© 2024 The Author(s). Published by Elsevier Inc.",
+      "credit": "Erica L. Huey, Josef Turecek, Michelle M. Delisle, Ofer Mazor, Gabriel E. Romero, Malvika Dua, Zoe K. Sarafis, Alexis Hobble, Kevin T. Booth, Lisa V. Goodrich, David P. Corey, David D. Ginty. [Graphical abstract · The auditory midbrain mediates tactile vibration sensing](https://doi.org/10.1016/j.cell.2024.11.014). Cell 188(1), 104–120.e18 (2025). © 2024 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "触觉与听觉",
+        "Touch and hearing",
+        "触觉",
+        "听觉",
+        "高频",
+        "振动",
+        "中脑",
+        "下丘",
+        "LCIC",
+        "mouse"
+      ],
+      "public_id": "ga-076"
+    },
+    {
+      "id": "GA-077",
+      "title": "多源输入与产物流向图",
+      "journal": "Cell",
+      "year": "2025",
+      "doi": "10.1016/j.cell.2025.07.005",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867425007949-fx1_lrg.jpg",
+      "local_file": "GA-077.jpg",
+      "sha256": "f15b46259d15bd1068ee9ac9b4ee02c7b0b6524eb486a81949d7682f2449de15",
+      "tags": [
+        "肠道发酵产物",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "左边分三层交代数据来源。中间收拢到不同颜色的代谢物，右边用人体轮廓标出产物去向。先看流向，再回头核对每一项估算依赖的数据。",
+      "applicability": "Markus Arnoldini et al. · CC BY 4.0 · BioFigure 矢量改编。从三个输入汇聚到发酵产物，再到人体去向。区分测量、估计和生理意义。色带、扇区和曲面均为摘要图示，不能从图上反推代谢通量或比例。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "Quantifying the varying harvest of fermentation products from the human gut microbiota.",
+      "authors": "Markus Arnoldini, Richa Sharma, Claudia Moresi, Griffin Chure, Julien Chabbey, Emma Slack, Jonas Cremer",
+      "copyright": "© 2025 The Authors. Published by Elsevier Inc.",
+      "credit": "Markus Arnoldini, Richa Sharma, Claudia Moresi, Griffin Chure, Julien Chabbey, Emma Slack, Jonas Cremer. [Graphical abstract · Quantifying the varying harvest of fermentation products from the human gut microbiota](https://doi.org/10.1016/j.cell.2025.07.005). Cell 188(19), 5332–5342.e16 (2025). © 2025 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "肠道发酵产物",
+        "Gut fermentation",
+        "肠道",
+        "发酵代谢物",
+        "微生物",
+        "饮食",
+        "microbiome"
+      ],
+      "public_id": "ga-077"
+    },
+    {
+      "id": "GA-078",
+      "title": "中心资源与放射状应用图",
+      "journal": "Cell",
+      "year": "2025",
+      "doi": "10.1016/j.cell.2025.05.015",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867425005653-fx1_lrg.jpg",
+      "local_file": "GA-078.jpg",
+      "sha256": "31eafa79d536c0238dd9042dfc780a23bdf67adeef61ef539f9426718715579a",
+      "tags": [
+        "微生物与脂质",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "谱库在中心，数据分析入口在正上方，应用场景围成一圈。箭头从同一资源指向不同问题，适合展示多个并列用途，避免把它们误读成实验步骤。",
+      "applicability": "Helena Mannochio-Russo et al. · CC BY 4.0 · BioFigure 矢量改编。中心是数据资源，外围是应用范围。辐射线不能读作疾病因果证据。背景分子式按可见结构绘制，遮挡和小型纹理作示意。化学结构请以论文为准。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "The microbiome diversifies long- to short-chain fatty acid-derived N-acyl lipids.",
+      "authors": "Helena Mannochio-Russo, Vincent Charron-Lamoureux, Martijn van Faassen, Santosh Lamichhane, Wilhan D. Gonçalves Nunes, Victoria Deleray, Adriana V. Ayala, Yuichiro Tanaka, Abubaker Patan, Kyle Vittali, Prajit Rajkumar, Yasin El Abiead, Haoqi Nina Zhao, Paulo Wender Portal Gomes, Ipsita Mohanty, Carlynda Lee, Aidan Sund, Meera Sharma, Yuanhao Liu, David Pattynama, Gregory T. Walker, Grant J. Norton, Lora Khatib, Mohammadsobhan S. Andalibi, Crystal X. Wang, Ronald J. Ellis, David J. Moore, Jennifer E. Iudicello, Donald Franklin, Scott Letendre, Loryn Chin, Corinn Walker, Simone Renwick, Jasmine Zemlin, Michael J. Meehan, Xinyang Song, Dennis Kasper, Zachary Burcham, Jane J. Kim, Sejal Kadakia, Manuela Raffatellu, Lars Bode, Hiutung Chu, Karsten Zengler, Mingxun Wang, Dionicio Siegel, Rob Knight, Pieter C. Dorrestein",
+      "copyright": "© 2025 The Authors. Published by Elsevier Inc.",
+      "credit": "Helena Mannochio-Russo, Vincent Charron-Lamoureux, Martijn van Faassen, Santosh Lamichhane, Wilhan D. Gonçalves Nunes, Victoria Deleray, Adriana V. Ayala, Yuichiro Tanaka, Abubaker Patan, Kyle Vittali, Prajit Rajkumar, Yasin El Abiead, Haoqi Nina Zhao, Paulo Wender Portal Gomes, Ipsita Mohanty, Carlynda Lee, Aidan Sund, Meera Sharma, Yuanhao Liu, David Pattynama, Gregory T. Walker, Grant J. Norton, Lora Khatib, Mohammadsobhan S. Andalibi, Crystal X. Wang, Ronald J. Ellis, David J. Moore, Jennifer E. Iudicello, Donald Franklin Jr., Scott Letendre, Loryn Chin, Corinn Walker, Simone Renwick, Jasmine Zemlin, Michael J. Meehan, Xinyang Song, Dennis Kasper, Zachary Burcham, Jane J. Kim, Sejal Kadakia, Manuela Raffatellu, Lars Bode, Hiutung Chu, Karsten Zengler, Mingxun Wang, Dionicio Siegel, Rob Knight, Pieter C. Dorrestein. [Graphical abstract · The microbiome diversifies long- to short-chain fatty acid-derived N-acyl lipids](https://doi.org/10.1016/j.cell.2025.05.015). Cell 188(15), 4154–4169.e19 (2025). © 2025 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "微生物与脂质",
+        "Microbial lipids",
+        "微生物",
+        "N-酰基脂质",
+        "串联质谱",
+        "谱库",
+        "短链脂肪酸",
+        "lipidomics",
+        "N-acyl"
+      ],
+      "public_id": "ga-078"
+    },
+    {
+      "id": "GA-079",
+      "title": "复制叉示意与时序局部放大图",
+      "journal": "Cell",
+      "year": "2023",
+      "doi": "10.1016/j.cell.2023.01.007",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867423000077-fx1_lrg.jpg",
+      "local_file": "GA-079.jpg",
+      "sha256": "3db7a1926f8a4c08a95fcf1d8065a045d4860238b7bb1a420ef01f31ae087279",
+      "tags": [
+        "染色质状态记忆",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "上方三幅峰图从左到右表示复制前、新生和成熟状态。下方沿复制叉展示组蛋白的去向，再以右下角的局部放大解释标记间的联系。",
+      "applicability": "Valentin Flury et al. · CC BY 4.0 · BioFigure 矢量改编。统一复制前后时间轴与组蛋白色码。保留未决步骤的问号，不补造机制。核小体为分层矢量绘制。旗标、问号和标记颜色按原图保留。峰形不提供可读回的测序信号。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "Recycling of modified H2A-H2B provides short-term memory of chromatin states.",
+      "authors": "Valentin Flury, Nazaret Reverón-Gómez, Nicolas Alcaraz, Kathleen R. Stewart-Morgan, Alice Wenger, Robert J. Klose, Anja Groth",
+      "copyright": "© 2023 The Author(s). Published by Elsevier Inc.",
+      "credit": "Valentin Flury, Nazaret Reverón-Gómez, Nicolas Alcaraz, Kathleen R. Stewart-Morgan, Alice Wenger, Robert J. Klose, Anja Groth. [Graphical abstract · Recycling of modified H2A-H2B provides short-term memory of chromatin states](https://doi.org/10.1016/j.cell.2023.01.007). Cell 186(5), 1050–1065.e19 (2023). © 2023 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "染色质状态记忆",
+        "Chromatin state memory",
+        "染色质",
+        "状态记忆",
+        "亲代组蛋白",
+        "复制叉",
+        "H2A-H2B",
+        "DNA",
+        "replication",
+        "histone"
+      ],
+      "public_id": "ga-079"
+    },
+    {
+      "id": "GA-080",
+      "title": "分析流程与双组趋势点阵图",
+      "journal": "Cell",
+      "year": "2024",
+      "doi": "10.1016/j.cell.2024.02.025",
+      "original": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867424002277-fx1_lrg.jpg",
+      "local_file": "GA-080.jpg",
+      "sha256": "ca7c699c67a7008fe90ffbdedd41bd91b0097ed1cf9b4ea6975550582bf97012",
+      "tags": [
+        "脑细胞衰老与突变",
+        "图形摘要",
+        "可编辑 PPT",
+        "分组 SVG",
+        "Cell II",
+        "CC BY 4.0"
+      ],
+      "lesson": "从上到下依次看样本、分析、比较和突变特征。粉红与黑色始终代表同一对细胞类型。底部点阵把大小留给特征强弱，颜色仍用来区分细胞。",
+      "applicability": "Javier Ganz et al. · CC BY 4.0 · BioFigure 矢量改编。颜色始终区分细胞，线型区分突变类别，圆面积表达特征强弱。共享颜色图例置于比较面板上方。趋势和散点依图示重建，不能用于定量分析。下方保留原图神经元 SBS32 的空白格。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "paper_title": "Contrasting somatic mutation patterns in aging human neurons and oligodendrocytes.",
+      "authors": "Javier Ganz, Lovelace J. Luquette, Sara Bizzotto, Michael B. Miller, Zinan Zhou, Craig L. Bohrson, Hu Jin, Antuan V. Tran, Vinayak V. Viswanadham, Gannon McDonough, Katherine Brown, Yasmine Chahine, Brian Chhouk, Alon Galor, Peter J. Park, Christopher A. Walsh",
+      "copyright": "© 2024 The Author(s). Published by Elsevier Inc.",
+      "credit": "Javier Ganz, Lovelace J. Luquette, Sara Bizzotto, Michael B. Miller, Zinan Zhou, Craig L. Bohrson, Hu Jin, Antuan V. Tran, Vinayak V. Viswanadham, Gannon McDonough, Katherine Brown, Yasmine Chahine, Brian Chhouk, Alon Galor, Peter J. Park, Christopher A. Walsh. [Graphical abstract · Contrasting somatic mutation patterns in aging human neurons and oligodendrocytes](https://doi.org/10.1016/j.cell.2024.02.025). Cell 187(8), 1955–1970.e23 (2024). © 2024 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。",
+      "search_tags": [
+        "Cell II",
+        "Cell 第二辑",
+        "CC BY 4.0",
+        "脑细胞衰老与突变",
+        "Somatic mutations in brain cells",
+        "脑细胞",
+        "衰老",
+        "突变",
+        "神经元",
+        "少突胶质细胞",
+        "aging",
+        "neurons",
+        "oligodendrocytes"
+      ],
+      "public_id": "ga-080"
+    }
+  ]
+}

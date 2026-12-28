@@ -210,7 +210,7 @@ def _temporal_correlation(row):
             and re.search(CORRELATION, title + " " + description, re.I))
 
 
-def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *, offline=None, refresh=False, inventory=False, reusable=False):
+def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *, offline=None, refresh=False, inventory=False, reusable=False, preview_only=False):
     """Rank locally, with automatic index checks for on-demand installations."""
     from gallery_cache import local_only
     profile = default_path().resolve()
@@ -275,6 +275,7 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
     rows,starred,rejected,stats=collect(rows,profile,explicit,project,case_id,
                                       fallback.previews if fallback else None)
     selected_root=directory
+    selected = bool(case_id and not (preview_only and official_cache and not offline))
     if reusable:
         rows=[r for r in rows if material_listing(r) in {"paired","embedded"}]
     if not case_id and not inventory:
@@ -359,7 +360,7 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
         reviewed_copy = False
         try:
             if official_cache and not (row.get("personal") or row.get("_completed")):
-                fields = ("image", "thumbnail") if case_id else ("thumbnail", "image")
+                fields = ("image", "thumbnail") if selected else ("thumbnail", "image")
                 preview = None
                 for field in fields:
                     if ident in fallback.previews:
@@ -371,7 +372,7 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
                             pass
                     if preview:
                         break
-                if case_id and downloads_left and (not preview or preview.name != Path(row["image"]).name):
+                if selected and downloads_left and (not preview or preview.name != Path(row["image"]).name):
                     try:
                         preview = remote.ensure(row["image"], timeout=15)
                     except (OSError, ValueError, HTTPException):
@@ -451,10 +452,10 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
             item["lookup_command"] = f"biofigure find {options} --case-id " + shlex.quote(ident)
         if not item["personal"]:
             item["handoff_command"] = item["lookup_command"] + " --handoff"
-        if case_id and row.get("_completed"):
+        if selected and row.get("_completed"):
             from gallery_completed import completed_card
             item.update(completed_card(row, preview))
-        elif case_id:
+        elif selected:
             from gallery_handoff import project_resources, is_script, material_status
             archived = project_resources(directory, ident)
             mirrors = None
@@ -510,7 +511,7 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
         "gallery_directory": str(selected_root), "indexed_records": stats["searchable_designs"], "candidate_records": len(entries),
         "previewable_records": local_count, "counts": stats, "unavailable_matches":unavailable,
         "sync_status": sync_state,
-        "results": results, "next_action": "selected-gallery-lookup" if case_id else "await-user-selection"}
+        "results": results, "next_action": "selected-gallery-lookup" if selected else "await-user-selection"}
 
 
 def format_gallery_cards(result):

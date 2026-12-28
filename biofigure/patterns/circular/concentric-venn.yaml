@@ -1,0 +1,27 @@
+pattern_id: FIGYA-CIRC-VENN-001
+version: '1.0'
+domain: [genomics]
+scientific_task: [multi-set-region-counts]
+message_type: membership-region-counts
+data_contract:
+  required: [membership_code, count]
+  optional: [feature_ids]
+  assumptions: [source_region_semantics_recorded, count_of_entries_not_independent_sample_n]
+applicable_when: {message: display many membership regions in ordered concentric rings}
+not_recommended_when: [unknown_membership_semantics, dense_labels_unreadable_at_final_size]
+visual_hierarchy: {primary: radial_region_counts, secondary: ring_set_order, tertiary: region_labels}
+geometry: {primary: concentric_equal_width_segments, secondary: count_fill_gradient}
+encoding: {radius: set_size, angle: region, fill: capped_region_count, label: membership_code_and_count}
+layout: {aspect_ratio: '1', density_strategy: all_63_regions_visible, whitespace_strategy: centered_circle}
+annotation_strategy: [membership_code, entry_count]
+legend_strategy: {compact: true, place: direct}
+color_semantics: {count: sequential_teal}
+optional_components: []
+avoid: [area_implied_as_count, undocumented_fill_cap, dropped_zero_regions]
+scientific_risks: [region_count_vs_unique_feature_confusion]
+renderer_options: [ggplot2]
+references: [https://github.com/ying-ge/FigureYa/tree/main/FigureYa237circVenn]
+provenance: {created_from: [FigureYa237circVenn], reviewed_by: BioFigure-source-review, reviewed_at: '2026-10-30'}
+confidence: medium
+validation: {scientific: fixed_input_63_regions_pass, visual: current_PNG_PDF_CP4_pass, benchmark: scoped_case_registered}
+status: candidate

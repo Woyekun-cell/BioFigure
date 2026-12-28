@@ -8,7 +8,8 @@ data_contract:
   optional: [clade_membership, support_values]
   assumptions: [tip_ids_unique, positive_finite_branch_lengths, no_invented_support]
 applicable_when:
-  data_profile: {n_tips: 4-100}
+  data_profile: {n_labels: 4-100}
+  label_unit: one_label_per_unique_tree_tip
   message: phylogenetic_relationships
 not_recommended_when: [no_tree_inference_or_supplied_tree, unsupported_species_identity]
 visual_hierarchy: {primary: topology_and_branch_lengths, secondary: tip_labels, tertiary: clade_membership}
@@ -18,11 +19,11 @@ layout: {aspect_ratio: label_and_tip_count_dependent, density_strategy: reserve_
 annotation_strategy: [declare_branch_length_units, preserve_tip_ids, show_support_only_when_supplied]
 legend_strategy: {compact: true, place: outside_tree}
 color_semantics: {branches: neutral, tip_membership: categorical}
-optional_components: [scale_bar, clade_strip]
+optional_components: [scale-bar, clade-strip]
 avoid: [invented_bootstrap, arbitrary_branch_stretching, unrequested_title, overlapping_tip_labels]
 scientific_risks: [rooting_as_causal_direction, synthetic_tree_as_inferred_evolution, duplicate_tip_ids]
 renderer_options: [ggplot2, ggtree]
-references: [source-index://ggplot2]
+references: [source-index://ggtree]
 provenance:
   created_from: [first-party-portable-example]
   reviewed_by: BioFigure-maintainer

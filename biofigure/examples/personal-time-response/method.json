@@ -81,7 +81,7 @@
     "Data are group means only or contain unaggregated technical replicates; inference or adjustment for confounding is the principal goal."
   ],
   "actions": [
-    "Use a common quantitative time scale and common response limits. Style condition means with redundant color, shape and line type.",
+    "Use a common quantitative time scale and common response limits. Distinguish conditions by color and outlined point shape, matching the legend. Connect adjacent group means with solid lines.",
     "Keep individual points and within-cell interquartile bars below. Draw same-subject segments only between adjacent scheduled visits when sampling is repeated.",
     "Compute n, arithmetic means and type-7 quartiles from plotted rows; export exact source and target observation IDs from the same segment table used for drawing."
   ],

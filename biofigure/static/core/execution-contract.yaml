@@ -25,6 +25,8 @@ bootstrap:
   - valid_request
   - successful_bootstrap
   - validated_cp2_spec_and_receipt
+  renderer_code_scope: formal_delivery_renderer_not_exploratory_work
+  exploratory_work: permitted_after_case_figure_code_review_or_justified_fallback_without_PASS_claim
   block_on:
   - bootstrap_failure
   - missing_required_data_or_scientific_semantics
@@ -56,8 +58,19 @@ figure_text:
   phrase_checks_do_not_replace_final_visual_review: true
 gallery_handoff:
   CP0: select_compatible_gallery_reference_by_default_and_bind_card_image_code_and_data
+  selected_card: use_bound_figure_script_and_example_inputs_without_reselection
+  paper_lookup: only_on_explicit_user_request
+  new_data: map_user_fields_and_keys_to_current_script_before_adapting_a_copy
+  missing_assets: recover_registered_files_for_the_same_id_only
   CP2: verify_selected_material_and_document_reuse_adaptation_or_independent_design
   reuse_requires_reference_code_in_render_authorization: true
+layout_quality:
+  applies_to: every_formal_figure_in_all_modes
+  CP2: plan_shared_legends_panel_spacing_and_essential_labels
+  CP3_and_CP4_hard_failures: [duplicate_legends, excessive_whitespace, heading_clutter, label_clutter, small_text]
+  CP4_core_critics: [scientific, visual, anti-ai]
+  fresh_final_artifact_review_required: true
+  rules: references/layout.md
 host_boundary:
   manifest_role: dynamic_module_routing_only
   can_force_host_loading: false
@@ -77,16 +90,16 @@ workflow:
 - analyze_data_and_question_then_propose_chart_family_if_unspecified
 - resolve_statistical_intent_and_design_before_requested_inference
 - validate_declared_statistics_plan_before_cp2_and_bind_results_to_annotations
-- all_modes_discover_matching_templates_and_paired_code_before_design
+- lock_specified_reproduction_panel_or_offer_up_to_three_data_compatible_references_if_selection_needed
 - inspect_matched_figure_and_code_or_document_each_rejected_candidate_and_pattern_fallback
-- source_modes_retrieve_relevant_learned_method_contracts_and_bind_adopted_adaptation_and_prior_failures
+- bind_adopted_learned_method_contracts_adaptation_and_prior_failures
 - retrieve_locked_template_and_bind_fresh_fixture_replay_before_reuse
 - inspect_bound_sources_and_hash_material
-- validate_cp2_spec_and_receipt_before_code
+- validate_cp2_spec_and_receipt_before_formal_render
 - issue_render_authorization_after_source_exists
 - render_only_through_authorized_biofigure_entrypoint
 - bind_first_and_final_render_to_checkpoint_ledger
-- lock_final_size_font_role_sizes_before_code
+- lock_final_size_font_role_sizes_before_formal_render
 - derive_final_physical_canvas_from_panel_count_label_length_and_information_density
 - use_semantic_color_in_first_render_and_reject_monochrome_data_marks_before_visual_PASS
 - reject_canvas_size_outside_declared_publication_column_class

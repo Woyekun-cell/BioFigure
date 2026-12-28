@@ -3,6 +3,7 @@ import copy
 import hashlib
 from contextlib import closing, contextmanager
 from html.parser import HTMLParser
+from functools import lru_cache
 from http.client import HTTPException
 import json
 import os
@@ -94,14 +95,32 @@ class _Index(HTMLParser):
             self.embedded.append(data)
 
 
+@lru_cache(maxsize=2)
+def _parse_index(text):
+    index = _Index()
+    index.feed(text)
+    return index
+
+
+_SIMPLE_PATH = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9_.-]*(?:/[A-Za-z0-9_-][A-Za-z0-9_.-]*)*")
+
+
 def _relative(value):
     if not isinstance(value, str) or not value or value != value.strip():
         raise ValueError("Expected a relative public gallery path")
+    return _relative_text(value)
+
+
+@lru_cache(maxsize=16384)
+def _relative_text(value):
+    # Cache only string validation. Every filesystem read still checks its actual target.
+    if _SIMPLE_PATH.fullmatch(value):
+        return value
     parsed = urlsplit(value)
     if parsed.scheme or parsed.netloc or parsed.query or parsed.fragment:
         raise ValueError("Expected a relative public gallery path")
     decoded = unquote(parsed.path, errors="strict")
-    if (decoded.startswith("/") or "\\" in decoded or unquote(decoded) != decoded
+    if (re.search(r"[\x00-\x1f\x7f]", value) or decoded.startswith("/") or "\\" in decoded or unquote(decoded) != decoded
             or any(ord(c) < 32 or ord(c) == 127 for c in decoded)
             or any(not part or part.startswith(".") for part in decoded.split("/"))):
         raise ValueError("The gallery path is outside the public file list")
@@ -235,7 +254,7 @@ class OnlineGallery:
                 temporary.unlink(missing_ok=True)
 
     def _resource(self, value, allowed, hashes, expected=None):
-        parsed = urlsplit(value) if isinstance(value, str) else None
+        parsed = urlsplit(value) if isinstance(value, str) and ":" in value else None
         if parsed and parsed.scheme in ("https", "http") and parsed.netloc:
             return None
         relative = _relative(value)
@@ -255,8 +274,7 @@ class OnlineGallery:
             if not (folder / name).resolve().is_relative_to(folder):
                 raise ValueError("The gallery metadata leaves its cache")
         catalog = json.loads((folder / "gallery.json").read_text(encoding="utf-8"))
-        index = _Index()
-        index.feed((folder / "index.html").read_text(encoding="utf-8"))
+        index = _parse_index((folder / "index.html").read_text(encoding="utf-8"))
         embedded = "".join(index.embedded).strip()
         if index.catalog_source is None:
             matches_catalog = bool(embedded) and json.loads(embedded) == catalog

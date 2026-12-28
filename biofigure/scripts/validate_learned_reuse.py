@@ -260,6 +260,15 @@ def validate_typography(contract, receipt, review, root):
     source = (ROOT / preset.get('path', '')).resolve()
     if not source.is_relative_to(ROOT) or not source.is_file() or digest(source) != preset.get('sha256'):
         errors.append('typography: learned preset reference missing or stale')
+    elif preset.get('preset'):
+        # A machine-readable preset must itself declare the exact role sizes used.
+        try:
+            presets = json.loads(source.read_text(encoding='utf-8')).get('presets', {})
+            declared = presets.get(preset['preset'], {}).get('size_roles_pt', {})
+            if not declared or any(declared.get(key) != value for key, value in roles.items()):
+                errors.append('typography: declared role sizes differ from learned preset ' + str(preset['preset']))
+        except (OSError, ValueError, TypeError) as exc:
+            errors.append('typography: invalid learned preset file: ' + str(exc))
     observed = review.get('dimensions', {}).get('typography', {})
     if not all(observed.get(k) is True for k in ('final_size_readability_reviewed', 'source_text_proportion_compared')):
         errors.append('typography: readability and source text/panel proportion not reviewed')
@@ -289,13 +298,19 @@ def validate_typography(contract, receipt, review, root):
     return errors
 
 
+def same_png_pixels(first, repeat):
+    # Pillow checks only alpha by default for RGBA images.
+    return first.size == repeat.size and ImageChops.difference(
+        first.convert('RGBA'), repeat.convert('RGBA')).getbbox(alpha_only=False) is None
+
+
 def validate(record, entry):
     errors, bundles = [], {}
     try:
         if REGISTRY.is_file():
             registry = json.loads(REGISTRY.read_text(encoding='utf-8'))
             for revoked in registry.get('revoked_history', []):
-                previous = revoked.get('previous_record', {})
+                previous = revoked.get('previous_record') or revoked.get('record') or {}
                 if (revoked.get('method_id') == record.get('method_id')
                         and previous.get('bundles') and previous['bundles'] == record.get('bundles')):
                     return {'status': 'FAIL', 'errors': [
@@ -373,7 +388,7 @@ def validate(record, entry):
     else:
         for item in pngs[0]:
             with Image.open(first_path.parent / item['path']) as a, Image.open(repeat_path.parent / item['path']) as b:
-                if a.size != b.size or ImageChops.difference(a.convert('RGBA'), b.convert('RGBA')).getbbox():
+                if not same_png_pixels(a, b):
                     errors.append('repeat final PNG differs: ' + item['path'])
     pdfs = [[x for x in b['receipt'].get('artifacts', []) if Path(x['path']).suffix.lower() == '.pdf'] for b in (first, repeat)]
     if not pdfs[0] or {x['path'] for x in pdfs[0]} != {x['path'] for x in pdfs[1]}:

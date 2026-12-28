@@ -27,8 +27,8 @@ def rank_cases(cases,query,limit):
  return {'query':query,'results':results,'generation_contract':{'author_material_access':'authorized-inspection-no-copy','implementation':'new-script-from-user-data-and-derived-patterns','technique_transfer':'abstract-patterns-and-method-structure','requires_render_and_visual_review':True}}
 def high_fidelity_eligible(method):
  return method.get('runtime_status') == 'source-compared-png' and method.get('review_status') == 'pass'
-def retrieve(query,limit=5,require_validated=False,require_benchmark=False):
- benchmark=registry_results(ROOT)
+def retrieve(query,limit=5,require_validated=False,require_benchmark=False, *, benchmark=None):
+ if benchmark is None: benchmark=registry_results(ROOT)
  graph=json.loads((ROOT/'atlas/unified-capability-graph.json').read_text(encoding='utf-8'))
  by_issue={int(n['id'].split('-')[1]):n['id'] for n in graph['nodes'] if n.get('id','').startswith('topfigure-')}
  corpus_cases=json.loads(CORPUS.read_text(encoding='utf-8'))['cases']

@@ -1,0 +1,86 @@
+{
+  "J1": [
+    "1MBO",
+    "--component HEM --focus A:64 --focus A:93 --zoom --rotate 16 32 27"
+  ],
+  "J2": [
+    "1EMA",
+    "--component CRO --focus A:96 --focus A:222 --zoom --rotate -98 -40 34 --fade .18 --colors gradient --accent #415589 --detail-fade 0.54"
+  ],
+  "K1": [
+    "4hhb",
+    "--rotate 90 0 0 --chain-color A=#50B9AF --chain-color B=#D0D0D0 --chain-color C=#50B9AF --chain-color D=#D0D0D0"
+  ],
+  "K2": [
+    "4hhb",
+    "--view K1/scene.json --chain-color A=#50B9AF --chain-color B=#F4A3AF --chain-color C=#50B9AF --chain-color D=#F4A3AF"
+  ],
+  "K3": [
+    "4hhb",
+    "--view K1/scene.json --chain-color A=#D0D0D0 --chain-color B=#F4A3AF --chain-color C=#D0D0D0 --chain-color D=#F4A3AF"
+  ],
+  "C1": [
+    "1EMA",
+    "--rotate 12 18 78"
+  ],
+  "C2": [
+    "1EMA",
+    "--rotate 12 18 78 --component CRO --accent #3CADA6 --fade .45"
+  ],
+  "C3": [
+    "1EMA",
+    "--rotate 0 90 24 --component CRO --accent #3CADA6 --fade .45"
+  ],
+  "C4": [
+    "1EMA",
+    "--rotate -116 -30 -33 --component CRO --accent #3CADA6 --component-style balls --representation component"
+  ],
+  "D1": [
+    "1MBO",
+    "--component HEM --chain-color A=#89A1CA --fade .35 --rotate -102 -42 -21"
+  ],
+  "D2": [
+    "1MBO",
+    "--component HEM --chain-color A=#89A1CA --fade .35 --representation cylinders --rotate -102 -42 -21"
+  ],
+  "D3": [
+    "1MBO",
+    "--component HEM --chain-color A=#89A1CA --representation shell --rotate -102 -42 -21"
+  ],
+  "D4": [
+    "1MBO",
+    "--component HEM --representation component --component-style balls --rotate -102 -42 -21"
+  ],
+  "E1": [
+    "1CLL",
+    "--component CA --chain-color A=#48B6AE --rotate 90 0 49 --fade 0"
+  ],
+  "E2": [
+    "1CLL",
+    "--component CA --chain-color A=#48B6AE --rotate 90 0 49 --representation cylinders"
+  ],
+  "E3": [
+    "1CLL",
+    "--component CA --chain-color A=#48B6AE --rotate 90 0 49 --representation shell"
+  ],
+  "E4": [
+    "1CLL",
+    "--component CA --chain-color A=#48B6AE --rotate 0 90 -49 --fade .24"
+  ],
+  "F1": [
+    "1KX5",
+    "--chain-color A=#F1A3B3 --chain-color B=#52B4AC --chain-color C=#9689BD --chain-color D=#F6C888 --chain-color E=#F1A3B3 --chain-color F=#52B4AC --chain-color G=#9689BD --chain-color H=#F6C888 --rotate 0 0 16 --nucleic backbone"
+  ],
+  "F2": [
+    "1KX5",
+    "--chain-color A=#F1A3B3 --chain-color B=#52B4AC --chain-color C=#9689BD --chain-color D=#F6C888 --chain-color E=#F1A3B3 --chain-color F=#52B4AC --chain-color G=#9689BD --chain-color H=#F6C888 --rotate 14 24 -17 --nucleic ladder --representation surface"
+  ],
+  "F3": [
+    "1KX5",
+    "--chain-color A=#F1A3B3 --chain-color B=#52B4AC --chain-color C=#9689BD --chain-color D=#F6C888 --chain-color E=#F1A3B3 --chain-color F=#52B4AC --chain-color G=#9689BD --chain-color H=#F6C888 --rotate 0 0 16 --nucleic bases --representation cylinders"
+  ],
+  "F4": [
+    "1KX5",
+    "--chain-color A=#F1A3B3 --chain-color B=#52B4AC --chain-color C=#9689BD --chain-color D=#F6C888 --chain-color E=#F1A3B3 --chain-color F=#52B4AC --chain-color G=#9689BD --chain-color H=#F6C888 --rotate 90 0 16 --nucleic bases --representation cylinders"
+  ]
+}

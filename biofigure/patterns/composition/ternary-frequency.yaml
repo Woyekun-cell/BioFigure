@@ -1,0 +1,27 @@
+pattern_id: FIGYA-TERNARY-001
+version: '1.0'
+domain: [genomics]
+scientific_task: [three-group-frequency-balance]
+message_type: three-component-frequency
+data_contract:
+  required: [feature_id, component_a, component_b, component_c]
+  optional: [point_size]
+  assumptions: [nonnegative_components, ternary_coordinates_normalized_per_point]
+applicable_when: {message: compare relative three-group balance}
+not_recommended_when: [negative_component, interpreting_normalized_position_as_absolute_rate]
+visual_hierarchy: {primary: three_component_positions, secondary: size_and_color, tertiary: selected_feature_labels}
+geometry: {primary: triangle_scatter, secondary: barycentric_grid}
+encoding: {triangle_position: three_component_ratio, size: overall_frequency, fill: dominant_group}
+layout: {aspect_ratio: '1.1', density_strategy: label_selected_features, whitespace_strategy: reserve_corner_labels}
+annotation_strategy: [three_axis_names, selected_feature_ids]
+legend_strategy: {compact: true, place: outside_plot}
+color_semantics: {group_a: magenta, group_b: blue, group_c: coral}
+optional_components: []
+avoid: [summing_independent_frequencies_as_a_proportion_without_normalization, all_labels_overlapping]
+scientific_risks: [absolute_frequency_vs_relative_position_confusion]
+renderer_options: [ggplot2]
+references: [https://github.com/ying-ge/FigureYa/tree/main/FigureYa64triangle]
+provenance: {created_from: [FigureYa64triangle], reviewed_by: BioFigure-source-review, reviewed_at: '2026-10-30'}
+confidence: medium
+validation: {scientific: fixed_input_17_genes_pass, visual: current_PNG_PDF_CP4_pass, benchmark: scoped_case_registered}
+status: candidate

@@ -11,6 +11,26 @@ description: Use when choosing a suitable chart from biological data, designing,
 
 新安装首次执行 `biofigure find --cards --query "图型 + 图层"` 或打开桌面图库时自动同步索引。在本机筛选，最多展示三张预览。选定后用 `biofigure find --cards --case-id ID --handoff` 获取该卡的配套脚本和数据。用 `--reuse-dir 新目录` 复制后再改。离线要求加 `--offline`。已有维护者完整安装沿用本地流程。只有用户明确要求全量离线图库时才运行 `biofigure gallery-sync --download-all`。详见[缓存与更新](references/personal-gallery.md#缓存与更新)。
 
+## 按请求开始
+
+[BioFigure Agent](agents/biofigure.md) 读数据、选色、记偏好。组合图优先同轴叠加。批量用 [batch](references/batch.md)。
+
+先定位 Skill 根目录。在项目用 `biofigure` 或 `bin/biofigure`。按要求运行 `biofigure update`。用 `request_user_input_async`，等待时并行准备。
+
+| 请求 | 入口 |
+|---|---|
+| 蛋白设计、结构比较、密度、多视角、复合体组装 | 进入[蛋白设计专家](agents/protein-design.md)，用 `biofigure protein --request "绘图目的"` 匹配结构证据、相机、配色和组图方法。 |
+| 蛋白结构、对接图、互作放大 | [biofigure structure](references/protein-structure.md) 默认 Baker，锁视角。 |
+| 机制图、图形摘要、科研插图 | [机制图子 Skill](skills/biofigure-mechanism/SKILL.md) 按证据用 ImageGen 生成并逐边审图。复刻或转可编辑联用 **Scientific Illustrator** 与 **cell_su7**，[对象编组](references/schematic-mechanism.md#可编辑对象重建)后用 `biofigure check-objects` 并试移。 |
+| 咨询或指定图型 | 读[数据语义](references/semantic-context.md)后预览。只问建议则止于选图。 |
+| 已选图卡或同款换数据 | 按 ID 走第 2 步。 |
+| 首次复现指定原图或论文面板 | 用目标图、作者代码和输入[锁定范围](references/reference-modes.md)。 |
+| 主图拼版 | [期刊排版](skills/biofigure-layout/SKILL.md) |
+| 修改或审图 | 核当前图、Spec 和[变更范围](references/workflow.md#按变更范围复核与收口)。 |
+| 图库维护 | [归档](references/personal-gallery.md)图、代码、输入。发布后[同步本机](references/personal-gallery.md#缓存与更新)。 |
+| 个人收藏、星标 | [本地 gallery](references/personal-gallery.md#日常命令) |
+| 两组时间响应试画 | `biofigure preview-time` |
+
 ## 先理解研究，再选图
 
 点名图型时核数据，用 `biofigure find --cards` 实看并择优。指定原图则直接核对。需要用户选择时，发最多三张预览及首推，提问后继续独立准备。选定后按[图库参考交接](references/workflow.md#图库参考交接)核图码和数据。

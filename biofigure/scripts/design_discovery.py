@@ -20,12 +20,22 @@ def digest(path):
 
 
 def discover(request, query):
+    # An explicit card replaces discovery. The handoff binds the actual files
+    # in prepare and rechecks them at CP2, independent of optional indexes.
+    if request.get('gallery_reference_id'):
+        skipped = {'status': 'SKIPPED', 'reason': 'selected-gallery-card'}
+        return {'policy_id': POLICY, 'query': query, 'candidates': [],
+                'gallery_reference_id': request['gallery_reference_id'],
+                'optional_archive_search': {**skipped, 'results': []},
+                'locked_template_search': {**skipped, 'candidates': []},
+                'required_action': 'review-selected-gallery-figure-code-data',
+                'claim_boundary': 'The selected card supports data adaptation, not a claim of paper reproduction.'}
     from run_public_example import CASES
     selected_pattern = request.get('pattern_id')
     index = ROOT / 'patterns/index.yaml'
     if index.is_file():
-        import yaml
-        patterns = yaml.safe_load(index.read_text(encoding='utf-8'))['patterns']
+        from route_figure import load_metadata
+        patterns = load_metadata(index)['patterns']
         matching = [row for row in patterns if row['pattern_id'] == selected_pattern] if selected_pattern else [
             row for row in patterns if row.get('task') == request.get('figure_task')]
         pattern = matching[0] if len(matching) == 1 else {}
@@ -57,7 +67,9 @@ def discover(request, query):
             from figure_reference_search import rank_catalog
             cards = rank_catalog(json.loads(catalog_path.read_text(encoding='utf-8')), query, 3)
             archive = {'status': 'SEARCHED', 'results': [
-                {key: card.get(key) for key in ('method_id', 'title', 'type_tags', 'warnings', 'recorded_adapter_registration')}
+                {key: card.get(key) for key in ('method_id', 'title', 'type_tags', 'source_images', 'code_files',
+                                               'warnings', 'recorded_adapter_registration', 'validation_status',
+                                               'score', 'match_reasons')}
                 for card in cards], 'reason': 'Candidates only; selected learned methods require their full source/code and fresh reuse binding.'}
         except (OSError, ValueError, KeyError, TypeError) as exc:
             archive['reason'] = 'Optional metadata unavailable: ' + str(exc)
@@ -85,6 +97,8 @@ def discover(request, query):
 
 
 def material_paths(discovery):
+    if discovery.get('gallery_reference_id'):
+        return set()
     paths = {row['path'] for candidate in discovery['candidates'] for row in candidate['files']}
     for name in ('atlas/figure-reference-catalog.json', 'atlas/reusable-template-index.json'):
         if (ROOT / name).is_file():
@@ -107,6 +121,8 @@ def validate_review(discovery, doc):
             errors.append(prefix + '.review.' + key + ' requires a concrete current-input design/code decision')
     candidates = discovery.get('candidates', [])
     strategy = review.get('strategy')
+    if discovery.get('gallery_reference_id') and strategy != 'gallery-reference':
+        return errors + [prefix + '.strategy must be gallery-reference for a selected Gallery card']
     if strategy == 'gallery-reference':
         from gallery_handoff import resolve, validate as validate_gallery
         try:

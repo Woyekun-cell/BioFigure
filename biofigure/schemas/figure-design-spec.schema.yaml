@@ -42,6 +42,8 @@ heatmap_cell_contract:
   policy_id: heatmap-cells-v1
   shape: [square, dense-overview]
   counts: actual_displayed_matrix_not_raw_input
+  matrices: optional_mapping_from_exact_matrix_id_to_positive_integer_rows_and_columns
+  multi_matrix_validation: every_declared_matrix_requires_complete_actual_slice_coverage_and_its_own_dimension_match_and_density_gate
   measurement_basis: final_body_viewports_mm
   max_relative_error: positive_and_at_most_0.01
   dense_overview: explicit_density_reason_and_displayed_rows_or_columns_greater_than_200
@@ -85,7 +87,7 @@ biology_contract_required: [primary_domain, entities, relationships, experimenta
 role_contract_required: [primary_role, secondary_roles]
 backend_lock_required: [backend, lock_id, locked, preview_export_qa_same_backend]
 deliverable_contract_required: [target, required_formats]
-deliverable_formats: {quick-png: [png], paper-pdf: [pdf, png], paper-composite: [pdf, svg, png], editable-vector: [svg, pdf, png], tiff-submission: [tiff, png]}
+deliverable_formats: {quick-png: [png], paper-pdf: [pdf, png], paper-composite: [pdf, png], editable-vector: [svg, pdf, png], tiff-submission: [tiff, png]}
 integrity_contract_required: [source_data_preserved, exclusions_declared, uncertainty_declared]
 renderer_constraint: backend_must_exist_in_renderer-registry_and_selected_pattern_options
 layout_contract_required: [canvas, data_bbox, annotation_bbox, legend_bbox, label_reserve, collision_policy, text_extent_method, preflight_collision_check, coordinate_policy]
@@ -118,3 +120,8 @@ statistics_contract:
   validator: scripts/validate_statistics_plan.py
   required_when_inference_requested: [statistics_required, statistics_plan]
   legacy_specs: preserve_original_validation_scope_without_statistics_certification
+
+layout_spacing_allowances:
+  optional: true
+  item_fields: [metric, objects, limit, basis]
+  see: references/layout-spacing.md

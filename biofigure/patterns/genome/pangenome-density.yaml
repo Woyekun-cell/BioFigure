@@ -16,14 +16,31 @@ data_contract:
   assumptions:
   - source_units_preserved
   - missing_not_zero
+applicable_when:
+  message: comparable_genomic_windows_with_declared_track_units
+not_recommended_when: [mixed_coordinate_systems, mismatched_window_boundaries]
+visual_hierarchy: {primary: genomic_location, secondary: track_specific_density}
 geometry:
   primary: genome
 encoding:
+  x: genomic_window
+  y: track
+  fill: value
   color: declared_semantic_dictionary
+layout: {facet: chrom, alignment: shared_genomic_position_across_tracks}
+annotation_strategy: [state_window_size_and_normalization_per_track]
+legend_strategy: {compact: true, scale: preserve_track_units}
+color_semantics: {density: quantitative_within_track, missing: blank}
+optional_components: []
+avoid: [filling_missing_windows_with_zero]
+scientific_risks: [normalized_density_as_absolute_count, adjacent_windows_as_replicates]
 renderer_options:
 - ggplot2
 references:
 - atlas://ATLAS-TJ-TOMATO-F2-DENSITY
+provenance:
+  created_from: [atlas://ATLAS-TJ-TOMATO-F2-DENSITY]
+confidence: low
 status: candidate
 validation:
   scientific: source_audited

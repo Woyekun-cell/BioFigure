@@ -1,0 +1,111 @@
+{
+  "task": "mechanism-polarity",
+  "mode": "imagegen",
+  "layout": "paired",
+  "canvas": "Landscape 3:2. White page with generous outer margins.",
+  "message": "合成练习。两条件观察到 T 定位不同，K 促进 T 募集仅是假说，X 增多与 T 没有已证实的因果。K 仅为右图假说而显示，不能推断对照组不存在 K。",
+  "composition": "Two matched, upright epithelial cells drawn in a straight-on cross section. A narrow clear white gap between them. The upper surface of each has a row of slender, evenly spaced, rounded microvilli. A fine muted rose contour runs up and down around each finger, continuous with the cell sides. Pale peach cytoplasm continues into every finger. Place a subdued dusty mauve oval nucleus, a small nucleolus and a few fine curved Golgi cisternae in the basal third of each cell. Leave open space above the nuclei. Set the word “Lumen” once above both views, the two condition labels below, and small molecule labels beside the symbols. No leader lines or boxes.",
+  "style": "BioRender",
+  "labels": [
+    "Control",
+    "Stimulus",
+    "Lumen",
+    "T",
+    "K",
+    "X"
+  ],
+  "entities": {
+    "control": {
+      "what": "Left cell",
+      "where": "left view",
+      "label": "Control",
+      "source": "Synthetic brief, matched control",
+      "parts": [
+        "control-outline",
+        "control-nucleus"
+      ]
+    },
+    "stimulus": {
+      "what": "Right cell",
+      "where": "right view",
+      "label": "Stimulus",
+      "source": "Synthetic brief, matched stimulus",
+      "parts": [
+        "stimulus-outline",
+        "stimulus-nucleus"
+      ]
+    },
+    "vesicle": {
+      "what": "One round vesicle with a thin muted rose membrane and an empty pale center",
+      "where": "left cytoplasm above the nucleus, a comfortable gap below the cell surface",
+      "source": "Synthetic brief, control localization",
+      "parts": [
+        "vesicle-rim"
+      ]
+    },
+    "tc": {
+      "what": "One simple teal twin-lobed membrane protein interrupting the rim, half on either side of the membrane",
+      "where": "at twelve o'clock on the rim of the left vesicle",
+      "label": "T",
+      "source": "Synthetic brief, T control",
+      "parts": [
+        "tc-a",
+        "tc-b"
+      ]
+    },
+    "ts": {
+      "what": "Identical teal twin-lobed transporter spanning the apical membrane, upper half in lumen, lower half in cytoplasm",
+      "where": "in a gap between two microvilli in the right cell",
+      "label": "T",
+      "source": "Synthetic brief, T stimulus",
+      "parts": [
+        "ts-a",
+        "ts-b"
+      ]
+    },
+    "k-protein": {
+      "what": "A small lavender bilobed protein",
+      "where": "in the right cytoplasm diagonally below the apical T, clearly separated from it",
+      "label": "K",
+      "source": "Synthetic brief, cytosolic K",
+      "parts": [
+        "k-body"
+      ]
+    },
+    "xc": {
+      "what": "A few small solid ochre dots",
+      "where": "in open white well above left microvilli",
+      "label": "X",
+      "source": "Synthetic brief, X baseline",
+      "parts": [
+        "xc-dots"
+      ]
+    },
+    "xs": {
+      "what": "A denser group of solid ochre dots of the same size",
+      "where": "in open white well above right microvilli, off to the side of T with a clear gap",
+      "label": "X",
+      "source": "Synthetic brief, qualitative X increase only",
+      "parts": [
+        "xs-dots"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "start": "k-protein",
+      "end": "ts",
+      "kind": "recruit",
+      "evidence": "hypothesis",
+      "source": "Synthetic hypothesis, K promotes recruitment of T. Indicate putative recruitment, not direct binding."
+    },
+    {
+      "start": "ts",
+      "end": "xs",
+      "kind": "coobserve",
+      "evidence": "descriptive",
+      "source": "Synthetic brief, no mechanism connecting X and T."
+    }
+  ],
+  "focus": "Compare where the same teal transporter T sits in two epithelial cells. It spans the vesicle membrane in Control and the apical cell membrane in Stimulus."
+}

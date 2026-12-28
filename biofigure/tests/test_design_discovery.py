@@ -64,7 +64,11 @@ class DesignDiscoveryTests(unittest.TestCase):
         self.assertEqual(receipt['gallery_selection']['gallery_id'], 'chosen')
         spec = original_spec(self.directory, receipt)
         reference = spec['reference_evidence']
-        reference['design_precedent']['strategy'] = 'gallery-reference'
+        self.assertEqual(receipt['design_discovery']['candidates'], [])
+        reference['design_precedent'] = {
+            'policy_id': 'reference-first-v1', 'strategy': 'gallery-reference',
+            'review': {key: 'Review the selected Gallery fixture for ' + key
+                       for key in load_module('design_discovery').REVIEW_KEYS}}
         for decision in ('reuse', 'adapt', 'independent'):
             with self.subTest(decision=decision):
                 reference['gallery_review'] = {

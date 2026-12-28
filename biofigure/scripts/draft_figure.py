@@ -85,7 +85,7 @@ def plan(args):
     if highlights and (route != "temporal" or not set(highlights) <= set(features)):
         raise ValueError("--highlight needs measured feature IDs from the temporal draft")
     query, compatible_id, adapter = ROUTES[route]
-    cards = gallery_cards(query, directory=args.gallery_dir, offline=True)["results"]
+    cards = gallery_cards(query, directory=args.gallery_dir)["results"]
     reference = next((card for card in cards if card["gallery_id"] == compatible_id), None)
     if not reference:
         raise ValueError(f"No locally previewable, supported reference for {query}; use find --cards to inspect alternatives")
@@ -129,7 +129,8 @@ def main():
     try:
         if args.query:
             facts = profile(args.input, missing_tokens=args.missing_token)
-            found = gallery_cards(args.query, directory=args.gallery_dir, case_id=args.case_id, offline=True)
+            found = gallery_cards(args.query, directory=args.gallery_dir, case_id=args.case_id,
+                                  offline=True if args.case_id else None)
             if not found["results"]:
                 raise ValueError("No matching local reference; inspect data roles and choose another query")
             brief = dict(status="HOST_ADAPTATION_REQUIRED", question=args.query, profile=facts,

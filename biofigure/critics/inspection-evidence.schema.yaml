@@ -2,7 +2,10 @@ schema_version: "1.2"
 kind: actual-inspection-evidence
 required: [artifact, artifact_sha256, artifact_opened, inspected_at, inspector, viewer_record, image_metrics, detected, visual_evidence, issues, critic_reviews]
 artifact_sha256: sha256_of_exact_rendered_artifact
-detected_required: [clipping, overlap, missing_glyph, legend_overlap, non_white_background, font_fallback, unrequested_text]
+detected_required: [clipping, overlap, missing_glyph, legend_overlap, non_white_background, font_fallback,
+  unrequested_text, small_text, text_position, label_overlap, panel_misalignment, footer_text,
+  duplicate_legends, excessive_whitespace, heading_clutter, label_clutter]
+detected_contract: Record each flag after inspecting the current final figure. A missing flag or a flag set to true blocks PASS.
 visual_evidence_required: [hierarchy, whitespace, legend, title_discipline]
 visual_observation_contract: each entry is a mapping with a concrete observation recorded after opening the artifact
 viewer_record_contract: {method: [direct-open, contact-sheet-open], opened_artifact_sha256: exact_sha256}
@@ -16,3 +19,13 @@ critic_reviews_contract: mapping keyed by each critic in critics_run; each entry
 
 reference_quality_dimensions: [hierarchy, geometry, palette, typography, marks, annotation]
 reference_quality_contract: critic_reviews.reference-quality requires dimensions; each dimension includes status and concrete evidence; any REVISE/FAIL blocks its PASS
+
+gallery_visual_comparison:
+  when: current visual PASS with a selected gallery_reference_id
+  fields: [reference_sha256, reference_observation, output_observation, verdict]
+  verdict: [meets-reference, revise]
+
+layout_objects:
+  scope: current final-size render inspection
+  item: {id: unique, role: [panel, legend, annotation], bbox_mm: [left, top, right, bottom]}
+  legend_panels: list of associated panel ids in panels

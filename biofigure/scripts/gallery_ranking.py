@@ -23,11 +23,13 @@ MARKS = {
     'heatmap': r'相关矩阵|热力图|热矩阵|heat[- ]?maps?',
     'pie': r'饼(?:状|形)?(?:图|状|环|块|节点)|扇形比例|甜甜圈|(?<![a-z])(?:pies?|donuts?|doughnuts?)(?![a-z])',
     'bar': r'柱图|柱轨|条图|柱子|组成条|堆[叠积][条柱]|分组柱|环形柱|横条|条形|棒图|(?<![a-z])bars?(?![a-z])|barplots?',
-    'bubble': r'泡泡(?:糖)?图|大小点|比例点|丰度点|点环|气泡|bubbles?|size[- ]coded dots?|abundance dots?',
+    'violin':r'\bviolins?\b',
+    'bubble': r'dot matrix|泡泡(?:糖)?图|大小点|比例点|丰度点|点环|气泡|bubbles?|size[- ]coded dots?|abundance dots?',
     'scatter': r'原始点|观测点|抖动点|点云|scatter\w*|raw (?:data )?(?:points|dots)|individual (?:observations|points)|jitter\w*',
     'boxplot':r'箱须|盒须|box[- ]?plots?', 'ridge':r'山峦|山脊|ridgelines?|ridge plots?',
     'sankey':r'桑葚图|流带图|冲积图|alluvial|sankey', 'upset':r'up[- ]?set(?![a-z])|交集矩阵',
     'forest':r'森林图?|forest plot|(?<![a-z])forest(?![a-z])',
+    'brain-section':r'脑(?:组织|区)?切片|brain (?:tissue )?(?:sections?|slices?)',
     'map':r'地图|地理分布|地理定位|世界分布|(?<![a-z])(?:world|locator|geographic(?:al)?|regional) maps?',
     'lollipop':r'棒棒糖|棒糖图|lollipops?', 'manhattan':r'曼哈顿|manhattan',
     'circos':r'circos', 'radar':r'雷达图?|蜘蛛网图|radar|spider chart',
@@ -41,7 +43,7 @@ MARKS = {
     'curve':r'折线|曲线|line plots?|line charts?|curves?',
     'survival':r'kaplan[-– ]meier|生存曲线', 'roc':r'受试者工作|receiver operating characteristic|(?<![a-z])roc(?![a-z])',
     'oncoprint':r'突变谱|突变景观|瀑布突变|oncoprint',
-    'transcript':r'转录本结构|转录本异构|异构体|剪接图|isoforms?|transcript (?:structure|models?)',
+    'transcript':r'剪接(?:覆盖|连接|弧线)|sashimi|splice (?:coverage|junctions?)|转录本结构|转录本异构|异构体|剪接图|isoforms?|transcript (?:structure|models?)',
     'gsea':r'富集曲线|gsea|running enrichment',
     'abstract':r'图形摘要|图文摘要|机制模式图|graphical abstract',
 }
@@ -52,19 +54,20 @@ DETAILS = {
     'multi-track':r'(?:多|双|[两二三四五六七八九十\d])(?:层|圈|环|轨|道)|环带|multi[- ]?(?:track|layer|ring)|(?:two|three|four|five|six|seven|eight)[- ](?:track|layer|ring)',
     'track':r'轨道|外轨|外圈|外环|多轨|tracks?', 'annotated':r'注释|色带|分组色条|色条|annotat\w*|colou?r strips?',
     'clustered':r'聚类|树状图|hierarchical|cluster(?:ed|ing)|dendrogram',
-    'within-group':r'组内|分组内|within[- ]group', 'bidirectional':r'双向|行列聚类|行和列|双侧|双边|both axes|two[- ]way|bidirectional|row and column',
+    'within-group':r'组内|分组内|within[- ]group', 'bidirectional':r'向上.{0,4}向下|横纵两个方向|双向|行列聚类|行和列|双侧|双边|both axes|two[- ]way|bidirectional|row and column',
     'grouped':r'分组|按组|组间|grouped|by group|two[- ]group|双组|两组|多组(?!学)|cohort split|group comparison', 'stacked':r'堆[积叠]|叠堆|stack(?:ed|ing)',
     'faceted':r'分面|小多图|分栏|facets?|faceted|small multiples',
-    'horizontal':r'横向|水平|横排|横着|横条|横版|horizontal', 'paired':r'配对|成对|重复测量|同一.{0,5}(前后|连)|paired|repeated measures',
+    'horizontal':r'横向(?!比较|对照)|水平|横排|横着|横条|横版|horizontal', 'paired':r'配对|成对|重复测量|同一.{0,5}(前后|连)|paired|repeated measures',
     'half':r'半小提琴|半环|半圆|半边|half[- ]|semi[- ]?circular',
     'split-triangle':r'上下三角|上.{0,15}下半边|split[- ]triangle|above.{0,25}below (?:the )?diagonal',
     'errorbar':r'误差[线棒条]|标准误|error[- ]?bars?', 'interval':r'置信区间|可信区间|confidence interval|95% ?ci',
     'broken':r'断轴|截断轴|断开坐标|broken|axis break', 'trends':r'行趋势|row[- ](?:trend|profile)',
     'binary':r'二[值元]矩阵|二值|存在.{0,2}缺失|有无|presence.{0,6}absence|binary',
-    'module':r'模块|modules?', 'block':r'分块|分区|分段|split|blocked',
+    'module':r'模块|modules?', 'block':r'为块|分块|分区|分段|split|blocked',
     'marginal':r'边缘|边际|边上|marginal|margin[s ]', 'zoom':r'放大|详图|局部|细节|zoom|detail|inset|close[- ]up',
+    'categorical':r'分类(?:着色|上色|颜色)|离散色|categorical (?:colou?r|palett)',
     'gradient':r'梯度|渐变|连续色|连续值|gradient|continuous',
-    'outline':r'轮廓|描边|勾边|边界线|outlines?|contours?', 'dashed':r'虚线|dashed|dotted',
+    'outline':r'圈出|框出|轮廓|描边|勾边|边界线|outlines?|contours?', 'dashed':r'虚线|dashed|dotted',
     'leader':r'引线|引导线|leader lines?|callouts?', 'number':r'编号|数字标[注签]|numbered|numeric labels',
     'blend':r'两种颜色混合|两个基因|混色|双色|双变量|双基因|二[维元]色|blend|bivariate|two genes?|dual[- ]gene',
     'fit':r'拟合|回归线|回归|fitted|regression|linear fit', 'mirror':r'镜像|镜面|上下对称|mirror',
@@ -74,10 +77,10 @@ DETAILS = {
     'five':r'五圈|五层|五轨|five[- ](?:rings?|tracks?|layers?)',
     'six':r'六圈|六层|六轨|six[- ](?:rings?|tracks?|layers?)',
     '3d':r'三维|3d', 'links':r'连线|曲线连接|连起来|connecting|connected|linked',
-    'aligned':r'对齐|共用|共享|同排|同行|同坐标|同一.{0,5}序|aligned|shared|matched',
+    'aligned':r'same row|对齐|共用|共享|同排|同行|同坐标|同一.{0,5}序|aligned|shared|matched',
     'bipartite':r'二部|二分|两部|bipartite', 'layered':r'分层|层级|层次|hierarch\w*|layered',
     'contour':r'等高线|contour', 'marker':r'标记基因|marker genes?',
-    'ribbon':r'置信带|阴影带|ribbon|confidence band', 'nested':r'嵌套|nested',
+    'junction':r'剪接弧|连接弧|junction arcs?|sashimi', 'ribbon':r'置信带|阴影带|ribbon|confidence band', 'nested':r'嵌套|nested',
 }
 TOPICS = {
     'genome':r'染色体|染色质|基因组|基因座|chromosom\w*|genom\w*|chromatin',
@@ -96,9 +99,9 @@ TOPICS = {
 MODIFIERS = {'triangle','upper-triangle','lower-triangle','circular'}
 STRONG = {'tree','roc','calibration','nmds','umap','tsne','pcoa','pca','upset','venn','volcano','sankey','chord','manhattan',
           'synteny','survival','forest','oncoprint','transcript','gsea','radar','sunburst','network','map'}
-SIMPLE = re.compile(r'简单|简洁|基础|普通|朴素|单层|只要|只画|仅画|单独|simple|plain|basic|minimal|standalone|only\b',re.I)
+SIMPLE = re.compile(r'简单|简洁|基础|普通|朴素|单层|只要|只画|仅画|单独|只想|conventional|simple|plain|basic|minimal|standalone|only\b',re.I)
 RICH = re.compile(r'复杂|组合|丰富|好看|精细|叠加|多[层轨圈]|整合|复合|联合|complex|layered|integrat|composite|overlay',re.I)
-NEG = re.compile(r'(?:不要|去掉|排除|不含|不需要|不带|不用|不加|不想(?:加|用)?|(?<!有)无(?:需)?|(?<![类分别性组])别(?:加|画|带)|\b(?:without|exclude|no|not)\b)\s*([^，,。；;、+！!?]{1,50}?)(?=$|[，,。；;、+！!?]|但是|改为|只要|保留|而要|\bbut\b)',re.I)
+NEG = re.compile(r'(?:不要|去掉|排除|不含|不需要|不带|不用|不加|不想(?:加|用)?|(?<!有)无(?:需)?|(?<![类分别性组])别(?:加|画|带)|\b(?:without|exclude|avoid|leave out|no|not)\b)\s*([^，,。.；;、+！!?]{1,50}?)(?=$|[，,。.；;、+！!?]|但是|改为|只要|保留|而要|\bbut\b)',re.I)
 
 def _patterns(d):
     return {k:re.compile(v) for k,v in d.items()}
@@ -119,6 +122,8 @@ def concepts(text):
     else:
         s0=s
     tags=_tags(s0, TYPE_ALIASES) | parts(s0,P_MARKS)
+    if 'brain-section' in tags:
+        tags.discard('map')
     if 'roc' in tags or 'calibration' in tags:
         tags.discard('curve')
     if ('相关' in s or 'correlation' in s) and ('矩阵' in s or 'matrix' in s):
@@ -139,8 +144,19 @@ def concepts(text):
         facets.discard('clustered')
     return frozenset(tags-MODIFIERS),frozenset(facets)
 
+def _clauses(query):
+    # An English negative list can continue after a comma. Stop before an
+    # independent request, even if it is in the same sentence.
+    text = normalize(query)
+    return re.sub(r"(\b(?:without|exclude|avoid|leave out|no|not)\b[^.;!?\n]*)",
+                  lambda m: re.sub(r",\s*(?=(?:and |or )?(?:dots?|links?|circle|side|expression|"
+                                   r"tracks?|facets?|arrows?|marginal|extra|boxes|row|legend|labels?)\b)",
+                                   " ", m[0]),
+                  text)
+
+
 def positive_text(query):
-    return NEG.sub(" ",normalize(query)).strip()
+    return NEG.sub(" ",_clauses(query)).strip()
 
 def bilingual(v):
     if isinstance(v,dict):
@@ -154,6 +170,12 @@ def _summary(title,intro,keywords):
     name=normalize(title)
     evidence=normalize(' '.join((name,intro,keywords)))
     marks,details=concepts(name)
+    if 'triangle' in details and not details & {'upper-triangle','lower-triangle'}:
+        # A generically titled triangle needs explicit orientation evidence.
+        directions = {k for k,term in [('upper-triangle','上三角'),('lower-triangle','下三角')]
+                      if re.search(r'(^|[。；，,; ])'+term+r'(?:显示|展示|表示|呈现)',intro)}
+        if len(directions)==1:
+            details = details | directions
     topics=parts(evidence,P_TOPICS) | _tags(evidence,DOMAIN_ALIASES)
     if 'bubble' in marks and topics & {'expression','enrichment'}:
         marks=marks | {'dotplot'}
@@ -170,12 +192,28 @@ def describe(row):
 def intent(text):
     query=positive_text(text)
     marks,details=concepts(query)
+    if 'heatmap' in marks and re.search(r'相关|correlation',query):
+        for key, pattern in [('upper-triangle',r'上半部分|upper half'), ('lower-triangle',r'下半部分|lower half')]:
+            if re.search(pattern,query):
+                details = details | {key,'triangle'}
+    if re.search(r'(?:effect (?:size|estimate)|效应[量值]).{0,50}(?:interval|区间)',query):
+        marks = marks | {'forest'}
+    if re.search(r'homologous genes|同源基因',query) and re.search(r'linear sequences|线性序列|共线',query):
+        marks = marks | {'synteny'}
+    if re.search(r'(?:曲线|curve).{0,8}(?:残差|residual)',query) and 'scatter' in marks:
+        marks = marks - {'curve'}
     denied=set()
-    for clause in NEG.findall(normalize(text)):
+    for clause in NEG.findall(_clauses(text)):
         m,d=concepts(clause)
+        if re.search(r'\bmaps?\b',clause):
+            m = m | {'map'}
+        if re.search(r'\bcircle\b',clause):
+            d = d | {'circular'}
         denied.update(m|d)
     simple=bool(SIMPLE.search(query)) or bool(re.search(r'单模型|单一模型|single (?:roc|model)|one classifier',query))
-    topics=parts(query,P_TOPICS) | _tags(query,DOMAIN_ALIASES)
+    # In Chinese 表达 can mean "encode", as in colour encoding time.
+    topic_text = re.sub(r'表达(?=组成|比例|采样|时间|日期|分组|类别|数值|大小|方向)', ' ', query)
+    topics=parts(topic_text,P_TOPICS) | _tags(topic_text,DOMAIN_ALIASES)
     tokens=_tokens(query)
     return dict(text=query,marks=marks,details=details,topics=topics,tokens=tokens,
                 excluded=denied-(marks|details),simple=simple,rich=not simple and bool(RICH.search(query)),
@@ -256,6 +294,7 @@ LABELS={
     'outline':'轮廓','density':'密度','upper-triangle':'上三角','lower-triangle':'下三角','triangle':'三角',
     'zoom':'局部放大','trajectory':'轨迹','upset':'UpSet','forest':'森林图','aligned':'对齐','fit':'拟合',
     'module':'模块','links':'连线','interval':'区间','half':'半幅','bidirectional':'双向','block':'分块',
+    'brain-section':'脑切片','categorical':'分类着色','junction':'剪接弧线','transcript':'转录本结构',
     'expression':'表达','correlation':'相关','enrichment':'富集','protein':'蛋白','species':'物种',
     'genome':'基因组','composition':'组成','haplotype':'单倍型','communication':'细胞通讯','time':'时间',
     'sankey':'桑基图','chord':'弦图','rectangular':'矩形','synteny':'共线性','manhattan':'曼哈顿图',
@@ -275,6 +314,7 @@ def _load():
 
 def rank(cards,rows,query,*,starred,sample_matrix=False,temporal=(),matrix_input=False):
     q=intent(query)
+    literal=normalize(query)
     items={c['method_id']:describe(rows[c['method_id']]) for c in cards}
     freq=idf(items.values())
     weights=_load()
@@ -380,6 +420,14 @@ def rank(cards,rows,query,*,starred,sample_matrix=False,temporal=(),matrix_input
         complexity={c['method_id']:len(set(c['type_tags'])-wanted-q['details']) for c in ranked}
         smallest=min(complexity.values())
         ranked=[c for c in ranked if complexity[c['method_id']]<=smallest+1]
+    # Direct title lookups take precedence among compatible results only.
+    # Stable ordering preserves relevance and personal preferences for ties.
+    def exact_title(candidate):
+        row=rows[candidate['method_id']]
+        title=row.get('chart') or row.get('title')
+        names=title.values() if isinstance(title,dict) else (title,)
+        return any(isinstance(name,str) and normalize(name)==literal for name in names)
+    ranked.sort(key=exact_title,reverse=True)
     return ranked
 
 if __name__=='__main__':

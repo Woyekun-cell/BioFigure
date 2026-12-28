@@ -7,6 +7,6 @@ palette:
     condition: exact_project_dictionary
 typography:
   family: Helvetica
-  size_roles_pt: {axis_text: 7, axis_title: 7, legend_text: 7, strip_text: 7, annotation_text: 6, panel_label: 8}
+  size_roles_pt: {axis_text: 7, axis_title: 7, legend_text: 6, legend_title: 6.5, strip_text: 7, annotation_text: 6, panel_label: 8}
 size_system:
   allowed_classes: [double-column]

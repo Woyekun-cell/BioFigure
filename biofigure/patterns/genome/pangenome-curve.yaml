@@ -15,14 +15,30 @@ data_contract:
   assumptions:
   - source_units_preserved
   - missing_not_zero
+applicable_when:
+  message: pan_and_core_family_counts_across_genome_subsets
+not_recommended_when: [unknown_family_definition, unknown_subset_sampling]
+visual_hierarchy: {primary: pan_and_core_trends, secondary: subset_ranges}
 geometry:
   primary: time-series
 encoding:
+  x: n_genomes
+  y: mean_family_count_by_subset_size
   color: declared_semantic_dictionary
+layout: {density_strategy: separate_range_and_mean_layers}
+annotation_strategy: [declare_subset_sampling_and_family_denominator]
+legend_strategy: {compact: true, keys: [pan, core]}
+color_semantics: {pan_and_core: distinct_series_colors}
+optional_components: []
+avoid: [labeling_subset_range_as_population_confidence_interval]
+scientific_risks: [subsets_as_independent_replicates, inferring_openness_from_curve_alone]
 renderer_options:
 - ggplot2
 references:
 - atlas://ATLAS-TJ-TOMATO-F2-CURVE
+provenance:
+  created_from: [atlas://ATLAS-TJ-TOMATO-F2-CURVE]
+confidence: low
 status: candidate
 validation:
   scientific: source_audited

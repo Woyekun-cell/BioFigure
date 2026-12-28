@@ -61,7 +61,7 @@ def infer_families(query,candidate):
   if any(matches_alias(text,word) for word in words): found.append(family)
  return list(dict.fromkeys(found)) or ['general-statistical']
 
-def candidate_rows(query):
+def candidate_rows(query, *, benchmark=None):
  rows=[]
  contract_doc=yaml.safe_load((ROOT/'atlas/family-execution-contracts.yaml').read_text(encoding='utf-8'))
  subtype=detect_subtype(query,contract_doc)
@@ -70,7 +70,7 @@ def candidate_rows(query):
  family_terms=' '.join(FAMILY_QUERY_EXPANSIONS.get(x,'') for x in inferred)
  expanded=query+' '+' '.join(subtype_aliases)+' '+family_terms
  methods={x['issue']:x for x in json.loads((ROOT/'atlas/reproduction-methods.json').read_text(encoding='utf-8'))['cases']}
- for item in REPRO.retrieve(expanded,limit=10)['results']:
+ for item in REPRO.retrieve(expanded,limit=10,benchmark=benchmark)['results']:
   issue=int(item['case_id'].split('-')[-1])
   method=(item.get('package_method',{}) or {})|{'figure_families':methods.get(issue,{}).get('figure_families',[])}
   row=item|{'source':'topjournal','package_method':method}
@@ -96,7 +96,7 @@ def has_closed_proportion_evidence(query):
            r'\bexact ratios?\b',r'\bclosed proportions?\b',r'已闭合比例',r'精确比例',r'现成比例')
  return any(re.search(pattern,text) for pattern in patterns)
 
-def compile_plan(query, primary_source=None, pangenome_context=None):
+def compile_plan(query, primary_source=None, pangenome_context=None, *, benchmark=None):
  pan=PANGENOME.compile_pangenome_plan(query,pangenome_context,primary_source)
  if pan is not None: return pan
  requested=infer_families(query,{})
@@ -109,7 +109,7 @@ def compile_plan(query, primary_source=None, pangenome_context=None):
   selected={'case_id':'PRIMARY-SOURCE','title':primary_source.strip(),'source':'primary-source','reference':primary_source.strip(),
             'high_fidelity_eligible':False,'package_method':{},'code_analysis':{}}
  else:
-  rows=candidate_rows(query)
+  rows=candidate_rows(query, benchmark=benchmark)
   compatible=[r for r in rows if set(requested)&set(infer_families('',r))]
   if not compatible:
    return {'schema_version':1,'query':query,'planning_status':'NEEDS_REFERENCE','selected_case':None,'ready_to_render':False,'missing':['与请求图型一致的来源方法'],'claim_policy':'no unrelated fallback'}

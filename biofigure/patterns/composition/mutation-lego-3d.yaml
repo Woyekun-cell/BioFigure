@@ -1,0 +1,27 @@
+pattern_id: FIGYA-LEGO-3D-001
+version: '1.0'
+domain: [genomics]
+scientific_task: [mutation-context-composition]
+message_type: mutation-context-counts
+data_contract:
+  required: [mutation_type, sequence_context, count]
+  optional: [sample_id]
+  assumptions: [counts_are_nonnegative, source_context_order_recorded]
+applicable_when: {message: compare six mutation classes across sixteen contexts}
+not_recommended_when: [missing_context, unreported_count_transform]
+visual_hierarchy: {primary: 96_count_bars, secondary: six_mutation_classes, tertiary: axes_and_context_key}
+geometry: {primary: projected_3d_bar_grid, secondary: category_blocks}
+encoding: {x: sequence_context, y: mutation_type, z: mutation_count, fill: mutation_type}
+layout: {aspect_ratio: '1.5', density_strategy: preserve_all_96_bars, whitespace_strategy: reserved_axis_key}
+annotation_strategy: [count_axis, mutation_class_labels, context_order]
+legend_strategy: {compact: true, place: outside_plot}
+color_semantics: {mutation_class: six_distinct_colors}
+optional_components: []
+avoid: [nonlinear_height_without_disclosure, omitted_contexts, perspective_occlusion_of_key_bars]
+scientific_risks: [count_vs_frequency_confusion, context_order_drift]
+renderer_options: [ggplot2]
+references: [https://github.com/ying-ge/FigureYa/tree/main/FigureYa168legoplot]
+provenance: {created_from: [FigureYa168legoplot], reviewed_by: BioFigure-source-review, reviewed_at: '2026-10-30'}
+confidence: medium
+validation: {scientific: fixed_input_40681_rows_96_bars_pass, visual: current_PNG_PDF_CP4_pass, benchmark: scoped_case_registered}
+status: candidate

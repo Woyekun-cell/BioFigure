@@ -1,176 +1,2378 @@
-schema_version: "1.0"
+schema_version: '1.1'
 selection_rule: match data semantics first; palette name never overrides scientific meaning
 runtime_policy: read_only; user colors override library; run actual-figure CVD diagnostics before publication
 sources:
-  ggsci: {url: "https://nanx.me/ggsci/articles/ggsci.html", scope: "journal-inspired, not official journal standards", version: "5.2.0"}
-  colorbrewer: {url: "https://colorbrewer2.org/learnmore/schemes.html", scope: "qualitative, sequential and diverging semantics"}
-  okabe_ito: {url: "https://jfly.uni-koeln.de/color/", scope: "color universal design qualitative palette"}
-  paul_tol: {url: "https://sronpersonalpages.nl/~pault/", scope: "colour-blind-safe qualitative schemes"}
-  scientific_colour_maps: {url: "https://www.fabiocrameri.ch/colourmaps/", scope: "perceptually uniform scientific maps", version: "8.0.1"}
-  viridis: {url: "https://sjmgarnier.github.io/viridis/", scope: "perceptually uniform sequential maps"}
-
+  biofigure_studio:
+    scope: Original six-colour categorical sets. Use ordered prefixes and check contrast on the actual marks.
+  ggsci:
+    url: https://nanx.me/ggsci/articles/ggsci.html
+    scope: journal-inspired, not official journal standards
+    version: 5.2.0
+  colorbrewer:
+    url: https://colorbrewer2.org/learnmore/schemes.html
+    scope: qualitative, sequential and diverging semantics
+  okabe_ito:
+    url: https://jfly.uni-koeln.de/color/
+    scope: color universal design qualitative palette
+  paul_tol:
+    url: https://sronpersonalpages.nl/~pault/
+    scope: colour-blind-safe qualitative schemes
+  scientific_colour_maps:
+    url: https://www.fabiocrameri.ch/colourmaps/
+    scope: perceptually uniform scientific maps
+    version: 8.0.1
+  viridis:
+    url: https://sjmgarnier.github.io/viridis/
+    scope: perceptually uniform sequential maps
+  scico_frozen:
+    url: https://github.com/thomasp85/scico/tree/v1.5.0
+    version: 1.5.0
+    license: MIT
+    scope: Scientific Colour Maps distributed by scico; exact sampled lookup tables frozen locally; no upstream
+      SCM release inferred
+  d3_tableau:
+    url: https://github.com/d3/d3-scale-chromatic/blob/v3.1.0/src/categorical/Tableau10.js
+    version: 3.1.0
+    license: ISC
+    scope: Categorical Tableau10; not a journal official standard
+  colorspace_custom:
+    url: https://colorspace.r-forge.r-project.org/articles/hcl_palettes.html
+    version: 2.1.3
+    scope: BioFigure custom HCL parameters for bright white-background figures; not an official journal palette
+      or blanket CVD certification
+  colorpalettes_net:
+    url: https://colorpalettes.net/
+    creator: IN COLOR BALANCE / Alex Romanuke
+    terms_url: https://colorpalettes.net/terms-of-use/
+    license: CC-BY-NC-ND-4.0
+    license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+    scope: original HEX and ordering for local noncommercial reference; no photos; not MIT and not a scientific
+      safety certification
 palettes:
-  - id: okabe-ito-8
-    label: Okabe-Ito
-    kind: categorical
-    max_categories: 8
-    cvd_status: source_claimed_safe
-    source: okabe_ito
-    colors: ["#E69F00", "#56B4E9", "#009E73", "#F0E442", "#0072B2", "#D55E00", "#CC79A7", "#000000"]
-    recommended_for: [lines, points, compact categorical comparisons]
-  - id: tol-bright-7
-    label: Tol Bright
-    kind: categorical
-    max_categories: 7
-    cvd_status: source_claimed_safe
-    source: paul_tol
-    colors: ["#4477AA", "#EE6677", "#228833", "#CCBB44", "#66CCEE", "#AA3377", "#BBBBBB"]
-    recommended_for: [lines, points, high-contrast groups]
-  - id: tol-muted-9
-    label: Tol Muted
-    kind: categorical
-    max_categories: 9
-    cvd_status: source_claimed_safe
-    source: paul_tol
-    colors: ["#CC6677", "#332288", "#DDCC77", "#117733", "#88CCEE", "#882255", "#44AA99", "#999933", "#AA4499"]
-    recommended_for: [filled marks, multi-group omics]
-  - id: npg-inspired-10
-    label: NPG-inspired
-    kind: categorical
-    max_categories: 10
-    cvd_status: diagnostic_required
-    source: ggsci
-    colors: ["#E64B35", "#4DBBD5", "#00A087", "#3C5488", "#F39B7F", "#8491B4", "#91D1C2", "#DC0000", "#7E6148", "#B09C85"]
-    recommended_for: [general categorical figures]
-  - id: aaas-inspired-10
-    label: AAAS-inspired
-    kind: categorical
-    max_categories: 10
-    cvd_status: diagnostic_required
-    source: ggsci
-    colors: ["#3B4992", "#EE0000", "#008B45", "#631879", "#008280", "#BB0021", "#5F559B", "#A20056", "#808180", "#1B1919"]
-    recommended_for: [high-contrast lines and points]
-  - id: lancet-inspired-9
-    label: Lancet-inspired
-    kind: categorical
-    max_categories: 9
-    cvd_status: diagnostic_required
-    source: ggsci
-    colors: ["#00468B", "#ED0000", "#42B540", "#0099B4", "#925E9F", "#FDAF91", "#AD002A", "#ADB6B6", "#1B1919"]
-    recommended_for: [clinical and treatment groups]
-  - id: nejm-inspired-8
-    label: NEJM-inspired
-    kind: categorical
-    max_categories: 8
-    cvd_status: diagnostic_required
-    source: ggsci
-    colors: ["#BC3C29", "#0072B5", "#E18727", "#20854E", "#7876B1", "#6F99AD", "#FFDC91", "#EE4C97"]
-    recommended_for: [clinical and treatment groups]
-  - id: jama-inspired-7
-    label: JAMA-inspired
-    kind: categorical
-    max_categories: 7
-    cvd_status: diagnostic_required
-    source: ggsci
-    colors: ["#374E55", "#DF8F44", "#00A1D5", "#B24745", "#79AF97", "#6A6599", "#80796B"]
-    recommended_for: [restrained categorical figures]
-  - id: brewer-dark2-8
-    label: Brewer Dark2
-    kind: categorical
-    max_categories: 8
-    cvd_status: diagnostic_required
-    source: colorbrewer
-    colors: ["#1B9E77", "#D95F02", "#7570B3", "#E7298A", "#66A61E", "#E6AB02", "#A6761D", "#666666"]
-    recommended_for: [points, lines, compact legends]
-  - id: biofigure-navy-coral-6
-    label: BioFigure Navy-Coral
-    kind: categorical
-    max_categories: 6
-    cvd_status: diagnostic_required
-    source: biofigure_custom
-    colors: ["#24425F", "#6688A3", "#A8BBC6", "#E7B3A3", "#D57C6A", "#9E3D3D"]
-    recommended_for: [ordered treatments, stress-response figures]
-  - id: biofigure-morandi-8
-    label: BioFigure Morandi
-    kind: categorical
-    max_categories: 8
-    cvd_status: diagnostic_required
-    source: biofigure_custom
-    colors: ["#647C8A", "#91A3A8", "#A7B8A2", "#C5B49D", "#B99C98", "#9C8FA6", "#C2A4B3", "#7F8C83"]
-    recommended_for: [large filled areas, restrained annotations]
-  - id: biofigure-macaron-8
-    label: BioFigure Macaron
-    kind: categorical
-    max_categories: 8
-    cvd_status: diagnostic_required
-    source: biofigure_custom
-    colors: ["#72A8C1", "#91C9B5", "#F1C75B", "#E89A72", "#D97C8B", "#A998C8", "#7FB3A5", "#C7A36A"]
-    recommended_for: [filled bars, annotation tracks]
-  - id: biofigure-marine-stress-6
-    label: Marine Stress
-    kind: categorical
-    max_categories: 6
-    cvd_status: diagnostic_required
-    source: biofigure_custom
-    colors: ["#244C66", "#4B8096", "#88B7BE", "#E1C07A", "#D88462", "#9D3B43"]
-    recommended_for: [aquatic stress gradients, ordered treatments]
-  - id: viridis-10
-    label: Viridis
+- id: okabe-ito-8
+  label: Okabe-Ito
+  kind: categorical
+  max_categories: 8
+  cvd_status: source_claimed_safe
+  source: okabe_ito
+  colors:
+  - '#E69F00'
+  - '#56B4E9'
+  - '#009E73'
+  - '#F0E442'
+  - '#0072B2'
+  - '#D55E00'
+  - '#CC79A7'
+  - '#000000'
+  recommended_for:
+  - lines
+  - points
+  - compact categorical comparisons
+- id: tol-bright-7
+  label: Tol Bright
+  kind: categorical
+  max_categories: 7
+  cvd_status: source_claimed_safe
+  source: paul_tol
+  colors:
+  - '#4477AA'
+  - '#EE6677'
+  - '#228833'
+  - '#CCBB44'
+  - '#66CCEE'
+  - '#AA3377'
+  - '#BBBBBB'
+  recommended_for:
+  - lines
+  - points
+  - high-contrast groups
+- id: tol-muted-9
+  label: Tol Muted
+  kind: categorical
+  max_categories: 9
+  cvd_status: source_claimed_safe
+  source: paul_tol
+  colors:
+  - '#CC6677'
+  - '#332288'
+  - '#DDCC77'
+  - '#117733'
+  - '#88CCEE'
+  - '#882255'
+  - '#44AA99'
+  - '#999933'
+  - '#AA4499'
+  recommended_for:
+  - filled marks
+  - multi-group omics
+- id: npg-inspired-10
+  label: NPG-inspired
+  kind: categorical
+  max_categories: 10
+  cvd_status: diagnostic_required
+  source: ggsci
+  colors:
+  - '#E64B35'
+  - '#4DBBD5'
+  - '#00A087'
+  - '#3C5488'
+  - '#F39B7F'
+  - '#8491B4'
+  - '#91D1C2'
+  - '#DC0000'
+  - '#7E6148'
+  - '#B09C85'
+  recommended_for:
+  - general categorical figures
+- id: aaas-inspired-10
+  label: AAAS-inspired
+  kind: categorical
+  max_categories: 10
+  cvd_status: diagnostic_required
+  source: ggsci
+  colors:
+  - '#3B4992'
+  - '#EE0000'
+  - '#008B45'
+  - '#631879'
+  - '#008280'
+  - '#BB0021'
+  - '#5F559B'
+  - '#A20056'
+  - '#808180'
+  - '#1B1919'
+  recommended_for:
+  - high-contrast lines and points
+- id: lancet-inspired-9
+  label: Lancet-inspired
+  kind: categorical
+  max_categories: 9
+  cvd_status: diagnostic_required
+  source: ggsci
+  colors:
+  - '#00468B'
+  - '#ED0000'
+  - '#42B540'
+  - '#0099B4'
+  - '#925E9F'
+  - '#FDAF91'
+  - '#AD002A'
+  - '#ADB6B6'
+  - '#1B1919'
+  recommended_for:
+  - clinical and treatment groups
+- id: nejm-inspired-8
+  label: NEJM-inspired
+  kind: categorical
+  max_categories: 8
+  cvd_status: diagnostic_required
+  source: ggsci
+  colors:
+  - '#BC3C29'
+  - '#0072B5'
+  - '#E18727'
+  - '#20854E'
+  - '#7876B1'
+  - '#6F99AD'
+  - '#FFDC91'
+  - '#EE4C97'
+  recommended_for:
+  - clinical and treatment groups
+- id: jama-inspired-7
+  label: JAMA-inspired
+  kind: categorical
+  max_categories: 7
+  cvd_status: diagnostic_required
+  source: ggsci
+  colors:
+  - '#374E55'
+  - '#DF8F44'
+  - '#00A1D5'
+  - '#B24745'
+  - '#79AF97'
+  - '#6A6599'
+  - '#80796B'
+  recommended_for:
+  - restrained categorical figures
+- id: brewer-dark2-8
+  label: Brewer Dark2
+  kind: categorical
+  max_categories: 8
+  cvd_status: diagnostic_required
+  source: colorbrewer
+  colors:
+  - '#1B9E77'
+  - '#D95F02'
+  - '#7570B3'
+  - '#E7298A'
+  - '#66A61E'
+  - '#E6AB02'
+  - '#A6761D'
+  - '#666666'
+  recommended_for:
+  - points
+  - lines
+  - compact legends
+- id: biofigure-navy-coral-6
+  label: BioFigure Navy-Coral
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_custom
+  colors:
+  - '#24425F'
+  - '#6688A3'
+  - '#A8BBC6'
+  - '#E7B3A3'
+  - '#D57C6A'
+  - '#9E3D3D'
+  recommended_for:
+  - explicit named categorical mapping after actual-figure diagnostics
+  selection_status: explicit_opt_in
+  caution: Similar lightness/hues may merge in small marks or CVD; not an automatic category default.
+- id: biofigure-morandi-8
+  label: BioFigure Morandi
+  kind: categorical
+  max_categories: 8
+  cvd_status: diagnostic_required
+  source: biofigure_custom
+  colors:
+  - '#647C8A'
+  - '#91A3A8'
+  - '#A7B8A2'
+  - '#C5B49D'
+  - '#B99C98'
+  - '#9C8FA6'
+  - '#C2A4B3'
+  - '#7F8C83'
+  recommended_for:
+  - large filled areas
+  - restrained annotations
+  selection_status: explicit_opt_in
+  caution: Similar lightness/hues may merge in small marks or CVD; not an automatic category default.
+- id: biofigure-macaron-8
+  label: BioFigure Macaron
+  kind: categorical
+  max_categories: 8
+  cvd_status: diagnostic_required
+  source: biofigure_custom
+  colors:
+  - '#72A8C1'
+  - '#91C9B5'
+  - '#F1C75B'
+  - '#E89A72'
+  - '#D97C8B'
+  - '#A998C8'
+  - '#7FB3A5'
+  - '#C7A36A'
+  recommended_for:
+  - filled bars
+  - annotation tracks
+- id: biofigure-marine-stress-6
+  label: Marine Stress
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_custom
+  colors:
+  - '#244C66'
+  - '#4B8096'
+  - '#88B7BE'
+  - '#E1C07A'
+  - '#D88462'
+  - '#9D3B43'
+  recommended_for:
+  - explicit named categorical mapping after actual-figure diagnostics
+  selection_status: explicit_opt_in
+  caution: Similar lightness/hues may merge in small marks or CVD; not an automatic category default.
+- id: viridis-10
+  label: Viridis
+  kind: sequential
+  cvd_status: source_claimed_safe
+  source: viridis
+  colors:
+  - '#440154'
+  - '#482878'
+  - '#3E4A89'
+  - '#31688E'
+  - '#26828E'
+  - '#1F9E89'
+  - '#35B779'
+  - '#6DCD59'
+  - '#B4DE2C'
+  - '#FDE725'
+  recommended_for:
+  - continuous abundance
+  - density
+- id: cividis-10
+  label: Cividis
+  kind: sequential
+  cvd_status: source_claimed_safe
+  source: viridis
+  colors:
+  - '#00204D'
+  - '#00336F'
+  - '#39486B'
+  - '#575C6D'
+  - '#707173'
+  - '#8A8779'
+  - '#A69D75'
+  - '#C4B56C'
+  - '#E4CF5B'
+  - '#FFEA46'
+  recommended_for:
+  - continuous values
+  - print-conscious figures
+- id: batlow-10
+  label: Batlow
+  kind: sequential
+  cvd_status: source_claimed_safe
+  source: scientific_colour_maps
+  colors:
+  - '#001959'
+  - '#0F3F60'
+  - '#1B5961'
+  - '#3B6C55'
+  - '#687A3D'
+  - '#9C892A'
+  - '#D29243'
+  - '#F8A17B'
+  - '#FDB6BB'
+  - '#F9CCF9'
+  recommended_for:
+  - continuous omics and spatial values
+- id: brewer-blues-9
+  label: Brewer Blues
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: colorbrewer
+  colors:
+  - '#F7FBFF'
+  - '#DEEBF7'
+  - '#C6DBEF'
+  - '#9ECAE1'
+  - '#6BAED6'
+  - '#4292C6'
+  - '#2171B5'
+  - '#08519C'
+  - '#08306B'
+  recommended_for:
+  - nonnegative continuous values
+- id: brewer-bugn-9
+  label: Brewer BuGn
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: colorbrewer
+  colors:
+  - '#F7FCFD'
+  - '#E5F5F9'
+  - '#CCECE6'
+  - '#99D8C9'
+  - '#66C2A4'
+  - '#41AE76'
+  - '#238B45'
+  - '#006D2C'
+  - '#00441B'
+  recommended_for:
+  - nonnegative continuous values
+- id: vik-11
+  label: Vik
+  kind: diverging
+  center_semantics: declared_zero_or_reference
+  cvd_status: source_claimed_safe
+  source: scientific_colour_maps
+  colors:
+  - '#001260'
+  - '#01397A'
+  - '#116496'
+  - '#5596B7'
+  - '#A6C9D9'
+  - '#EBE5E0'
+  - '#E0B89F'
+  - '#CC875F'
+  - '#B75926'
+  - '#862206'
+  - '#590007'
+  recommended_for:
+  - signed effects
+  - centered z-scores
+- id: brewer-rdbu-11
+  label: Brewer RdBu
+  kind: diverging
+  center_semantics: declared_zero_or_reference
+  cvd_status: diagnostic_required
+  source: colorbrewer
+  colors:
+  - '#053061'
+  - '#2166AC'
+  - '#4393C3'
+  - '#92C5DE'
+  - '#D1E5F0'
+  - '#F7F7F7'
+  - '#FDDBC7'
+  - '#F4A582'
+  - '#D6604D'
+  - '#B2182B'
+  - '#67001F'
+  recommended_for:
+  - signed effects
+  - correlations
+- id: biofigure-navy-white-red-9
+  label: BioFigure Navy-White-Red
+  kind: diverging
+  center_semantics: declared_zero_or_reference
+  cvd_status: diagnostic_required
+  source: biofigure_custom
+  colors:
+  - '#132C47'
+  - '#285777'
+  - '#4D88A0'
+  - '#9CC1C9'
+  - '#F7F7F3'
+  - '#F3B5A9'
+  - '#E47767'
+  - '#B63D42'
+  - '#761E2A'
+  recommended_for:
+  - expression heatmaps
+  - correlations
+- id: scico-lipari
+  label: Lipari
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: scico_frozen
+  colors:
+  - '#021326'
+  - '#183E60'
+  - '#525A79'
+  - '#785F72'
+  - '#A56166'
+  - '#D86D5E'
+  - '#E99972'
+  - '#E6C398'
+  - '#FDF4D9'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/continuous-luts.csv
+    sha256: 440c73fef287dded027f455fec3eff37344fdf0760d1eea1bc67d142505b71a0
+    rows: 256
+  recommended_for:
+  - continuous abundance, density, spatial and omics matrices
+  selection_status: explicit_opt_in
+  caution: Original dark-end map retained; not default for this user bright preference.
+- id: scico-batlow
+  label: Batlow
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: scico_frozen
+  colors:
+  - '#001959'
+  - '#11435F'
+  - '#215F60'
+  - '#4C724C'
+  - '#818131'
+  - '#BE9034'
+  - '#F19D6B'
+  - '#FDB3B3'
+  - '#F9CCF9'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/continuous-luts.csv
+    sha256: 440c73fef287dded027f455fec3eff37344fdf0760d1eea1bc67d142505b71a0
+    rows: 256
+  recommended_for:
+  - continuous abundance, density, spatial and omics matrices
+  selection_status: explicit_opt_in
+  caution: Original dark-end map retained; not default for this user bright preference.
+- id: scico-navia
+  label: Navia
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: scico_frozen
+  colors:
+  - '#021326'
+  - '#063966'
+  - '#1A5F8E'
+  - '#2E798B'
+  - '#408A7F'
+  - '#599F72'
+  - '#86C168'
+  - '#D1E39F'
+  - '#FCF3D8'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/continuous-luts.csv
+    sha256: 440c73fef287dded027f455fec3eff37344fdf0760d1eea1bc67d142505b71a0
+    rows: 256
+  recommended_for:
+  - continuous abundance, density, spatial and omics matrices
+  selection_status: explicit_opt_in
+  caution: Original dark-end map retained; not default for this user bright preference.
+- id: scico-lapaz
+  label: Lapaz
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: scico_frozen
+  colors:
+  - '#190C64'
+  - '#24327E'
+  - '#2C5292'
+  - '#3D719F'
+  - '#5B8CA3'
+  - '#859E9B'
+  - '#B2AC96'
+  - '#EACDB8'
+  - '#FEF2F2'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/continuous-luts.csv
+    sha256: 440c73fef287dded027f455fec3eff37344fdf0760d1eea1bc67d142505b71a0
+    rows: 256
+  recommended_for:
+  - continuous abundance, density, spatial and omics matrices
+  selection_status: explicit_opt_in
+  caution: Original dark-end map retained; not default for this user bright preference.
+- id: scico-vik
+  label: Vik
+  kind: diverging
+  cvd_status: diagnostic_required
+  source: scico_frozen
+  colors:
+  - '#001260'
+  - '#034380'
+  - '#2F7CA5'
+  - '#92BDD1'
+  - '#EBE5E0'
+  - '#DBAB8E'
+  - '#C27142'
+  - '#932E05'
+  - '#590007'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/continuous-luts.csv
+    sha256: 440c73fef287dded027f455fec3eff37344fdf0760d1eea1bc67d142505b71a0
+    rows: 257
+  recommended_for:
+  - signed effects with explicit neutral value and shared limits
+  center_semantics: declared_zero_or_reference
+  selection_status: explicit_opt_in
+  caution: Original dark-end map retained; not default for this user bright preference.
+- id: scico-broc
+  label: Broc
+  kind: diverging
+  cvd_status: diagnostic_required
+  source: scico_frozen
+  colors:
+  - '#2C194C'
+  - '#294A7C'
+  - '#5A81A8'
+  - '#A3BACF'
+  - '#EAEDEB'
+  - '#D3D3A8'
+  - '#9A9A61'
+  - '#5C5C2C'
+  - '#262600'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/continuous-luts.csv
+    sha256: 440c73fef287dded027f455fec3eff37344fdf0760d1eea1bc67d142505b71a0
+    rows: 257
+  recommended_for:
+  - signed effects with explicit neutral value and shared limits
+  center_semantics: declared_zero_or_reference
+  selection_status: explicit_opt_in
+  caution: Original dark-end map retained; not default for this user bright preference.
+- id: scico-roma
+  label: Roma
+  kind: diverging
+  cvd_status: diagnostic_required
+  source: scico_frozen
+  colors:
+  - '#7E1700'
+  - '#9C5717'
+  - '#B58B31'
+  - '#CFC970'
+  - '#C0E9C2'
+  - '#77D1D7'
+  - '#389CC6'
+  - '#2169B0'
+  - '#023198'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/continuous-luts.csv
+    sha256: 440c73fef287dded027f455fec3eff37344fdf0760d1eea1bc67d142505b71a0
+    rows: 257
+  recommended_for:
+  - signed effects with explicit neutral value and shared limits
+  center_semantics: declared_zero_or_reference
+  selection_status: explicit_opt_in
+  caution: Original dark-end map retained; not default for this user bright preference.
+- id: viridis-magma
+  label: Magma
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: viridis
+  colors:
+  - '#000004'
+  - '#1D1147'
+  - '#51127C'
+  - '#832681'
+  - '#B73779'
+  - '#E55064'
+  - '#FB8761'
+  - '#FEC287'
+  - '#FCFDBF'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/continuous-luts.csv
+    sha256: 440c73fef287dded027f455fec3eff37344fdf0760d1eea1bc67d142505b71a0
+    rows: 256
+  recommended_for:
+  - continuous abundance, density, spatial and omics matrices
+  source_version: viridisLite 0.4.3
+  selection_status: explicit_opt_in
+  caution: Original dark-end map retained; not default for this user bright preference.
+- id: viridis-inferno
+  label: Inferno
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: viridis
+  colors:
+  - '#000004'
+  - '#210C4A'
+  - '#57106E'
+  - '#8A226A'
+  - '#BC3754'
+  - '#E35933'
+  - '#F98C0A'
+  - '#F9C932'
+  - '#FCFFA4'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/continuous-luts.csv
+    sha256: 440c73fef287dded027f455fec3eff37344fdf0760d1eea1bc67d142505b71a0
+    rows: 256
+  recommended_for:
+  - continuous abundance, density, spatial and omics matrices
+  source_version: viridisLite 0.4.3
+  selection_status: explicit_opt_in
+  caution: Original dark-end map retained; not default for this user bright preference.
+- id: tableau-10
+  label: Tableau10
+  kind: categorical
+  max_categories: 10
+  cvd_status: diagnostic_required
+  source: d3_tableau
+  colors:
+  - '#4E79A7'
+  - '#F28E2C'
+  - '#E15759'
+  - '#76B7B2'
+  - '#59A14F'
+  - '#EDC949'
+  - '#AF7AA1'
+  - '#FF9DA7'
+  - '#9C755F'
+  - '#BAB0AB'
+  recommended_for:
+  - named groups, bars with outlines, annotated clusters; add shape or labels when CVD pairs merge
+- id: biofigure-light-aqua-blue
+  label: Aqua Blue
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors:
+  - '#F2F8EE'
+  - '#DAEEDA'
+  - '#BCE4CC'
+  - '#98DAC5'
+  - '#71CFC4'
+  - '#46C3C9'
+  - '#19B5CF'
+  - '#4BA1CC'
+  - '#6E8DBE'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/bright-luts.csv
+    sha256: 9a06ad58bd23769dd7a829e4e31bc8905da7fa74dd24e78a3e1d587038850685
+    rows: 256
+  recommended_for:
+  - bright white-background continuous matrices and filled marks
+  source_parameters:
     kind: sequential
-    cvd_status: source_claimed_safe
-    source: viridis
-    colors: ["#440154", "#482878", "#3E4A89", "#31688E", "#26828E", "#1F9E89", "#35B779", "#6DCD59", "#B4DE2C", "#FDE725"]
-    recommended_for: [continuous abundance, density]
-  - id: cividis-10
-    label: Cividis
+    engine: colorspace::sequential_hcl
+    parameters:
+      n: 256
+      power:
+      - 1
+      - 1
+      fixup: false
+      h:
+      - 110
+      - 250
+      c:
+      - 8
+      - 62
+      - 48
+      l:
+      - 97
+      - 58
+    gamut: all source samples inside sRGB without fixup
+    scope: BioFigure custom HCL design for the user bright preference; not a journal official palette
+- id: biofigure-light-lilac
+  label: Lilac
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors:
+  - '#EDF9FB'
+  - '#D7ECF4'
+  - '#C5DEF1'
+  - '#B8CFEE'
+  - '#B3BEEA'
+  - '#B3ACE5'
+  - '#B897DD'
+  - '#BD83CE'
+  - '#B576B2'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/bright-luts.csv
+    sha256: 9a06ad58bd23769dd7a829e4e31bc8905da7fa74dd24e78a3e1d587038850685
+    rows: 256
+  recommended_for:
+  - bright white-background continuous matrices and filled marks
+  source_parameters:
     kind: sequential
-    cvd_status: source_claimed_safe
-    source: viridis
-    colors: ["#00204D", "#00336F", "#39486B", "#575C6D", "#707173", "#8A8779", "#A69D75", "#C4B56C", "#E4CF5B", "#FFEA46"]
-    recommended_for: [continuous values, print-conscious figures]
-  - id: batlow-10
-    label: Batlow
+    engine: colorspace::sequential_hcl
+    parameters:
+      n: 256
+      power:
+      - 1
+      - 1
+      fixup: false
+      h:
+      - 205
+      - 310
+      c:
+      - 7
+      - 60
+      - 50
+      l:
+      - 97
+      - 58
+    gamut: all source samples inside sRGB without fixup
+    scope: BioFigure custom HCL design for the user bright preference; not a journal official palette
+- id: biofigure-light-peach
+  label: Peach
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors:
+  - '#FBF6ED'
+  - '#F5E7D7'
+  - '#F0D8C2'
+  - '#ECC8AE'
+  - '#E9B89D'
+  - '#E6A78F'
+  - '#E39683'
+  - '#D68881'
+  - '#C47D80'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/bright-luts.csv
+    sha256: 9a06ad58bd23769dd7a829e4e31bc8905da7fa74dd24e78a3e1d587038850685
+    rows: 256
+  recommended_for:
+  - bright white-background continuous matrices and filled marks
+  source_parameters:
     kind: sequential
-    cvd_status: source_claimed_safe
-    source: scientific_colour_maps
-    colors: ["#001959", "#0F3F60", "#1B5961", "#3B6C55", "#687A3D", "#9C892A", "#D29243", "#F8A17B", "#FDB6BB", "#F9CCF9"]
-    recommended_for: [continuous omics and spatial values]
-  - id: brewer-blues-9
-    label: Brewer Blues
+    engine: colorspace::sequential_hcl
+    parameters:
+      n: 256
+      power:
+      - 1
+      - 1
+      fixup: false
+      h:
+      - 65
+      - 10
+      c:
+      - 8
+      - 62
+      - 48
+      l:
+      - 97
+      - 60
+    gamut: all source samples inside sRGB without fixup
+    scope: BioFigure custom HCL design for the user bright preference; not a journal official palette
+- id: biofigure-light-pink-purple
+  label: Pink Purple
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors:
+  - '#F9F6F5'
+  - '#F6E5E6'
+  - '#F2D5DA'
+  - '#EEC4D1'
+  - '#E8B4CB'
+  - '#E1A4C8'
+  - '#D794C7'
+  - '#CB85C7'
+  - '#B27FBC'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/bright-luts.csv
+    sha256: 9a06ad58bd23769dd7a829e4e31bc8905da7fa74dd24e78a3e1d587038850685
+    rows: 256
+  recommended_for:
+  - bright white-background continuous matrices and filled marks
+  source_parameters:
     kind: sequential
-    cvd_status: diagnostic_required
-    source: colorbrewer
-    colors: ["#F7FBFF", "#DEEBF7", "#C6DBEF", "#9ECAE1", "#6BAED6", "#4292C6", "#2171B5", "#08519C", "#08306B"]
-    recommended_for: [nonnegative continuous values]
-  - id: brewer-bugn-9
-    label: Brewer BuGn
+    engine: colorspace::sequential_hcl
+    parameters:
+      n: 256
+      power:
+      - 1
+      - 1
+      fixup: false
+      h:
+      - 20
+      - -60
+      c:
+      - 2
+      - 55
+      - 48
+      l:
+      - 97
+      - 60
+    gamut: all source samples inside sRGB without fixup
+    scope: BioFigure custom HCL design for the user bright preference; not a journal official palette
+- id: biofigure-light-mint
+  label: Mint
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors:
+  - '#F9F6ED'
+  - '#E9EBD8'
+  - '#D5E0C4'
+  - '#BDD6B3'
+  - '#A0CDA7'
+  - '#80C4A0'
+  - '#58BA9D'
+  - '#2BAF9E'
+  - '#32A09E'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/bright-luts.csv
+    sha256: 9a06ad58bd23769dd7a829e4e31bc8905da7fa74dd24e78a3e1d587038850685
+    rows: 256
+  recommended_for:
+  - bright white-background continuous matrices and filled marks
+  source_parameters:
     kind: sequential
-    cvd_status: diagnostic_required
-    source: colorbrewer
-    colors: ["#F7FCFD", "#E5F5F9", "#CCECE6", "#99D8C9", "#66C2A4", "#41AE76", "#238B45", "#006D2C", "#00441B"]
-    recommended_for: [nonnegative continuous values]
-  - id: vik-11
-    label: Vik
+    engine: colorspace::sequential_hcl
+    parameters:
+      n: 256
+      power:
+      - 1
+      - 1
+      fixup: false
+      h:
+      - 75
+      - 190
+      c:
+      - 8
+      - 50
+      - 42
+      l:
+      - 97
+      - 60
+    gamut: all source samples inside sRGB without fixup
+    scope: BioFigure custom HCL design for the user bright preference; not a journal official palette
+- id: biofigure-light-apricot
+  label: Apricot
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors:
+  - '#F9F6ED'
+  - '#F2EBDA'
+  - '#EDDFC8'
+  - '#E8D2B7'
+  - '#E5C5A6'
+  - '#E2B898'
+  - '#DFAA8B'
+  - '#DC9C80'
+  - '#D98D78'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/bright-luts.csv
+    sha256: 9a06ad58bd23769dd7a829e4e31bc8905da7fa74dd24e78a3e1d587038850685
+    rows: 256
+  recommended_for:
+  - bright white-background continuous matrices and filled marks
+  source_parameters:
+    kind: sequential
+    engine: colorspace::sequential_hcl
+    parameters:
+      n: 256
+      power:
+      - 1
+      - 1
+      fixup: false
+      h:
+      - 75
+      - 25
+      c:
+      - 8
+      - 60
+      - 60
+      l:
+      - 97
+      - 66
+    gamut: all source samples inside sRGB without fixup
+    scope: BioFigure custom HCL design for the user bright preference; not a journal official palette
+- id: biofigure-light-blue-coral
+  label: Blue Coral
+  kind: diverging
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors:
+  - '#7797CB'
+  - '#99AFD6'
+  - '#B9C7E2'
+  - '#D9E0EE'
+  - '#F9F9F9'
+  - '#F0DBDA'
+  - '#E4BDBC'
+  - '#D8A09D'
+  - '#CA837F'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/bright-luts.csv
+    sha256: 9a06ad58bd23769dd7a829e4e31bc8905da7fa74dd24e78a3e1d587038850685
+    rows: 257
+  recommended_for:
+  - bright white-background continuous matrices and filled marks
+  source_parameters:
     kind: diverging
-    center_semantics: declared_zero_or_reference
-    cvd_status: source_claimed_safe
-    source: scientific_colour_maps
-    colors: ["#001260", "#01397A", "#116496", "#5596B7", "#A6C9D9", "#EBE5E0", "#E0B89F", "#CC875F", "#B75926", "#862206", "#590007"]
-    recommended_for: [signed effects, centered z-scores]
-  - id: brewer-rdbu-11
-    label: Brewer RdBu
+    engine: colorspace::diverging_hcl
+    parameters:
+      n: 257
+      power: 1
+      fixup: false
+      h:
+      - 250
+      - 15
+      c: 50
+      l:
+      - 62
+      - 98
+    gamut: all source samples inside sRGB without fixup
+    scope: BioFigure custom HCL design for the user bright preference; not a journal official palette
+  center_semantics: declared_zero_or_reference
+- id: biofigure-light-teal-rose
+  label: Teal Rose
+  kind: diverging
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors:
+  - '#31A69F'
+  - '#74BAB5'
+  - '#A4CFCB'
+  - '#CFE4E2'
+  - '#F9F9F9'
+  - '#EBDBE7'
+  - '#DDBDD5'
+  - '#CFA0C3'
+  - '#C082B2'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/bright-luts.csv
+    sha256: 9a06ad58bd23769dd7a829e4e31bc8905da7fa74dd24e78a3e1d587038850685
+    rows: 257
+  recommended_for:
+  - bright white-background continuous matrices and filled marks
+  source_parameters:
     kind: diverging
-    center_semantics: declared_zero_or_reference
-    cvd_status: diagnostic_required
-    source: colorbrewer
-    colors: ["#053061", "#2166AC", "#4393C3", "#92C5DE", "#D1E5F0", "#F7F7F7", "#FDDBC7", "#F4A582", "#D6604D", "#B2182B", "#67001F"]
-    recommended_for: [signed effects, correlations]
-  - id: biofigure-navy-white-red-9
-    label: BioFigure Navy-White-Red
+    engine: colorspace::diverging_hcl
+    parameters:
+      n: 257
+      power: 1
+      fixup: false
+      h:
+      - 185
+      - 320
+      c: 44
+      l:
+      - 62
+      - 98
+    gamut: all source samples inside sRGB without fixup
+    scope: BioFigure custom HCL design for the user bright preference; not a journal official palette
+  center_semantics: declared_zero_or_reference
+- id: biofigure-light-gold-violet
+  label: Gold Violet
+  kind: diverging
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors:
+  - '#AD9351'
+  - '#C1AC7F'
+  - '#D4C5A9'
+  - '#E7DFD1'
+  - '#F9F9F9'
+  - '#E4DDED'
+  - '#D0C0E1'
+  - '#BCA4D5'
+  - '#A988C9'
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/bright-luts.csv
+    sha256: 9a06ad58bd23769dd7a829e4e31bc8905da7fa74dd24e78a3e1d587038850685
+    rows: 257
+  recommended_for:
+  - bright white-background continuous matrices and filled marks
+  source_parameters:
     kind: diverging
-    center_semantics: declared_zero_or_reference
-    cvd_status: diagnostic_required
-    source: biofigure_custom
-    colors: ["#132C47", "#285777", "#4D88A0", "#9CC1C9", "#F7F7F3", "#F3B5A9", "#E47767", "#B63D42", "#761E2A"]
-    recommended_for: [expression heatmaps, correlations]
-
+    engine: colorspace::diverging_hcl
+    parameters:
+      n: 257
+      power: 1
+      fixup: false
+      h:
+      - 65
+      - 285
+      c: 50
+      l:
+      - 62
+      - 98
+    gamut: all source samples inside sRGB without fixup
+    scope: BioFigure custom HCL design for the user bright preference; not a journal official palette
+  center_semantics: declared_zero_or_reference
+- id: biofigure-aqua-blue
+  label: BioFigure Aqua–Blue
+  kind: sequential
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors: ['#E6EDE1', '#CFE1CE', '#B3D6C1', '#93CBB9', '#73C0B6', '#52B2B7', '#39A3BA', '#4092BA', '#5F7DAD']
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/contrast-luts.csv
+    sha256: 5a293b171ec4c72a38d67e7ccaffbf0e29deeb0635d39e8503572024d12c736c
+    rows: 256
+  recommended_for: [white-background sequential scales and filled marks]
+  source_parameters:
+    kind: sequential
+    engine: colorspace::sequential_hcl
+    parameters: {n: 256, h: [110, 250], c: [9, 54, 46], l: [93, 52], power: [1, 1], fixup: false}
+    gamut: all source samples within sRGB without fixup
+- id: biofigure-blue-coral
+  label: BioFigure Blue–Coral
+  kind: diverging
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors: ['#6182B6', '#899FC6', '#AEBCD7', '#D4DAE8', '#F9F9F9', '#EAD5D5', '#D9B2B1', '#C7908D', '#B46E6A']
+  colors_role: preview_only_use_full_lookup_table
+  lookup_table:
+    path: palettes/contrast-luts.csv
+    sha256: 5a293b171ec4c72a38d67e7ccaffbf0e29deeb0635d39e8503572024d12c736c
+    rows: 257
+  recommended_for: [signed values with a declared center]
+  source_parameters:
+    kind: diverging
+    engine: colorspace::diverging_hcl
+    parameters: {n: 257, h: [250, 15], c: 50, l: [54, 98], power: 1, fixup: false}
+    gamut: all source samples within sRGB without fixup
+  center_semantics: declared_zero_or_reference
+- id: biofigure-contrast-8
+  label: BioFigure Contrast
+  kind: categorical
+  max_categories: 8
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors: ['#599EC2', '#CA8386', '#11A7A2', '#9E8DC9', '#B5905B', '#C480B4', '#52A676', '#8C9D53']
+  recommended_for: [named groups on white with labels or shape cues]
+  source_parameters:
+    kind: categorical
+    engine: colorspace::qualitative_hcl
+    parameters: {n: 8, h: [10, 320], c: 48, l: 62, fixup: false}
+    order: [6, 1, 5, 7, 2, 8, 4, 3]
+    scope: balanced lightness with white-background contrast; use non-color cues where needed
+- id: biofigure-bright-8
+  label: BioFigure Bright
+  kind: categorical
+  max_categories: 8
+  cvd_status: diagnostic_required
+  source: colorspace_custom
+  colors: &id001
+  - '#68AED4'
+  - '#DC9295'
+  - '#2DB8B3'
+  - '#AE9CDC'
+  - '#C69F6A'
+  - '#D68FC6'
+  - '#60B785'
+  - '#9CAD62'
+  recommended_for:
+  - named groups with labels or shape cues, outlined bars, light annotation tracks
+  source_parameters:
+    kind: categorical
+    colors: *id001
+    engine: colorspace::qualitative_hcl
+    parameters:
+      n: 8
+      h:
+      - 10
+      - 320
+      c: 50
+      l: 68
+      fixup: false
+    order:
+    - 6
+    - 1
+    - 5
+    - 7
+    - 2
+    - 8
+    - 4
+    - 3
+    scope: balanced lightness, not CVD certified; labels or non-color cues still required
+- id: cpnet-4712-5
+  label: 'ColorPalettes.net #4712 · 天空蓝紫'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#91CCF1'
+  - '#6CA2EE'
+  - '#9A85E1'
+  - '#AFA4DE'
+  - '#FDF9DB'
+  selection_status: explicit_opt_in
+  source_palette_number: '4712'
+  source_url: https://colorpalettes.net/color-palette-4712/
+  source_hex_literal:
+  - '#91CCF1'
+  - '#6CA2EE'
+  - '#9A85E1'
+  - '#AFA4DE'
+  - '#FDF9DB'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-4717-5
+  label: 'ColorPalettes.net #4717 · 春绿粉紫'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#D6B3C9'
+  - '#838091'
+  - '#9BC69F'
+  - '#A8C33B'
+  - '#F8FC6C'
+  selection_status: explicit_opt_in
+  source_palette_number: '4717'
+  source_url: https://colorpalettes.net/color-palette-4717/
+  source_hex_literal:
+  - '#D6B3C9'
+  - '#838091'
+  - '#9BC69F'
+  - '#A8C33B'
+  - '#F8FC6C'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-4393-5
+  label: 'ColorPalettes.net #4393 · 柔粉奶杏'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#A9809B'
+  - '#D4A7D2'
+  - '#EED2FB'
+  - '#F8E2C2'
+  - '#FCD3CD'
+  selection_status: explicit_opt_in
+  source_palette_number: '4393'
+  source_url: https://colorpalettes.net/color-palette-4393/
+  source_hex_literal:
+  - '#A9809B'
+  - '#D4A7D2'
+  - '#EED2FB'
+  - '#F8E2C2'
+  - '#FCD3CD'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-1869-5
+  label: 'ColorPalettes.net #1869 · 明橙薄荷'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#FE8901'
+  - '#FEDC5F'
+  - '#BBB0C4'
+  - '#C9E5D8'
+  - '#9CC582'
+  selection_status: explicit_opt_in
+  source_palette_number: '1869'
+  source_url: https://colorpalettes.net/color-palette-1869/
+  source_hex_literal:
+  - '#fe8901'
+  - '#fedc5f'
+  - '#bbb0c4'
+  - '#c9e5d8'
+  - '#9cc582'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-2846-5
+  label: 'ColorPalettes.net #2846 · 薄荷珊瑚'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#87BE9B'
+  - '#C2DAC9'
+  - '#FEDFCE'
+  - '#E18167'
+  - '#EB514C'
+  selection_status: explicit_opt_in
+  source_palette_number: '2846'
+  source_url: https://colorpalettes.net/color-palette-2846/
+  source_hex_literal:
+  - '#87be9b'
+  - '#c2dac9'
+  - '#fedfce'
+  - '#e18167'
+  - '#eb514c'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-2702-5
+  label: 'ColorPalettes.net #2702 · 樱粉雾蓝'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#CC70A3'
+  - '#D7A9BD'
+  - '#F0E5E7'
+  - '#CDD2E6'
+  - '#8DABD3'
+  selection_status: explicit_opt_in
+  source_palette_number: '2702'
+  source_url: https://colorpalettes.net/color-palette-2702/
+  source_hex_literal:
+  - '#cc70a3'
+  - '#d7a9bd'
+  - '#f0e5e7'
+  - '#cdd2e6'
+  - '#8dabd3'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-41-5
+  label: 'ColorPalettes.net #41 · 柠檬蜜桃青'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#F7E293'
+  - '#FDB078'
+  - '#F36273'
+  - '#F0F0F0'
+  - '#2A9C9D'
+  selection_status: explicit_opt_in
+  source_palette_number: '41'
+  source_url: https://colorpalettes.net/color-palette-41/
+  source_hex_literal:
+  - '#f7e293'
+  - '#fdb078'
+  - '#f36273'
+  - '#f0f0f0'
+  - '#2a9c9d'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-374-5
+  label: 'ColorPalettes.net #374 · 莓粉雾蓝'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#C3547F'
+  - '#E087B5'
+  - '#97A7C8'
+  - '#B7ADB6'
+  - '#EDEFFC'
+  selection_status: explicit_opt_in
+  source_palette_number: '374'
+  source_url: https://colorpalettes.net/color-palette-374/
+  source_hex_literal:
+  - '#c3547f'
+  - '#e087b5'
+  - '#97a7c8'
+  - '#b7adb6'
+  - '#edeffc'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-395-5
+  label: 'ColorPalettes.net #395 · 玫瑰黄绿'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#D26374'
+  - '#B3B017'
+  - '#D3B47E'
+  - '#FFEFCD'
+  - '#CED7DC'
+  selection_status: explicit_opt_in
+  source_palette_number: '395'
+  source_url: https://colorpalettes.net/color-palette-395/
+  source_hex_literal:
+  - '#d26374'
+  - '#b3b017'
+  - '#d3b47e'
+  - '#ffefcd'
+  - '#ced7dc'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-648-5
+  label: 'ColorPalettes.net #648 · 水蓝沙杏'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#65B3C0'
+  - '#B18B98'
+  - '#E7E5E8'
+  - '#DBB89C'
+  - '#A17A5D'
+  selection_status: explicit_opt_in
+  source_palette_number: '648'
+  source_url: https://colorpalettes.net/color-palette-648/
+  source_hex_literal:
+  - '#65b3c0'
+  - '#b18b98'
+  - '#e7e5e8'
+  - '#dbb89c'
+  - '#a17a5d'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-858-5
+  label: 'ColorPalettes.net #858 · 晴蓝奶橘'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#4F91C3'
+  - '#32A7F7'
+  - '#C7DAE1'
+  - '#CBB1B0'
+  - '#FCCB90'
+  selection_status: explicit_opt_in
+  source_palette_number: '858'
+  source_url: https://colorpalettes.net/color-palette-858/
+  source_hex_literal:
+  - '#4f91c3'
+  - '#32a7f7'
+  - '#c7dae1'
+  - '#cbb1b0'
+  - '#fccb90'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-964-5
+  label: 'ColorPalettes.net #964 · 浅青嫩绿'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#46AFA8'
+  - '#84A151'
+  - '#E4F5B1'
+  - '#CACF95'
+  - '#848170'
+  selection_status: explicit_opt_in
+  source_palette_number: '964'
+  source_url: https://colorpalettes.net/color-palette-964/
+  source_hex_literal:
+  - '#46afa8'
+  - '#84a151'
+  - '#e4f5b1'
+  - '#cacf95'
+  - '#848170'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-984-5
+  label: 'ColorPalettes.net #984 · 青柠珊瑚'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#8E9931'
+  - '#D25E47'
+  - '#CD8A6D'
+  - '#FBC3E0'
+  - '#99D7AE'
+  selection_status: explicit_opt_in
+  source_palette_number: '984'
+  source_url: https://colorpalettes.net/color-palette-984/
+  source_hex_literal:
+  - '#8e9931'
+  - '#d25e47'
+  - '#cd8a6d'
+  - '#fbc3e0'
+  - '#99d7ae'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-1184-5
+  label: 'ColorPalettes.net #1184 · 樱粉冰蓝'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#CCDFEF'
+  - '#F687BB'
+  - '#EEC8D7'
+  - '#C8BBB2'
+  - '#8A7D77'
+  selection_status: explicit_opt_in
+  source_palette_number: '1184'
+  source_url: https://colorpalettes.net/color-palette-1184/
+  source_hex_literal:
+  - '#ccdfef'
+  - '#f687bb'
+  - '#eec8d7'
+  - '#c8bbb2'
+  - '#8a7d77'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-1561-5
+  label: 'ColorPalettes.net #1561 · 春绿兰紫'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#6B874C'
+  - '#BAE1AA'
+  - '#EDCAF9'
+  - '#BA59BC'
+  - '#B8D6F4'
+  selection_status: explicit_opt_in
+  source_palette_number: '1561'
+  source_url: https://colorpalettes.net/color-palette-1561/
+  source_hex_literal:
+  - '#6b874c'
+  - '#bae1aa'
+  - '#edcaf9'
+  - '#ba59bc'
+  - '#b8d6f4'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-1581-5
+  label: 'ColorPalettes.net #1581 · 晴蓝兰粉'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#8FC3E9'
+  - '#9995B1'
+  - '#D0B4CF'
+  - '#E69CC9'
+  - '#7F8A40'
+  selection_status: explicit_opt_in
+  source_palette_number: '1581'
+  source_url: https://colorpalettes.net/color-palette-1581/
+  source_hex_literal:
+  - '#8fc3e9'
+  - '#9995b1'
+  - '#d0b4cf'
+  - '#e69cc9'
+  - '#7f8a40'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-1624-5
+  label: 'ColorPalettes.net #1624 · 鼠尾草淡紫'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#68854D'
+  - '#C9C9EA'
+  - '#E8ECDF'
+  - '#DDD2D3'
+  - '#CEACC4'
+  selection_status: explicit_opt_in
+  source_palette_number: '1624'
+  source_url: https://colorpalettes.net/color-palette-1624/
+  source_hex_literal:
+  - '#68854d'
+  - '#c9c9ea'
+  - '#e8ecdf'
+  - '#ddd2d3'
+  - '#ceacc4'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-1666-5
+  label: 'ColorPalettes.net #1666 · 薰衣草浅绿'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#A677B5'
+  - '#C3B1C7'
+  - '#CCCBC7'
+  - '#D8DFD0'
+  - '#ACB391'
+  selection_status: explicit_opt_in
+  source_palette_number: '1666'
+  source_url: https://colorpalettes.net/color-palette-1666/
+  source_hex_literal:
+  - '#a677b5'
+  - '#c3b1c7'
+  - '#cccbc7'
+  - '#d8dfd0'
+  - '#acb391'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-1774-5
+  label: 'ColorPalettes.net #1774 · 杏黄樱粉'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#FFC06B'
+  - '#FEE68E'
+  - '#F1CED8'
+  - '#F9F8FD'
+  - '#9BC4DA'
+  selection_status: explicit_opt_in
+  source_palette_number: '1774'
+  source_url: https://colorpalettes.net/color-palette-1774/
+  source_hex_literal:
+  - '#ffc06b'
+  - '#fee68e'
+  - '#f1ced8'
+  - '#f9f8fd'
+  - '#9bc4da'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-1871-5
+  label: 'ColorPalettes.net #1871 · 豆绿烟粉'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#8B8785'
+  - '#9CB38F'
+  - '#D5DFC4'
+  - '#F6E7E4'
+  - '#B39DA4'
+  selection_status: explicit_opt_in
+  source_palette_number: '1871'
+  source_url: https://colorpalettes.net/color-palette-1871/
+  source_hex_literal:
+  - '#8b8785'
+  - '#9cb38f'
+  - '#d5dfc4'
+  - '#f6e7e4'
+  - '#b39da4'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-2090-5
+  label: 'ColorPalettes.net #2090 · 冰青浅樱'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#B7DDE3'
+  - '#7E989C'
+  - '#E3C8D6'
+  - '#F6EDEE'
+  - '#FFF9FB'
+  selection_status: explicit_opt_in
+  source_palette_number: '2090'
+  source_url: https://colorpalettes.net/color-palette-2090/
+  source_hex_literal:
+  - '#b7dde3'
+  - '#7e989c'
+  - '#e3c8d6'
+  - '#f6edee'
+  - '#fff9fb'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-2531-5
+  label: 'ColorPalettes.net #2531 · 珊瑚玫粉'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#E84655'
+  - '#E66777'
+  - '#F1B6C5'
+  - '#E9DCE7'
+  - '#FAEBCB'
+  selection_status: explicit_opt_in
+  source_palette_number: '2531'
+  source_url: https://colorpalettes.net/color-palette-2531/
+  source_hex_literal:
+  - '#e84655'
+  - '#e66777'
+  - '#f1b6c5'
+  - '#e9dce7'
+  - '#faebcb'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-2696-5
+  label: 'ColorPalettes.net #2696 · 浅紫青柠'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#8B869C'
+  - '#E7D3E0'
+  - '#DBE2E9'
+  - '#8D7959'
+  - '#91AB21'
+  selection_status: explicit_opt_in
+  source_palette_number: '2696'
+  source_url: https://colorpalettes.net/color-palette-2696/
+  source_hex_literal:
+  - '#8b869c'
+  - '#e7d3e0'
+  - '#dbe2e9'
+  - '#8d7959'
+  - '#91ab21'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: cpnet-4170-5
+  label: 'ColorPalettes.net #4170 · 水蓝暖砂'
+  kind: categorical
+  max_categories: 5
+  cvd_status: diagnostic_required
+  source: colorpalettes_net
+  colors:
+  - '#5297AC'
+  - '#A6C6C1'
+  - '#E6E0CF'
+  - '#DEBFB5'
+  - '#BAA6A5'
+  selection_status: explicit_opt_in
+  source_palette_number: '4170'
+  source_url: https://colorpalettes.net/color-palette-4170/
+  source_hex_literal:
+  - '#5297ac'
+  - '#a6c6c1'
+  - '#e6e0cf'
+  - '#debfb5'
+  - '#baa6a5'
+  creator: IN COLOR BALANCE / Alex Romanuke
+  retrieved_on: '2026-10-25'
+  license: CC-BY-NC-ND-4.0
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  preserve_source_order: true
+  recommended_for:
+  - up to5 named categories, outlined large filled marks, annotation tracks after contrast review
+  caution: Original harmonious5-colour set; not a perceptually uniform continuous gradient or CVD certification.
+    Very pale colours need outline or labels.
+  usage_scope: local noncommercial reference; third-party licensed content, not BioFigure MIT; no source photos
+    included
+- id: bf-b01
+  label: 海盐薄荷
+  style_code: B01
+  collection: 清透柔和
+  keywords:
+  - 清透
+  - 薄荷
+  - 海水
+  use: 浅底大色块
+  brief: 想要海水蓝搭薄荷绿
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#4796B6'
+  - '#8FD6BB'
+  - '#EC9E7E'
+  - '#ACA8EB'
+  - '#F1D279'
+  - '#507075'
+  recommended_for:
+  - 浅底大色块
+- id: bf-b02
+  label: 樱花奶霜
+  style_code: B02
+  collection: 清透柔和
+  keywords:
+  - 奶油
+  - 浅粉
+  - 马卡龙
+  use: 柔和彩色分组
+  brief: 奶油粉，像春天的樱花
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#EA95AE'
+  - '#A2C4E1'
+  - '#E9C47D'
+  - '#C6EBCD'
+  - '#B780BE'
+  - '#C37F5E'
+  recommended_for:
+  - 柔和彩色分组
+- id: bf-b03
+  label: 雾蓝鼠尾
+  style_code: B03
+  collection: 清透柔和
+  keywords:
+  - 雾蓝
+  - 低饱和
+  - 莫兰迪
+  use: 论文多组对照
+  brief: 灰蓝配鼠尾草绿，低饱和
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#456B8D'
+  - '#D0898C'
+  - '#8AB9B3'
+  - '#C4B766'
+  - '#927D8B'
+  - '#6F5B52'
+  recommended_for:
+  - 论文多组对照
+- id: bf-b04
+  label: 柠檬苏打
+  style_code: B04
+  collection: 清透柔和
+  keywords:
+  - 明快
+  - 果汁
+  - 黄绿
+  use: 明亮的展示图
+  brief: 柠檬黄加青柠绿，活泼点
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#A8CE36'
+  - '#28B9AA'
+  - '#FFE983'
+  - '#F67D72'
+  - '#558BDB'
+  - '#A65FA9'
+  recommended_for:
+  - 明亮的展示图
+- id: bf-b05
+  label: 紫藤花园
+  style_code: B05
+  collection: 清透柔和
+  keywords:
+  - 淡紫
+  - 花园
+  - 薰衣草
+  use: 浅色注释带
+  brief: 薰衣草紫配一点杏色
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#9274C8'
+  - '#F6B980'
+  - '#83B9DE'
+  - '#DC88AD'
+  - '#A5DDBB'
+  - '#62527A'
+  recommended_for:
+  - 浅色注释带
+- id: bf-b06
+  label: 深海珊瑚
+  style_code: B06
+  collection: 山海自然
+  keywords:
+  - 深蓝
+  - 珊瑚橙
+  - 海洋
+  use: 海洋群落对比
+  brief: 深海蓝搭珊瑚橙
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#184772'
+  - '#F17C58'
+  - '#2EA09C'
+  - '#F4C578'
+  - '#91C4DE'
+  - '#906598'
+  recommended_for:
+  - 海洋群落对比
+- id: bf-b07
+  label: 松林苔原
+  style_code: B07
+  collection: 山海自然
+  keywords:
+  - 森林
+  - 苔藓
+  - 松绿
+  use: 生态群落比较
+  brief: 像松林和苔藓那样自然
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#185B46'
+  - '#A9BA59'
+  - '#B47146'
+  - '#67AAA0'
+  - '#E6CE93'
+  - '#4E5374'
+  recommended_for:
+  - 生态群落比较
+- id: bf-b08
+  label: 青瓷竹影
+  style_code: B08
+  collection: 山海自然
+  keywords:
+  - 国风
+  - 青瓷
+  - 竹青
+  use: 清雅的分类注释
+  brief: 中式青瓷，带一点竹青
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#297D7B'
+  - '#D7C396'
+  - '#78A485'
+  - '#A9DFE2'
+  - '#48597D'
+  - '#A46F5D'
+  recommended_for:
+  - 清雅的分类注释
+- id: bf-b09
+  label: 麦田丰收
+  style_code: B09
+  collection: 山海自然
+  keywords:
+  - 金黄
+  - 麦穗
+  - 秋天
+  use: 暖色组间比较
+  brief: 像秋天的麦田，金灿灿的
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#D2A226'
+  - '#865235'
+  - '#BFD172'
+  - '#CE6734'
+  - '#547C64'
+  - '#FFD9B4'
+  recommended_for:
+  - 暖色组间比较
+- id: bf-b10
+  label: 沙丘落日
+  style_code: B10
+  collection: 山海自然
+  keywords:
+  - 日落
+  - 沙漠
+  - 暖橘
+  use: 暖色大面积堆叠
+  brief: 沙漠日落，暖橘和霞紫
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#DD6641'
+  - '#EDAC5A'
+  - '#9C5B77'
+  - '#EED6A4'
+  - '#64466C'
+  - '#D0898B'
+  recommended_for:
+  - 暖色大面积堆叠
+- id: bf-b11
+  label: 复古胶片
+  style_code: B11
+  collection: 醇厚复古
+  keywords:
+  - 胶片
+  - 怀旧
+  - 褪色
+  use: 复古多组比较
+  brief: 老胶片一样，颜色褪一点
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#477F80'
+  - '#D79052'
+  - '#B04E4B'
+  - '#D4C896'
+  - '#5B5A81'
+  - '#92B6A9'
+  recommended_for:
+  - 复古多组比较
+- id: bf-b12
+  label: 砖红陶土
+  style_code: B12
+  collection: 醇厚复古
+  keywords:
+  - 赤陶
+  - 大地
+  - 红棕
+  use: 土壤与环境分组
+  brief: 红棕色陶土配沙色
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#AE4A2E'
+  - '#DFB692'
+  - '#5F3625'
+  - '#D78A4B'
+  - '#988E7C'
+  - '#5E7872'
+  recommended_for:
+  - 土壤与环境分组
+- id: bf-b13
+  label: 勃艮第红
+  style_code: B13
+  collection: 醇厚复古
+  keywords:
+  - 酒红
+  - 复古
+  - 丝绒
+  use: 强调核心类别
+  brief: 勃艮第酒红，沉稳一点
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#801E42'
+  - '#E4AE58'
+  - '#605379'
+  - '#D27998'
+  - '#397164'
+  - '#C4B1A4'
+  recommended_for:
+  - 强调核心类别
+- id: bf-b14
+  label: 咖啡燕麦
+  style_code: B14
+  collection: 醇厚复古
+  keywords:
+  - 奶茶
+  - 燕麦
+  - 摩卡
+  use: 暖中性分组
+  brief: 奶茶色，深咖配燕麦
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#614136'
+  - '#D9B897'
+  - '#966D45'
+  - '#E9E7C7'
+  - '#998B90'
+  - '#B69D67'
+  recommended_for:
+  - 暖中性分组
+- id: bf-b15
+  label: 油画宝石
+  style_code: B15
+  collection: 醇厚复古
+  keywords:
+  - 油画
+  - 宝石
+  - 浓郁
+  use: 浓色分类色块
+  brief: 宝石绿和浓郁的油画色
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#005F41'
+  - '#C79529'
+  - '#462D88'
+  - '#B32650'
+  - '#2C73AC'
+  - '#DA5C4B'
+  recommended_for:
+  - 浓色分类色块
+- id: bf-b16
+  label: 靛蓝琥珀
+  style_code: B16
+  collection: 鲜明对比
+  keywords:
+  - 蓝橙
+  - 强对比
+  - 醒目
+  use: 投影与分组对照
+  brief: 蓝橙反差拉开，投影要醒目
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#2342A4'
+  - '#FF9227'
+  - '#038E77'
+  - '#AE4990'
+  - '#82C8EB'
+  - '#684C31'
+  recommended_for:
+  - 投影与分组对照
+- id: bf-b17
+  label: 极光霓虹
+  style_code: B17
+  collection: 鲜明对比
+  keywords:
+  - 暗底
+  - 荧光
+  - 霓虹
+  use: 深色背景展示
+  brief: 黑底的极光霓虹效果
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#3CF5D0'
+  - '#FE61B2'
+  - '#858BF9'
+  - '#F6EB64'
+  - '#49C0FF'
+  - '#FD9856'
+  recommended_for:
+  - 深色背景展示
+- id: bf-b18
+  label: 水墨朱砂
+  style_code: B18
+  collection: 鲜明对比
+  keywords:
+  - 水墨
+  - 灰底色
+  - 朱砂
+  use: 首类单独强调
+  brief: 灰阶里只留一抹朱砂红
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#D43C2F'
+  - '#343B41'
+  - '#AAB1B5'
+  - '#666D71'
+  - '#DCE0DF'
+  - '#878D8F'
+  recommended_for:
+  - 首类单独强调
+- id: bf-b19
+  label: 晨昏灰阶
+  style_code: B19
+  collection: 鲜明对比
+  keywords:
+  - 黑白
+  - 灰阶
+  - 打印
+  use: 单色打印预览
+  brief: 要黑白打印，全用灰阶
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#252525'
+  - '#B5B5B5'
+  - '#636363'
+  - '#E4E4E4'
+  - '#8D8D8D'
+  - '#444444'
+  recommended_for:
+  - 单色打印预览
+- id: bf-b20
+  label: 蓝金紫绿
+  style_code: B20
+  collection: 鲜明对比
+  keywords:
+  - 色觉
+  - 色弱
+  - 区分
+  use: 色觉模拟对照
+  brief: 先考虑色弱，几组要分得开
+  kind: categorical
+  max_categories: 6
+  cvd_status: diagnostic_required
+  source: biofigure_studio
+  colors:
+  - '#194170'
+  - '#E9B42A'
+  - '#8F5CAE'
+  - '#008B77'
+  - '#D4632D'
+  - '#7AC6E4'
+  recommended_for:
+  - 色觉模拟对照
+default_palettes:
+  categorical: biofigure-contrast-8
+  sequential: biofigure-aqua-blue
+  diverging: biofigure-blue-coral
+user_style_preference:
+  recorded_on: '2026-12-04'
+  source: direct user instruction
+  data_colours: moderately deeper data colours on white, with a neutral diverging center
+  scope: new figures using default colours; explicitly selected and project-locked palettes take precedence

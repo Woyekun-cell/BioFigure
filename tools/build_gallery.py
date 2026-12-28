@@ -97,6 +97,12 @@ def replace_showcase(text, section, english=False, featured_fallback=''):
             next_section = text.find('\n## ', start)
             end = next_section + 1 if next_section != -1 else len(text)
             return text[:start] + section + text[end:]
+    # Current READMEs have a hand-picked showcase followed by the website.
+    # Preserve both, including the new installation instructions.
+    handbook = '## Handbook and releases' if english else '## 手册与版本'
+    if areas not in text and handbook in text:
+        location = text.index(handbook)
+        return text[:location] + section + text[location:]
     location = text.index(areas)
     fallback = '' if any(heading + '\n' in text for heading in featured) else featured_fallback
     return text[:location] + fallback + section + text[location:]

@@ -9,14 +9,14 @@ import io
 import json
 import math
 from pathlib import Path
-from statistics import median
 
 
-def _read_table(path: Path, *, strict=False, allow_empty=False):
+def _read_table(path: Path, *, strict=False, allow_empty=False, delimiter=None):
     raw = path.read_bytes()
-    delimiter = '\t' if path.suffix.lower() in {'.tsv', '.tab'} else ','
-    if path.suffix.lower() not in {'.csv', '.tsv', '.tab'}:
-        raise ValueError('supported input: CSV/TSV only; convert with provenance')
+    if delimiter is None:
+        if path.suffix.lower() not in {'.csv', '.tsv', '.tab'}:
+            raise ValueError('supported input: CSV/TSV only; convert with provenance')
+        delimiter = '\t' if path.suffix.lower() in {'.tsv', '.tab'} else ','
     records = list(csv.reader(io.StringIO(raw.decode('utf-8-sig')), delimiter=delimiter, strict=strict))
     if not records or not records[0]:
         raise ValueError('missing header')
@@ -33,10 +33,25 @@ def _read_table(path: Path, *, strict=False, allow_empty=False):
     return source, names, rows
 
 
-def profile(path: Path, groups=(), unit=None, missing_tokens=()) -> dict:
+def numeric_summary(numbers):
+    if not numbers:
+        return None
+    ordered = sorted(numbers)
+    def percentile(p):
+        position = (len(ordered) - 1) * p
+        lower = int(position)
+        weight = position - lower
+        return ordered[lower] * (1 - weight) + ordered[math.ceil(position)] * weight
+    zeros = numbers.count(0)
+    return {'min': ordered[0], 'q25': percentile(.25), 'median': percentile(.5),
+            'q75': percentile(.75), 'max': ordered[-1], 'zeros': zeros,
+            'zero_fraction': zeros / len(numbers), 'negative_rows': sum(x < 0 for x in numbers)}
+
+
+def profile(path: Path, groups=(), unit=None, missing_tokens=(), *, value=None, sampling=None, time=None, color_by=None) -> dict:
     source, names, rows = _read_table(path)
-    groups = list(dict.fromkeys(groups))
-    for name in groups + ([unit] if unit else []):
+    groups = list(dict.fromkeys([*groups, *([time] if time else [])]))
+    for name in groups + [n for n in (unit, value, color_by) if n is not None]:
         if name not in names:
             raise ValueError(f'unknown column: {name}')
     missing = {'', *missing_tokens}
@@ -46,9 +61,9 @@ def profile(path: Path, groups=(), unit=None, missing_tokens=()) -> dict:
     for index, name in enumerate(names):
         values = [row[index] for row in rows if not absent(row[index])]
         numbers, nonfinite, nonnumeric = [], 0, 0
-        for value in values:
+        for raw_value in values:
             try:
-                number = float(value)
+                number = float(raw_value)
             except ValueError:
                 nonnumeric += 1
                 continue
@@ -64,12 +79,13 @@ def profile(path: Path, groups=(), unit=None, missing_tokens=()) -> dict:
             'unique_nonmissing_values': len(set(values)),
             'finite_numeric_rows': len(numbers), 'nonfinite_numeric_rows': nonfinite,
             'nonnumeric_rows': nonnumeric,
-            'finite_numeric_summary': ({'min': min(numbers), 'median': median(numbers),
-                                        'max': max(numbers), 'zeros': numbers.count(0),
-                                        'negative_rows': sum(x < 0 for x in numbers)} if numbers else None),
+            'finite_numeric_summary': numeric_summary(numbers),
         }
+        if name == color_by:
+            columns[name]['levels'] = list(dict.fromkeys(values))
     group_indices = [names.index(name) for name in groups]
     unit_index = names.index(unit) if unit else None
+    value_index = names.index(value) if value else None
     buckets = {}
     for row in rows:
         key = tuple(None if absent(row[i]) else row[i] for i in group_indices)
@@ -83,7 +99,14 @@ def profile(path: Path, groups=(), unit=None, missing_tokens=()) -> dict:
             'missing_unit_rows': len(bucket)-len(units) if unit else None,
             'extra_rows_per_unit_group_key': len(units)-len(set(units)) if unit else None,
         })
-    return {
+        if value:
+            observed = [row for row in bucket if not absent(row[value_index])]
+            group_facts[-1]['observed_response_rows'] = len(observed)
+            if columns[value]['observed_type'] == 'numeric':
+                group_facts[-1]['response_distribution'] = numeric_summary([float(row[value_index]) for row in observed])
+            group_facts[-1]['observed_response_units'] = (
+                len({row[unit_index] for row in observed if not absent(row[unit_index])}) if unit else None)
+    result = {
         'schema': 'biofigure.data-profile.v1',
         'source': source,
         'rows': len(rows), 'columns': columns,
@@ -101,6 +124,60 @@ def profile(path: Path, groups=(), unit=None, missing_tokens=()) -> dict:
             'No chart selection, statistical inference, or data cleaning is performed.',
         ],
     }
+    if value or sampling or time:
+        if not value or sampling not in {'independent', 'repeated', 'summary'} or not groups:
+            raise ValueError('chart advice requires --value, --group and --sampling independent|repeated|summary')
+        if len(set(groups + [n for n in (value, unit) if n])) != len(groups) + 1 + bool(unit):
+            raise ValueError('group, unit and measurement roles must be distinct')
+        reasons = []
+        if columns[value]['observed_type'] != 'numeric':
+            reasons.append('measurement is empty, nonnumeric or nonfinite')
+        if any(None in key for key in buckets):
+            reasons.append('missing grouping key')
+        if time and (columns[time]['observed_type'] != 'numeric' or
+                     len({float(row[names.index(time)]) for row in rows if not absent(row[names.index(time)])}) < 2):
+            reasons.append('time trends require at least two finite numeric visit coordinates')
+        if time and columns[time]['observed_type'] == 'numeric':
+            labels = {row[names.index(time)] for row in rows if not absent(row[names.index(time)])}
+            if len(labels) != len(set(map(float, labels))):
+                reasons.append('normalize equivalent numeric visit labels before grouping')
+        if sampling != 'summary':
+            if not unit or any(g['missing_unit_rows'] for g in group_facts):
+                reasons.append('observation unit is unspecified or missing')
+            elif any(g['extra_rows_per_unit_group_key'] for g in group_facts):
+                reasons.append('multiple rows per unit and grouping key; resolve repeats before plotting')
+            elif sampling == 'independent' and result['unique_declared_units_total'] != len(rows):
+                reasons.append('independent sampling conflicts with reused unit IDs')
+            elif sampling == 'repeated':
+                observed_ids = [row[unit_index] for row in rows if not absent(row[value_index])]
+                if len(set(observed_ids)) == len(observed_ids):
+                    reasons.append('no unit has two observed responses')
+        elif any(g['rows'] != 1 for g in group_facts):
+            reasons.append('summary rows need a unique grouping key')
+        if reasons:
+            chart, query = None, None
+        elif sampling == 'summary':
+            chart, query = 'summary-points', 'point estimate interval'
+            reasons.append('plot supplied estimates only; error bars require a declared error definition')
+        elif time and sampling == 'independent':
+            chart, query = 'group-trends', '分面信号时序图 time series'
+            reasons.append('use elapsed-time coordinates; no individual connections for independently sampled units')
+        elif sampling == 'repeated':
+            chart = 'unit-linked-points'
+            query = '重复测量时序图 repeated measures' if time else '配对点线图 paired points'
+            reasons.append('link by unit within verified ordered conditions; break at missing planned visits')
+        elif min(g['observed_response_units'] for g in group_facts) >= 40:
+            chart, query = 'empirical-cdf', 'ECDF cumulative distribution'
+            reasons.append('all groups have at least 40 observed units; compare distributions without smoothing')
+        else:
+            chart, query = 'unit-points', 'grouped dot plot raw observations'
+            reasons.append('show observed units; do not infer a smooth density for small groups')
+        result['limitations'][-1] = 'Chart advice is descriptive. No statistical inference or data cleaning is performed.'
+        result['chart_decision'] = {'status': 'conditional' if chart else 'needs_context',
+                                    'recommended': chart, 'gallery_query': query, 'rationale': reasons,
+                                    'gallery_type': '折线图与时序图' if time and chart else None,
+                                    'measurement': value, 'sampling': sampling}
+    return result
 
 
 def _key_profile(side, path, columns, missing_tokens):
@@ -186,6 +263,9 @@ def main():
     parser.add_argument('input', type=Path)
     parser.add_argument('--group', action='append', default=[])
     parser.add_argument('--unit')
+    parser.add_argument('--value', help='Declared response for descriptive group comparison')
+    parser.add_argument('--sampling', choices=['independent', 'repeated', 'summary'])
+    parser.add_argument('--time', help='Declared numeric visit coordinate for time comparisons')
     parser.add_argument('--missing-token', action='append', default=[])
     parser.add_argument('--join-to', type=Path, help='Check a second CSV/TSV table for key-based mapping')
     parser.add_argument('--join-key', action='append', nargs=2, default=[], metavar=('LEFT_COLUMN', 'RIGHT_COLUMN'),
@@ -193,13 +273,14 @@ def main():
     args = parser.parse_args()
     if bool(args.join_to) != bool(args.join_key):
         parser.error('--join-to and at least one --join-key must be used together')
-    if args.join_to and (args.group or args.unit):
-        parser.error('--group and --unit apply to the single-table profile only')
+    if args.join_to and (args.group or args.unit or args.value or args.sampling or args.time):
+        parser.error('group, unit, value and sampling apply to the single-table profile only')
     try:
         if args.join_to:
             result = join_preflight(args.input, args.join_to, args.join_key, args.missing_token)
         else:
-            result = profile(args.input, args.group, args.unit, args.missing_token)
+            result = profile(args.input, args.group, args.unit, args.missing_token,
+                             value=args.value, sampling=args.sampling, time=args.time)
     except (ValueError, OSError, UnicodeError, csv.Error) as exc:
         parser.exit(2, f'profile error: {exc}\n')
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))

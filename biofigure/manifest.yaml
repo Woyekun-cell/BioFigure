@@ -3,6 +3,16 @@ architecture: reference-guided-biological-figure-designer
 runtime_dependencies:
   python: requirements.txt
   note: R packages are selected by renderer and checked before rendering
+local_tools:
+  cli: bin/biofigure
+  personal_gallery: scripts/personal_style.py
+  guide: references/personal-style.md
+  profile_env: BIOFIGURE_PERSONAL_DB
+  time_response_preview: examples/personal-time-response/method.json
+  protein_structure: scripts/structure_render.py
+  protein_callout: scripts/structure_callout.py
+  mechanism: scripts/mechanism.py
+  mechanism_skill: skills/biofigure-mechanism/SKILL.md
 execution_profiles:
   low_reasoning:
     planner: scripts/plan_figure_method.py
@@ -11,13 +21,15 @@ execution_profiles:
     pangenome_contracts: static/core/pangenome-paradigms.json
     policy: same_evidence_gates_as_all_other_modes
 reference_discovery:
-  required_for: all_drawing_modes_including_original
+  required_for: design_reference_selection_including_original
+  specified_source_reproduction: direct_source_lock
   original_preflight: scripts/design_discovery.py
   review_contract: references/design-precedent.md
   cp2_binding: reference_evidence.design_precedent
   entry: scripts/find_figure_reference.py
   catalog: atlas/figure-reference-catalog.json
   default_limit: 3
+  gallery_preview_flag: --cards
   type_directory_flag: --list-types
   type_filter_flag: --type
   classified_library: library/按图型检索
@@ -29,19 +41,39 @@ reference_discovery:
     registered_adapter: references/stable-template-reuse.md
   policy: discovery_first_selected_id_then_full_evidence_and_unchanged_CP2
 common_dynamic_load:
-- references/reference-modes.md
-- references/enforced-execution.md
-- references/visual-design-synthesis.md
-- references/mark-opacity.md
-- references/figure-execution-gates.md
-- references/benchmark-protocol.md
-- static/core/execution-contract.yaml
-- static/core/contract.md
-- static/core/stance.md
-- references/checkpoints.md
 - references/semantic-context.md
 - references/selection.md
 - references/biology-ontology.md
+phase_dynamic_load:
+  figure-execution:
+  - references/reference-modes.md
+  - references/enforced-execution.md
+  - references/mark-opacity.md
+  - references/figure-execution-gates.md
+  - static/core/execution-contract.yaml
+  - static/core/contract.md
+  - static/core/stance.md
+  - references/checkpoints.md
+  selection:
+  - references/personal-style.md
+  statistics:
+  - references/statistics-workflow.md
+  - references/statistics-method-selection.md
+  - references/statistics-plan-contract.md
+  user-requested-style:
+  - references/personal-style.md
+  render:
+  - references/visual-design-synthesis.md
+  - references/benchmark-protocol.md
+  - references/render-execution.md
+  - references/first-render-contract.md
+  - references/layout.md
+  - references/export.md
+  - references/checkpoints.md
+  reference-review:
+  - references/reference-quality.md
+  reproduction:
+  - references/reproduction-learning.md
 routing_axes:
   domain:
     selection: one_primary_plus_optional_secondary
@@ -52,6 +84,7 @@ routing_axes:
       genome-sequence-variation: references/genome-sequence.md
       phylogeny-synteny-gene-family: references/genome-sequence.md
       imaging-assay: references/imaging-assay.md
+      protein-structure: references/protein-structure.md
       machine-learning: references/ml-figures.md
       schematic-mechanism: references/schematic-mechanism.md
       multipanel: references/chart-multipanel.md
@@ -77,6 +110,7 @@ routing_axes:
     change_policy: invalidate_preview_export_qa_and_rerender
   deliverable:
     selection: exactly_one
+    default: paper-pdf
     values:
       quick-png:
       - png
@@ -85,7 +119,6 @@ routing_axes:
       - png
       paper-composite:
       - pdf
-      - svg
       - png
       editable-vector:
       - svg
@@ -168,20 +201,3 @@ pipeline:
 - visual_inspection
 - critics
 - revise_or_pass
-phase_dynamic_load:
-  statistics:
-  - references/statistics-workflow.md
-  - references/statistics-method-selection.md
-  - references/statistics-plan-contract.md
-  user-requested-style:
-  - references/personal-style.md
-  render:
-  - references/render-execution.md
-  - references/first-render-contract.md
-  - references/layout.md
-  - references/export.md
-  - references/checkpoints.md
-  reference-review:
-  - references/reference-quality.md
-  reproduction:
-  - references/reproduction-learning.md

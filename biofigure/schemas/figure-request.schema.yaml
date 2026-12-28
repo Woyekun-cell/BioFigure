@@ -1,15 +1,20 @@
 schema_version: "1.1"
-required: [figure_task, data_shape, primary_domain, primary_role, backend, deliverable]
-optional: [reference_mode, statistics_required, gallery_reference_id, gallery_handoff, figure_family, operation, use_personal_style, pattern_id, primary_source, learned_method_id, reusable_case_id, secondary_domains, secondary_roles, reference_sources, declared_tools, declared_permissions, required_tools, available_tools, required_permissions, available_permissions]
+required: [figure_task, data_shape, primary_domain, primary_role, backend]
+deliverable_default: paper-pdf
+optional: [deliverable, comparison_data, transfer_comparison, task_id, project_path, reference_mode, statistics_required, gallery_reference_id, gallery_handoff, figure_family, operation, use_personal_style, pattern_id, primary_source, learned_method_id, reusable_case_id, secondary_domains, secondary_roles, reference_sources, declared_tools, declared_permissions, required_tools, available_tools, required_permissions, available_permissions]
+feedback_context_policy: advisory_only_exact_scope_no_new_render_gate
 reference_mode: [original, reference-guided, reproduction]
 reference_mode_default: original_unless_explicit_source_reuse_or_reproduction
 reference_mode_conflict: reject_original_with_source_reuse_or_operation_reproduce
+custom_pattern: explicit_CUSTOM_prefix_for_original_only_with_supported_figure_family_and_full_case_discovery_and_QA
 backend: [R, Python]
 deliverable: [quick-png, paper-pdf, paper-composite, editable-vector, tiff-submission]
 reference_sources: [reproduction, top_journal, scidraw, awesome_scientific_figure]
-reference_sources_required: {original: [], reference-guided: [reproduction, top_journal, scidraw], reproduction: [reproduction, top_journal, scidraw]}
-reference_sources_default: {original: [], source_modes: [reproduction, top_journal, scidraw]}
+reference_sources_required: {selection: [], original: [], reference-guided: [reproduction, top_journal, scidraw], reproduction: [reproduction, top_journal, scidraw], reproduction_with_specified_source: []}
+reference_sources_default: {selection: [], original: [], source_modes: [reproduction, top_journal, scidraw], reproduction_with_specified_source: []}
 rule: exactly_one_backend_and_one_primary_domain_and_role
+retired_fields: [visual_feedback_profile]
+retired_fields_rule: Reject retired fields; remove them and run fresh prepare/CP2. Historical evidence is audited with its frozen runtime.
 figure_family: [distribution, matrix, composition, network, tree, genome, single-cell, enrichment, clinical, time-series, circular, map, schematic-mechanism, multipanel, other]
 field_types:
   figure_task: non-empty-string

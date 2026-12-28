@@ -6,6 +6,8 @@ and reproduction cannot be relabelled original to escape their evidence gates.
 """
 from __future__ import annotations
 
+import re
+
 MODES = ('original', 'reference-guided', 'reproduction')
 DIMENSIONS = ('hierarchy', 'geometry', 'palette', 'typography', 'marks', 'annotation')
 SOURCE_REQUEST_FIELDS = ('primary_source', 'learned_method_id', 'reusable_case_id')
@@ -23,6 +25,29 @@ ORIGINAL_MATERIAL = frozenset({
 })
 
 
+PRIMARY_REPRODUCTION_MATERIAL = frozenset({
+    'SKILL.md', 'manifest.yaml', 'static/core/execution-contract.yaml',
+    'schemas/figure-request.schema.yaml', 'schemas/figure-design-spec.schema.yaml',
+    'checkpoints/checkpoints.yaml', 'patterns/index.yaml', 'renderer-registry.yaml',
+    'scripts/reference_modes.py', 'scripts/reference_paths.py', 'scripts/prepare_figure.py',
+    'scripts/route_figure.py', 'scripts/plan_figure_method.py', 'scripts/plan_pangenome_figure.py',
+    'atlas/family-execution-contracts.yaml', 'scripts/validate_design_spec.py',
+    'scripts/validate_checkpoints.py', 'scripts/authorize_render.py',
+})
+
+
+def uses_specified_reproduction_source(request: dict, mode: str) -> bool:
+    source = request.get('primary_source')
+    return (mode == 'reproduction' and isinstance(source, str) and bool(source.strip())
+            and not request.get('learned_method_id') and not request.get('reusable_case_id'))
+
+
+def is_custom_original_pattern(pattern, mode: str) -> bool:
+    """Explicit custom IDs extend original design, never source qualification."""
+    return (mode == 'original' and isinstance(pattern, str)
+            and re.fullmatch(r'CUSTOM-[A-Za-z0-9][A-Za-z0-9_-]*', pattern) is not None)
+
+
 def resolve_request_mode(request: dict) -> str:
     explicit = request.get('reference_mode')
     if explicit is not None and explicit not in MODES:
@@ -34,6 +59,8 @@ def resolve_request_mode(request: dict) -> str:
         raise ValueError('reference_mode conflicts with operation reproduce; reproduction evidence is required')
     if mode == 'original' and source_fields:
         raise ValueError('reference_mode original cannot declare source/reuse fields: ' + ', '.join(source_fields))
+    if str(request.get('pattern_id', '')).startswith('CUSTOM-') and mode != 'original':
+        raise ValueError('CUSTOM patterns are for original design only; source/reproduction must retain their source contracts')
     return mode
 
 

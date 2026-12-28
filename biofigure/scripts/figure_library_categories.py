@@ -10,6 +10,7 @@ from __future__ import annotations
 import hashlib
 import re
 import unicodedata
+from functools import lru_cache
 
 
 CATEGORY_LABELS = {
@@ -180,6 +181,7 @@ def _shape_text(text):
     return re.sub(r'\bgeom_[a-zA-Z0-9_]+\b', '', text)
 
 
+@lru_cache(maxsize=2048)
 def _matches(text):
     text = _shape_text(text)
     matches = []
@@ -199,7 +201,7 @@ def _matches(text):
                           r'countries|country|city|cities|basemap)\b|geo[- ]', text, re.I)
     if molecular_map and not geographic:
         categories = [category for category in categories if category != '28_地理地图']
-    return categories
+    return tuple(categories)
 
 
 def _deduplicate(values):

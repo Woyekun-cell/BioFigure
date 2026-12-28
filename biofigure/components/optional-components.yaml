@@ -2,6 +2,7 @@ components:
   adjusted-p-value: {purpose: multiplicity_aware_result, inputs: [adjusted_p_value, method], hard_constraints: [method_declared], compatible: [DIST-BOX-001, DIST-BAR-RAW-001]}
   background-note: {purpose: enrichment_universe, inputs: [background_definition], hard_constraints: [background_declared], compatible: [ENR-DOT-001]}
   centromere-marks-if-sourced: {purpose: sourced_landmark, inputs: [centromere_coordinates], hard_constraints: [source_recorded], compatible: [GEN-CHR-DENS-001]}
+  clade-strip: {purpose: tip_clade_membership, inputs: [tip_ids, clade_membership], hard_constraints: [matched_tip_ids, preserve_tree_order], compatible: [PHYLO-TREE-001]}
   cluster-divider: {purpose: group_readability, inputs: [cluster_boundaries], hard_constraints: [does_not_imply_test], compatible: [SC-DOT-001]}
   clustering-tree: {purpose: clustering_structure, inputs: [distance, linkage], hard_constraints: [method_recorded], compatible: [MAT-CORR-001, CHR-HEAT-001]}
   column-dendrogram: {purpose: sample_clustering, inputs: [distance, linkage], hard_constraints: [method_recorded], compatible: [MAT-EXPR-DENSE-001]}
@@ -9,6 +10,7 @@ components:
   confidence-band: {purpose: uncertainty, inputs: [estimate, interval], hard_constraints: [interval_method_recorded], compatible: [CHR-PROFILE-001]}
   confidence-ellipse: {purpose: descriptive_group_spread, inputs: [coordinates, group], hard_constraints: [not_presented_as_significance], compatible: [ORD-PCA-001]}
   confidence-interval: {purpose: uncertainty, inputs: [estimate, interval], hard_constraints: [same_scale_as_estimate], compatible: [MO-FACTOR-001]}
+  context-track: {purpose: genomic_context, inputs: [coordinates, track_value], hard_constraints: [same_assembly_and_coordinate_system, track_semantics_declared], compatible: [GEN-IDENTITY-TRI-001]}
   coverage-track: {purpose: supporting_signal, inputs: [coordinates, coverage], hard_constraints: [assembly_recorded], compatible: [GEN-SYNTENY-001]}
   dendrogram: {purpose: clustered_order, inputs: [distance, linkage], hard_constraints: [method_recorded], compatible: [MAT-EXPR-001]}
   density-layer: {purpose: dense_embedding_readability, inputs: [coordinates], hard_constraints: [points_remain_interpretable], compatible: [SC-UMAP-001]}
@@ -31,7 +33,7 @@ components:
   repeat-density: {purpose: repeat_landscape, inputs: [window, repeat_fraction], hard_constraints: [annotation_source_recorded], compatible: [GEN-CHR-DENS-001]}
   row-annotation: {purpose: region_group_identity, inputs: [region_group], hard_constraints: [same_order_as_matrix], compatible: [CHR-HEAT-001]}
   sample-level-summary: {purpose: biological_replication_context, inputs: [sample_id, summary], hard_constraints: [cells_not_substituted_for_samples], compatible: [SC-QC-001]}
-  scale-bar: {purpose: coordinate_scale, inputs: [unit, span], hard_constraints: [true_coordinate_scale], compatible: [GEN-STRUCT-001, GEN-SYNTENY-001]}
+  scale-bar: {purpose: coordinate_scale, inputs: [unit, span], hard_constraints: [true_coordinate_scale], compatible: [GEN-STRUCT-001, GEN-SYNTENY-001, PHYLO-TREE-001]}
   side-bar: {purpose: row_group_identity, inputs: [group], hard_constraints: [thin_and_legend_keyed], compatible: [MAT-EXPR-001]}
   significance-marks: {purpose: tested_association, inputs: [adjusted_p_value], hard_constraints: [multiplicity_method_recorded], compatible: [MAT-CORR-001]}
   summit-marker: {purpose: peak_landmark, inputs: [summit], hard_constraints: [summit_method_recorded], compatible: [CHR-PROFILE-001]}

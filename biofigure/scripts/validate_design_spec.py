@@ -14,8 +14,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from reference_modes import design_reference_mode
-from reference_paths import resolve_reference_path
+from reference_modes import design_reference_mode, is_custom_original_pattern
+from reference_paths import resolve_reference_path, resolve_project_root
 SCHEMA = ROOT / "schemas/figure-design-spec.schema.yaml"
 
 _text_spec = importlib.util.spec_from_file_location("biofigure_text_policy", ROOT / "scripts/figure_text_policy.py")
@@ -227,7 +227,7 @@ def validate_source_panel_background(doc: dict) -> list[str]:
     return errors
 
 
-def validate_source_typography(doc: dict, schema: dict) -> list[str]:
+def validate_source_typography(doc: dict, schema: dict, spec_path: Path | None = None) -> list[str]:
     """Validate an explicit, viewed-source hierarchy for reproduction only.
 
     This preserves semantic roles; it does not waive minimum text size,
@@ -245,7 +245,8 @@ def validate_source_typography(doc: dict, schema: dict) -> list[str]:
     request = request if isinstance(request, dict) else {}
     binding = binding if isinstance(binding, dict) else {}
     method = binding.get("method_id")
-    if (request.get("operation") != "reproduce" or not method
+    primary = reference.get("selected_method_case_id") == "PRIMARY-SOURCE"
+    if not primary and (request.get("operation") != "reproduce" or not method
             or reference.get("selected_method_case_id") != method
             or doc.get("selected_pattern") != f"LEARNED-{method}"):
         errors.append(f"{prefix} requires reproduction of the selected learned source")
@@ -267,6 +268,38 @@ def validate_source_typography(doc: dict, schema: dict) -> list[str]:
     if contract.get("final_pdf_role_sizes_required") is not True:
         errors.append(f"{prefix}.final_pdf_role_sizes_required must be true")
     asset = contract.get("source_asset", {})
+    if primary:
+        # A boolean source view alone cannot relax typography: bind the exact
+        # image to a fully validated reproduction lock and its current bytes.
+        try:
+            if design_reference_mode(doc) != "reproduction" or request.get("operation") != "reproduce":
+                raise ValueError("requires reference_mode reproduction and operation reproduce")
+            lock_errors, valid_lock = validate_primary_source_reference(
+                reference, spec_path=spec_path, reference_mode="reproduction")
+            if not valid_lock:
+                return errors + [f"{prefix}: {error}" for error in lock_errors or ["primary source lock is required"]]
+            lock_path = resolve_reference_path(reference["primary_source_lock"], document_path=spec_path)
+            locked = load(lock_path)
+            if locked.get("kind") != "primary-source-lock" or locked.get("reference_mode") != "reproduction":
+                raise ValueError("requires an explicit reproduction primary-source-lock")
+            source_root = resolve_project_root(locked.get("project_root"), document_path=lock_path)
+            figure = next(item for item in locked["source_files"] if item.get("role") == "figure_asset")
+            opened = locked.get("inspection", {}).get("opened_source_asset", {})
+            if not isinstance(asset, dict) or not isinstance(opened, dict):
+                raise ValueError("source_asset and lock inspection.opened_source_asset must be mappings")
+            paths = [resolve_reference_path(item.get("path"), project_root=source_root)
+                     for item in (asset, opened, figure)]
+            if (len(set(paths)) != 1 or not paths[0].is_relative_to(source_root)
+                    or paths[0].suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp", ".avif", ".svg", ".pdf"}
+                    or not paths[0].is_file()
+                    or opened.get("original_size_viewed") is not True
+                    or asset.get("sha256") != opened.get("sha256")
+                    or asset.get("sha256") != figure.get("sha256")
+                    or hashlib.sha256(paths[0].read_bytes()).hexdigest() != asset.get("sha256")):
+                raise ValueError("source_asset must match the viewed, hash-bound figure_asset in the primary source lock")
+        except (ValueError, OSError, KeyError, TypeError, StopIteration) as exc:
+            errors.append(f"{prefix}: {exc}")
+        return errors
     opened = binding.get("opened_source_asset", {})
     asset = asset if isinstance(asset, dict) else {}
     opened = opened if isinstance(opened, dict) else {}
@@ -328,12 +361,21 @@ def validate_mark_style_contract(doc: dict) -> list[str]:
 
 def validate(doc: dict, schema: dict, spec_path: Path | None = None) -> list[str]:
     errors = [f"missing required key: {key}" for key in schema["required"] if key not in doc]
+    if 'layout_spacing_allowances' in doc:
+        from layout_spacing import validate_allowances
+        errors.extend(validate_allowances(doc['layout_spacing_allowances']))
+    analysis = doc.get('reference_analysis')
+    analysis_mapping = analysis if isinstance(analysis, dict) else {}
+    evidence = doc.get('reference_evidence')
+    request = evidence.get('preparation_request', {}) if isinstance(evidence, dict) else {}
+    if 'visual_feedback_contract' in doc or (isinstance(request, dict) and 'visual_feedback_profile' in request):
+        errors.append('visual feedback workflow retired; remove visual_feedback_contract and visual_feedback_profile, then run fresh prepare/CP2. Audit historical evidence with its frozen runtime.')
     try:
         reference_mode = design_reference_mode(doc)
     except ValueError as exc:
         errors.append(str(exc))
         reference_mode = 'reference-guided'
-    errors.extend(_cell_module.validate_cell_contract(doc))
+    errors.extend(_cell_module.validate_cell_contract(dict(doc, reference_analysis=analysis_mapping)))
     errors.extend(validate_project_style_contract(doc, spec_path))
     errors.extend(validate_mark_style_contract(doc))
     errors.extend(_stats_module.validate_document(doc, spec_path.parent if spec_path else None))
@@ -409,10 +451,11 @@ def validate(doc: dict, schema: dict, spec_path: Path | None = None) -> list[str
     reference = doc.get('reference_evidence', {})
     native_errors, native_source = validate_learned_source_reference(reference if isinstance(reference, dict) else {}, selected)
     errors.extend(native_errors)
+    custom_original = is_custom_original_pattern(selected, reference_mode)
     index = load(ROOT / "patterns/index.yaml")
     known_patterns = {x["pattern_id"] for x in index["patterns"]}
     for pattern in candidates or []:
-        if pattern not in known_patterns and not (native_source and pattern == selected):
+        if pattern not in known_patterns and not ((native_source or custom_original) and pattern == selected):
             errors.append(f"unknown pattern: {pattern}")
     registry = load(ROOT / "renderer-registry.yaml")["renderers"]
     renderer = doc.get("renderer")
@@ -424,6 +467,17 @@ def validate(doc: dict, schema: dict, spec_path: Path | None = None) -> list[str
         query = reference.get('retrieval_query', {})
         selected_card = {'domain': [query.get('domain', '')], 'scientific_task': [doc.get('figure_task', '')],
                          'renderer_options': list(registry)}
+    elif custom_original:
+        request = reference.get('preparation_request', {}) if isinstance(reference, dict) else {}
+        supported_families = load(ROOT / 'schemas/figure-request.schema.yaml')['figure_family']
+        if request.get('pattern_id') != selected or request.get('figure_family') not in supported_families:
+            errors.append('custom original pattern must bind its explicit request ID and a supported figure_family')
+        if analysis_mapping.get('figure_family') != request.get('figure_family'):
+            errors.append('custom original figure_family must equal the prepared request family')
+        selected_card = {'domain': [request.get('figure_family', ''), request.get('primary_domain', '')],
+                         'scientific_task': [request.get('figure_task', '')],
+                         'renderer_options': [name for name, item in registry.items()
+                                              if item.get('language') == request.get('backend')]}
     reference = doc.get("reference_evidence")
     if not isinstance(reference, dict):
         errors.append("reference_evidence must be a mapping")
@@ -524,7 +578,6 @@ def validate(doc: dict, schema: dict, spec_path: Path | None = None) -> list[str
                     errors.append("reference_evidence.supplemental_evidence_status must be optional-not-ground-truth")
                 if reference.get("source_precedence") != "scientific-contract-over-supplemental":
                     errors.append("reference_evidence.source_precedence must be scientific-contract-over-supplemental")
-    analysis = doc.get("reference_analysis")
     if not isinstance(analysis, dict):
         errors.append("reference_analysis must be a mapping completed before rendering")
     else:
@@ -630,6 +683,11 @@ def validate(doc: dict, schema: dict, spec_path: Path | None = None) -> list[str
             errors.append("output_size.formats must be non-empty")
         elif any(str(x).lower() not in {"pdf", "svg", "png", "tiff"} for x in size["formats"]):
             errors.append("output_size.formats contains unsupported format")
+        elif isinstance(renderer, dict) and renderer.get("language") == "Python":
+            if any(fmt not in ("png", "pdf", "svg") for fmt in size["formats"]):
+                errors.append("Matplotlib export formats must be png/pdf/svg; choose a supported format or re-plan the backend before authorization")
+            if _cell_module.requires_cell_geometry(doc):
+                errors.append("Matplotlib rectangular heatmaps require a dedicated measured cell-geometry adapter before authorization")
         size_class = size.get("size_class")
         classes = schema.get("publication_size_classes", {})
         if size_class not in classes:
@@ -661,7 +719,7 @@ def validate(doc: dict, schema: dict, spec_path: Path | None = None) -> list[str
                 errors.append("output_size.size_rationale.longest_label_chars must be a non-negative integer")
             if density not in schema.get("size_density_options", []):
                 errors.append("output_size.size_rationale.density must be low, medium, or high")
-            panels = doc.get("reference_analysis", {}).get("panels", [])
+            panels = analysis_mapping.get("panels", [])
             if isinstance(panels, list) and panels and type(panel_count) is int and panel_count != len(panels):
                 errors.append("output_size.size_rationale.panel_count must equal reference_analysis panel count")
             allowed_text = doc.get("text_contract", {}).get("allowed_text", [])
@@ -687,7 +745,7 @@ def validate(doc: dict, schema: dict, spec_path: Path | None = None) -> list[str
                 errors.append("output_size custom size requires a journal or user override_basis")
     delivery = doc.get("deliverable_contract")
     if isinstance(delivery, dict):
-        targets = {"quick-png": ["png"], "paper-pdf": ["pdf", "png"], "paper-composite": ["pdf", "svg", "png"], "editable-vector": ["svg", "pdf", "png"], "tiff-submission": ["tiff", "png"]}
+        targets = schema["deliverable_formats"]
         target = delivery.get("target")
         if target not in targets:
             errors.append("deliverable_contract.target is invalid")
@@ -756,12 +814,21 @@ def validate(doc: dict, schema: dict, spec_path: Path | None = None) -> list[str
                        if isinstance(size, (int, float)) and not isinstance(size, bool) and math.isfinite(size)]
             maximum_ratio = schema.get("font_max_role_ratio", 1.6)
             if "source_typography_contract" in doc:
-                source_errors = validate_source_typography(doc, schema)
+                source_errors = validate_source_typography(doc, schema, spec_path=spec_path)
                 errors.extend(source_errors)
                 if not source_errors:
                     maximum_ratio = doc["source_typography_contract"]["maximum_role_ratio"]
             if numeric and isinstance(minimum, (int, float)) and max(numeric) > minimum * maximum_ratio:
                 errors.append("font_contract size hierarchy exceeds allowed final-size ratio")
+            if isinstance(legend, dict) and legend.get("place") not in (None, "none", "direct"):
+                basis = legend.get("typography_basis")
+                if basis is not None and (not isinstance(basis, str) or not basis.strip()):
+                    errors.append("legend.typography_basis must describe the source, journal or user requirement")
+                if not basis and "source_typography_contract" not in doc:
+                    for role in ("legend_text", "legend_title"):
+                        if (type(roles.get(role)) in (int, float) and type(roles.get("axis_text")) in (int, float)
+                                and roles[role] > roles["axis_text"]):
+                            errors.append(f"{role} exceeds axis_text; reflow the legend or document legend.typography_basis")
             if all(isinstance(roles.get(role), (int, float)) and not isinstance(roles.get(role), bool)
                    for role in ("axis_text", "axis_title")) and roles["axis_title"] < roles["axis_text"]:
                 errors.append("font_contract axis_title must be at least axis_text")

@@ -15,8 +15,12 @@ judgment: [PASS, REVISE, FAIL]
 revision_count: JSON integer >= 0; booleans are invalid even in runtimes where bool subclasses integer
 final_size_checks_required: [typography_size, typography_position, label_overlap, legend_overlap, clipping, panel_alignment, figure_text_proportion, semantic_color, footer_absent]
 footer_absent_evidence: Actual PNG/PDF checked through the bottom canvas edge; no caption, footer, footnote or methods prose. An ordinary bottom legend and axis labels remain valid.
+layout_defects_required: [duplicate_legends, excessive_whitespace, heading_clutter, label_clutter, small_text]
+layout_defects_policy: Each detected flag must be an explicit boolean. A true flag blocks PASS.
+layout_observations: Record visible final-size evidence for hierarchy, whitespace, legend and title discipline.
 heatmap_conditional_checks: [heatmap_cells, final_size_checks.checks.cell_geometry, visual_evidence.cell_geometry]
 heatmap_measurement: Actual final body/slice mm and displayed dimensions; small matrices square, explicit dense-overview may be rectangular; gaps and annotation strips are excluded.
 final_size_check_record: {status: [PASS, FAIL], evidence: non_empty_string}
 final_size_pass_policy: visual PASS requires target_size_opened=true and every required check PASS; missing or failed checks block CP4 PASS
 trust_boundary: Human or model reviewer identity and judgment are required for visual PASS; automated checks alone cannot establish acceptance. Evidence binds authorization artifacts and input hashes as a workflow-consistency check, not a security boundary against deliberate forgery.
+visual_feedback_receipt: Retired; current CP4 rejects this field. Preserve historical evidence and audit it with its frozen runtime; prepare new work through the normal scientific and actual-artifact review gates.

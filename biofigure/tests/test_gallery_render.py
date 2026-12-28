@@ -55,7 +55,8 @@ class RenderJobTests(unittest.TestCase):
         (folder / "figure.pdf").write_bytes(b"%PDF-1.4\n%%EOF\n")
         (folder / "draw.R").write_text("plot(1:2, col='blue')\n")
         (folder / "checks.json").write_text(json.dumps({
-            "passed": True, "input_hashes": {"input.csv": hashlib.sha256(self.data.read_bytes()).hexdigest()}}))
+            "passed": True, "input_hashes": {"input.csv": hashlib.sha256(self.data.read_bytes()).hexdigest(),
+            "draw.R": hashlib.sha256((self.site / "resources/draw.R").read_bytes()).hexdigest()}}))
         output.write_text(json.dumps({"status": "completed", "message": "Changed the cell color",
                                       "png": "figure.png", "pdf": "figure.pdf", "script": "draw.R", "checks": "checks.json"}))
         self.assertEqual(command[command.index("--sandbox") + 1], "workspace-write")
@@ -145,7 +146,7 @@ class RenderJobTests(unittest.TestCase):
             self.assertEqual(state["files"], [])
 
     def test_reject_invalid_or_unchanged_images_and_failed_checks(self):
-        for fault in ("png", "unchanged", "checks", "input_hash", "duplicate"):
+        for fault in ("png", "unchanged", "checks", "input_hash", "no_script_hash", "duplicate"):
             def faulty(command, **kwargs):
                 result = self.render(command, **kwargs)
                 folder = Path(command[command.index("-C") + 1])
@@ -157,6 +158,10 @@ class RenderJobTests(unittest.TestCase):
                     (folder / "checks.json").write_text('{"passed":false}')
                 if fault == "input_hash":
                     (folder / "checks.json").write_text('{"passed":true,"input_hashes":{"input.csv":"bad"}}')
+                if fault == "no_script_hash":
+                    checks = json.loads((folder / "checks.json").read_text())
+                    del checks["input_hashes"]["draw.R"]
+                    (folder / "checks.json").write_text(json.dumps(checks))
                 if fault == "duplicate":
                     response = json.loads((folder / "response.json").read_text())
                     response["checks"] = response["script"]
@@ -186,11 +191,12 @@ class RenderJobTests(unittest.TestCase):
             self.assertIsNone(self.jobs.active)
 
     def test_failed_resource_paths_are_not_exposed_in_job_responses(self):
-        fake_home = "/" + "Users" + "/fixture-test/"
-        error = RuntimeError(f"Cannot open {fake_home}project/private data.csv")
+        private = Path(tempfile.gettempdir()) / "private-test-project"
+        error = RuntimeError(f"Cannot open {private}/private data.csv")
         state = self.start_with(lambda *_args, **_kwargs: (_ for _ in ()).throw(error))
         self.assertEqual(state["status"], "failed")
-        self.assertNotIn(fake_home, state["message"])
+        self.assertNotIn(str(private), state["message"])
+        self.assertNotIn("private data.csv", state["message"])
 
     def test_one_render_runs_at_a_time(self):
         waiting, release = threading.Event(), threading.Event()

@@ -8,15 +8,17 @@ from benchmark_core import registry_results
 ROOT=Path(__file__).resolve().parents[1]
 GRAPH=ROOT/'atlas/unified-capability-graph.json'
 def toks(s): return set(re.findall(r'[a-z0-9_.+-]+|[\u4e00-\u9fff]{2,}',s.lower()))
-def retrieve(query,limit=8,require_benchmark=False):
- benchmark=registry_results(ROOT)
+def retrieve(query,limit=8,require_benchmark=False, *, benchmark=None):
+ if benchmark is None: benchmark=registry_results(ROOT)
  g=json.loads(GRAPH.read_text(encoding='utf-8')); q=toks(query); edges=g['edges']; nodes={x['id']:x for x in g['nodes']}
+ edges_by_source={}
+ for edge in edges: edges_by_source.setdefault(edge["from"], []).append(edge["to"])
  scored=[]
  for n in g['nodes']:
   if n.get('kind')!='case': continue
   if require_benchmark and benchmark.get(n['id'],{}).get('status')!='PASS': continue
-  related=[e['to'] for e in edges if e['from']==n['id']]
-  text=' '.join([n.get('label',''),n.get('source','')]+[nodes.get(x,{}).get('label','') for x in related])
+  related=edges_by_source.get(n['id'], [])
+  text=' '.join([n.get('label',''),n.get('source_label',''),n.get('source','')]+[nodes.get(x,{}).get('label','') for x in related])
   overlap=len(q&toks(text))
   if overlap:
    score=overlap+(3 if n.get('high_fidelity_eligible') else 0)

@@ -49,7 +49,7 @@ color_semantics:
   identity: screenshot_or_declared_discrete_percent_palette
   missing: white_not_zero
 optional_components:
-- context_track
+- context-track
 avoid:
 - generic_correlation_semantics
 - undeclared_quantile_scale

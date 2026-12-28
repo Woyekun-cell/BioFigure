@@ -68,6 +68,10 @@ scientific_risks:
 - many_to_many_join
 - unknown_sequence_length
 renderer_options:
+- plotgardener
+- Sushi
+- gghic
+- RIdeogram
 - circlize
 - gggenomes
 - pyGenomeTracks

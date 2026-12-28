@@ -88,6 +88,24 @@ class OnlineGalleryTests(unittest.TestCase):
         self.assertEqual(len(self.calls), 8 + len(selected))
         self.assertFalse((self.root / "personal.sqlite").exists())
 
+    def test_planner_id_requests_only_a_thumbnail(self):
+        from PIL import Image
+        from gallery_reference_cards import gallery_cards
+        buf = BytesIO()
+        Image.new('RGB', (6, 6), 'blue').save(buf, format='PNG')
+        self.payloads['assets/a-preview.webp'] = buf.getvalue()
+        self.catalog['figures'][0].update(chart={'zh': '热图'}, category='heatmap')
+        self.update_metadata()
+        with patch.dict(os.environ, BIOFIGURE_PERSONAL_DB=str(self.root / 'plan.sqlite'),
+                        BIOFIGURE_OFFLINE='0', BIOFIGURE_GALLERY_DIR=''):
+            os.environ.pop('BIOFIGURE_GALLERY_DIR')
+            with patch.object(gallery_cache, 'urlopen', side_effect=lambda request, timeout: self.open(request, 30)):
+                result = gallery_cards('', case_id='a', preview_only=True)
+                self.assertEqual(result['results'][0]['gallery_id'], 'a')
+                self.assertNotIn('resources', result['results'][0])
+                self.assertEqual(set(self.calls), {'gallery.json', 'index.html', 'assets/a-preview.webp',
+                                                   *gallery_cache.UI_FILES})
+
     def test_checked_snapshot_is_shared_and_conditional_requests_reuse_payloads(self):
         for key in ("gallery.json", "index.html"):
             self.validators[key] = {"ETag": '"v1"'}

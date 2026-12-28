@@ -14,14 +14,32 @@ data_contract:
   assumptions:
   - source_units_preserved
   - missing_not_zero
+applicable_when:
+  message: structural_variant_counts_by_accession_and_type
+not_recommended_when: [inconsistent_reference, inconsistent_variant_call_or_merge_filters]
+visual_hierarchy: {primary: absolute_count_by_accession, secondary: sv_type_composition}
 geometry:
   primary: composition
+  marks: horizontal_stacked_bars
 encoding:
+  x: count
+  y: accession
+  fill: sv_type
   color: declared_semantic_dictionary
+layout: {density_strategy: preserve_accession_order, whitespace_strategy: reserve_full_accession_labels}
+annotation_strategy: [declare_reference_and_count_definition]
+legend_strategy: {compact: true, keys: [sv_type]}
+color_semantics: {sv_type: fixed_across_accessions}
+optional_components: []
+avoid: [replacing_absolute_counts_with_proportions]
+scientific_risks: [sum_of_calls_as_unique_events_across_accessions]
 renderer_options:
 - ggplot2
 references:
 - atlas://ATLAS-TJ-TOMATO-F2-SV
+provenance:
+  created_from: [atlas://ATLAS-TJ-TOMATO-F2-SV]
+confidence: low
 status: candidate
 validation:
   scientific: source_audited

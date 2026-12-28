@@ -1,0 +1,50 @@
+{
+  "paired": {
+    "name": "同一结构的状态对照",
+    "cues": "对照|双条件|两种条件|两组|静息|处理组|野生型|突变体|双状态|并排|左右对比|比较两种|matched|knockout|wild type|versus|control|side.by.side",
+    "prompt": "Use separate matched views. Align the same landmarks at the same scale and polarity. Show only evidenced differences. Leave white space between conditions. No time arrow, shared tissue or bridging connector between alternatives.",
+    "check": "检查条件是否错位。缺测不能读成消失，两组差别不能自动解释为先后、因果或转运轨迹。"
+  },
+  "zoom": {
+    "name": "定位与跨尺度放大",
+    "cues": "放大|局部特写|跨尺度|多尺度|定位框|剖面|从.{1,5}到细胞|zoom|inset|tissue.to.cell|multiscale|cross.section",
+    "prompt": "Keep a small locator and one dominant magnified region. Join the marked site with fine non-directional leaders. Match the boundary, orientation and identity on both scales. No implied motion or invented scale bar.",
+    "check": "用同一地标回找放大位置，核腔面、内外侧、物种与器官。引线不表示细胞迁移。"
+  },
+  "sequence": {
+    "name": "有序阶段与平行时间线",
+    "cues": "时序|早晚|发育|阶段|损伤后|时间线|时间轴|再生过程|连续过程|依次|timeline|time course|stages?|developmental|successive",
+    "prompt": "Read stages in the supplied order. Repeat anatomical anchors in register. Distinguish a neutral order axis from local biological arrows. For parallel trajectories align equal stages. Never imply sampled durations, lineage or rates from spacing.",
+    "check": "逐一核阶段与分组，区分实际追踪、独立时间截面、空间排列和拟时序。"
+  },
+  "traffic": {
+    "name": "跨区室运输与迁移",
+    "cues": "跨膜|转运|内吞|外排|迁移|运输|回收|入核|出核|转位|分泌|内化|内流|外流|translocat|traffick|transport|endocyt|migration|shuttl|secretion",
+    "prompt": "Draw actual compartment boundaries first. Keep both sides in fixed orientation. Anchor membrane proteins in the bilayer. Distinguish a carrier, its cargo and a localization snapshot. Show a crossing or a return only if specifically listed.",
+    "check": "沿每条运输线核起点、过膜位置和终点。膜嵌入、膜表面和囊泡腔内必须可分。静态定位不能证明通量。"
+  },
+  "circuit": {
+    "name": "调控、抑制与反馈",
+    "cues": "反馈|抑制|调控|正调|负调|激活|阻断|转录因子|信号通路|级联|拮抗|feedback|inhibit|repress|regulat|signal[l]?ing|cascade|activat",
+    "prompt": "Place the primary regulatory chain on one reading axis inside the correct compartments. Give each inhibitory bar a clear target. Route any specified feedback outside the main chain with its own sign and evidence style. Never close an unproven loop.",
+    "check": "分别核正负号、方向、证据线型和跨区室条件。两端表达有变化不能补中间激酶或直接结合。"
+  },
+  "branches": {
+    "name": "并列读出、分支与汇合",
+    "cues": "并行|分支|支路|汇合|分流|多种结局|双通路|共同输入|多个读出|分叉|branch|converg|diverg|parallel|multiple outcomes",
+    "prompt": "Reserve one shared anchor. Keep parallel arms separate, with aligned endpoints and their own evidence styles. Merge only at a genuinely shared entity. Use proximity for co-observation and do not serialize parallel results.",
+    "check": "检查共同起点和共同终点是否真是同一实体，同一样本的多项读出也可能没有相互作用。"
+  },
+  "focus": {
+    "name": "单主体剖视与结构关系",
+    "cues": "单主体|三维剖|半透明|剖视|构象|整体结构|单体|装配|cutaway|single object|assembly|conformation|architecture",
+    "prompt": "Give one structure visual priority. Separate surface from interior with a restrained cutaway and directly label the relevant parts. Keep silhouettes clear, without decorative organelles, molecular detail or unsupported stoichiometry.",
+    "check": "剖切不能被读成破裂。要求精确结构、配体姿态或原子距离时转结构工具，禁止凭生成外形推断。"
+  },
+  "evidence": {
+    "name": "研究流程与证据分层",
+    "cues": "流程|多组学|分析方法|验证集|多种证据|证据链|工作流|真实数据|实验设计|workflow|pipeline|validation|multi.omics|readouts|study design",
+    "prompt": "Separate sample, method and interpretation. Keep measured panels external and blank in this illustration. Do not simulate curves, micrographs, gels, axes, statistics or sample sizes. Workflow order is not a causal pathway.",
+    "check": "样本、分析、读出和模型必须能分开。真实数据面板绑定原表、已审图和脚本，单独渲染后组装。"
+  }
+}
