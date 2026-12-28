@@ -79,6 +79,44 @@ class Retrieval(unittest.TestCase):
         self.assertEqual(self.query('横向堆积柱图，分组')['results'][0]['gallery_id'],'bars')
         self.assertEqual(self.query('Grouped bars with error bars')['results'][0]['gallery_id'],'new')
 
+    def test_counted_layers_ignore_units_unrelated_to_layout(self):
+        self.rows=[row('old','六轨环形 UMAP'), row('base','五轨环形 UMAP'), row('fan','环形 UMAP')]
+        self.save()
+        for text in ('UMAP五圈','UMAP外面放５条注释轨道','UMAP 5 concentric rings',
+                     '不要六圈，UMAP 5 层','UMAP五轨，六轨就不要了'):
+            self.assertEqual([c['gallery_id'] for c in self.query(text)['results']],['base'],text)
+        for text in ('CD4 和 TP53 的 UMAP','四组6个样本','第3层细胞','12 层','5.5 tracks'):
+            self.assertFalse(ranking.intent(text)['details'] & ranking.COUNTS,text)
+        unknown=self.query('UMAP 4圈')['results']
+        self.assertEqual([c['gallery_id'] for c in unknown],['fan'])
+        self.assertIn('未确认四层',unknown[0]['selection_note'])
+
+    def test_negation_does_not_hide_requested_geometry(self):
+        req=ranking.intent('UMAP不要外圈、编号、虚线，保留短引线')
+        self.assertTrue({'dashed','circular','number'} <= req['excluded'])
+        self.assertIn('leader',req['details'])
+        self.assertIn('umap', ranking.intent('无编号的 UMAP')['marks'])
+        self.assertIn('tree', ranking.intent('不是环形树而是矩形树')['marks'])
+        self.assertIn('heatmap', ranking.intent('不要基础热图，还要叠加行聚类')['marks'])
+        self.assertNotIn('heatmap', ranking.intent('不要热图，只画堆积柱')['marks'])
+        self.assertIn('junction', ranking.intent('剪接覆盖，不画连接弧线')['excluded'])
+        self.assertIn('dashed', ranking.intent('UMAP 不要5轨、虚线')['excluded'])
+        self.assertIn('heatmap', ranking.intent('不要普通热图，只要堆叠柱图')['excluded'])
+        self.assertNotIn('cox', ranking.intent('COX2 基因表达')['details'])
+        self.assertNotIn('one', ranking.intent('把柱子围成一圈')['details'])
+
+    def test_context_scores_only_requested_non_title_details(self):
+        self.assertNotIn('dotplot', ranking.intent('重排断点图与散点图')['marks'])
+        item=ranking.describe(dict(row('X','分面散点图'),intro={'zh':'分面展示各组，叠加线性拟合和误差线'}))
+        q=ranking.intent('分面散点图配回归线')
+        self.assertEqual(ranking.features(q,item,{})['context'],0.5)
+
+    def test_term_frequencies_follow_visible_text_changes(self):
+        initial=ranking.idf([{'body':frozenset({'a','b'})},{'body':frozenset({'a'})}])
+        changed=ranking.idf([{'body':frozenset({'a','b'})},{'body':frozenset({'b'})}])
+        self.assertGreater(changed['a'],initial['a'])
+        self.assertLess(changed['b'],initial['b'])
+
     def test_technical_layer_exclusions_and_partial_match(self):
         self.assertEqual(self.query('物种树上要有泡泡糖图')['results'][0]['gallery_id'],'fan')
         self.assertEqual(self.query('radial phylogeny with heatmaps and bars')['results'][0]['gallery_id'],'old')
@@ -122,6 +160,19 @@ class Retrieval(unittest.TestCase):
         report=json.loads(ranking.WEIGHTS.read_bytes())
         self.assertGreater(report['pairs'],100)
         self.assertLess(report['history'][-1]['pair_loss'],report['history'][0]['pair_loss'])
+
+    def test_same_family_queries_keep_distinguishing_details(self):
+        for q,a,b in [
+            ('配对点图分面','分面配对点图','分面配对气泡矩阵'),
+            ('Cox 回归按亚组展示森林图','亚组 Cox 森林图','回归系数森林图'),
+            ('UMAP时间着色，带边框','黑色轮廓与分时着色 UMAP','双层标注 UMAP'),
+            ('UMAP编号，图例排成两列','编号圆标与双列图例 UMAP','编号与分组图例 UMAP'),
+            ('分组雨云图，不要差异图','分组云雨图','差异云雨图'),
+            ('One contrast only, basic volcano plot','火山图','多组差异火山图')]:
+            with self.subTest(query=q):
+                self.rows=[row('old',a),row('new',b)]
+                self.save()
+                self.assertEqual(self.query(q)['results'][0]['gallery_id'],'old')
 
     def test_specific_scientific_designs(self):
         for q,a,b in [

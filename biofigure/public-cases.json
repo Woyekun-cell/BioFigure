@@ -2815,7 +2815,7 @@
     },
     {
       "path": "scripts/gallery_ranking.py",
-      "sha256": "406f101e54635f47efca14fbb7178377558b8ec1e5e5153d0c7afdaeac1707be",
+      "sha256": "8ac23cc34383f8c9a3313fe96413c2a6a51225d1247a195bf7b009ebdedad16c",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
