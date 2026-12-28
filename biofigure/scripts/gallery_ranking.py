@@ -105,7 +105,7 @@ STRONG = {'tree','roc','calibration','nmds','umap','tsne','pcoa','pca','upset','
 SIMPLE = re.compile(r'简单|简洁|基础|普通|朴素|单层|只要|只画|仅画|单独|只想|conventional|simple|plain|basic|minimal|standalone|only\b',re.I)
 RICH = re.compile(r'复杂|组合|丰富|好看|精细|叠加|多[层轨圈]|整合|复合|联合|complex|layered|integrat|composite|overlay',re.I)
 # The separator 、 continues a list. A comma or an explicit positive verb ends it.
-NEG = re.compile(r'(?:不是|不画|不要|去掉|排除|不含|不需要|不带|不用|不加|不想(?:加|用|要)?|(?<!有)无(?:需)?|(?<![类分别性组])别(?:加|画|带|用|(?=编号|标号|标数字))|\b(?:without|exclude|avoid|leave out|no|not)\b)\s*([^，,。.；;+！!?]{1,80}?)(?=$|[，,。.；;+！!?]|但是|改为|改成|只要|保留|而要|而是|我要|换成|改用|\bbut\b)',re.I)
+NEG = re.compile(r'(?:不是|不画|不要|去掉|排除|不含|不需要|不带|不用|不加|不想(?:加|用|要)?|(?<!有)无(?:需)?|(?<![类分别性组])别(?:加|画|带|用|(?=编号|标号|标数字|分面|环形|圆环|配对))|\b(?:without|exclude|avoid|leave out|no|not)\b)\s*([^，,。.；;+！!?]{1,80}?)(?=$|[，,。.；;+！!?]|但是|改为|改成|只要|保留|而要|而是|我要|换成|改用|\bbut\b)',re.I)
 
 def _patterns(d):
     return {k:re.compile(v) for k,v in d.items()}

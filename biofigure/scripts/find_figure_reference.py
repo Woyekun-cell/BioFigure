@@ -152,6 +152,7 @@ def find(query, limit=3, case_id=None, refresh=False, category=None, unrendered_
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--query', action='append', help='Repeat with --cards for ordered JSON results from one gallery snapshot')
+    parser.add_argument('--input',type=Path,help='Check one CSV/TSV against a single --cards question before ranking')
     parser.add_argument('--case-id')
     parser.add_argument('--limit', type=int, default=3)
     parser.add_argument('--refresh', action='store_true', help='With --cards, explicitly check the official gallery online and fetch required files')
@@ -170,6 +171,8 @@ def main():
     args = parser.parse_args()
     queries = args.query or ['']
     args.query = queries[0]
+    if args.input and (not args.cards or len(queries)!=1 or not args.query.strip() or args.case_id or args.inventory):
+        parser.error('--input requires one --cards --query without --inventory or --case-id')
     if len(queries) > 1 and (not args.cards or args.case_id or args.inventory or args.handoff
                              or any(not q.strip() for q in queries)):
         parser.error('Multiple nonempty --query values require --cards without --case-id, --inventory or --handoff')
@@ -194,7 +197,18 @@ def main():
             print(json.dumps(results, ensure_ascii=False))
             return 0 if any(r['results'] for r in results) else 1
         if args.cards:
+            selection = None
+            if args.input:
+                from profile_figure_data import profile
+                from gallery_choice import advise
+                selection = advise(args.query, profile(args.input))
+                if selection and selection['status']=='needs_context':
+                    print(selection['reason']+'。未开始绘图。', file=sys.stderr)
+                    return 1
+                if not selection:
+                    print('当前输入未匹配专用规则，以下仅供版式参考，需另核字段。', file=sys.stderr)
             result = gallery_cards(args.query, args.limit, args.case_id, args.gallery_dir, args.category,
+                                   selection=selection,
                                    offline=True if args.offline else None, refresh=args.refresh, inventory=args.inventory, reusable=args.reusable_only)
         elif args.list_types:
             if args.query or args.case_id or args.category:
@@ -202,7 +216,7 @@ def main():
             result = list_types(args.refresh)
         else:
             result = find(args.query, args.limit, args.case_id, args.refresh, args.category, args.unrendered_only)
-    except (ValueError, OSError, sqlite3.Error) as exc:
+    except (ValueError, OSError, sqlite3.Error, csv.Error) as exc:
         print(str(exc), file=sys.stderr)
         return 2
     if args.handoff:

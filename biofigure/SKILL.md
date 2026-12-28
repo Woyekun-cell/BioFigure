@@ -33,6 +33,8 @@ description: Use when choosing a suitable chart from biological data, designing,
 
 ## 先理解研究，再选图
 
+有单表时用 `biofigure agent plan --input 绘图表.csv --request "原始科研问题和审美要求"`，已知的单位、分组和采样设计一并传入。快速查卡可用 `biofigure find --cards --input 绘图表.tsv --query "科研问题"`。先看缺项，再核对首选的字段与图层。同类候选可参考本机星标，明确约束优先。
+
 点名图型时核数据，用 `biofigure find --cards` 实看并择优。指定原图则直接核对。需要用户选择时，发最多三张预览及首推，提问后继续独立准备。选定后按[图库参考交接](references/workflow.md#图库参考交接)核图码和数据。
 
 ## 启动与模式

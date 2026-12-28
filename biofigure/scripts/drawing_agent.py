@@ -119,6 +119,7 @@ def plan(args):
         from figure_intent import suggest
         note['chart_hint'] = suggest(text)
     signature = {}
+    selection = None
     if args.input and not directory:
         from table_signature import signature as table_features
         signature = table_features(args.input)
@@ -130,6 +131,13 @@ def plan(args):
                        value=args.value if complete else None, sampling=args.sampling if complete else None,
                        time=args.time if complete else None, color_by=args.color_by)
         cols = data['columns']
+        if not (args.case_id or overlay or family == 'multipanel' or evidence['images']):
+            from gallery_choice import advise
+            selection = advise(args.request, data, time_column=args.time, groups=args.group)
+            if selection:
+                note['selection'] = {k:selection[k] for k in ('status','goal','fields','check','reason','query') if k in selection}
+                needs.append(selection.get('reason') or selection['check'])
+                note.pop('chart_hint',None)
         note['data'] = dict(rows=data['rows'],columns=list(cols),missing={k:v['missing_rows'] for k,v in cols.items() if v['missing_rows']},
                             duplicate_rows=data['duplicate_full_rows'],source=data['source'])
         if args.time and not complete and args.time not in cols:
@@ -142,7 +150,9 @@ def plan(args):
             elif not hint:
                 hint = decision['gallery_query']
         names = {re.sub(r'[^a-z0-9]','',k.lower()):k for k in cols}
-        if re.search(r'volcano|火山',text,re.I):
+        if selection and selection['status']=='conditional' and '火山图' in selection['query']:
+            note['possible_fields'] = selection['fields']
+        elif not selection and re.search(r'volcano|火山',text,re.I):
             effect = next((names[k] for k in ('log2foldchange','log2fc','logfc') if k in names),None)
             significance = next((names[k] for k in ('padj','fdr','adjpval','qvalue','pvalue','pval') if k in names),None)
             if not effect or not significance or any(cols[k]['observed_type']!='numeric' for k in (effect,significance)):
@@ -150,7 +160,7 @@ def plan(args):
             else:
                 note['possible_fields'] = [effect, significance]
                 needs.append('确认效应量方向、对数底、显著性列含义、阈值与零值处理')
-        if re.search('umap',text,re.I) and any(k not in names or cols[names[k]]['observed_type']!='numeric' for k in ('umap1','umap2')):
+        if not selection and re.search('umap',text,re.I) and any(k not in names or cols[names[k]]['observed_type']!='numeric' for k in ('umap1','umap2')):
             needs.append('需核实两列 UMAP 坐标及细胞 ID，不能将表达量当坐标')
         if args.color_by and args.kind in ('sequential','diverging'):
             if cols[args.color_by]['observed_type']!='numeric':
@@ -174,7 +184,7 @@ def plan(args):
     neural = predict(dict(note,**context))
     if neural:
         note['model'] = {k:v for k,v in neural.items() if k!='actions'}
-        if overlay or args.case_id or (user_chart and family!='multipanel') or note.get('design'):
+        if selection or overlay or args.case_id or (user_chart and family!='multipanel') or note.get('design'):
             note['model']['shortlist'] = []
             note['model']['strong_chart'] = False
         elif neural.get('strong_chart') and (family!='multipanel' or neural['shortlist'][0]['category']=='multi'):
@@ -209,15 +219,19 @@ def plan(args):
                 result = panel_search(text,note.get('data',{}).get('layout'),args.gallery_dir)
                 if result:
                     note['composition']['unavailable'] = result['missing']
-            if result is None:
-                result = gallery_cards(query,case_id=args.case_id,directory=args.gallery_dir,preview_only=True)
+            blocked = selection and selection['status']=='needs_context'
+            if blocked:
+                result = dict(indexed_records=None, results=[])
+            elif result is None:
+                result = gallery_cards(query,case_id=args.case_id,directory=args.gallery_dir,preview_only=True,
+                                       selection=selection,preferences=not args.no_preferences)
             keys = ('layer','gallery_id','title','preview','input_compatibility','required_inputs','material_status',
                     'simulated','selection_note','reuse_boundary','handoff_command')
             note['gallery_size'] = result['indexed_records']
             note['references'] = [{k:t[k] for k in keys if k in t} for t in result['results']]
             if not note['references'] and note.get('composition',{}).get('references'):
                 needs.append('对应图卡预览不足，按私人原图及其输入表核对，不替换已指定的参考')
-            elif not note['references']:
+            elif not note['references'] and not blocked:
                 needs.append('指定图卡本地不可用，仅按原 ID 补件' if args.case_id else '本地未找到匹配参考，可用原始设计路线')
         except (FileNotFoundError,ValueError) as exc:
             needs.append('本地图卡未能读取 '+str(exc))

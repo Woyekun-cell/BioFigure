@@ -316,10 +316,11 @@ def _open(profile, cache, directory, category, case_id, offline, refresh, invent
                            rejected=rejected, indexes={}, rankings={}, verified=set(), local_count=None)
 
 
-def _ranked(state, query, case_id):
+def _ranked(state, query, case_id, preferences=True):
     cards, by_id = state.cards, state.by_id
-    if query in state.rankings:
-        return state.rankings[query]
+    cache_key = (query, preferences)
+    if cache_key in state.rankings:
+        return state.rankings[cache_key]
     intent=ranking.intent(query) if query.strip() and not case_id else None
     search=intent["text"] if intent else ""
     marks,details=ranking.concepts(search)
@@ -341,12 +342,15 @@ def _ranked(state, query, case_id):
         index = state.indexes[variant]
         preferred = {c["method_id"] for c in index.cards
                      if _temporal_correlation(by_id[c["method_id"]])} if temporal_query else ()
-        ranked = rank_catalog(index.cards,by_id,query,starred=state.starred,index=index,parsed=intent,sample_matrix=sample_matrix,
+        ranked = rank_catalog(index.cards,by_id,query,starred=state.starred if preferences else (),index=index,parsed=intent,sample_matrix=sample_matrix,
                               temporal=preferred,matrix_input=matrix_input)
+    if preferences and state.starred and intent:
+        from gallery_choice import personal_order
+        ranked = personal_order(ranked, by_id, state.starred, query, intent)
     if not case_id and len(ranked) <= 64:
         if len(state.rankings) >= 256:
             state.rankings.pop(next(iter(state.rankings)))
-        state.rankings[query] = (ranked, sample_matrix)
+        state.rankings[cache_key] = (ranked, sample_matrix)
     return ranked, sample_matrix
 
 
@@ -422,9 +426,9 @@ def _prepare(limit, case_id, directory, category, offline, refresh, inventory, r
     return state
 
 
-def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *, offline=None, refresh=False, inventory=False, reusable=False, preview_only=False):
+def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *, offline=None, refresh=False, inventory=False, reusable=False, preview_only=False, selection=None, preferences=True):
     state = _prepare(limit, case_id, directory, category, offline, refresh, inventory, reusable)
-    return _lookup(state, query, limit, case_id, inventory, preview_only)
+    return _lookup(state, query, limit, case_id, inventory, preview_only, selection, preferences)
 
 
 def gallery_batch(queries, limit=3, directory=None, category=None, *, offline=None, refresh=False, reusable=False):
@@ -437,7 +441,7 @@ def gallery_batch(queries, limit=3, directory=None, category=None, *, offline=No
     return results
 
 
-def _lookup(state, query, limit, case_id=None, inventory=False, preview_only=False):
+def _lookup(state, query, limit, case_id=None, inventory=False, preview_only=False, selection=None, preferences=True):
     by_id, previews = state.by_id, state.previews
     directory, explicit = state.directory, state.explicit
     remote, offline, sync_state = state.remote, state.offline, state.sync_state
@@ -446,7 +450,12 @@ def _lookup(state, query, limit, case_id=None, inventory=False, preview_only=Fal
     starred, rejected = state.starred, state.rejected
     selected_root = directory
     selected = bool(case_id and not (preview_only and official_cache and not offline))
-    ranked, sample_matrix = _ranked(state, query, case_id)
+    if selection and not case_id:
+        from gallery_choice import prioritize
+        ranked, sample_matrix = _ranked(state, selection['query'], None, preferences)
+        ranked = prioritize(ranked, by_id, starred if preferences else set(), selection)
+    else:
+        ranked, sample_matrix = _ranked(state, query, case_id, preferences)
     stats = state.stats.copy()
     stats["matched"]=len(ranked)
     if inventory:
@@ -563,6 +572,8 @@ def _lookup(state, query, limit, case_id=None, inventory=False, preview_only=Fal
             if study:
                 item["visual_study"] = study
         item["transfer_layers"], item["required_inputs"] = _transfer_details(structure, row)
+        if selection and not case_id:
+            item['required_inputs'].append(selection['check'])
         if 'selection_note' in card:
             for key in ("selection_note","matched","missing","paired_listing"):
                 item[key]=list(card[key]) if isinstance(card[key],list) else card[key]
