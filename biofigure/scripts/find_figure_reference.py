@@ -154,14 +154,14 @@ def main():
     parser.add_argument('--case-id')
     parser.add_argument('--limit', type=int, default=3)
     parser.add_argument('--refresh', action='store_true', help='With --cards, explicitly check the official gallery online and fetch required files')
-    parser.add_argument('--offline', action='store_true', help='Use local gallery files only (default with --cards)')
+    parser.add_argument('--offline', action='store_true', help='Use only local files and disable automatic gallery checks')
     parser.add_argument('--type', dest='category', help='Chinese category label or numbered key from --list-types')
     parser.add_argument('--list-types', action='store_true')
     parser.add_argument('--unrendered-only', action='store_true', help='Only explicitly unrendered cases; exclude rendered, partial and unresolved records')
     parser.add_argument('--cards', action='store_true', help='Show up to three distinct local gallery previews')
     parser.add_argument('--gallery-dir', type=Path, help='Existing gallery.json directory for --cards; no downloads or private-profile merge')
     parser.add_argument('--handoff', action='store_true',
-                        help='After selection, verify local scripts and inputs and emit prepare fields as JSON (use --refresh to download)')
+                        help='After selection, verify local scripts and inputs and emit prepare fields as JSON (use --refresh to force an index check)')
     parser.add_argument('--reuse-dir', type=Path,
                         help='With --handoff, copy verified scripts and example data into a NEW directory, without execution')
     parser.add_argument('--inventory',action='store_true',help='List all matching card IDs, merged sources and declared materials as JSON')
@@ -182,7 +182,7 @@ def main():
     try:
         if args.cards:
             result = gallery_cards(args.query, args.limit, args.case_id, args.gallery_dir, args.category,
-                                   offline=not args.refresh, refresh=args.refresh, inventory=args.inventory, reusable=args.reusable_only)
+                                   offline=True if args.offline else None, refresh=args.refresh, inventory=args.inventory, reusable=args.reusable_only)
         elif args.list_types:
             if args.query or args.case_id or args.category:
                 raise ValueError('--list-types cannot be combined with --query, --case-id or --type')

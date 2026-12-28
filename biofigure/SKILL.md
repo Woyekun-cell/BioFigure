@@ -7,6 +7,10 @@ description: Use when choosing a suitable chart from biological data, designing,
 
 每个新会话首次运行 `biofigure update --notice`。有通知就转述变化和升级入口，继续任务。未入 PATH 用 `bin/biofigure`，Windows 可用 `python <Skill根>/bin/biofigure`。
 
+## 图库与本地缓存
+
+新安装首次执行 `biofigure find --cards --query "图型 + 图层"` 或打开桌面图库时自动同步索引。在本机筛选，最多展示三张预览。选定后用 `biofigure find --cards --case-id ID --handoff` 获取该卡的配套脚本和数据。用 `--reuse-dir 新目录` 复制后再改。离线要求加 `--offline`。已有维护者完整安装沿用本地流程。只有用户明确要求全量离线图库时才运行 `biofigure gallery-sync --download-all`。详见[缓存与更新](references/personal-gallery.md#缓存与更新)。
+
 ## 先理解研究，再选图
 
 点名图型时核数据，用 `biofigure find --cards` 实看并择优。指定原图则直接核对。需要用户选择时，发最多三张预览及首推，提问后继续独立准备。选定后按[图库参考交接](references/workflow.md#图库参考交接)核图码和数据。

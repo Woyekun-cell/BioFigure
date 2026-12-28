@@ -148,16 +148,16 @@ class OnlineGalleryTests(unittest.TestCase):
             return self.open(req, 30)
         with patch.dict(os.environ, BIOFIGURE_PERSONAL_DB=str(profile)), patch.object(gallery_cache, "urlopen", side_effect=request):
             os.environ.pop("BIOFIGURE_GALLERY_DIR", None)
-            found = gallery_cards("三角相关热图", refresh=True)
+            found = gallery_cards("三角相关热图")
             self.assertEqual([r["gallery_id"] for r in found["results"]], ["a"])
             self.assertIn("assets/a-preview.webp", self.calls)
             self.assertNotIn("assets/a.webp", self.calls)
             self.assertFalse(any(x.startswith(("resources/","api/")) for x in self.calls))
             with patch.object(gallery_cache.OnlineGallery, "refresh_if_due", side_effect=AssertionError("unexpected refresh")), \
                     patch.object(gallery_cache, "urlopen", side_effect=AssertionError("unexpected download")):
-                self.assertEqual(gallery_cards("三角相关热图")["results"][0]["gallery_id"], "a")
-                self.assertTrue(gallery_cards("三角相关热图", inventory=True)["results"])
-                selected = gallery_cards("", case_id="a")["results"][0]
+                self.assertEqual(gallery_cards("三角相关热图", offline=True)["results"][0]["gallery_id"], "a")
+                self.assertTrue(gallery_cards("三角相关热图", inventory=True, offline=True)["results"])
+                selected = gallery_cards("", case_id="a", offline=True)["results"][0]
                 self.assertTrue(selected["resource_errors"])
                 self.assertEqual(selected["local_scripts"], [])
                 with self.assertRaisesRegex(ValueError, "mutually exclusive"):
@@ -166,17 +166,134 @@ class OnlineGalleryTests(unittest.TestCase):
                                        "thumbnail":"assets/new-preview.webp"}]
             self.payloads["assets/new-preview.webp"] = png("green")
             self.update_metadata()
-            result = gallery_cards("环形热图", refresh=True)
+            with patch.object(gallery_cache.time, "time", return_value=gallery_cache.time.time()+301):
+                result = gallery_cards("环形热图")
             self.assertEqual([r["gallery_id"] for r in result["results"]], ["new"])
             with self.assertRaisesRegex(ValueError, "unknown gallery"):
                 gallery_cards("", case_id="a", offline=True)
             with patch.object(gallery_cache, "urlopen", side_effect=URLError("unavailable")), \
-                    patch.object(gallery_cache.time, "time", return_value=gallery_cache.time.time()+600):
+                    patch.object(gallery_cache.time, "time", return_value=gallery_cache.time.time()+620):
                 fallback = gallery_cards("环形热图", offline=False)
                 self.assertEqual(fallback["sync_status"], "offline")
                 self.assertEqual([r["gallery_id"] for r in fallback["results"]], ["new"])
             self.assertTrue(gallery_cards("", case_id=personal, offline=True)["results"][0]["personal"])
             self.assertEqual(list_references(profile), before)
+
+    def test_initial_index_then_lookup_fetches_only_the_selected_pair(self):
+        from gallery_reference_cards import gallery_cards
+        from gallery_handoff import handoff_fields, resolve
+        from gallery_web import open_gallery
+        from PIL import Image
+        profile = self.root / "empty.sqlite"
+        cache = self.root / "gallery/empty"
+        row = self.catalog["figures"][0]
+        row["title"] = {"zh": "分层热图"}
+        for name, color in [(row["thumbnail"], "red"), (row["image"], "green")]:
+            buffer = BytesIO()
+            Image.new("RGB", (25, 16), color).save(buffer, format="PNG")
+            self.payloads[name] = buffer.getvalue()
+        data = b"value\n4\n"
+        raw = "https://raw.githubusercontent.com/Woyekun-cell/BioFigure/" + "f"*40 + "/Gallery/sample.csv"
+        row["resources"]["data"][0] = {"url": raw, "sha256": hashlib.sha256(data).hexdigest()}
+        self.catalog["figures"].append(dict(row, id="other", title={"zh": "折线图"},
+            image="other.png", thumbnail="other-thumb.png", resources={"code":[{"url":"other.R"}]}))
+        self.update_metadata()
+        def fetch(req, timeout):
+            if req.full_url == raw:
+                self.calls.append(raw)
+                return Response(data, raw)
+            return self.open(req, 30)
+        with patch.dict(os.environ, BIOFIGURE_PERSONAL_DB=str(profile)), patch.object(gallery_cache, "urlopen", fetch):
+            os.environ.pop("BIOFIGURE_GALLERY_DIR", None)
+            site, online, local = open_gallery(cache, automatic=True)
+            self.assertEqual(site, cache.resolve())
+            self.assertIsNone(local)
+            self.assertEqual(len(online.rows), 2)
+            self.assertEqual(set(self.calls), {"gallery.json","index.html",*gallery_cache.UI_FILES})
+            self.calls.clear()
+            self.assertEqual(len(gallery_cards("", inventory=True)["results"]), 2)
+            self.assertEqual(self.calls, [])
+            match = gallery_cards("分层热图", limit=1)
+            self.assertEqual(match["results"][0]["gallery_id"], "a")
+            self.assertEqual(self.calls, [row["thumbnail"]])
+            self.calls.clear()
+            fields = handoff_fields(gallery_cards("", case_id="a"))
+            self.assertEqual(fields["gallery_handoff"]["status"], "paired")
+            self.assertTrue(resolve(fields))
+            self.assertCountEqual(self.calls, [row["image"],"resources/a/code/draw.py",raw])
+            self.assertEqual((cache/"gallery.json").read_bytes(), self.payloads["gallery.json"])
+            self.calls.clear()
+            self.assertEqual(handoff_fields(gallery_cards("", case_id="a", offline=True)), fields)
+            self.assertEqual(handoff_fields(gallery_cards("", case_id="a")), fields)
+            self.assertFalse(self.calls)
+
+    def test_explicit_download_all_is_separate_from_index_only(self):
+        from contextlib import redirect_stdout, redirect_stderr
+        from io import StringIO
+        import gallery_sync
+        def run(flag):
+            output = StringIO()
+            with patch.object(sys, "argv", ["gallery-sync", flag]), redirect_stdout(output), redirect_stderr(StringIO()):
+                gallery_sync.main()
+            return json.loads(output.getvalue())
+        with patch.dict(os.environ, BIOFIGURE_PERSONAL_DB=str(self.root / "empty.sqlite")):
+            self.assertEqual(run("--index-only")["status"], "indexed")
+            self.assertFalse(any(k.startswith(("assets/", "resources/")) for k in self.calls))
+            self.assertEqual(run("--download-all")["available"], 5)
+            self.calls.clear()
+            self.assertEqual(run("--download-all")["available"], 5)
+            self.assertCountEqual(self.calls, ["gallery.json", "index.html"])
+
+    def test_offline_bundle_resumes_only_missing_files(self):
+        self.gallery.prepare()
+        self.calls.clear()
+        payload = self.payloads.pop("assets/a.pdf")
+        partial = self.gallery.download_all()
+        self.assertEqual(partial["status"], "incomplete")
+        self.assertEqual([e["path"] for e in partial["failed"]], ["assets/a.pdf"])
+        self.payloads["assets/a.pdf"] = payload
+        self.calls.clear()
+        restored = gallery_cache.OnlineGallery(self.gallery.cache)
+        restored.load()
+        ready = restored.download_all()
+        self.assertEqual(ready["status"], "cached")
+        self.assertEqual(ready["available"], 5)
+        self.assertEqual(self.calls, ["assets/a.pdf"])
+        self.calls.clear()
+        self.assertEqual(restored.download_all(), ready)
+        self.assertEqual(self.calls, [])
+
+    def test_managed_profile_and_offline_flag_skip_automatic_network(self):
+        from gallery_web import open_gallery
+        from gallery_reference_cards import gallery_cards
+        profile = self.root / "owned.sqlite"
+        cache = self.root / "gallery/owned"
+        gallery_cache.OnlineGallery(cache).prepare()
+        self.calls.clear()
+        with patch.dict(os.environ, BIOFIGURE_PERSONAL_DB=str(profile)), patch.object(
+                gallery_cache.OnlineGallery, "refresh_if_due", side_effect=AssertionError("network")):
+            os.environ.pop("BIOFIGURE_GALLERY_DIR", None)
+            for protection in ("env", "installed"):
+                if protection == "env":
+                    os.environ["BIOFIGURE_OFFLINE"] = "1"
+                else:
+                    os.environ.pop("BIOFIGURE_OFFLINE")
+                    (cache/gallery_cache.LOCAL_RELEASE).write_text("{}")
+                self.assertEqual(len(gallery_cards("",inventory=True)["results"]), 1)
+                self.assertIsNone(open_gallery(cache, automatic=True)[1])
+            self.assertFalse(self.calls)
+
+    def test_invalid_metadata_cannot_displace_working_cache(self):
+        self.gallery.prepare()
+        previous = self.gallery.revision
+        self.catalog["figures"][0]["resources"] = {"data": [None]}
+        self.update_metadata()
+        with self.assertRaisesRegex(ValueError, "Invalid gallery resources"):
+            self.gallery.refresh_if_due(force=True, timeout=30)
+        restored = gallery_cache.OnlineGallery(self.gallery.cache)
+        restored.load()
+        self.assertEqual(restored.revision, previous)
+        self.assertIn("resources/a/data/table.csv", restored.allowed)
 
     def test_every_selected_id_is_downloaded_even_when_there_are_more_than_twelve(self):
         for number in range(13):

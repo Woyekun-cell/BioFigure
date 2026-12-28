@@ -105,7 +105,7 @@ def sync_gallery(server, *, automatic=False, timeout=30):
         if server.ask_lock.locked() or server.renderer.lock.locked():
             raise HostBusy("Wait for the current question or drawing to finish before syncing.")
         previous = store.revision
-        # Focus and timer events only observe local installs. A manual sync is a one-shot request.
+        # Publisher installs observe local changes only. Other profiles share the CLI refresh interval.
         state = "local"
         if not automatic or server.online:
             state = store.refresh_if_due(force=not automatic, timeout=5 if automatic else timeout)
@@ -594,9 +594,15 @@ class GalleryHandler(SimpleHTTPRequestHandler):
         self.send_error(HTTPStatus.NOT_FOUND)
 
 
-def open_gallery(cache, *, site=None, online=False):
-    """Only --online enables automatic remote checks and asset downloads."""
-    from gallery_cache import OnlineGallery
+def open_gallery(cache, *, site=None, online=False, automatic=False):
+    """Serve managed local installs unchanged and initialize new profiles lazily."""
+    from gallery_cache import OnlineGallery, local_only
+    if automatic and not online and site is None and not local_only(cache):
+        store = OnlineGallery(cache)
+        store.refresh_if_due()
+        if not store.revision:
+            raise ValueError("No local gallery index yet. Check the connection and retry with --online.")
+        return store.cache, store, None
     if online:
         store = OnlineGallery(cache)
         return store.prepare(), store, None
@@ -635,7 +641,9 @@ def main():
     profile = default_path().resolve()
     cache = (args.cache or profile.parent/"gallery"/profile.stem).expanduser().resolve()
     try:
-        site, online, local_store = open_gallery(cache, site=args.site, online=args.online)
+        site, online, local_store = open_gallery(
+            cache, site=args.site, online=args.online, automatic=not args.offline and not args.cache
+        )
     except (OSError, ValueError, HTTPException) as error:
         parser.error(str(error))
     with ThreadingHTTPServer(("127.0.0.1", args.port), functools.partial(GalleryHandler, directory=site)) as server:

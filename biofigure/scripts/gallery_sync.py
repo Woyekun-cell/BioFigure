@@ -1,4 +1,4 @@
-"""Install a verified Pages worktree locally. This command never pushes or downloads."""
+"""Cache the public index or all card assets, or install a verified local Pages worktree."""
 
 import argparse
 import hashlib
@@ -7,8 +7,10 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
+from http.client import HTTPException
 
 from gallery_cache import (
     LOCAL_RELEASE,
@@ -271,9 +273,15 @@ def install(site, receipt, cache, *, apply=False):
     return report
 
 
+def show_progress(count, total, failures):
+    print(f"Gallery files checked {count}/{total}, failed {failures}", file=sys.stderr, flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--index-only", action="store_true", help="Check the official index, without downloading any card files")
+    source.add_argument("--download-all", action="store_true", help="Cache every official card asset for offline use. Rerun to resume.")
     source.add_argument("--site", type=Path, help="Verified local gh-pages checkout")
     source.add_argument(
         "--check-local", action="store_true", help="Check only installed files, without a checkout"
@@ -290,6 +298,23 @@ def main():
     profile = default_path().resolve()
     cache = profile.parent / "gallery" / profile.stem
     try:
+        if args.download_all or args.index_only:
+            if args.apply or args.receipt:
+                parser.error("--apply and --receipt require --site")
+            if (cache / LOCAL_RELEASE).exists():
+                result = check_local(cache)
+                print(json.dumps(result, indent=2))
+                if result["status"] != "verified":
+                    raise SystemExit(1)
+                return
+            store = OnlineGallery(cache)
+            store.refresh_if_due(force=True, timeout=30)
+            result = (store.download_all(progress=show_progress) if args.download_all else
+                      {"status": "indexed", "cards": len(store.rows), "revision": store.revision})
+            print(json.dumps(result, indent=2))
+            if result.get("failed"):
+                raise SystemExit(1)
+            return
         if args.check_local:
             result = check_local(cache)
             print(json.dumps(result, indent=2))
@@ -298,7 +323,7 @@ def main():
             return
         site = args.site.resolve()
         result = install(site, args.receipt or site.parent / "verified-pages.json", cache, apply=args.apply)
-    except (ValueError, TypeError, OSError, KeyError, subprocess.CalledProcessError) as exc:
+    except (ValueError, TypeError, OSError, HTTPException, KeyError, subprocess.CalledProcessError) as exc:
         parser.exit(2, f"Local gallery sync failed: {exc}\n")
     print(json.dumps(result, indent=2))
 

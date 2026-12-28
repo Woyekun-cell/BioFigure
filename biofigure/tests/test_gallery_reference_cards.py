@@ -49,13 +49,13 @@ class GalleryReferenceCardsTests(unittest.TestCase):
     def save(self):
         (self.site / "gallery.json").write_text(json.dumps({"figures": self.rows}), encoding="utf-8")
 
-    def test_cards_cli_only_enables_network_with_refresh(self):
+    def test_cards_cli_preserves_explicit_offline_and_profile_default(self):
         for options in ([], ["--offline"], ["--refresh"]):
             argv = ["find", "--cards", "--inventory", *options]
             with self.subTest(options=options), patch.object(sys, "argv", argv), \
                     patch.object(self.m, "gallery_cards", return_value={"results": [{}]}) as cards, patch("builtins.print"):
                 self.assertEqual(self.m.main(), 0)
-                self.assertEqual(cards.call_args.kwargs["offline"], "--refresh" not in options)
+                self.assertIs(cards.call_args.kwargs["offline"], True if "--offline" in options else None)
                 self.assertEqual(cards.call_args.kwargs["refresh"], "--refresh" in options)
 
     def test_draft_case_lookup_does_not_download_selected_files(self):

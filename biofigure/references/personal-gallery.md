@@ -23,9 +23,17 @@
 
 时间预览包含原始绘图表、设计、[示例代码和来源](../examples/personal-time-response/method.json)。自有数据按示例提供 `plot_data.csv` 与 `design.json`，逐行给 observation_id、subject_id、group、time、value，声明重复或独立取样与组别配色。结果包括 PDF、PNG、分组汇总表、实际连线表和 checks.json。它检验描述性图层、采样设计与实际数据的一致性。正式投稿图继续走 prepare、CP2、实际成图审阅与 CP4。
 
+## 缓存与更新
+
+- 新安装可执行 `biofigure gallery-sync --index-only` 预取目录。只复制了 Skill 文件夹时，首次查图或打开本机图库会自动初始化。索引和界面文件保存在档案旁的 `gallery/<档案名>/`，与 Skill 的代码目录分开。
+- 一般使用时，桌面图库和 `find --cards` 共用同一档案的检查时间，五分钟内复用同一索引。检查失败时保留原目录，一分钟后可重试。首次使用要能连到官网。强制刷新用 `--refresh`。指定 `--gallery-dir` 或 `--site` 只读指定目录。
+- `biofigure find --cards --inventory` 只查清单。关键词留在本机。查图时获取候选缩略图，按 ID 选中后才取该图的绘图文件。固定到项目提交的外部资源按登记的 SHA-256 校验并缓存，保留图卡与文件的对应关系。个人图片、隐藏、星标和偏好不上传。
+- `biofigure gallery-sync --download-all` 缓存当前官方图卡登记的站内预览、图件、脚本、示例数据、可编辑源文件及已绑定的项目资源。第三方链接、未发布案例、独立在线编辑器及渲染依赖不随图卡下载。中断后重跑会复用已完成的文件。命令报告失败路径，未全部成功时返回非零退出码。将来新增的图卡仍按需缓存。
+- `biofigure find --cards --offline` 与 `biofigure gallery-web --offline` 仅用本机文件。设 `BIOFIGURE_OFFLINE=1` 可停止默认的图库联网检查。维护者用发布回执安装的完整图库默认只读本机，继续用原发布流程更新。新命令不会将它切换成按需缓存。
+
 ## 网页图库与反馈调度
 
-Windows 双击仓库根目录下的 `Open BioFigure.cmd`。macOS 可双击 `Open BioFigure.command`，或在 macOS/Linux 终端运行 `sh biofigure/bin/gallery-local`。本机地址为 `http://127.0.0.1:18807/BioFigure/`。本机版可提问、收藏、选图、编辑图卡和执行重绘。启动会检查官方图库更新，也可点击「同步官方图库」再次检查。图片和公开材料按需缓存。联网检查失败时继续使用上一次的本机目录。可用 `--offline` 跳过联网，或用 `--site <目录>` 打开独立的本地目录。
+Windows 双击仓库根目录下的 `Open BioFigure.cmd`。macOS 可双击 `Open BioFigure.command`，或在 macOS/Linux 终端运行 `sh biofigure/bin/gallery-local`。本机地址为 `http://127.0.0.1:18807/BioFigure/`。本机版可提问、收藏、选图、编辑图卡和执行重绘。按需缓存模式启动时会按间隔检查官方图库更新，也可点击「同步官方图库」再次检查。图片和公开材料按需缓存。联网检查失败时继续使用上一次的本机目录。可用 `--offline` 跳过联网，或用 `--site <目录>` 打开独立的本地目录。
 
 用「导入个人图片」上传 PNG、JPEG 或 WebP，图卡会出现在「个人图片」分类，可参与比较和提问。导入保留文件原件，同一图片按内容去重。个人图片、星标和修改保存在本机档案，官方图库同步只更新公共示例。重绘仍需目标图的绘图脚本和数据。
 

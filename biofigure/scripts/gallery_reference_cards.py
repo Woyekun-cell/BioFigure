@@ -211,19 +211,21 @@ def _temporal_correlation(row):
 
 
 def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *, offline=None, refresh=False, inventory=False, reusable=False):
-    """Read the local library by default. Only explicit online requests may fetch missing assets."""
+    """Rank locally, with automatic index checks for on-demand installations."""
+    from gallery_cache import local_only
+    profile = default_path().resolve()
+    cache = profile.parent / "gallery" / profile.stem
     if offline is None:
-        offline = not refresh
+        offline = not refresh and (directory is not None or bool(os.getenv("BIOFIGURE_GALLERY_DIR"))
+                                   or local_only(cache) or bool(case_id and case_id.startswith(("image-", "BENCH-"))))
     if offline and refresh:
         raise ValueError("Offline lookup and official refresh are mutually exclusive")
     if not 1 <= limit <= 3:
         raise ValueError("gallery cards limit must be between 1 and 3")
-    profile = default_path().resolve()
     if directory is None and not refresh and not os.environ.get('BIOFIGURE_GALLERY_DIR') and case_id:
         from protein_design import directory_for
         directory = directory_for(case_id)
     explicit = directory is not None
-    cache = profile.parent / "gallery" / profile.stem
     if directory is None:
         directory = os.environ.get("BIOFIGURE_GALLERY_DIR")
     remote = None
@@ -238,6 +240,8 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
             sync_state = remote.refresh_if_due(force=refresh)
         if remote.revision:
             directory = cache
+            if sync_state == "offline":
+                offline = True
         else:
             remote = None
             directory = ROOT.parent / "public-gallery/dist"
@@ -343,7 +347,7 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
         return dict(mode="local-gallery-inventory",counts=stats,results=records,
                     scope="Active designs and declared resources. File hashes and replay are checked separately.")
     results, structures, hashes, unavailable = [], set(), set(), []
-    downloads_left = 0 if sync_state in {"offline", "offline-requested"} else 2 * limit
+    downloads_left = 0 if sync_state in {"offline", "offline-requested"} else limit
     for card in ranked:
         ident = card["method_id"]
         row = by_id[ident]
@@ -367,6 +371,13 @@ def gallery_cards(query, limit=3, case_id=None, directory=None, category=None, *
                             pass
                     if preview:
                         break
+                if case_id and downloads_left and (not preview or preview.name != Path(row["image"]).name):
+                    try:
+                        preview = remote.ensure(row["image"], timeout=15)
+                    except (OSError, ValueError, HTTPException):
+                        if not preview:
+                            preview = remote.ensure(row["thumbnail"], timeout=5)
+                    downloads_left -= 1
                 if not preview and case_id and offline and ident not in fallback.previews:
                     preview=_reviewed_preview(directory,row)
                     reviewed_copy=bool(preview)

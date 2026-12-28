@@ -1,4 +1,4 @@
-"""Read a local gallery release or explicitly refresh a legacy on-demand cache."""
+"""Use a verified local release or a small catalogue with on-demand assets."""
 import copy
 import hashlib
 from contextlib import closing, contextmanager
@@ -38,6 +38,18 @@ def installed_release(folder):
     except (OSError, ValueError, KeyError, TypeError):
         pass
     return None
+
+
+def local_only(cache):
+    """Keep publisher installs and unmanaged local snapshots offline by default."""
+    return (os.getenv("BIOFIGURE_OFFLINE") == "1"
+            or (cache / LOCAL_RELEASE).exists()
+            or ((cache / "gallery.json").is_file() and not (cache / ".http-validators.json").is_file()))
+
+
+def preview_hash_prefix(relative):
+    match = re.fullmatch(r"card-previews/([0-9a-f]{20})[.]webp", relative)
+    return match[1] if match else None
 
 
 SYNC_INTERVAL = 300
@@ -110,7 +122,7 @@ def catalog_resources(row):
     for items in row.get("resources", {}).values():
         for item in items:
             yield item, "url", item.get("sha256")
-    if isinstance(row.get("png"), dict):
+    if isinstance(row.get("png"), dict) and row["png"].get("url"):
         yield row["png"], "url", row["png"].get("sha256")
     if row.get("pdf"):
         yield row, "pdf", row.get("pdf_sha256")
@@ -170,7 +182,15 @@ class OnlineGallery:
             return data
 
     def _download(self, relative, destination, expected=None, timeout=30, validators=None):
-        url = self.base + quote(relative, safe="/")
+        base_url = self.base
+        if relative.startswith("resources/linked/"):
+            # No arbitrary remote URLs, branch names, or unverified external files.
+            token, _, path = relative[len("resources/linked/"):].partition("/")
+            if not expected or not re.fullmatch(r"[0-9a-f]{40}", token):
+                raise ValueError("Unverified linked gallery file")
+            base_url = f"https://raw.githubusercontent.com/Woyekun-cell/BioFigure/{token}/"
+            relative = _relative(path)
+        url = base_url + quote(relative, safe="/")
         destination.parent.mkdir(parents=True, exist_ok=True)
         temporary = None
         try:
@@ -181,7 +201,7 @@ class OnlineGallery:
                         headers[key] = value
             request = Request(url, headers=headers)
             with urlopen(request, timeout=timeout) as response:
-                final, base = urlsplit(response.geturl()), urlsplit(self.base)
+                final, base = urlsplit(response.geturl()), urlsplit(base_url)
                 if ((final.scheme, final.netloc) != (base.scheme, base.netloc)
                         or not unquote(final.path).startswith(unquote(base.path))):
                     raise ValueError("The gallery download redirected outside its public site")
@@ -202,6 +222,9 @@ class OnlineGallery:
                         digest.update(chunk)
                 if expected_length is not None and total != expected_length:
                     raise ValueError("The public gallery download is incomplete")
+                prefix = preview_hash_prefix(relative)
+                if prefix and not digest.hexdigest().startswith(prefix):
+                    raise ValueError("Preview bytes do not match their content address")
                 if expected and digest.hexdigest() != expected:
                     raise ValueError("The public gallery file does not match its published SHA-256")
                 validators = (response.headers.get("ETag"), response.headers.get("Last-Modified"))
@@ -250,16 +273,29 @@ class OnlineGallery:
             raise ValueError("The published gallery contains duplicate figure IDs")
         allowed, hashes = {"gallery.json", "index.html"}, {}
         for row in rows:
+            resources = row.get("resources", {})
+            if (not isinstance(resources, dict)
+                    or not isinstance(row.get("editable") or {}, dict)
+                    or any(not isinstance(items, list) or any(not isinstance(item, dict)
+                           or not isinstance(item.get("url"), str) for item in items)
+                           for items in resources.values())):
+                raise ValueError("Invalid gallery resources")
             for field in ("image", "thumbnail"):
                 relative = self._resource(row.get(field), allowed, hashes, row.get(field + "_sha256"))
                 if relative is None:
                     raise ValueError("Figure previews must use relative public gallery paths")
-            if value := row.get("pdf"):
-                self._resource(value, allowed, hashes, row.get("pdf_sha256"))
-            for resources in row.get("resources", {}).values():
-                for resource in resources:
-                    self._resource(resource["url"], allowed, hashes, resource.get("sha256"))
+            for item, key, digest in catalog_resources(row):
+                self._resource(item[key], allowed, hashes, digest)
         return by_id, allowed, hashes, index.references
+
+    def _link_resources(self, rows, allowed, hashes):
+        # Only rewrite the in-memory view. Keep gallery.json identical to Pages.
+        for row in rows.values():
+            for item, key, digest in catalog_resources(row):
+                relative = linked_resource(item[key])
+                if relative and digest:
+                    self._resource(relative, allowed, hashes, digest)
+                    item[key] = relative
 
     def load(self) -> Path:
         """Read the existing local catalogue without refreshing any cached file."""
@@ -286,6 +322,8 @@ class OnlineGallery:
             for name, digest in local["hashes"].items():
                 allowed.add(_relative(name))
                 hashes.setdefault(name, digest)
+        elif not (self.cache / LOCAL_RELEASE).exists():
+            self._link_resources(rows, allowed, hashes)
         self.rows, self.allowed, self._hashes = rows, allowed, hashes
         self.warnings = []
         revision_file = self._local(".revision")
@@ -374,6 +412,7 @@ class OnlineGallery:
                 fingerprint.update(json.dumps(validators).encode())
             revision = fingerprint.hexdigest()
             by_id, allowed, hashes, references = self._catalog(stage)
+            self._link_resources(by_id, allowed, hashes)
             if only_if_changed and revision == self.revision:
                 if not previous:
                     (stage / ".http-validators.json").write_text(json.dumps({"revision": revision, "headers": headers}))
@@ -440,6 +479,8 @@ class OnlineGallery:
     def _cached_file_is_current(self, relative, target, expected):
         if not target.is_file():
             return False
+        if not expected and (prefix := preview_hash_prefix(relative)):
+            return hashlib.sha256(target.read_bytes()).hexdigest().startswith(prefix)
         if not expected:
             return (relative in ("gallery.json", "index.html", *UI_FILES)
                     or target.stat().st_mtime_ns >= self._revision_time)
@@ -488,6 +529,36 @@ class OnlineGallery:
                     staged.replace(target)
                     return target
         raise OSError("The gallery changed while the file was downloading. Retry the request.")
+
+    def download_all(self, *, progress=None):
+        """Cache each unique card asset. Reuse successful files when resuming."""
+        from concurrent.futures import ThreadPoolExecutor
+        with self._snapshot_lock():
+            self._adopt_published()
+            revision = self.revision
+            files = sorted(self.allowed.difference({"index.html", "gallery.json", *UI_FILES}))
+            if not self.rows or not revision:
+                raise ValueError("No gallery to download")
+        def fetch(name):
+            try:
+                self.ensure(name)
+            except (OSError, ValueError, HTTPException) as error:
+                if isinstance(error, HTTPError):
+                    error.close()
+                return {"path": name, "error": str(error)}
+        failures = []
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for count, error in enumerate(pool.map(fetch, files), 1):
+                if error:
+                    failures.append(error)
+                if progress and (count % 100 == 0 or count == len(files)):
+                    progress(count, len(files), len(failures))
+        with self._snapshot_lock():
+            self._adopt_published()
+            if revision != self.revision:
+                raise ValueError("The catalogue changed during download. Run --download-all again to resume.")
+        return {"status": "incomplete" if failures else "cached", "cards": len(self.rows),
+                "assets": len(files), "available": len(files) - len(failures), "failed": failures}
 
     def ensure_figures(self, ids):
         if not isinstance(ids, list) or any(not isinstance(key, str) or key not in self.rows for key in ids):
