@@ -60,15 +60,28 @@ class DesignDiscoveryTests(unittest.TestCase):
         request = dict(original_request(), gallery_reference_id='chosen',
                        gallery_handoff={'catalog': str(catalog), 'figure': str(figure),
                                         'code': [str(code)], 'data': [str(data)]})
-        receipt = self.prepare.prepare(request)
+        with (patch('figure_reference_search.rank_catalog', side_effect=AssertionError('unexpected reranking')),
+              patch('reuse_templates.check_case', side_effect=AssertionError('unexpected template review')),
+              patch('design_discovery.digest', side_effect=AssertionError('unexpected example review'))):
+            receipt = self.prepare.prepare(request)
         self.assertEqual(receipt['gallery_selection']['gallery_id'], 'chosen')
+        discovery = receipt['design_discovery']
+        self.assertEqual(discovery['gallery_reference_id'], 'chosen')
+        self.assertEqual(discovery['candidates'], [])
+        for search in ('optional_archive_search', 'locked_template_search'):
+            self.assertEqual(discovery[search]['status'], 'SKIPPED')
+        for index in ('atlas/figure-reference-catalog.json', 'atlas/reusable-template-index.json'):
+            self.assertNotIn(index, receipt['source_hashes'])
+        self.assertIn('Skip paper lookup', ' '.join(receipt['required_next_steps']))
+        incomplete = self.prepare.prepare(dict(request, figure_family=''))
+        self.assertEqual(incomplete['status'], 'NEEDS_SPEC')
+        self.assertNotIn('comparison_gallery', incomplete)
         spec = original_spec(self.directory, receipt)
         reference = spec['reference_evidence']
-        self.assertEqual(receipt['design_discovery']['candidates'], [])
         reference['design_precedent'] = {
             'policy_id': 'reference-first-v1', 'strategy': 'gallery-reference',
             'review': {key: 'Review the selected Gallery fixture for ' + key
-                       for key in load_module('design_discovery').REVIEW_KEYS}}
+                       for key in ('structure', 'code', 'data_mapping', 'adaptation')}}
         for decision in ('reuse', 'adapt', 'independent'):
             with self.subTest(decision=decision):
                 reference['gallery_review'] = {
@@ -87,6 +100,8 @@ class DesignDiscoveryTests(unittest.TestCase):
                     self.assertTrue(any('independent_reason' in e for e in self.binding_errors(receipt, spec)))
                     reference['gallery_review']['independent_reason'] = 'User requested a separate design.'
                 self.assertEqual(self.binding_errors(receipt, spec), [])
+        with patch.dict(reference['design_precedent'], strategy='pattern-fallback', fallback_reason='skip'):
+            self.assertTrue(any('must be gallery-reference' in e for e in self.binding_errors(receipt, spec)))
         reference['gallery_review']['gallery_id'] = 'wrong'
         self.assertTrue(any('must match' in error for error in self.binding_errors(receipt, spec)))
         reference['gallery_review']['gallery_id'] = 'chosen'
@@ -97,6 +112,34 @@ class DesignDiscoveryTests(unittest.TestCase):
         code.write_text('plot(2)')
         with self.assertRaisesRegex(ValueError, 'not registered'):
             self.prepare.prepare(request)
+
+    def test_archive_candidates_keep_figure_code_paths_and_pairing_risk(self):
+        module = load_module('design_discovery')
+        catalog_directory = self.directory / 'atlas'
+        catalog_directory.mkdir()
+        cards = [{'method_id': f'CASE-{number}', 'title': 'boxplot with individual observations',
+                  'type_tags': ['boxplot'], 'domain': ['distribution'],
+                  'semantic_text': 'boxplot with individual observations',
+                  'source_record': 'atlas/example.json', 'validation_status': 'NOT_VERIFIED',
+                  'source_images': [{'path': f'library/case-{number}/source.png', 'sha256': 'a' * 64,
+                                     'mapping_status': 'article-order-candidate-unverified'}],
+                  'code_files': [{'path': f'library/case-{number}/render.R', 'sha256': 'b' * 64,
+                                  'mapping_status': 'recorded-code-binding', 'start': 12, 'end': 38}],
+                  'warnings': ['article-order image candidate; exact figure pairing unverified']}
+                 for number in range(4)]
+        (catalog_directory / 'figure-reference-catalog.json').write_text(
+            json.dumps({'cards': cards}), encoding='utf-8')
+        with patch.object(module, 'ROOT', self.directory):
+            discovery = module.discover(original_request(), 'boxplot')
+        candidates = discovery['optional_archive_search']['results']
+        self.assertEqual(len(candidates), 3)
+        first = candidates[0]
+        self.assertEqual(first.get('source_images'), cards[0]['source_images'])
+        self.assertEqual(first.get('code_files'), cards[0]['code_files'])
+        self.assertEqual(first['warnings'], cards[0]['warnings'])
+        self.assertEqual(first['validation_status'], 'NOT_VERIFIED')
+        self.assertTrue(first['match_reasons'])
+        self.assertNotIn('inspection', first)
 
     def test_missing_review_cannot_pass_cp2_even_in_original_mode(self):
         receipt = self.prepare.prepare(original_request())
@@ -159,16 +202,16 @@ class DesignDiscoveryTests(unittest.TestCase):
         self.assertEqual(templates['status'], 'UNAVAILABLE')
         self.assertIn('reason', templates)
 
-    def test_fallback_must_reject_locked_template_candidates_as_well(self):
+    def test_fallback_can_summarize_optional_archive_and_locked_candidates(self):
         module = load_module('design_discovery')
         discovery = {'policy_id': 'reference-first-v1', 'candidates': [],
-                     'optional_archive_search': {'results': []},
+                     'optional_archive_search': {'results': [{'method_id': 'ARCHIVE-1'}]},
                      'locked_template_search': {'candidates': [{'case_id': 'LOCKED-1'}]}}
         doc = {'reference_evidence': {'design_precedent': {
             'policy_id': 'reference-first-v1', 'strategy': 'pattern-fallback',
             'fallback_reason': 'No usable scientific reference is available.', 'rejected_candidates': [],
             'review': {key: 'Current-input design decision: ' + key for key in module.REVIEW_KEYS}}}}
-        self.assertTrue(any('rejected_candidates' in error for error in module.validate_review(discovery, doc)))
+        self.assertEqual(module.validate_review(discovery, doc), [])
 
     def test_packaged_replay_cannot_authorize_unrelated_renderer(self):
         module = load_module('design_discovery')
@@ -195,13 +238,32 @@ class DesignDiscoveryTests(unittest.TestCase):
         self.assertEqual(receipt['status'], 'PREFLIGHT_COMPLETE')
         self.assertEqual(receipt['design_discovery']['candidates'][0]['candidate_id'], 'PUBLIC-bubble')
 
-    def test_new_renderer_cannot_skip_six_design_adaptation_decisions(self):
+    def test_new_renderer_can_use_four_core_design_adaptation_decisions(self):
         receipt = self.prepare.prepare(original_request())
         doc = original_spec(self.directory, receipt)
         review = self.reviewed(receipt)
         review['review'].pop('legend_and_layout')
+        review['review'].pop('typography')
         doc['reference_evidence']['design_precedent'] = review
-        self.assertTrue(any('legend_and_layout' in error for error in self.binding_errors(receipt, doc)))
+        self.assertEqual(self.binding_errors(receipt, doc), [])
+
+    def test_optional_design_decisions_are_checked_when_provided(self):
+        receipt = self.prepare.prepare(original_request())
+        for key, value in (('legend_and_layout', ''), ('typography', 'PASS')):
+            with self.subTest(key=key):
+                doc = original_spec(self.directory, receipt)
+                review = self.reviewed(receipt)
+                review['review'][key] = value
+                doc['reference_evidence']['design_precedent'] = review
+                self.assertTrue(any(key in error for error in self.binding_errors(receipt, doc)))
+
+    def test_core_code_review_is_still_required(self):
+        receipt = self.prepare.prepare(original_request())
+        doc = original_spec(self.directory, receipt)
+        review = self.reviewed(receipt)
+        review['review'].pop('code')
+        doc['reference_evidence']['design_precedent'] = review
+        self.assertTrue(any('.review.code' in error for error in self.binding_errors(receipt, doc)))
 
     def test_status_words_are_not_code_or_design_review(self):
         receipt = self.prepare.prepare(original_request())

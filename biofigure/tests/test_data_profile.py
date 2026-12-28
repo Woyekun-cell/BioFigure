@@ -67,6 +67,28 @@ class DataProfileTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'unknown column'):
             self.run_profile('x\n1\n', groups=['group'])
 
+    def test_chart_advice_uses_observed_units_and_sampling_design(self):
+        text = 'id,visit,y\na,0,0\na,1,9\nb,0,4\nb,1,\n'
+        roles = dict(groups=['visit'], unit='id', value='y')
+        paired = self.run_profile(text, sampling='repeated', **roles)
+        self.assertEqual(paired['chart_decision']['recommended'], 'unit-linked-points')
+        self.assertEqual(paired['groups'][1]['observed_response_units'], 1)
+        self.assertEqual(paired['groups'][0]['response_distribution']['q25'], 1)
+        conflict = self.run_profile(text, sampling='independent', **roles)
+        self.assertEqual(conflict['chart_decision']['status'], 'needs_context')
+        self.assertIsNone(conflict['chart_decision']['gallery_query'])
+
+    def test_chart_advice_summary_sparse_and_dense(self):
+        args = dict(groups=['g'], value='y')
+        summary = self.run_profile('g,y\nA,1\nB,3\n', sampling='summary', **args)
+        self.assertEqual(summary['chart_decision']['recommended'], 'summary-points')
+        text = 'id,g,y\n' + ''.join(f'{i},{i%2},{i%3}\n' for i in range(80))
+        args.update(unit='id', sampling='independent')
+        dense = self.run_profile(text, **args)
+        self.assertEqual(dense['chart_decision']['recommended'], 'empirical-cdf')
+        sparse = self.run_profile(text + '81,C,0\n', **args)
+        self.assertEqual(sparse['chart_decision']['recommended'], 'unit-points')
+
 
 class JoinPreflightTests(unittest.TestCase):
     def setUp(self):

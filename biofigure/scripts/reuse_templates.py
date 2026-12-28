@@ -3,6 +3,7 @@ from __future__ import annotations
 import copy
 import hashlib
 import json
+import math
 import importlib.util
 import subprocess
 from PIL import Image
@@ -68,6 +69,50 @@ def visual_spec(spec):
     for key in ('preparation_id', 'preparation_request', 'selected_method_case_id', 'template_reuse'):
         evidence.pop(key, None)
     return result
+
+
+def _valid_box(box):
+    return (isinstance(box, list) and len(box) == 4
+            and all(type(x) in (int, float) and math.isfinite(x) for x in box)
+            and 0 <= box[0] < box[2] <= 1 and 0 <= box[1] < box[3] <= 1)
+
+
+def validate_repair(decision, case, preparation_id):
+    """A reviewed defective template may be repaired, never certified by replay.
+
+    This is a pre-code permission only. New rendering, scientific checks and
+    current-artifact visual inspection remain mandatory downstream.
+    """
+    try:
+        bound = decision['repair_review']
+        path = Path(bound['path'])
+        if sha(path) != bound['sha256']:
+            return ['template repair review changed']
+        report = json.loads(path.read_text())
+        if (report.get('status') != 'REVISE' or report.get('case_id') != case['case_id']
+                or report.get('for_preparation_id') != preparation_id
+                or report.get('inherit_quality') is not False):
+            return ['template repair requires a fresh REVISE review; no inherited quality']
+        observer = report.get('reviewer', {})
+        if observer.get('artifact_opened') is not True or not observer.get('observation'):
+            return ['template repair requires actual source and draft inspection']
+        defects = report.get('defects')
+        if not isinstance(defects, list) or not defects or any(
+                not isinstance(d, dict) or not _valid_box(d.get('bbox')) or not d.get('issue') or not d.get('fix') for d in defects):
+            return ['template repair requires located defects and specific corrections']
+        for role in ('reference', 'draft', 'renderer'):
+            item = report[role]
+            if sha(item['path']) != item['sha256']:
+                return ['template repair input changed: ' + role]
+        if Path(report['reference']['path']).resolve() != (ROOT / case['source_figure']).resolve():
+            return ['template repair reference differs from selected template']
+        if Path(report['renderer']['path']).resolve() != (ROOT / case['renderer']).resolve():
+            return ['template repair renderer differs from selected template']
+        if not Path(report['draft']['path']).resolve().is_relative_to((ROOT / case['template_root']).resolve()):
+            return ['template repair draft is outside selected template']
+        return []
+    except (KeyError, TypeError, ValueError, OSError) as exc:
+        return ['invalid template repair review: ' + str(exc)]
 
 
 def validate_report(path, case_id, preparation_id):
@@ -158,6 +203,11 @@ def validate_binding(receipt, spec):
     if not candidates:
         return []
     decision = spec.get('reference_evidence', {}).get('template_reuse', {})
+    if decision.get('decision') == 'repair':
+        chosen = next((c for c in candidates if c['case_id'] == decision.get('case_id')), None)
+        if chosen is None:
+            return ['template repair must bind a retrieved case']
+        return validate_repair(decision, chosen, receipt['preparation_id'])
     if decision.get('decision') == 'not_applicable':
         if any(c['match_kind'] == 'exact' for c in candidates):
             errors.append('exact reusable template requires fresh replay')

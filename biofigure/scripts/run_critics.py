@@ -16,8 +16,8 @@ from PIL import Image, ImageStat
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from reference_modes import design_reference_mode, DIMENSIONS
-from validate_checkpoints import validate_inspection_render_binding
+from reference_modes import design_reference_mode, is_custom_original_pattern, DIMENSIONS
+from validate_checkpoints import LAYOUT_DEFECT_KEYS, validate_inspection_render_binding
 _text_spec = importlib.util.spec_from_file_location('biofigure_critic_text_policy', ROOT / 'scripts/figure_text_policy.py')
 _text_module = importlib.util.module_from_spec(_text_spec)
 _text_spec.loader.exec_module(_text_module)
@@ -26,7 +26,7 @@ _cell_module = importlib.util.module_from_spec(_cell_spec)
 _cell_spec.loader.exec_module(_cell_module)
 MODE_CRITICS = {
     "original": ["scientific", "visual", "publication", "anti-ai", "design-quality"],
-    "standard": ["scientific"],
+    "standard": ["scientific", "visual", "anti-ai"],
     "publication": ["scientific", "visual", "publication", "anti-ai", "reference-quality"],
     "reference-guided": ["scientific", "visual", "anti-ai", "reference-quality"],
     "reproduce": ["scientific", "visual", "anti-ai", "reference-quality"],
@@ -50,6 +50,16 @@ def load(path: Path):
 
 def issue(name, evidence, proposed_fix):
     return {"issue": name, "evidence": evidence, "proposed_fix": proposed_fix}
+
+
+def has_observation(value):
+    if not isinstance(value, str):
+        return False
+    compact = re.sub(r"[\W_]+", "", value.casefold())
+    return bool(compact) and not compact.isnumeric() and compact not in {
+        'pass', 'fail', 'ok', 'done', 'na', 'yes', 'no', 'true', 'false', 'none',
+        'unknown', 'pending', 'notassessed', 'looksgood', 'noissues',
+        '已检查', '通过', '符合', '完成', '无', '是', '否', '未检查', '未评估'}
 
 
 def figure_text_issues(labels, field):
@@ -132,7 +142,7 @@ def validate_evidence(path: Path | None, artifact: Path, metrics: dict | None) -
             value = visual.get(key)
             observation = value.get("observation") if isinstance(value, dict) else None
             compact = re.sub(r"\s+", "", observation or "") if isinstance(observation, str) else ""
-            if len(compact) < 24 or len(set(compact.lower())) < 8:
+            if not has_observation(observation):
                 hard.append(issue("visual_observation_missing", key, f"record a concrete {key} observation"))
             else:
                 normalized_observations.append(compact.lower())
@@ -142,10 +152,10 @@ def validate_evidence(path: Path | None, artifact: Path, metrics: dict | None) -
     if not isinstance(detected, dict):
         hard.append(issue("detected_checks_invalid", detected, "record all defect checks as booleans"))
     else:
-        severe = {"clipping", "overlap", "missing_glyph", "legend_overlap", "non_white_background",
+        severe = LAYOUT_DEFECT_KEYS | {"clipping", "overlap", "missing_glyph", "legend_overlap", "non_white_background",
                   "font_fallback", "unrequested_text", "small_text", "text_position",
                   "label_overlap", "panel_misalignment", "footer_text"}
-        for key in severe:
+        for key in sorted(severe):
             if not isinstance(detected.get(key), bool):
                 hard.append(issue("inspection_check_missing", key, "record an explicit boolean after inspection"))
             elif detected[key]:
@@ -179,6 +189,10 @@ def run(args: argparse.Namespace) -> dict:
     if getattr(args, "design_spec", None):
         try:
             design_spec = load(Path(args.design_spec))
+            if ('visual_feedback_contract' in design_spec or
+                    'visual_feedback_profile' in design_spec.get('reference_evidence', {}).get('preparation_request', {})):
+                hard.append(issue('visual_feedback_retired', 'retired adaptive workflow in Design Spec',
+                                  'run fresh normal prepare/CP2; audit historical evidence with its frozen runtime'))
             reference_mode = design_reference_mode(design_spec)
             if reference_mode == 'original' and args.mode in {'reference-guided', 'reproduce'}:
                 hard.append(issue('reference_mode_conflict', args.mode, 'use the Spec evidence mode without silently relabelling source reproduction'))
@@ -203,7 +217,7 @@ def run(args: argparse.Namespace) -> dict:
                                       "refresh the exact learned method and its hash-bound opened source"))
         except Exception as exc:
             hard.append(issue("design_spec_invalid", str(exc), "provide a readable validated Figure Design Spec"))
-    if args.pattern not in known and not native_source:
+    if args.pattern not in known and not native_source and not is_custom_original_pattern(args.pattern, reference_mode):
         hard.append({"issue": "unknown_pattern", "evidence": args.pattern, "proposed_fix": "select a Pattern ID from patterns/index.yaml"})
     if reference_mode != 'original' and args.mode == 'reference-guided':
         atlas = load(ROOT / "atlas/index.yaml")
@@ -235,6 +249,7 @@ def run(args: argparse.Namespace) -> dict:
     # A dominant data color is not evidence of a colored panel background.
     evidence, evidence_hard, evidence_major, evidence_minor = (None, [], [], [])
     current_render_inspection_verified = False
+    layout_measurements = []
     if artifact.exists():
         evidence, evidence_hard, evidence_major, evidence_minor = validate_evidence(
             Path(args.inspection_evidence) if args.inspection_evidence else None, artifact, metrics)
@@ -244,12 +259,35 @@ def run(args: argparse.Namespace) -> dict:
         receipt_path = Path(getattr(args, 'render_receipt', None) or (str(artifact) + '.render.json')).expanduser()
         binding_errors, current_render_inspection_verified = validate_inspection_render_binding(
             evidence or {}, receipt_path if receipt_path.is_file() or getattr(args, 'render_receipt', None) else None)
+        if args.mode == 'publication' and not current_render_inspection_verified:
+            record = issue('publication_render_receipt_required', str(receipt_path),
+                           'inspect the current authorized render and bind its render receipt')
+            evidence_hard.append(record)
+            hard.append(record)
+        if current_render_inspection_verified:
+            receipt = load(receipt_path)
+            # The formal ledger always supplies a physical size and a receipt path.
+            if args.mode == 'publication' or 'target_size' in receipt or getattr(args, 'render_receipt', None):
+                from layout_spacing import check
+                try:
+                    failures, layout_measurements = check(evidence or {}, design_spec,
+                                                         receipt.get('target_size') or {}, artifact)
+                except (OSError, ValueError, TypeError, AttributeError) as exc:
+                    failures = [f'could not measure the current export: {exc}']
+                for failure in failures:
+                    record = issue('final_layout_spacing', failure,
+                                   'measure the current export; tighten the layout and inspect the rerender')
+                    evidence_hard.append(record)
+                    hard.append(record)
         for failure in binding_errors:
             failure_record = issue('inspection_render_binding_invalid', failure,
                                    'open this render and record the current render receipt SHA-256')
             evidence_hard.append(failure_record)
             hard.append(failure_record)
         current_render_inspection_verified = current_render_inspection_verified and not evidence_hard
+    if isinstance(evidence, dict) and 'visual_feedback_receipt' in evidence:
+        hard.append(issue('visual_feedback_retired', 'retired adaptive receipt',
+                          'inspect the current artifact through the normal workflow; audit historical evidence with its frozen runtime'))
     if _cell_module.requires_cell_geometry(design_spec):
         for failure in _cell_module.validate_cell_metrics((evidence or {}).get('heatmap_cells'), design_spec):
             hard.append(issue('heatmap_cell_geometry_invalid', failure,
@@ -257,7 +295,7 @@ def run(args: argparse.Namespace) -> dict:
         visual = (evidence or {}).get('visual_evidence', {})
         observed = visual.get('cell_geometry', {}) if isinstance(visual, dict) else {}
         if (not isinstance(observed, dict) or observed.get('status') != 'PASS'
-                or not isinstance(observed.get('observation'), str) or len(observed['observation'].strip()) < 24):
+                or not has_observation(observed.get('observation'))):
             hard.append(issue('heatmap_cell_observation_missing', observed,
                               'inspect the final PNG/PDF cells, not canvas shape; record square or explicit dense overview'))
     inspection_status = "evidence_valid" if evidence is not None and not evidence_hard else "failed"
@@ -274,14 +312,13 @@ def run(args: argparse.Namespace) -> dict:
     for name in critics_run:
         review = reviews.get(name)
         valid = (isinstance(review, dict) and review.get("status") in {"PASS", "REVISE", "FAIL"}
-                 and isinstance(review.get("evidence"), str) and len(review["evidence"].strip()) >= 20)
+                 and has_observation(review.get("evidence")))
         if valid and name in {"reference-quality", "design-quality"}:
             dimensions = review.get("dimensions", {})
             valid = isinstance(dimensions, dict) and all(
                 isinstance(dimensions.get(k), dict)
                 and dimensions[k].get("status") in {"PASS", "REVISE", "FAIL"}
-                and isinstance(dimensions[k].get("evidence"), str)
-                and len(dimensions[k]["evidence"].strip()) >= 20
+                and has_observation(dimensions[k].get("evidence"))
                 for k in DIMENSIONS)
             if valid and review["status"] == "PASS" and any(v.get("status") != "PASS" for v in dimensions.values()):
                 valid = False
@@ -317,7 +354,7 @@ def run(args: argparse.Namespace) -> dict:
                        "current_render_inspection_verified": current_render_inspection_verified,
                        "render_binding_scope": "current-render receipt binding" if current_render_inspection_verified else
                            "legacy artifact-only or failed audit; current-render inspection not verified",
-                       "image_metrics": metrics, "vector_text_nodes": vector_text, "raster_nodes": raster_nodes,
+                       "layout_measurements": layout_measurements, "image_metrics": metrics, "vector_text_nodes": vector_text, "raster_nodes": raster_nodes,
                        "evidence_scope": "hash_bound_machine_checks_plus_actual_visual_observations"},
         "revision_history": [], "next_action": "PASS" if status == "PASS" else "revise_and_rerun",
     }

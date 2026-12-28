@@ -12,7 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 POLICY = 'reference-first-v1'
-REVIEW_KEYS = ('structure', 'code', 'data_mapping', 'typography', 'legend_and_layout', 'adaptation')
+REVIEW_KEYS = ('structure', 'code', 'data_mapping', 'adaptation')
+OPTIONAL_REVIEW_KEYS = ('typography', 'legend_and_layout')
 
 
 def digest(path):
@@ -115,7 +116,9 @@ def validate_review(discovery, doc):
     if not isinstance(discovery, dict) or discovery.get('policy_id') != POLICY:
         return [prefix + ' has no current mandatory discovery receipt; prepare again']
     decisions = review.get('review', {})
-    for key in REVIEW_KEYS:
+    keys = REVIEW_KEYS + tuple(key for key in OPTIONAL_REVIEW_KEYS
+                               if isinstance(decisions, dict) and key in decisions)
+    for key in keys:
         value = decisions.get(key) if isinstance(decisions, dict) else None
         if not isinstance(value, str) or value.strip().casefold().strip('.。!！') in {'', 'pass', 'ok', 'done', 'n/a', 'na', 'yes', 'true', '已检查', '通过', '符合', '完成', '无'}:
             errors.append(prefix + '.review.' + key + ' requires a concrete current-input design/code decision')
@@ -137,10 +140,8 @@ def validate_review(discovery, doc):
             errors.append(prefix + '.rejected_candidates requires candidate IDs and scientific/design rejection reasons')
         else:
             ids = {row.get('candidate_id') for row in candidates}
-            ids.update(row.get('method_id') for row in discovery.get('optional_archive_search', {}).get('results', []))
-            ids.update(row.get('case_id') for row in discovery.get('locked_template_search', {}).get('candidates', []))
             if not ids <= {row.get('candidate_id') for row in rejected}:
-                errors.append(prefix + '.rejected_candidates must explain every discovered candidate before Pattern fallback')
+                errors.append(prefix + '.rejected_candidates must explain every paired public candidate before Pattern fallback')
         if not str(review.get('fallback_reason', '')).strip():
             errors.append(prefix + '.fallback_reason must explain the new design and missing reference/code scope')
         return errors

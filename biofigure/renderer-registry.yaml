@@ -10,11 +10,16 @@ backend_policy:
   silent_fallback_after_lock: false
 input_only_tools: [Fiji, QuPath, ImageJ, IGV, UCSC_Genome_Browser, deepTools]
 renderers:
+  PyMOL: {language: Python, role: optional_source_panel, entrypoint: scripts/structure_render.py, strengths: [protein-cartoon, shared-camera, matched-closeup, component-focus, nucleic-acids, molecular-surface], limitations: [raster-panel, single-state, not-a-quantitative-backend]}
   ggplot2: {language: R, preference: primary_for_general_statistics, strengths: [scatter, distribution, annotation], limitations: [complex-genome-coordinates]}
   ComplexHeatmap: {language: R, preference: primary_for_matrix, strengths: [matrix, annotations, physical-cell-sizing, dense-raster-body], limitations: [general-scatter]}
   corrplot: {language: R, preference: learned_correlation_matrix, strengths: [symmetric-association, triangular-matrix, keyed-variable-order], limitations: [not-ggplot2, requires-separate-authorized-render-receipt-before-CP3]}
   ggtree: {language: R, strengths: [tree, tree-annotation], limitations: [dense-track-layout]}
   gggenomes: {language: R, strengths: [genome-tracks, synteny], limitations: [generic-statistics]}
+  RIdeogram: {language: R, strengths: [chromosome-ideograms, synteny, native-SVG], limitations: [publication-annotations-require-separate-source-evidence, requires-vector-import-and-authorized-export]}
+  plotgardener: {language: R, strengths: [registered-genome-tracks, Hi-C, coordinate-precise-grid-layout], limitations: [requires-native-authorized-render-receipt-and-device-measurements]}
+  Sushi: {language: R, strengths: [genomic-interactions, paired-anchor-arcs, registered-signal-tracks], limitations: [legacy-base-graphics, requires-native-authorized-render-receipt-and-device-measurements]}
+  gghic: {language: R, strengths: [rotated-contact-diamonds, multi-chromosome-contacts, registered-annotations], limitations: [requires-native-authorized-render-receipt-and-device-measurements]}
   circlize: {language: R, strengths: [circular-coordinates, links], limitations: [small-label-density]}
   matplotlib: {language: Python, preference: fallback_under_backend_policy, authorized_entrypoint: biofigure-matplotlib-v1, authorized_helper: scripts/figure_style.py, strengths: [custom-layout, vector-export], limitations: [domain-specific-annotations, silent-font-fallback]}
   scanpy: {language: Python, preference: fallback_for_existing_scanpy_native_workflow, strengths: [single-cell, embedding, dotplot], limitations: [publication-layout-without-customization]}

@@ -75,6 +75,35 @@ class OnlineGalleryTests(unittest.TestCase):
         response.headers.update(self.validators.get(relative, {}))
         return response
 
+    def test_pinned_file_retries_transient_errors_and_still_verifies_bytes(self):
+        path = "resources/linked/" + "a"*40 + "/Gallery/flow/draw.R"
+        url = "https://raw.githubusercontent.com/Woyekun-cell/BioFigure/" + path.split("/", 2)[2]
+        dest = self.root / "draw.R"
+        digest = hashlib.sha256(b"plot").hexdigest()
+        for payload in (b"plot", b"unexpected"):
+            with self.subTest(payload=payload), patch.object(gallery_cache.time, "sleep"), patch.object(
+                    gallery_cache, "urlopen", side_effect=[
+                        HTTPError(url, 503, "Busy", {}, None), Response(payload, url)]) as fetch:
+                if payload == b"plot":
+                    self.gallery._download(path, dest, digest)
+                else:
+                    with self.assertRaisesRegex(ValueError, "SHA-256"):
+                        self.gallery._download(path, dest, digest)
+                self.assertEqual(fetch.call_count, 2)
+                self.assertEqual(dest.read_bytes(), b"plot")
+
+    def test_pinned_file_retry_has_a_limit_and_does_not_retry_missing_files(self):
+        path = "resources/linked/" + "a"*40 + "/Gallery/flow/draw.R"
+        for code, attempts in ((404, 1), (503, 3)):
+            with self.subTest(code=code), patch.object(gallery_cache.time, "sleep"), patch.object(
+                    gallery_cache, "urlopen", side_effect=[
+                        HTTPError("https://raw.githubusercontent.com/", code, "error", {}, None)
+                        for _ in range(attempts)]) as fetch:
+                with self.assertRaises(HTTPError):
+                    self.gallery._download(path, self.root / "draw.R", "c"*64)
+                self.assertEqual(fetch.call_count, attempts)
+                self.assertFalse((self.root / "draw.R").exists())
+
     def test_prepare_only_fetches_ui_then_selected_files_are_lazy_and_reused(self):
         self.assertEqual(self.gallery.prepare(), (self.root / "cache").resolve())
         self.assertEqual(set(self.calls), {"gallery.json", "index.html", *gallery_cache.UI_FILES})

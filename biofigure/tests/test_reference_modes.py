@@ -284,7 +284,7 @@ class ReferenceModeTests(unittest.TestCase):
         critics = load_module('run_critics')
         art = self.directory / 'test.png'
         image = Image.new('RGB', (300, 300), 'white')
-        ImageDraw.Draw(image).rectangle((40, 40, 100, 260), fill='navy')
+        ImageDraw.Draw(image).rectangle((24, 24, 275, 275), fill='navy')
         image.save(art)
         doc = {'reference_mode': 'original', 'selected_pattern': 'DIST-BOX-001'}
         design_path = self.directory / 'design.yaml'
@@ -293,11 +293,17 @@ class ReferenceModeTests(unittest.TestCase):
                     'inspected_at': '2026-10-16', 'inspector': 'protocol-fixture-only',
                     'viewer_record': {'method': 'direct-open', 'opened_artifact_sha256': critics.sha256(art)},
                     'visual_evidence': {key: {'observation': key + ' test fixture checks required review fields, not actual visual acceptance.'} for key in ('hierarchy', 'whitespace', 'legend', 'title_discipline')},
-                    'detected': {key: False for key in ('clipping', 'overlap', 'missing_glyph', 'legend_overlap', 'non_white_background', 'font_fallback', 'unrequested_text', 'small_text', 'text_position', 'label_overlap', 'panel_misalignment', 'footer_text')},
+                    'detected': {key: False for key in ('clipping', 'overlap', 'missing_glyph', 'legend_overlap', 'non_white_background', 'font_fallback', 'unrequested_text', 'small_text', 'text_position', 'label_overlap', 'panel_misalignment', 'footer_text', *critics.LAYOUT_DEFECT_KEYS)},
                     'issues': [], 'rendered_text': [], 'critic_reviews': {}}
         for name in ('scientific', 'visual', 'publication', 'anti-ai', 'design-quality'):
             evidence['critic_reviews'][name] = {'status': 'PASS', 'evidence': 'Protocol test fixture only, no scientific or visual acceptance claimed.'}
         evidence['critic_reviews']['design-quality']['dimensions'] = {key: {'status': 'PASS', 'evidence': 'Protocol test fixture verifies the review dimension has concrete evidence.'} for key in ('hierarchy', 'geometry', 'palette', 'typography', 'marks', 'annotation')}
+        receipt_path = Path(str(art) + '.render.json')
+        receipt_path.write_text(json.dumps({'artifact': {'sha256': critics.sha256(art)},
+            'inspection_binding_policy': 'render-receipt-sha256-v1',
+            'target_size': {'width_mm': 60, 'height_mm': 60}}))
+        evidence['render_receipt_sha256'] = critics.sha256(receipt_path)
+        evidence['layout_objects'] = [{'id':'panel', 'role':'panel', 'bbox_mm':[4.8,4.8,55.2,55.2]}]
         path = self.directory / 'inspection.yaml'
         path.write_text(yaml.safe_dump(evidence))
         args = Namespace(artifact=str(art), pattern='DIST-BOX-001', mode='publication', inspection_evidence=str(path), design_spec=str(design_path), domain=[])

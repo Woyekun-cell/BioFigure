@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "policy": "Machine-readable final-size type presets. Validation binds this file by path and sha256; prose guidance may change without invalidating existing evidence. Roles are points at final printed size, not renderer defaults.",
+  "presets": {
+    "journal-compact-8pt": {
+      "size_roles_pt": {
+        "axis_text": 8,
+        "axis_title": 9,
+        "legend_text": 8,
+        "strip_text": 8,
+        "annotation_text": 8,
+        "panel_label": 9
+      },
+      "applies_to": "Single-column or compact multi-panel figures where 8 pt ordinary text remains legible at final size.",
+      "selection_basis": "Source/actual first compact PNG inspected; 8 pt ordinary text and 9 pt axis titles remain balanced and readable.",
+      "boundary": "This preset records the type sizes actually measured on one compact source study. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-02724ad1": {
+      "size_roles_pt": {
+        "annotation_text": 7,
+        "axis_text": 7,
+        "axis_title": 7,
+        "legend_text": 7,
+        "panel_label": 7,
+        "strip_text": 7
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-014, SCICASE-015, SCICASE-019, SCICASE-020, SCICASE-024",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-7ba291a0": {
+      "size_roles_pt": {
+        "annotation_text": 7,
+        "axis_text": 7,
+        "axis_title": 8,
+        "legend_text": 7,
+        "panel_label": 8,
+        "strip_text": 8
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-062, SCICASE-071, SCICASE-154",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-59183f2c": {
+      "size_roles_pt": {
+        "annotation_text": 7,
+        "axis_text": 7,
+        "axis_title": 9,
+        "legend_text": 7,
+        "panel_label": 9,
+        "set_axis_title": 8,
+        "strip_text": 7
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-032",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-ec51398c": {
+      "size_roles_pt": {
+        "annotation_text": 7,
+        "axis_text": 7.5,
+        "axis_title": 8.5,
+        "legend_text": 7,
+        "legend_title": 7.5,
+        "panel_label": 8.5,
+        "strip_text": 7.5
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-075",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-509b5598": {
+      "size_roles_pt": {
+        "annotation_text": 7,
+        "axis_text": 7.5,
+        "axis_title": 8.5,
+        "legend_text": 7.5,
+        "legend_title": 7.5,
+        "panel_label": 8.5,
+        "strip_text": 7.5
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-075",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-2cd61282": {
+      "size_roles_pt": {
+        "annotation_text": 7.5,
+        "axis_text": 7.5,
+        "axis_title": 10,
+        "legend_text": 10,
+        "panel_label": 10,
+        "strip_text": 7.5,
+        "title_text": 10
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-112",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-0d5019ed": {
+      "size_roles_pt": {
+        "annotation_text": 7.5,
+        "axis_text": 7.5,
+        "axis_title": 10,
+        "legend_text": 7.5,
+        "legend_title": 10,
+        "panel_label": 10,
+        "strip_text": 7.5
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-101",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-fbdd378e": {
+      "size_roles_pt": {
+        "annotation_text": 7.5,
+        "axis_text": 7.5,
+        "axis_title": 10,
+        "legend_text": 8,
+        "panel_label": 10,
+        "pie_text": 10,
+        "strip_text": 7.5
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-102",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-91f3ad31": {
+      "size_roles_pt": {
+        "annotation_text": 8.5,
+        "axis_text": 8,
+        "axis_title": 10,
+        "legend_text": 8.5,
+        "panel_label": 10,
+        "strip_text": 8.5
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-099",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-a1d990ed": {
+      "size_roles_pt": {
+        "annotation_text": 8.5,
+        "axis_text": 8.5,
+        "axis_title": 10,
+        "legend_text": 8.5,
+        "legend_title": 10,
+        "panel_label": 10,
+        "strip_text": 8.5
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-101",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-0f6e311a": {
+      "size_roles_pt": {
+        "annotation_text": 8.5,
+        "axis_text": 8.5,
+        "axis_title": 11,
+        "legend_text": 10,
+        "panel_label": 11,
+        "strip_text": 8.5,
+        "title_text": 10
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-112",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-a801c32b": {
+      "size_roles_pt": {
+        "annotation_text": 9,
+        "axis_text": 9,
+        "axis_title": 10,
+        "legend_text": 9,
+        "panel_label": 10,
+        "strip_text": 10
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-099",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-c20733bb": {
+      "size_roles_pt": {
+        "annotation_text": 9,
+        "axis_text": 9,
+        "axis_title": 11,
+        "legend_text": 9,
+        "panel_label": 11,
+        "pie_text": 11,
+        "strip_text": 9
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-102",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    },
+    "measured-d103b9cc": {
+      "size_roles_pt": {
+        "annotation_text": 9,
+        "axis_text": 9,
+        "axis_title": 9,
+        "group_header": 8.5,
+        "legend_text": 8,
+        "panel_label": 9,
+        "pvalue_text": 9,
+        "strip_text": 9
+      },
+      "applies_to": "Recorded final-size role set measured on validated learned bundles: SCICASE-079",
+      "selection_basis": "Extracted unchanged from the bundle typography contract that was measured against actual PDF output; no size was re-invented.",
+      "boundary": "Evidence-specific role set. A new figure still requires its own final-size readability review, source proportion comparison and measured PDF point sizes."
+    }
+  }
+}

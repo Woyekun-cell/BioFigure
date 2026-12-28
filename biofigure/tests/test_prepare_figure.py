@@ -71,8 +71,8 @@ class PrepareFigureTests(unittest.TestCase):
                 'role_contract': {'primary_role': self.request['primary_role']},
                 'backend_lock': {'backend': self.request['backend']},
                 'reference_analysis': {'figure_family': 'genome'},
-                'deliverable_contract': {'target': 'paper-composite', 'required_formats': ['pdf', 'svg', 'png']},
-                'output_size': {'formats': ['pdf', 'svg', 'png']},
+                'deliverable_contract': {'target': 'paper-composite', 'required_formats': ['pdf', 'png']},
+                'output_size': {'formats': ['pdf', 'png']},
                 'reference_evidence': {
                     'preparation_id': receipt['preparation_id'],
                     'preparation_request': receipt['request'],
@@ -92,8 +92,8 @@ class PrepareFigureTests(unittest.TestCase):
                 'role_contract': {'primary_role': self.request['primary_role']},
                 'backend_lock': {'backend': self.request['backend']},
                 'reference_analysis': {'figure_family': 'genome'},
-                'deliverable_contract': {'target': 'paper-composite', 'required_formats': ['pdf', 'svg', 'png']},
-                'output_size': {'formats': ['pdf', 'svg', 'png']},
+                'deliverable_contract': {'target': 'paper-composite', 'required_formats': ['pdf', 'png']},
+                'output_size': {'formats': ['pdf', 'png']},
                 'reference_evidence': {'preparation_id': receipt['preparation_id'],
                     'preparation_request': receipt['request'],
                     'selected_method_case_id': receipt['selected_reference_candidates']['planner_selected']}}

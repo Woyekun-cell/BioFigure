@@ -30,6 +30,12 @@ LICENSES = {'MIT', 'Apache-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'CC0-1.0',
             'GPL-3.0-or-later', 'LGPL-3.0-only', 'LGPL-3.0-or-later',
             'Artistic-2.0', 'MPL-2.0'}
 PARENT_RUNTIME = re.compile(r'\b(?:SKILL|skill|bf)\.parent\s*/')
+LOCAL_ARCHIVES = ('library', 'benchmark/library', 'benchmark/evidence')
+
+
+def local_archives(root: Path) -> list[str]:
+    """An authoring tree with private evidence is never a staged public package."""
+    return [name for name in LOCAL_ARCHIVES if (root / name).exists() or (root / name).is_symlink()]
 
 
 def digest(path: Path) -> str:
@@ -202,6 +208,12 @@ def audit(root: Path, *, distribution_root: Path | None = None) -> dict:
         errors.append('manifest: missing-or-invalid-public-cases')
     if manifest.get('schema_version') != 1 or not isinstance(manifest.get('cases'), list):
         errors.append('manifest: unsupported-schema')
+    version = None
+    if (root / 'manifest.yaml').is_file():
+        version = re.search(r"""^version:[ \t]*['"]?(\d+\.\d+\.\d+)['"]?[ \t]*$""",
+                            (root / 'manifest.yaml').read_text(encoding='utf-8'), re.MULTILINE)
+    if not version or manifest.get('skill_version') != version[1]:
+        errors.append('manifest: public-cases skill_version does not match manifest.yaml')
     cases = manifest.get('cases', [])
     ids = [case.get('id') for case in cases if isinstance(case, dict)]
     if len(ids) != len(cases) or len(ids) != len(set(ids)) or any(not x for x in ids):
@@ -247,7 +259,15 @@ def audit(root: Path, *, distribution_root: Path | None = None) -> dict:
             'qualification': 'Historical records retained; catalog presence does not mean runnable or qualified.'}
     except (OSError, ValueError, KeyError, TypeError):
         errors.append('catalog: missing-or-invalid-learning-index')
-    report['distribution'] = scan_distribution(distribution_root, errors)
+    archives = local_archives(root)
+    if archives:
+        errors.append('distribution: local archives present. Audit a separate release tree: ' + ', '.join(archives))
+        report['scope'] = 'development-tree-declarations'
+        report['audit_method'] = 'Declared public files only. Full distribution scan blocked by local archives.'
+        report['distribution'] = {'status': 'NOT_RUN', 'file_count': None, 'text_files_scanned': None,
+                                  'local_archives': archives}
+    else:
+        report['distribution'] = scan_distribution(distribution_root, errors)
     report['case_counts'] = dict(Counter(c['status'] for c in report['cases']))
     report['status'] = 'FAIL' if errors else 'PASS'
     return report
@@ -255,6 +275,10 @@ def audit(root: Path, *, distribution_root: Path | None = None) -> dict:
 
 def dry_fresh_install(root: Path) -> dict:
     """Copy only the Skill; retain symlinks so escapes cannot become bundled files."""
+    if local_archives(root):
+        return dict(audit(root), dry_fresh_install={'status': 'NOT_RUN', 'skill_only_copy': False,
+                                                  'parent_repository_copied': False,
+                                                  'renderer_executed': False, 'dependencies_installed': False})
     with tempfile.TemporaryDirectory(prefix='biofigure-install-audit-') as temporary:
         target = Path(temporary) / 'biofigure'
         shutil.copytree(root, target, symlinks=True, ignore=shutil.ignore_patterns(*EXCLUDED, '.DS_Store'))

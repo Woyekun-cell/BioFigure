@@ -12,3 +12,5 @@ Python 的 Matplotlib Figure 通过官方 `scripts/figure_style.py::bf_render` �
 
 图注独立保存；画布不塞模拟声明、来源或方法说明。Illustrator编辑保留代码原版、编辑版和修改清单，且不手工改变数据、误差线、统计或关系。
 
+
+PNG 与 PDF 必须逐层比对色义与方向，不能只核验文件存在、字体和页面边界。本库复核曾发现 Quartz PDF 的栅格渐变图例/注释带与 ragg PNG 上下反转；该设备组合优先用 `guide_colourbar(display="rectangles")` 或原生矢量矩形构建色带。修正后重新打开最终 PDF 栅格预览，核对高低值、关键色端点及主体映射；不以 PNG 验收替代 PDF 验收。

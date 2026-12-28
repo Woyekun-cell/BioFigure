@@ -114,6 +114,8 @@ def _check_parents(path):
 
 
 def _atomic_write(path, content):
+    if path.is_file() and path.read_bytes() == content.encode('utf-8'):
+        return
     with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=path.parent,
                                     prefix=path.name + '.', delete=False, newline='') as stream:
         stream.write(content)
@@ -179,16 +181,18 @@ def organize(catalog, view_root=VIEW, *, skill_root=ROOT):
         for folder in ('来源图', '对应代码'):
             required_directories.update((category, str(Path(category) / folder)))
             _check_parents(view_root / category / folder)
-    # Preflight all destinations; refuse foreign entries without partial mutation.
+    # Only a link still matching the previous manifest can be retargeted.
+    retarget = {}
     for item in plan['links']:
         path = view_root / _safe_alias(item['alias'])
         _check_parents(path.parent)
         required_directories.update(str(p) for p in Path(item['alias']).parents if str(p) != '.')
         if path.is_symlink():
-            if os.readlink(path) != item['target']:
-                raise ValueError('link conflict: ' + str(path))
-            if owned.get(item['alias']) != item['target']:
+            actual = os.readlink(path)
+            if owned.get(item['alias']) != actual:
                 raise ValueError('unowned link conflict: ' + str(path))
+            if actual != item['target']:
+                retarget[item['alias']] = actual
         elif path.exists():
             raise ValueError('file conflict: ' + str(path))
     plan['managed_directories'] = sorted((old_directories & required_directories) |
@@ -206,7 +210,7 @@ def organize(catalog, view_root=VIEW, *, skill_root=ROOT):
             retained.append(old['alias'])
             continue
         if old.get('managed') is True and path.is_symlink() and os.readlink(path) == old['target']:
-            stale.append((path, old['alias']))
+            stale.append((path, old['alias'], old['target']))
         elif path.exists() or path.is_symlink():
             retained.append(old['alias'])
     created = 0
@@ -217,10 +221,21 @@ def organize(catalog, view_root=VIEW, *, skill_root=ROOT):
     for item in plan['links']:
         path = view_root / item['alias']
         path.parent.mkdir(parents=True, exist_ok=True)
-        if not path.is_symlink():
+        if item['alias'] in retarget:
+            with tempfile.TemporaryDirectory(dir=path.parent) as staging:
+                replacement = Path(staging) / 'new-link'
+                replacement.symlink_to(item['target'])
+                if not path.is_symlink() or os.readlink(path) != retarget[item['alias']]:
+                    raise ValueError('link changed during refresh: ' + str(path))
+                os.replace(replacement, path)
+        elif not path.is_symlink():
             path.symlink_to(item['target'])
             created += 1
-    for path, alias in stale:
+    for path, alias, old_target in stale:
+        _check_parents(path.parent)
+        if not path.is_symlink() or os.readlink(path) != old_target:
+            retained.append(alias)
+            continue
         path.unlink()
         removed.append(alias)
     removed_directories = []
@@ -237,6 +252,7 @@ def organize(catalog, view_root=VIEW, *, skill_root=ROOT):
     _atomic_write(manifest_path, manifest_content)
     return {'case_count': plan['case_count'], 'link_count': plan['link_count'],
         'primary_counts': plan['primary_counts'], 'created_links': created,
+        'updated_links': len(retarget),
         'removed_empty_owned_directories': removed_directories,
         'removed_stale_links': removed, 'retained_stale_paths': retained, 'view_root': str(view_root)}
 
@@ -247,8 +263,9 @@ def main():
     parser.add_argument('--refresh', action='store_true')
     args = parser.parse_args()
     from find_figure_reference import load_catalog
+    from library_progress import apply_library_progress
     try:
-        result = organize(load_catalog(args.refresh), args.output)
+        result = organize(apply_library_progress(load_catalog(args.refresh)), args.output)
     except (ValueError, OSError) as exc:
         parser.exit(2, str(exc) + '\n')
     print(json.dumps(result, ensure_ascii=False, indent=2))

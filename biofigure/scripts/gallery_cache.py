@@ -151,6 +151,19 @@ def catalog_resources(row):
             yield editable, key, editable.get(key + "_sha256")
 
 
+def _open_download(request, timeout):
+    """Retry a transient upstream failure only for pinned GitHub resources."""
+    pinned = urlsplit(request.full_url).netloc == 'raw.githubusercontent.com'
+    for attempt in range(3):
+        try:
+            return urlopen(request, timeout=timeout)
+        except HTTPError as exc:
+            if not pinned or exc.code not in (502, 503, 504) or attempt == 2:
+                raise
+            exc.close()
+            time.sleep(0.5 * (2 ** attempt))
+
+
 class OnlineGallery:
     def __init__(self, cache: Path, base=DEFAULT_BASE):
         self.cache = Path(cache).expanduser().resolve()
@@ -219,7 +232,7 @@ class OnlineGallery:
                     if isinstance(value, str) and value and not re.search(r"[\r\n]", value):
                         headers[key] = value
             request = Request(url, headers=headers)
-            with urlopen(request, timeout=timeout) as response:
+            with _open_download(request, timeout) as response:
                 final, base = urlsplit(response.geturl()), urlsplit(base_url)
                 if ((final.scheme, final.netloc) != (base.scheme, base.netloc)
                         or not unquote(final.path).startswith(unquote(base.path))):

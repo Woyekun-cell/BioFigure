@@ -52,9 +52,10 @@ class PythonRendererTests(unittest.TestCase):
         self.png = self.directory / 'figure.png'
         self.receipt = Path(str(self.png) + '.render.json')
         request = {'reference_mode': 'reference-guided', 'primary_domain': 'single-cell-spatial',
-                   'primary_role': 'discovery', 'backend': 'Python', 'deliverable': 'editable-vector',
+                   'primary_role': 'discovery', 'backend': 'Python',
                    'figure_task': 'cell-embedding-structure',
                    'data_shape': 'fixed UMAP embedding coordinates and group labels', 'figure_family': 'single-cell'}
+        self.request = request
         preparation = prepare(request)
         self.preparation.write_text(json.dumps(preparation), encoding='utf-8')
         self.doc = yaml.safe_load((ROOT / 'schemas/examples/marker-dotplot.yaml').read_text())
@@ -123,9 +124,68 @@ class PythonRendererTests(unittest.TestCase):
         return self.renderer.bf_render(fig or self.figure(), self.png, design_spec=self.design,
             authorization=self.authorization, source_files=self.sources, **kwargs)
 
-    def test_actual_png_pdf_svg_pass_public_receipt_validation(self):
+    def test_subordinate_guides_and_colorbar_at_final_size(self):
+        style = self.renderer
+        self.assertEqual(style.bf_legend_sizes(7.5), dict(legend_text=6.5, legend_title=7))
+        self.assertEqual(style.bf_legend_sizes(7, min_text_pt=7)['legend_text'], 7)
+        with style.bf_style(self.font):
+            fig = Figure()
+            ax = fig.subplots()
+            layer = ax.scatter([0, 1], [0, 1], c=[0, 1], label='Case')
+            key = fig.legend(title='Cohort')
+            title, labels = key.get_title(), key.get_texts()
+            self.assertEqual((labels[0].get_fontsize(), title.get_fontsize()), (6, 6.5))
+            self.assertEqual(title.get_weight(), 'normal')
+            for orientation in ('horizontal', 'vertical'):
+                bar = style.bf_colorbar_style(fig.colorbar(layer, ax=ax, orientation=orientation, label='Score'))
+                axis = bar.ax.yaxis if orientation == 'vertical' else bar.ax.xaxis
+                self.assertEqual(axis.label.get_fontsize(), 6.5)
+                self.assertTrue(all(t.get_fontsize() == 6 for t in axis.get_ticklabels()))
+        drawn = [*labels, title]
+        style._check_legend_type(self.doc, 'shared', labels, [title], drawn)
+        title.set_fontweight('bold')
+        with self.assertRaisesRegex(ValueError, 'regular legend title'):
+            style._check_legend_type(self.doc, 'shared', labels, [title], drawn)
+        labels[0].set_fontsize(9)
+        with self.assertRaisesRegex(ValueError, 'label_pt'):
+            style._check_legend_type(self.doc, 'shared', labels, [title], drawn)
+
+    def test_export_rejects_actual_legend_override_after_design(self):
+        self.doc['text_contract']['allowed_text'].extend(['Case', 'Cohort'])
+        self.write_design()
+        fig = self.figure()
+        ax = fig.axes[0]
+        ax.set_position([.20, .20, .45, .70])
+        with self.renderer.bf_style(self.font):
+            key = fig.legend([ax.collections[0]], ['Case'], title='Cohort',
+                             loc='center left', bbox_to_anchor=(.70, .5))
         self.authorize()
-        receipt = self.render()
+        self.assertIn('Cohort', self.render(fig)['rendered_text'])
+        key.get_title().set_fontsize(9)
+        self.authorize()
+        with self.assertRaisesRegex(ValueError, 'title_pt'):
+            self.render(fig)
+
+    def test_readout_hints_exclude_ticks_and_isolated_statistics(self):
+        ax = self.figure().axes[0]
+        check = self.renderer.bf_readout_issues
+        ax.text(0, 0, 'P = 0.01')
+        self.assertEqual(check(ax), [])
+        ax.spines['bottom'].set_visible(False)
+        self.assertTrue(any('x axis' in issue for issue in check(ax)))
+        for i in range(4):
+            ax.text(i, 0, str(i))
+        self.assertTrue(any('numeric' in issue for issue in check(ax)))
+
+    def test_default_png_pdf_pass_public_receipt_validation(self):
+        self.authorize()
+        fig = self.figure()
+        ax = fig.axes[0]
+        self.assertEqual(ax.xaxis.label.get_fontweight(), 'bold')
+        self.assertEqual(ax.spines['bottom'].get_linewidth(), 1.0)
+        self.assertEqual(ax.collections[0].get_sizes().tolist(), [12])
+        self.assertEqual(matplotlib.colors.to_hex(ax.collections[0].get_facecolors()[0]), '#599ec2')
+        receipt = self.render(fig)
         self.assertEqual(validate_render_receipt(str(self.receipt), self.png, self.design, self.preparation), [])
         self.assertEqual(receipt['renderer_entrypoint'], 'biofigure-matplotlib-v1')
         self.assertEqual(receipt['runtime']['matplotlib'], matplotlib.__version__)
@@ -137,6 +197,19 @@ class PythonRendererTests(unittest.TestCase):
             self.assertLessEqual(abs(image.width - 1063), 1)
             self.assertLessEqual(abs(image.height - 886), 1)
         self.assertTrue(self.png.with_suffix('.pdf').read_bytes().startswith(b'%PDF'))
+        self.assertFalse(self.png.with_suffix('.svg').exists())
+
+    def test_explicit_svg_is_still_editable(self):
+        request = dict(self.request, deliverable='editable-vector')
+        preparation = prepare(request)
+        self.preparation.write_text(json.dumps(preparation))
+        self.doc['reference_evidence'].update(preparation_id=preparation['preparation_id'],
+                                               preparation_request=preparation['request'])
+        self.doc['deliverable_contract'] = dict(target='editable-vector', required_formats=['svg','pdf','png'])
+        self.doc['output_size']['formats'] = ['svg','pdf','png']
+        self.write_design()
+        self.authorize()
+        self.render()
         svg = self.png.with_suffix('.svg').read_text()
         self.assertIn('<text', svg)
         self.assertIn('Response', svg)

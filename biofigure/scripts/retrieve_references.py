@@ -26,7 +26,7 @@ def tokens(value) -> set[str]:
 
 
 def retrieve(domain: str, task: str, pattern: str | None, limit: int) -> dict:
-    entries = yaml.safe_load(CORPUS.read_text(encoding="utf-8"))["entries"]
+    entries = yaml.load(CORPUS.read_bytes(), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))["entries"]
     domain_n, task_tokens, pattern_n = norm(domain), tokens(task), norm(pattern or "")
     ranked = []
     for entry in entries:

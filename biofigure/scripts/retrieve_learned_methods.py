@@ -2,6 +2,8 @@
 """Query all learned contracts, not just old benchmark titles or four fixtures."""
 from __future__ import annotations
 import argparse
+from copy import deepcopy
+from functools import lru_cache
 import hashlib
 import json
 from pathlib import Path
@@ -13,17 +15,36 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+@lru_cache(maxsize=1)
+def _parse_index(raw):
+    # Cache metadata only. Hashes, local files, exclusions and qualification stay live.
+    return json.loads(raw), hashlib.sha256(raw).hexdigest()
+
+
+@lru_cache(maxsize=1)
+def _catalog(raw):
+    from figure_reference_search import build_catalog
+    return build_catalog(_parse_index(raw)[0])
+
+
 def retrieve(query, limit=5, case_id=None):
-    data = json.loads(INDEX.read_text(encoding='utf-8'))
+    raw = INDEX.read_bytes()
+    data, index_hash = _parse_index(raw)
     from figure_reference_search import build_catalog, rank_catalog
-    cards = rank_catalog(build_catalog(data), query, limit, case_id)
-    by_id = {entry['method_id']: entry for entry in data['entries']}
+    from library_progress import apply_library_progress
+    catalog_input = data
+    if case_id:
+        catalog_input = dict(data, entries=[entry for entry in data['entries'] if entry['method_id'] == case_id])
+    catalog = build_catalog(catalog_input) if case_id else _catalog(raw)
+    cards = rank_catalog(apply_library_progress(catalog), query, limit, case_id)
+    by_id = {entry['method_id']: entry for entry in catalog_input['entries']}
     ranked = [(card['score'], by_id[card['method_id']], card) for card in cards]
     results = []
     syntax_path = ROOT / 'atlas/source-syntax-audit.json'
     syntax = json.loads(syntax_path.read_text(encoding='utf-8'))['files'] if syntax_path.is_file() else []
     for score, entry, card in ranked:
-        item = dict(entry, score=score)
+        item = dict(deepcopy(entry), score=score)
+        item['reproduction_progress'] = card['reproduction_progress']
         item.pop('search_text')
         item['selection_reasons'] = card['match_reasons']
         item['retrieval_warnings'] = card['warnings']
@@ -37,8 +58,8 @@ def retrieve(query, limit=5, case_id=None):
         item['qualified_reuse'] = qualification(entry)
         item['known_source_syntax_issues'] = [r for r in syntax if r['path'] in item['mandatory_read_set'] and r['status'] != 'PASS']
         results.append(item)
-    return {'schema_version': 1, 'index_sha256': sha(INDEX), 'query': query,
-            'results': results, 'coverage': data['coverage'],
+    return {'schema_version': 1, 'index_sha256': index_hash, 'query': query,
+            'results': results, 'coverage': dict(data['coverage']),
             'boundary': 'All stored learning is searchable. Retrieval coverage is not mastery or new-data transfer PASS.'}
 
 
@@ -52,7 +73,12 @@ def validate_binding(receipt, spec):
     if receipt.get('query') != query:
         return ['learned method query differs from normalized scientific request']
     expected = retrieve(query, case_id=request.get('learned_method_id'))
-    if learning != expected:
+    # Gallery progress can change after this very render. Bind scientific materials,
+    # candidate identity and qualification, while treating progress as display metadata.
+    def scientific_binding(value):
+        return dict(value, results=[{k: v for k, v in item.items() if k != 'reproduction_progress'}
+                                    for item in value.get('results', [])])
+    if scientific_binding(learning) != scientific_binding(expected):
         return ['learned methods/source notes changed or candidates do not match current task']
     if receipt.get('reusable_templates', {}).get('mode') == 'fixed_fixture_replay':
         return []  # The fixed scientific spec/source set is separately enforced.

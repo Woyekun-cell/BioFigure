@@ -19,6 +19,74 @@ def sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
+def overlay_reference_overrides(index, *, root=ROOT):
+    """Append hash-verified recovered references without qualifying transfer."""
+    root = Path(root).resolve()
+    path = root / 'atlas/reproduction-progress-overrides.json'
+    if not path.is_file():
+        return index
+    overrides = json.loads(path.read_text(encoding='utf-8'))
+    recovered = overrides.get('recovered_reference_by_method', {})
+    qualifications = overrides.get('reference_qualification_by_method', {})
+    for entry in index['entries']:
+        mid = entry['method_id']
+        if mid not in recovered and mid not in qualifications:
+            continue
+        relative_override = path.relative_to(root).as_posix()
+        index.setdefault('sources', {})[relative_override] = sha(path)
+        read_set = entry.setdefault('mandatory_read_set', [])
+        if relative_override not in read_set:
+            read_set.append(relative_override)
+        contract = entry.setdefault('learned_contract', {})
+        binding = entry.setdefault('material_binding', {})
+        references = recovered.get(mid, [])
+        raw_paths = {r['path'] for r in references}
+        relative_paths = {os.path.relpath((root / raw).resolve(), root) for raw in raw_paths}
+        # Recheck refreshed indexes too; stale verified bindings must not survive drift.
+        read_set[:] = [p for p in read_set if p not in relative_paths]
+        for owner, field in ((binding, 'bound'), (contract, 'source_reference_images')):
+            if field in owner:
+                owner[field] = [r for r in owner[field] if r.get('path') not in relative_paths]
+        for field in ('unresolved', 'hash_mismatches'):
+            if field in binding:
+                binding[field] = [r for r in binding[field] if r.get('recorded_path') not in raw_paths]
+        for reference in references:
+            raw, expected = reference['path'], reference.get('sha256')
+            source = (root / raw).resolve()
+            issue = {'recorded_path': raw, 'expected_sha256': expected}
+            if not source.is_file() or not expected:
+                issues = binding.setdefault('unresolved', [])
+                if issue not in issues:
+                    issues.append(issue)
+                continue
+            if sha(source) != expected:
+                issues = binding.setdefault('hash_mismatches', [])
+                if issue not in issues:
+                    issues.append(issue)
+                continue
+            relative = os.path.relpath(source, root)
+            image = dict(reference, path=relative)
+            images = contract.setdefault('source_reference_images', [])
+            images[:] = [r for r in images if r.get('path') != relative] + [image]
+            bound = binding.setdefault('bound', [])
+            bound[:] = [r for r in bound if r.get('path') != relative] + [
+                dict(image, recorded_path=raw, recorded_hash_verified=True)]
+            if relative not in read_set:
+                read_set.append(relative)
+        if mid in qualifications:
+            qualification = copy.deepcopy(qualifications[mid])
+            entry['reference_qualification'] = qualification
+            contract['reference_qualification'] = copy.deepcopy(qualification)
+            for field in ('qualification_label', 'source_reproduction_status', 'identity_warnings'):
+                if field in qualification:
+                    entry[field] = copy.deepcopy(qualification[field])
+                    contract[field] = copy.deepcopy(qualification[field])
+                else:
+                    entry.pop(field, None)
+                    contract.pop(field, None)
+    return index
+
+
 def overlay_public_profiles(index, *, root=ROOT):
     """Bind the public replay separately from retained author-source history.
 
@@ -74,7 +142,58 @@ def overlay_public_profiles(index, *, root=ROOT):
         entry['learned_contract']['public_execution_profile'] = profile
         entry['claim_boundary'] = ('Bundled current-table own-layout replay only. Historical author-source records retained; '
                                    'original full-figure fidelity, arbitrary-input transfer, stress and current visual review are not inferred.')
-    return result
+    return overlay_reference_overrides(result, root=root)
+
+
+def _declared(value):
+    """Treat placeholders as absent so counts cannot mistake status fields for qualification."""
+    return value not in (None, '', {}, [], 'NOT_VERIFIED')
+
+
+def qualification_summary(index, *, root=ROOT):
+    """State what the inventory contains; never let entry_count stand in for mastery."""
+    from collections import Counter
+    entries = index['entries']
+    labelled = sum(_declared(e.get('qualification_label')) for e in entries)
+    referenced = sum(_declared(e.get('reference_qualification')) for e in entries)
+    both = sum(_declared(e.get('qualification_label')) and _declared(e.get('reference_qualification'))
+               for e in entries)
+    summary = {
+        'entry_count': len(entries),
+        'records_with_qualification_label': labelled,
+        'records_with_reference_qualification': referenced,
+        'records_with_both': both,
+        'records_without_any_qualification': len(entries) - sum(
+            _declared(e.get('qualification_label')) or _declared(e.get('reference_qualification')) for e in entries),
+        'transfer_status': dict(Counter(str(e.get('transfer_status', 'ABSENT')) for e in entries)),
+        'stress_status': dict(Counter(str(e.get('stress_status', 'ABSENT')) for e in entries)),
+        'source_reproduction_status': dict(Counter(str(e.get('source_reproduction_status', 'ABSENT')) for e in entries)),
+        'rule': 'entry_count is inventory, not a qualified sample count. Cite it only together with validations.PASS.'
+    }
+    registry_path = Path(root) / 'atlas/learned-method-validations.json'
+    validations = {'records': 0, 'revoked': 0}
+    if registry_path.is_file():
+        registry = json.loads(registry_path.read_text(encoding='utf-8'))
+        records = registry.get('records', [])
+        validations['records'] = len(records)
+        validations['revoked'] = len(registry.get('revoked_history', []))
+        if records:
+            from validate_learned_reuse import qualification
+            by_id = {e['method_id']: e for e in entries}
+            statuses = Counter()
+            for record in records:
+                entry = by_id.get(record.get('method_id'))
+                statuses[qualification(entry)['status'] if entry else 'MISSING_METHOD'] += 1
+            validations.update(statuses)
+    validations.setdefault('PASS', 0)
+    summary['validations'] = validations
+    summary['validated_method_count'] = validations['PASS']
+    return summary
+
+
+def with_qualification_summary(index, *, root=ROOT):
+    index['qualification_summary'] = qualification_summary(index, root=root)
+    return index
 
 
 def build():
@@ -269,20 +388,22 @@ def build():
     counts = {}
     for entry in entries:
         counts[entry['collection']] = counts.get(entry['collection'], 0) + 1
-    return overlay_public_profiles(json.loads(json.dumps({'schema_version': 1, 'policy': 'all persisted source learning; fixed fixture and independent transfer remain separate',
-            'sources': sources, 'coverage': counts, 'entry_count': len(entries), 'entries': entries}, ensure_ascii=False)))
+    return with_qualification_summary(overlay_public_profiles(json.loads(json.dumps({'schema_version': 1, 'policy': 'all persisted source learning; fixed fixture and independent transfer remain separate',
+            'sources': sources, 'coverage': counts, 'entry_count': len(entries), 'entries': entries}, ensure_ascii=False))))
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, default=ROOT / 'atlas/learned-method-index.json')
+    parser.add_argument('--catalog-output', type=Path, help='Build the corresponding compact catalog in staging')
     parser.add_argument('--refresh-public-profiles', action='store_true',
                         help='Refresh only bundled public execution bindings while retaining the shipped historical catalog; no private archives required.')
     args = parser.parse_args()
-    result = overlay_public_profiles(json.loads(args.output.read_text(encoding='utf-8'))) if args.refresh_public_profiles else build()
+    result = with_qualification_summary(overlay_public_profiles(json.loads(args.output.read_text(encoding='utf-8')))) if args.refresh_public_profiles else build()
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    if args.output.resolve() == (ROOT / 'atlas/learned-method-index.json').resolve():
-        from find_figure_reference import load_catalog
-        load_catalog(refresh=True)
-    print(json.dumps({'entry_count': result['entry_count'], 'coverage': result['coverage']}, ensure_ascii=False))
+    if args.catalog_output or args.output.resolve() == (ROOT / 'atlas/learned-method-index.json').resolve():
+        from find_figure_reference import CATALOG, load_catalog
+        load_catalog(refresh=True, index_path=args.output, catalog_path=args.catalog_output or CATALOG)
+    print(json.dumps({'entry_count': result['entry_count'], 'coverage': result['coverage'],
+                      'validated_method_count': result['qualification_summary']['validated_method_count']}, ensure_ascii=False))

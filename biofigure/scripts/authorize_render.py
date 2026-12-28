@@ -18,6 +18,16 @@ def sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def require_statistics_source(spec: dict, design: Path, bound_sources: list[dict]) -> None:
+    plan = spec.get('statistics_plan', {})
+    if plan.get('mode') != 'existing':
+        return
+    source = plan['source']
+    path = (design.parent / Path(source['path']).expanduser()).resolve()
+    if not any(item['path'] == str(path) and item['sha256'] == source['sha256'] for item in bound_sources):
+        raise ValueError(f'Existing statistics_plan.source must be an authorized --source with the declared hash: {path}')
+
+
 def issue(receipt: Path, design: Path, sources: list[Path], output: Path) -> dict:
     paths = [receipt, design, *sources]
     if not paths or any(not p.is_file() for p in paths):
@@ -50,18 +60,26 @@ def issue(receipt: Path, design: Path, sources: list[Path], output: Path) -> dic
         binding_errors.extend(validate_fixture_sources(receipt_doc, sources))
         from retrieve_learned_methods import validate_adapter_sources
         binding_errors.extend(validate_adapter_sources(receipt_doc, design_doc, sources))
+    comparison = receipt_doc.get('transfer_comparison')
+    if comparison and Path(comparison['source']['path']) not in {Path(path).resolve() for path in sources}:
+        binding_errors.append('render sources must include the checked comparison table')
     gallery = receipt_doc.get('gallery_selection')
     if gallery:
         reviewed = design_doc['reference_evidence'].get('gallery_review', {})
-        if reviewed.get('decision') == 'reuse':
-            selected = {entry['sha256'] for entry in gallery['code']}
+        if reviewed.get('decision') in ('reuse', 'adapt'):
+            from gallery_handoff import contains_line, is_script
+            line = reviewed.get('source_line')
+            selected = {entry['sha256'] for entry in gallery['code']
+                        if is_script(entry['path']) and isinstance(line, str)
+                        and contains_line(entry['path'], line.strip())}
             if not selected.intersection(sha(path) for path in sources):
-                binding_errors.append('Gallery reuse requires the verified reference code as an authorized source')
+                binding_errors.append('Gallery reuse/adapt requires the verified reference code as an authorized source')
     if binding_errors:
         raise ValueError('CP2 preparation binding failed: ' + '; '.join(binding_errors))
     bound = {'receipt': {'path': str(receipt.resolve()), 'sha256': sha(receipt)},
              'design_spec': {'path': str(design.resolve()), 'sha256': sha(design)},
              'sources': [{'path': str(p.resolve()), 'sha256': sha(p)} for p in sources]}
+    require_statistics_source(design_doc, design, bound['sources'])
     body = {'schema_version': 1, 'status': 'AUTHORIZED', 'single_use': True, 'bound': bound,
             'reference_mode': reference_mode}
     body['authorization_id'] = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()
@@ -97,6 +115,7 @@ def consume(authorization: Path, design: Path, sources: list[Path]) -> bool:
         raise ValueError('preparation receipt changed')
     preparation_doc = json.loads(receipt_path.read_text(encoding='utf-8'))
     design_doc = yaml.safe_load(design.read_text(encoding='utf-8'))
+    require_statistics_source(design_doc, design, bound['sources'])
     mode_errors = mode_binding_errors(preparation_doc, design_doc)
     if mode_errors or body.get('reference_mode', 'reference-guided') != receipt_reference_mode(preparation_doc):
         raise ValueError('reference_mode differs between authorization and bound inputs' + (': ' + '; '.join(mode_errors) if mode_errors else ''))

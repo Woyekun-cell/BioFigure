@@ -137,11 +137,15 @@ def registry_results(root):
     root = Path(root).resolve()
     path = root / 'benchmark/registry.json'
     data = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {'cases': []}
-    results = {}
-    for entry in data['cases']:
+    cases = data['cases']
+    seen = set()
+    for entry in cases:
+        if entry['case_id'] in seen:
+            raise ValueError(f"duplicate registry ID: {entry['case_id']}")
+        seen.add(entry['case_id'])
+
+    def check(entry):
         case_id = entry['case_id']
-        if case_id in results:
-            raise ValueError(f'duplicate registry ID: {case_id}')
         tracks = {mode: {'status': 'PENDING', 'errors': []} for mode in ('reproduction','transfer','stress')}
         bindings = entry.get('bundles', {})
         if entry.get('bundle'):
@@ -164,17 +168,24 @@ def registry_results(root):
             tracks[mode] = result
         statuses = [x['status'] for x in tracks.values()]
         status = 'PASS' if all(x == 'PASS' for x in statuses) else ('FAIL' if 'FAIL' in statuses else 'PENDING')
-        results[case_id] = {'status': status, 'tracks': tracks}
-    return results
+        return case_id, {'status': status, 'tracks': tracks}
+
+    # PNG decoding releases the GIL. Bound memory and preserve registry order.
+    if sum(bool(e.get('bundle') or e.get('bundles')) for e in cases) < 3:
+        return dict(map(check, cases))
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        return dict(pool.map(check, cases))
 
 
-def inventory(root):
+def inventory(root, results=None):
     root = Path(root)
     graph = json.loads((root / 'atlas/unified-capability-graph.json').read_text(encoding='utf-8'))
     cases = [n for n in graph['nodes'] if n.get('kind') == 'case']
     ids = [n['id'] for n in cases]
     errors = [] if len(ids) == len(set(ids)) else ['duplicate case IDs']
-    results = registry_results(root)
+    if results is None:
+        results = registry_results(root)
     if set(ids) != set(results):
         errors.append('benchmark registry does not cover the exact graph case set')
     counts = {status: sum(r['status'] == status for r in results.values()) for status in ('PASS','FAIL','PENDING')}

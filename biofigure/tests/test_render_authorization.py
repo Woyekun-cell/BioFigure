@@ -82,6 +82,23 @@ class RenderAuthorizationTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertIn('DESIGN_SPEC_VALIDATION_OK', result.stdout)
 
+    def test_existing_statistics_must_be_bound_and_unchanged_at_consumption(self):
+        table = self.root / 'results.csv'
+        table.write_text('comparison,p\nB-A,0.01\n')
+        doc = yaml.safe_load(self.design.read_text())
+        doc['statistics_required'] = True
+        doc['statistics_plan'] = dict(mode='existing', status='ready', recompute=False,
+            source=dict(path=table.name, sha256=module.sha(table), p_semantics='raw',
+                        comparison_mapping='B-A', provenance='test fixture'))
+        self.design.write_text(yaml.safe_dump(doc))
+        with self.assertRaisesRegex(ValueError, 'statistics_plan.source'):
+            module.issue(self.receipt, self.design, [self.source], self.auth)
+        self.assertFalse(self.auth.exists())
+        module.issue(self.receipt, self.design, [self.source, table], self.auth)
+        table.write_text('comparison,p\nB-A,0.99\n')
+        with self.assertRaisesRegex(ValueError, 'authorized input changed'):
+            module.consume(self.auth, self.design, [self.source, table])
+
     def test_spec_receipt_or_source_tampering_invalidates_authorization(self):
         module.issue(self.receipt, self.design, [self.source], self.auth)
         self.source.write_text('plot(2)\n')

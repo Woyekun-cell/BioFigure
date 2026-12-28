@@ -130,8 +130,9 @@ def machine_specific_references() -> list[str]:
 def audit_legacy_source_archive() -> dict:
     import sys
     sys.path.insert(0, str(ROOT / "scripts"))
-    from benchmark_core import inventory
-    benchmark = inventory(ROOT)
+    from benchmark_core import inventory, registry_results
+    results = registry_results(ROOT)
+    benchmark = inventory(ROOT, results=results)
     manifest = yaml.safe_load((ROOT / "manifest.yaml").read_text(encoding='utf-8'))
     hot = []
     for rel in ["SKILL.md", *manifest["common_dynamic_load"]]:
@@ -162,9 +163,9 @@ def audit_legacy_source_archive() -> dict:
     from sync_capability_status import expected_topjournal_state
     for node in capability_graph["nodes"]:
         match = re.fullmatch(r"topfigure-(\d+)-[0-9a-f]+", node.get("id", ""))
-        if not match:
+        if not match or node.get("kind") != "case":
             continue
-        visual, reviewed, expected = expected_topjournal_state(node, methods_by_issue)
+        visual, reviewed, expected = expected_topjournal_state(node, methods_by_issue, results)
         if (
             node.get("visual_status") != visual
             or node.get("review_status") != reviewed
@@ -176,6 +177,8 @@ def audit_legacy_source_archive() -> dict:
     for case_id, node_id in SCIDRAW_NODE_MAP.items():
         method = scidraw_by_id[case_id]
         node = nodes_by_id[node_id]
+        if node.get("kind") != "case":
+            continue
         expected = method.get("runtime_status") == "source-compared-png" and method.get("review_status") == "pass"
         if (
             node.get("visual_status") != method.get("runtime_status", "not-run")
@@ -186,6 +189,8 @@ def audit_legacy_source_archive() -> dict:
     for method in scidraw_batch2_data["cases"]:
         node_id = method["graph_node_id"]
         node = nodes_by_id[node_id]
+        if node.get("kind") != "case":
+            continue
         expected = method.get("runtime_status") == "source-compared-png" and method.get("review_status") == "pass"
         if (
             node.get("visual_status") != method.get("runtime_status", "not-run")
@@ -275,10 +280,17 @@ def audit() -> dict:
     from benchmark_core import inventory
     portable = portable_audit(ROOT, distribution_root=REPO)
     public_path = REPO / 'tools/audit_public_release.py'
-    spec = importlib.util.spec_from_file_location('current_public_release', public_path)
-    public_module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(public_module)
-    public = public_module.audit_public_release(REPO)
+    development = portable['scope'] == 'development-tree-declarations'
+    public = {'gallery': {'status': 'NOT_RUN'}, 'errors': []}
+    if not public_path.is_file():
+        public['errors'].append('release: missing tools/audit_public_release.py')
+    elif not development:
+        spec = importlib.util.spec_from_file_location('current_public_release', public_path)
+        public_module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(public_module)
+        public = public_module.audit_public_release(REPO)
+        if public.get('status') != 'PASS' and not public.get('errors'):
+            public['errors'] = ['release: public gallery audit did not pass']
     manifest = yaml.safe_load((ROOT / 'manifest.yaml').read_text(encoding='utf-8'))
     hot = [{'path': rel, 'zh_chars': zh_count((ROOT / rel).read_text(encoding='utf-8'))}
            for rel in ['SKILL.md', *manifest['common_dynamic_load']]]
@@ -290,7 +302,7 @@ def audit() -> dict:
     catalog = json.loads((REPO / 'docs/gallery/catalog.json').read_text(encoding='utf-8'))
     graph = json.loads((ROOT / 'atlas/unified-capability-graph.json').read_text(encoding='utf-8'))
     return {'schema_version': 2, 'release': manifest['version'],
-            'check_scope': 'public-package-portability-and-gallery',
+            'check_scope': 'development-tree-declarations' if development else 'public-package-portability-and-gallery',
             'status': 'FAIL' if errors else 'PASS', 'errors': errors,
             'release_readiness': 'PUBLIC_PACKAGE_READY_FULL_BENCHMARK_INCOMPLETE' if not errors else 'BLOCKED',
             'scientific_or_visual_pass_inferred': False,
@@ -310,7 +322,8 @@ def audit() -> dict:
             'legacy_source_archive_audit': {'status': 'NOT_RUN',
                 'entrypoint': 'audit_legacy_source_archive()',
                 'scope': 'Full private/source archive and historical 8/8/20 audit; retained separately, not silently promoted by a public install.'},
-            'claim_boundary': 'Public package integrity only. Actual analysis, runtime execution, source fidelity, final-size visual review, new-input transfer and user acceptance remain separate.'}
+            'claim_boundary': ('Development declarations only. No public release or gallery certified.' if development else
+                               'Public package integrity only. Actual analysis, runtime execution, source fidelity, final-size visual review, new-input transfer and user acceptance remain separate.')}
 
 
 def main() -> int:

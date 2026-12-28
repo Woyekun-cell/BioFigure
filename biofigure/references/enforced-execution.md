@@ -18,7 +18,7 @@ bf_render_png(plot, "figure.png", font, allowed_text,
 
 尺寸按数据与当前设计计算；来源模式还须对照参考。`target_width_mm`是论文/展示实际宽度；不能为通过字号检查写原始大画布宽度。默认≥6pt；5pt须填写`text_size_authorization`依据。标题授权用`heading_authorization`，仍须在清单内。
 
-入口预检并导出同一对象，核字体、清单、双离散GeomTile方格、槽位及终字号。成功才写JSON；失败删旧凭据。绑定PNG、字体、脚本、helper与Spec哈希。boxes是测量输入，不证明无碰撞，仍须看图。
+入口预检同一对象并导出，检查字体、清单、双离散GeomTile方格、槽位及最终字号。成功才写JSON；失败删除旧凭据。凭据绑定PNG、字体、脚本、样式助手与Spec哈希。boxes是测量输入，不代表脚本已识别全部真实对象碰撞，仍须看图。
 
 ## Python Matplotlib 入口
 

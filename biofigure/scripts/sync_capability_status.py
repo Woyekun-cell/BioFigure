@@ -19,7 +19,13 @@ SCIDRAW_NODE_MAP={
 }
 
 def synchronize_registered_cases(graph, registry, results):
- by_id={node['id']:node for node in graph['nodes'] if node.get('kind')=='case'}
+ registered={record['case_id'] for record in registry['cases']}
+ if len(registered)!=len(registry['cases']):raise ValueError('duplicate registry case ID')
+ by_id={node['id']:node for node in graph['nodes'] if node.get('kind') in ('case','archived-case')}
+ # The graph also holds unique historical review and layout evidence. Retire
+ # removed nodes from active searches while keeping that evidence and its edges.
+ for cid,node in by_id.items():
+  node['kind']='case' if cid in registered else 'archived-case'
  for record in registry['cases']:
   cid=record['case_id']
   if cid not in by_id:
@@ -31,6 +37,13 @@ def synchronize_registered_cases(graph, registry, results):
          'scope':'Registered source learning only; no current execution or visual qualification inferred.'}
    graph['nodes'].append(node);by_id[cid]=node
   node=by_id[cid]
+  if record.get('label') and node.get('label')!=record['label']:
+   if node.get('status')!='source-learning-registered' and node.get('label'):
+    node.setdefault('source_label',node['label'])
+   node['label']=record['label']
+  if node.get('status')=='source-learning-registered':
+   node['source']=record.get('source','registered-source-learning')
+   node['learning_source']=record.get('learning_source')
   # These scoped source-exposed cases require their own actual evidence bundle.
   # Preserve the historical review, but do not advertise unavailable private
   # bundles as current public high-fidelity capability.
@@ -42,7 +55,7 @@ def synchronize_registered_cases(graph, registry, results):
                high_fidelity_eligible=False,current_public_bundle_status='NOT_DISTRIBUTED_OR_NOT_VERIFIED')
  return graph
 
-def expected_topjournal_state(node, by_issue):
+def expected_topjournal_state(node, by_issue, results=None):
  match=re.fullmatch(r'topfigure-(\d+)-[0-9a-f]+',node.get('id',''))
  if not match:return None
  method=by_issue.get(int(match.group(1)))
@@ -51,22 +64,28 @@ def expected_topjournal_state(node, by_issue):
   return visual,review,visual=='source-compared-png' and review=='pass'
  # Current fixed-data bundles retain their own scope; they do not inherit
  # legacy source-comparison or new-input qualification.
- from benchmark_core import registry_results
- track=registry_results(ROOT).get(node['id'],{}).get('tracks',{}).get('reproduction',{})
+ if results is None:
+  from benchmark_core import registry_results
+  results=registry_results(ROOT)
+ track=results.get(node['id'],{}).get('tracks',{}).get('reproduction',{})
  return ('source-structure-simulation','pass',False) if track.get('status')=='PASS' else ('not-run','missing',False)
 
-def synchronize(graph,methods,scidraw_methods,scidraw_batch2_methods):
+def synchronize(graph,methods,scidraw_methods,scidraw_batch2_methods,results=None):
+ if results is None:
+  from benchmark_core import registry_results
+  results=registry_results(ROOT)
  by_issue={x['issue']:x for x in methods['cases']}
  for node in graph['nodes']:
   match=re.fullmatch(r'topfigure-(\d+)-[0-9a-f]+',node.get('id',''))
-  if not match: continue
-  visual,review,eligible=expected_topjournal_state(node,by_issue)
+  if not match or node.get('kind')!='case': continue
+  visual,review,eligible=expected_topjournal_state(node,by_issue,results)
   node.update(visual_status=visual,review_status=review,high_fidelity_eligible=eligible)
  by_node={node['id']:node for node in graph['nodes']}
  for method in scidraw_methods['cases']:
   node_id=SCIDRAW_NODE_MAP[method['id']]
   if node_id not in by_node: raise ValueError(f'missing SciDraw graph node: {node_id}')
   node=by_node[node_id]
+  if node['kind']=='archived-case':continue
   node['visual_status']=method.get('runtime_status','not-run')
   node['review_status']=method.get('review_status','missing')
   node['high_fidelity_eligible']=node['visual_status']=='source-compared-png' and node['review_status']=='pass'
@@ -74,6 +93,7 @@ def synchronize(graph,methods,scidraw_methods,scidraw_batch2_methods):
   node_id=method['graph_node_id']
   if node_id not in by_node: raise ValueError(f'missing SciDraw graph node: {node_id}')
   node=by_node[node_id]
+  if node['kind']=='archived-case':continue
   node['visual_status']=method.get('runtime_status','not-run')
   node['review_status']=method.get('review_status','missing')
   node['high_fidelity_eligible']=node['visual_status']=='source-compared-png' and node['review_status']=='pass'
@@ -91,12 +111,14 @@ def main():
  graph=json.loads(GRAPH.read_text(encoding='utf-8'))
  graph['summary'].setdefault('historical_source_review_summary', {k:graph['summary'].get(k) for k in
      ('source_compared_cases','source_compared_pass','source_compared_needs_revision')})
- graph=synchronize_registered_cases(graph,json.loads((ROOT/'benchmark/registry.json').read_text(encoding='utf-8')),registry_results(ROOT))
+ results=registry_results(ROOT)
+ graph=synchronize_registered_cases(graph,json.loads((ROOT/'benchmark/registry.json').read_text(encoding='utf-8')),results)
  graph=synchronize(
   graph,
   json.loads(METHODS.read_text(encoding='utf-8')),
   json.loads(SCIDRAW_METHODS.read_text(encoding='utf-8')),
   json.loads(SCIDRAW_BATCH2_METHODS.read_text(encoding='utf-8')),
+  results,
  )
  from collections import Counter
  cases=[n for n in graph['nodes'] if n.get('kind')=='case']

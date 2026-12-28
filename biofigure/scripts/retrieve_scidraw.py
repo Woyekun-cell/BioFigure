@@ -116,6 +116,9 @@ def score_case(case: dict, query: str) -> float:
 
 def retrieve(query: str, limit: int = 5, require_validated: bool = False) -> dict:
     corpus = json.loads(CORPUS.read_text(encoding="utf-8"))
+    from library_progress import apply_library_progress
+    active = apply_library_progress({'cards': [dict(c, method_id=c['case_id']) for c in corpus['cases']]})['cards']
+    corpus = dict(corpus, cases=active)
     methods = learned_records(corpus)
     visuals = {v["visual_id"]: v for v in corpus["visuals"]}
     ranked = sorted(((score_case(case, query), case) for case in corpus["cases"]), key=lambda x: (-x[0], x[1]["case_id"]))
@@ -125,6 +128,7 @@ def retrieve(query: str, limit: int = 5, require_validated: bool = False) -> dic
             continue
         item = {key: case[key] for key in ("case_id", "category", "title", "source_url", "status", "code_analysis", "visual_match")}
         item["visual_candidates"] = [visuals[v] for v in case["visual_match"]["visual_ids"] if v in visuals]
+        item["reproduction_progress"] = case["reproduction_progress"]
         item["requires_actual_image_review"] = True
         item["score"] = round(score, 2)
         item["transfer_policy"] = "inspect_then_distill_never_copy"

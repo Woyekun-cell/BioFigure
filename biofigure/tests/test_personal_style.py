@@ -98,7 +98,7 @@ class PersonalStyleTests(unittest.TestCase):
         from prepare_figure import finalize_receipt
 
         store = self.path.with_name("feedback")
-        packet = dict(user_instruction="Put the legend outside", task_id="current",
+        packet = dict(figure_family="matrix", user_instruction="Put the legend outside", task_id="current",
                       scope="task", scope_key="current", correction="Use an external legend")
         approved = enqueue(packet, store)
         enqueue(dict(packet, correction="Unapproved variant"), store)

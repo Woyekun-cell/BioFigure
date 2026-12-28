@@ -2,7 +2,13 @@
 
 交付入口见`enforced-execution.md`。默认顺序：科学契约、参数、文字清单、字体、布局测量、绘图、导出、验图。模拟须声明并固定种子，真实数据不补造。参数集中：mm尺寸、pt字号、色板、描边、顺序、图例槽位；保存sessionInfo与统计来源。不用全局theme_set/options改变用户会话。
 
+## 图例层级
+
+按[图例字号与占位](layout-spacing.md)设置。R 的 `bf_theme(font, size, min_text_pt)` 和 Python 的 `bf_style(font, size, min_text_pt)` 均以刻度为基准。传入项目的可读下限。两端都可用 `bf_legend_sizes(size, min_text_pt)` 取得独立字号。grid 和 ComplexHeatmap 在 `labels_gp`、`title_gp` 显式指定相应字号，标题用常规体；分别设热图和注释图例。Matplotlib 的 colorbar 是单独的坐标轴，在设置标题后用 `bf_colorbar_style(bar, size, min_text_pt)`。组图在组合后的实际尺寸复查。
+
 ## ggplot2
+
+用 R 标准 PDF 设备时，半磅字号可能进位。以实际 PDF 中的字号复核图例和主图。发生进位时在 PNG 和 PDF 共用的主题中选可读的整磅字号，例如刻度 7 pt，图例 6 pt。不要改动定量图例的尺寸映射。
 
 复制`scripts/figure_style.R`到项目。`bf_font('Arial')`解析真实字体；`bf_theme(font)`设置主题。所有geom_text/repel/annotate显式`family=font$family`。
 

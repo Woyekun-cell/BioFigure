@@ -156,6 +156,64 @@ class HeatmapGeometryTests(unittest.TestCase):
                 doc['heatmap_cell_contract'][key] = value
                 self.assertTrue(geometry.validate_cell_contract(doc))
 
+    def multi_matrix(self):
+        doc = design(rows=20, columns=31)
+        shapes = {'a': (20, 1), 'b': (20, 31), 'c': (10, 31), 'd': (10, 1)}
+        doc['heatmap_cell_contract']['matrices'] = {
+            key: {'rows': rows, 'columns': columns}
+            for key, (rows, columns) in shapes.items()}
+        metrics = [measured(rows=rows, columns=columns, width=columns*3., height=rows*3.,
+                            panel_id=key, matrix_id=key)
+                   for key, (rows, columns) in shapes.items()]
+        return doc, metrics
+
+    def test_distinct_declared_matrices_accept_their_own_dimensions(self):
+        doc, metrics = self.multi_matrix()
+        self.assertEqual(geometry.validate_cell_contract(doc), [])
+        self.assertEqual(geometry.validate_cell_metrics(metrics, doc), [])
+
+    def test_multi_matrix_rejects_wrong_unknown_and_missing_ids(self):
+        for change in ('wrong-dimensions', 'unknown-id', 'missing-id', 'missing-matrix'):
+            with self.subTest(change=change):
+                doc, metrics = self.multi_matrix()
+                if change == 'wrong-dimensions':
+                    doc['heatmap_cell_contract']['matrices']['a']['rows'] = 21
+                elif change == 'unknown-id':
+                    metrics[0]['matrix_id'] = 'unknown'
+                elif change == 'missing-id':
+                    metrics[0].pop('matrix_id')
+                else:
+                    metrics.pop()
+                self.assertTrue(geometry.validate_cell_metrics(metrics, doc))
+
+    def test_multi_matrix_requires_complete_coverage_and_square_small_cells(self):
+        doc, metrics = self.multi_matrix()
+        metrics[0] = measured(rows=10, columns=1, width=3., height=30., panel_id='a',
+                              matrix_id='a', matrix_rows=20, matrix_columns=1)
+        self.assertTrue(geometry.validate_cell_metrics(metrics, doc))
+        doc, metrics = self.multi_matrix()
+        metrics[0] = measured(rows=20, columns=1, width=6., height=60., panel_id='a', matrix_id='a')
+        self.assertTrue(geometry.validate_cell_metrics(metrics, doc))
+
+    def test_multi_matrix_large_default_cannot_exempt_small_declared_matrices(self):
+        doc, metrics = self.multi_matrix()
+        doc['heatmap_cell_contract'].update(rows=5000, shape='dense-overview', density_reason='large raw input')
+        self.assertTrue(geometry.validate_cell_contract(doc))
+        self.assertTrue(geometry.validate_cell_metrics(metrics, doc))
+        # Claiming a large declared matrix still requires every displayed cell.
+        doc['heatmap_cell_contract']['matrices'] = {'a': {'rows': 5000, 'columns': 1}}
+        self.assertTrue(geometry.validate_cell_metrics([metrics[0]], doc))
+
+    def test_multi_matrix_contract_rejects_invalid_declarations(self):
+        for matrices in (None, [], {}, {'': {'rows': 20, 'columns': 1}},
+                         {'a': None}, {'a': {'rows': True, 'columns': 1}},
+                         {'a': {'rows': 20, 'columns': 0}}):
+            with self.subTest(matrices=matrices):
+                doc = design()
+                doc['heatmap_cell_contract']['matrices'] = matrices
+                self.assertTrue(geometry.validate_cell_contract(doc))
+                self.assertTrue(geometry.validate_cell_metrics([measured()], doc))
+
     def test_scatter_and_polar_heatmap_are_not_forced_into_rectangular_cell_geometry(self):
         for doc in (
             {'selected_pattern': 'SCAT-scatter', 'reference_analysis': {'figure_family': 'scatter'}},

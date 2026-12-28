@@ -949,10 +949,16 @@ def main(argv: list[str] | None = None) -> int:
         errors = [str(exc)]
     current_inspection = False
     if not errors:
-        entries = ledger['checkpoints']
-        document = load(Path(entries[4]['evidence']['inspection_evidence']).expanduser())
-        _, current_inspection = validate_inspection_render_binding(
-            document, Path(entries[3]['evidence']['render_receipt']).expanduser())
+        try:
+            entries = ledger['checkpoints']
+            document = load(Path(entries[4]['evidence']['inspection_evidence']).expanduser())
+            binding_errors, current_inspection = validate_inspection_render_binding(
+                document, Path(entries[3]['evidence']['render_receipt']).expanduser())
+            errors.extend(binding_errors)
+        except (OSError, ValueError, KeyError, TypeError, AttributeError, yaml.YAMLError) as exc:
+            errors.append(f'Cannot verify final inspection: {exc}')
+        if errors:
+            current_inspection = False
     payload = {"status": "PASS" if not errors else "FAIL", "errors": errors,
                "current_render_inspection_verified": current_inspection,
                "inspection_scope": "current-render receipt binding" if current_inspection else

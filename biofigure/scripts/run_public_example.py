@@ -3,7 +3,6 @@
 """Run a self-contained synthetic example through analysis, fresh CP2 and rendering."""
 from __future__ import annotations
 import argparse
-import csv
 import hashlib
 import json
 import math
@@ -53,11 +52,12 @@ def external_metadata(path, experimental_unit, independence, *, value_unit=None)
     if not isinstance(value_unit, str) or not value_unit.strip():
         raise ValueError('External input requires explicit --value-unit; the measurement unit is separate from the experimental unit')
     value_unit = value_unit.strip()
-    with path.open(newline='', encoding='utf-8-sig') as handle:
-        reader = csv.DictReader(handle)
-        if not {'Sample', 'Group', 'Expression'}.issubset(reader.fieldnames or []):
-            raise ValueError('External boxplot requires CSV columns Sample,Group,Expression')
-        rows = list(reader)
+    # Python DictReader and R select different copies of a duplicate header.
+    from profile_figure_data import _read_table
+    source, names, records = _read_table(path, strict=True, delimiter=',')
+    if not {'Sample', 'Group', 'Expression'}.issubset(names):
+        raise ValueError('External boxplot requires CSV columns Sample,Group,Expression')
+    rows = [dict(zip(names, record)) for record in records]
     if not rows or len({row['Sample'] for row in rows}) != len(rows) or any(not row['Sample'].strip() or not row['Group'].strip() for row in rows):
         raise ValueError('Each row needs a nonempty unique Sample and nonempty Group; technical repeats must not be counted as independent samples')
     try:
@@ -69,7 +69,7 @@ def external_metadata(path, experimental_unit, independence, *, value_unit=None)
     counts = {group: sum(row['Group'] == group for row in rows) for group in groups}
     if len(groups) != 2 or min(counts.values()) < 2:
         raise ValueError('External boxplot requires exactly two groups with at least two confirmed independent samples each')
-    return {'schema_version': 1, 'case_id': 'boxplot', 'synthetic': False, 'input_path': str(path), 'input_sha256': digest(path),
+    return {'schema_version': 1, 'case_id': 'boxplot', 'synthetic': False, 'input_path': str(path), 'input_sha256': source['sha256'],
             'experimental_unit': experimental_unit, 'independence': independence, 'groups': groups, 'sample_counts': counts,
             'comparison': f'{groups[1]} - {groups[0]}', 'comparison_order': groups,
             'reference_group': groups[0], 'comparison_group': groups[1],
@@ -96,6 +96,8 @@ def make_spec(case, metadata, analysis, receipt, audit, formats):
     doc = yaml.safe_load((ROOT / 'schemas/examples/marker-dotplot.yaml').read_text(encoding='utf-8'))
     style = yaml.safe_load((ROOT / 'examples/portable/metadata/project-style.yaml').read_text(encoding='utf-8'))
     style['project_id'] = f'biofigure-portable-{case}-standalone'
+    if case in ('heatmap', 'dense-heatmap'):
+        style['typography']['size_roles_pt']['axis_text'] = 6
     style['experiment_scope'] = 'Standalone example; cases are not one biological experiment.'
     if analysis.get('semantic_colors'):
         if not isinstance(analysis['semantic_colors'], dict):
@@ -171,7 +173,10 @@ def make_spec(case, metadata, analysis, receipt, audit, formats):
     x, y = mappings[case]
     doc['encoding'] = {'x': x, 'y': y, 'color': 'declared semantic dictionary'}
     doc['annotation'] = {'labels': 'Only analysis-derived scientific labels and ticks; no canvas footer.'}
-    doc['legend'] = {'place': 'outside_plot', 'shared': False}
+    legend_place = {'boxplot': 'none', 'synteny': 'direct', 'volcano': 'outside_top',
+                    'phylogeny': 'outside_top'}.get(case, 'outside_right')
+    doc['legend'] = {'place': legend_place, 'shared': False}
+    doc['layout_contract']['legend_bbox'] = legend_place
     doc['palette_semantics'] = {'categorical': 'exact group or chromosome mapping', 'continuous': 'declared centered or sequential scale'}
     doc['reference_analysis'] = {'figure_family': family, 'semantic_purpose': doc['scientific_message'],
         'panels': [{'id': 'main', 'role': 'primary data', 'position': 'single panel'}],

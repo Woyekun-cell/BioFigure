@@ -51,7 +51,7 @@ def finalize_receipt(result: dict) -> dict:
     result.pop('feedback_lessons', None)
     result.pop('personal_style', None)
     request = result.get('request') or {}
-    if (request and request.get('use_personal_style') is not False
+    if ('request' in result and request.get('use_personal_style') is not False
             and request.get('reference_mode') != 'reproduction'
             and result.get('route', {}).get('reference_resolution') != 'specified-source'):
         from feedback_learning import retrieve as retrieve_feedback
@@ -178,7 +178,7 @@ def prepare_original(request: dict, routed: dict, request_id: str, query: str, m
         'pre_code_gate': routed['pre_code_gate'],
         'required_next_steps': ['validate experimental units, input fields, scales and statistical intent',
             (REUSE_ACTION if discovery.get('gallery_reference_id') else
-             'inspect a matched case figure and its paired code; bind design_precedent before CP2, or justify each rejected public, archive and locked candidate before Pattern fallback'),
+             'inspect a matched case figure and its paired code; bind design_precedent before CP2, or explain each rejected public recipe and summarize why other candidates do not fit'),
             'record original panels, elements, spatial topology and all six design decisions',
             'validate the Design Spec with this receipt before formal rendering',
             'inspect actual final-size PNG/PDF with all scientific, typography, color, layout and design-quality gates'],
