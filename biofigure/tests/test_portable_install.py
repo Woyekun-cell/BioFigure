@@ -272,7 +272,7 @@ class PortableInstallTests(unittest.TestCase):
         chinese = generated['README.zh-CN.md'].split('## 分类图廊', 1)[1].split('\n## ', 1)[0]
         self.assertNotIn('<br>', chinese)
         self.assertEqual(generated['README.md'], generated['README.en.md'])
-        for name, heading in [('README.zh-CN.md', '## 安装本机图库'), ('README.en.md', '## Install the local gallery')]:
+        for name, heading in [('README.zh-CN.md', '## 在 Agent 里使用'), ('README.en.md', '## Use it with an agent')]:
             original = (path.parents[1] / name).read_text(encoding='utf-8')
             self.assertIn('\n' + heading + '\n', generated[name])
             install = original.split('\n' + heading + '\n', 1)[1].split('\n## ', 1)[0]

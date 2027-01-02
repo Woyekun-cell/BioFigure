@@ -26,8 +26,6 @@
 
 本机图库可以并排比较图、收藏、导入自己的图片，也可以用 Ask BioFigure 提问。
 
-[在 README 选择 macOS 或 Windows 安装](../README.zh-CN.md#安装本机图库)。
-
 <a id="updating-biofigure"></a>
 
 ### 已经安装？更新 BioFigure

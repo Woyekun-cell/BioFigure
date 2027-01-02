@@ -12,8 +12,6 @@
 
 [**BioFigure 官网 ↗**](https://woyekun-cell.github.io/BioFigure/?lang=zh) · [**看作品**](#作品示例) · [**让 Agent 安装**](#agent-install)
 
-[**macOS 安装**](#macos) · [**Windows 安装**](#windows)
-
 </div>
 
 ## 作品示例
@@ -66,51 +64,7 @@
 可以直接对 Agent 说：“用 BioFigure 看这张样本表达表。先核对分组和缺失值，再画相关性热图，给我 PDF、绘图矩阵和可复跑脚本。”
 
 <a id="快速开始"></a>
-
-## 安装本机图库
-
-先准备 Python 3.10+。点对应代码块右上角的复制图标，再粘贴运行。BioFigure 会下载到桌面并在浏览器打开。
-
-### macOS
-
-在「终端」运行，需要已有 Git。[查看安装脚本](tools/install-gallery.sh)
-
-```bash
-setup=$(mktemp -t biofigure-gallery) &&
-curl -fsSL https://raw.githubusercontent.com/Woyekun-cell/BioFigure/main/tools/install-gallery.sh \
-  -o "$setup" &&
-sh "$setup"
-```
-
-### Windows
-
-在 PowerShell 运行。已有 Git 直接复用，缺 Git 时由 WinGet 安装。[查看安装脚本](tools/install-gallery.ps1)
-
-```powershell
-& {
-  $url = 'https://raw.githubusercontent.com/Woyekun-cell/BioFigure/main/tools/install-gallery.ps1'
-  $setup = Join-Path $env:TEMP 'BioFigure-gallery.ps1'
-  Invoke-WebRequest -UseBasicParsing $url -OutFile $setup -ErrorAction Stop
-  powershell.exe -NoProfile -ExecutionPolicy Bypass -File $setup
-}
-```
-
-<a id="updating-biofigure"></a>
-
-**选择下载范围**
-
-新安装首次打开图库或检索图卡时会自动同步公开索引和界面文件。搜索在本机完成，只取候选图的预览。选定图卡后再按 ID 获取配套文件。桌面版与 Skill 共用当前档案的缓存。
-
-| 用途 | 命令 |
-|---|---|
-| 仅更新目录 | `biofigure gallery-sync --index-only` |
-| 下载所有官方图卡资源，留作离线使用 | `biofigure gallery-sync --download-all` |
-| 仅检索已缓存的内容 | `biofigure find --cards --offline --query "热图"` |
-
-全量下载需要约 1 GB 或更多空间，中断后可重复运行。外部论文、第三方下载链接和私人图片不在下载范围内。维护者已安装的完整发布版仍按原流程更新。
-
-**再次打开**　双击桌面 `BioFigure` 文件夹里的启动文件。Mac 用 `Open BioFigure.command`，Windows 用 `Open BioFigure.cmd`。[更新已有安装](docs/FIGURE-GUIDE.zh-CN.md#updating-biofigure)
-
+<a id="安装与使用"></a>
 <a id="agent-install"></a>
 
 ## 在 Agent 里使用
@@ -121,9 +75,11 @@ sh "$setup"
 请先读安装指南 https://github.com/Woyekun-cell/BioFigure/blob/main/docs/FIGURE-GUIDE.zh-CN.md#安装与使用 ，再从 Woyekun-cell/BioFigure 下载完整的 biofigure/ 文件夹，安装到当前宿主识别的 Skill 目录。核对 SKILL.md、脚本和配置都在，用已安装的 Python 执行 python3 <安装后的Skill目录>/bin/biofigure gallery-sync --index-only，并告诉我安装路径和索引是否就绪。离线时推迟到首次查询。
 ```
 
-将完整的 `biofigure/` 文件夹装到宿主识别的 Skill 目录，然后开一个新会话，说“用 BioFigure 画图”。也可以从本机图库使用 Ask BioFigure，按需要连接支持的本机 CLI 或模型 API。同一台机器上，指向同一档案的 Agent 可以共用图库和偏好。[接入与运行环境](docs/FIGURE-GUIDE.zh-CN.md#安装与使用) · [个人图库使用说明](biofigure/references/personal-gallery.md)
+将完整的 `biofigure/` 文件夹装到宿主识别的 Skill 目录，然后开一个新会话，说“用 BioFigure 画图”。Ask BioFigure 可以连接支持的本机 CLI 或模型 API。同一台机器上，指向同一档案的 Agent 可以共用图库和偏好。[接入与运行环境](docs/FIGURE-GUIDE.zh-CN.md#安装与使用) · [个人图库使用说明](biofigure/references/personal-gallery.md)
 
-<a id="安装与使用"></a>
+<a id="updating-biofigure"></a>
+
+搜索时先看候选图的预览，选定图卡后再按 ID 获取配套文件。离线时可用 `biofigure find --cards --offline --query "热图"` 检索已缓存的图卡。 [更新已有安装](docs/FIGURE-GUIDE.zh-CN.md#updating-biofigure)
 
 ## 手册与版本
 

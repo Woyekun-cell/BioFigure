@@ -12,8 +12,6 @@ Give BioFigure your data and research question. It helps your agent choose a plo
 
 [**BioFigure website ↗**](https://woyekun-cell.github.io/BioFigure/) · [**See examples**](#example-figures) · [**Install with an agent**](#agent-install)
 
-[**Install on macOS**](#macos) · [**Install on Windows**](#windows)
-
 </div>
 
 ## Example figures
@@ -66,52 +64,10 @@ Open any figure to inspect it at full size and find its available code, data, an
 Try asking your agent: “Use BioFigure to review the groups and missing values in this expression table, then make a sample correlation heatmap. Include the PDF, plotting matrix, and script.”
 
 <a id="quick-start"></a>
-
-## Install the local gallery
-
-Have Python 3.10+ ready. Click the copy icon at the top right of your system’s code block and paste the command. BioFigure downloads to your Desktop and opens in your browser.
-
-### macOS
-
-Run in Terminal with Git available. [View the installer](tools/install-gallery.sh)
-
-```bash
-setup=$(mktemp -t biofigure-gallery) &&
-curl -fsSL https://raw.githubusercontent.com/Woyekun-cell/BioFigure/main/tools/install-gallery.sh \
-  -o "$setup" &&
-sh "$setup"
-```
-
-### Windows
-
-Run in PowerShell. The installer reuses Git if available and installs it through WinGet if needed. [View the installer](tools/install-gallery.ps1)
-
-```powershell
-& {
-  $url = 'https://raw.githubusercontent.com/Woyekun-cell/BioFigure/main/tools/install-gallery.ps1'
-  $setup = Join-Path $env:TEMP 'BioFigure-gallery.ps1'
-  Invoke-WebRequest -UseBasicParsing $url -OutFile $setup -ErrorAction Stop
-  powershell.exe -NoProfile -ExecutionPolicy Bypass -File $setup
-}
-```
-
-<a id="updating-biofigure"></a>
-
-**Open it again** from the Desktop `BioFigure` folder. Double-click `Open BioFigure.command` on macOS or `Open BioFigure.cmd` on Windows. [Update an existing installation](docs/FIGURE-GUIDE.en.md#updating-biofigure)
-
+<a id="快速开始"></a>
+<a id="installation-and-use"></a>
+<a id="安装与使用"></a>
 <a id="agent-install"></a>
-
-### Choose what to cache
-
-A fresh installation retrieves the public index and interface files on first use. Searches rank cards locally and fetch up to three previews. Selecting a card retrieves its own plotting files. A local cache is shared by the desktop gallery and the Skill for that profile.
-
-| Goal | Command |
-|---|---|
-| Refresh the index only | `biofigure gallery-sync --index-only` |
-| Cache all official card assets for offline use | `biofigure gallery-sync --download-all` |
-| Search the cache without connecting | `biofigure find --cards --offline --query "heatmap"` |
-
-The full download is optional. It can take about 1 GB or more. Rerun the command to resume. External references and private imports stay separate. Verified publisher installations keep their existing local workflow.
 
 ## Use it with an agent
 
@@ -121,9 +77,11 @@ The full download is optional. It can take about 1 GB or more. Rerun the command
 Read the installation guide at https://github.com/Woyekun-cell/BioFigure/blob/main/docs/FIGURE-GUIDE.en.md#installation-and-use. Download the complete biofigure/ folder from Woyekun-cell/BioFigure, install it in this host’s Skill directory, check that SKILL.md, scripts, and configuration are present, run python3 <installed-skill>/bin/biofigure gallery-sync --index-only with the installed Python interpreter, and tell me the installation path and whether the index was initialized. If offline, defer initialization to the first gallery lookup.
 ```
 
-Install the complete `biofigure/` folder in your host’s Skill directory, start a new session, and ask it to use BioFigure. You can also open Ask BioFigure in the local gallery and connect a supported local CLI or model API. Agents on the same machine can share gallery records and preferences when they use the same profile. [Agent setup and dependencies](docs/FIGURE-GUIDE.en.md#installation-and-use) · [Personal gallery guide](biofigure/references/personal-gallery.md)
+Install the complete `biofigure/` folder in your host’s Skill directory, start a new session, and ask it to use BioFigure. Ask BioFigure can connect to a supported local CLI or model API. Agents on the same machine can share gallery records and preferences when they use the same profile. [Agent setup and dependencies](docs/FIGURE-GUIDE.en.md#installation-and-use) · [Personal gallery guide](biofigure/references/personal-gallery.md)
 
-<a id="installation-and-use"></a>
+<a id="updating-biofigure"></a>
+
+Searches show up to three previews. Choose a card to fetch its plotting files by ID. To search cached cards offline, run `biofigure find --cards --offline --query "heatmap"`. [Update an existing installation](docs/FIGURE-GUIDE.en.md#updating-biofigure)
 
 ## Handbook and releases
 

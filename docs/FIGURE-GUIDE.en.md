@@ -24,8 +24,6 @@ Search by plot type or plotting package and inspect figures at their original si
 
 The local gallery lets you compare figures, save favorites, import your own images, and use Ask BioFigure.
 
-[Choose macOS or Windows setup in the README](../README.md#install-the-local-gallery).
-
 <a id="updating-biofigure"></a>
 
 ### Already installed? Update BioFigure
