@@ -53,7 +53,7 @@
 
 - **按数据选图，也能按论文复现。** 用研究问题和表格字段筛选图库，查看图例、代码、数据和出处。指定原图时，先查原图实际用了哪些数据和统计，再决定哪些部分能复现。常见场景包括表达热图、单细胞降维与轨迹、基因组轨道、富集、分组比较和时序。
 - **绘图、改图与主图排版。** 从已有分析结果出发，用 R 或 Python 作图。可以把几张相关图排成一张主图，即使它们来自不同论文，也保留各自的数据、坐标和来源。组图时统一画布、字号和面板编号，只有语义一致的图层才共用图例或色标。
-- **建立可以反复用的个人图库。** 并排比图、导入自己的参考、点星收藏，也能选多张图一起给助手参考。你反复明确的排版或配色偏好可用于下次同类任务。成图默认留在项目目录，明确说收藏时才收入个人图库。
+- **从绘图反馈中学习。** 你可以并排比较多张参考图，指出喜欢或希望避免的配色和排版。下次画同类图时，BioFigure 会参考你反复确认的偏好。
 
 ## 一张图怎么做出来
 
@@ -75,7 +75,7 @@
 请先读安装指南 https://github.com/Woyekun-cell/BioFigure/blob/main/docs/FIGURE-GUIDE.zh-CN.md#安装与使用 ，再从 Woyekun-cell/BioFigure 下载完整的 biofigure/ 文件夹，安装到当前宿主识别的 Skill 目录。核对 SKILL.md、脚本和配置都在，用已安装的 Python 执行 python3 <安装后的Skill目录>/bin/biofigure gallery-sync --index-only，并告诉我安装路径和索引是否就绪。离线时推迟到首次查询。
 ```
 
-将完整的 `biofigure/` 文件夹装到宿主识别的 Skill 目录，然后开一个新会话，说“用 BioFigure 画图”。Ask BioFigure 可以连接支持的本机 CLI 或模型 API。同一台机器上，指向同一档案的 Agent 可以共用图库和偏好。[接入与运行环境](docs/FIGURE-GUIDE.zh-CN.md#安装与使用) · [个人图库使用说明](biofigure/references/personal-gallery.md)
+将完整的 `biofigure/` 文件夹装到宿主识别的 Skill 目录，然后开一个新会话，说“用 BioFigure 画图”。Ask BioFigure 可以连接支持的本机 CLI 或模型 API。同一台机器上，指向同一档案的 Agent 可以共用绘图偏好。[接入与运行环境](docs/FIGURE-GUIDE.zh-CN.md#安装与使用)
 
 <a id="updating-biofigure"></a>
 

@@ -53,7 +53,7 @@ Open any figure to inspect it at full size and find its available code, data, an
 
 - **Choose a plot or reproduce a published panel.** Search by research question and data fields, then inspect the available figures, code, data, and sources. For a specific published panel, check the original data and analysis before reproducing it. Common tasks include heatmaps, single-cell embeddings and trajectories, genome tracks, enrichment, and grouped or longitudinal comparisons.
 - **Draw, revise, and assemble manuscript figures.** Plot existing analysis results in R or Python. Combine related panels, including panels from different papers, while retaining their source, coordinates, and statistics. Align the page, type, and panel labels. Share a legend or scale only where it has the same meaning.
-- **Build a personal gallery.** Compare, import, and star figures. Use several references in one task and carry recurring layout or palette preferences into similar work. New figures stay with the project until you ask to save them in your gallery.
+- **Learn from feedback.** Compare references side by side and point out colors or layouts you like or want to avoid. BioFigure uses preferences you confirm repeatedly when drawing similar figures.
 
 ## From data to delivery
 
@@ -77,7 +77,7 @@ Try asking your agent: “Use BioFigure to review the groups and missing values 
 Read the installation guide at https://github.com/Woyekun-cell/BioFigure/blob/main/docs/FIGURE-GUIDE.en.md#installation-and-use. Download the complete biofigure/ folder from Woyekun-cell/BioFigure, install it in this host’s Skill directory, check that SKILL.md, scripts, and configuration are present, run python3 <installed-skill>/bin/biofigure gallery-sync --index-only with the installed Python interpreter, and tell me the installation path and whether the index was initialized. If offline, defer initialization to the first gallery lookup.
 ```
 
-Install the complete `biofigure/` folder in your host’s Skill directory, start a new session, and ask it to use BioFigure. Ask BioFigure can connect to a supported local CLI or model API. Agents on the same machine can share gallery records and preferences when they use the same profile. [Agent setup and dependencies](docs/FIGURE-GUIDE.en.md#installation-and-use) · [Personal gallery guide](biofigure/references/personal-gallery.md)
+Install the complete `biofigure/` folder in your host’s Skill directory, start a new session, and ask it to use BioFigure. Ask BioFigure can connect to a supported local CLI or model API. Agents on the same machine can share drawing preferences when they use the same profile. [Agent setup and dependencies](docs/FIGURE-GUIDE.en.md#installation-and-use)
 
 <a id="updating-biofigure"></a>
 
