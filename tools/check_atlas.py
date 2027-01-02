@@ -4,7 +4,8 @@ import json
 import re
 import subprocess
 import sys
-import tarfile
+import shutil
+import tempfile
 from pathlib import Path
 
 ROOT_FILES = set("""index.html gallery.json atlas-start.js atlas.css atlas.js gallery-pages.css
@@ -71,9 +72,15 @@ def check(site, expected, output=None):
         fail("Unlisted resource")
     print(f"Verified {len(rows)} cards, {len(required)} resources, {size} bytes")
     if output:
-        with tarfile.open(output, "x") as archive:
+        # Match the Pages action's system tar layout, including directory entries.
+        with tempfile.TemporaryDirectory() as folder:
             for name in sorted(paths):
-                archive.add(site / name, arcname="./" + name, recursive=False)
+                target = Path(folder) / name
+                target.parent.mkdir(exist_ok=True, parents=True)
+                shutil.copyfile(site / name, target)
+            with Path(output).open("xb") as archive:
+                subprocess.run(["tar", "--directory", folder, "-cf", "-", "."],
+                               stdout=archive, check=True)
 
 
 if __name__ == "__main__":
