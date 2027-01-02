@@ -1,0 +1,84 @@
+name: Publish gallery
+run-name: Gallery ${{ inputs.snapshot }} (${{ inputs.publish && 'deploy' || 'check' }})
+on:
+  workflow_dispatch:
+    inputs:
+      snapshot:
+        description: Reviewed site commit
+        type: string
+        required: true
+      publish:
+        description: Deploy after verification
+        type: boolean
+        default: false
+
+permissions: {}
+concurrency:
+  group: gallery-pages
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.repository == 'Woyekun-cell/BioFigure' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: tools
+          path: publisher
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: Woyekun-cell/BioFigure-Assets
+          ssh-key: ${{ secrets.ATLAS_BUILD_KEY }}
+          persist-credentials: false
+          ref: gh-pages
+          path: site
+      - name: Verify snapshot and file integrity
+        env:
+          EXPECTED: ${{ inputs.snapshot }}
+        run: python3 -I publisher/tools/check_atlas.py site "$EXPECTED" "$RUNNER_TEMP/artifact.tar"
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        id: upload
+        if: inputs.publish
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 1
+
+  deploy:
+    if: inputs.publish
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+
+  cleanup:
+    needs: [prepare, deploy]
+    if: always() && needs.prepare.outputs.artifact != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    steps:
+      - name: Remove intermediate build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT: ${{ needs.prepare.outputs.artifact }}
+        run: gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT"
+
