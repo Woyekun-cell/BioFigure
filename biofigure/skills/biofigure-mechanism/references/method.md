@@ -82,6 +82,20 @@
 - 时间序列保持取景、轴向与地标一致。可用细轮廓追踪来源，用填充色标记获得的身份。放大图要同时圈到相关两侧。若摘要只写“控制进入量”，在作用线标出这个动词和目标，不凭空安排某组必然升高或降低。
 - 三篇以上做稳定性检查时先把同版样例、逐图问题、审美标准一起锁定。每张独立回读后再揭图。把改动后的新题分开报告，避免把修改后结果混入原批次。看缩略图的主次、结构、配色、字线和阅读路径，分别报告单图问题。
 
+## 比较两态
+
+先选定可观察的差异，再排版。每行都是独立 claim 的可选字段，所列实例都须出现在该项 anchors。不同条件使用不同 ID，同种对象保持图形身份和放大倍数。这里的排列只编码相对差异，不自动添加时间、作用或结合关系。
+
+| 问题 | claim 字段示例 | 读回画面 |
+|---|---|---|
+| 哪里更密 | `"denser":["clustered","dispersed"]` | 前密后疏。对生成量的变化可以改变示意数量。只表达重新分布时把同类图标铺到更大范围，避免误读为降解。未知数量不要设生物学计数 |
+| 哪一态网络连通更多 | `"more_connected":["intact","disrupted"]` | 前者可沿网络追踪多个节点，后者应看出明显断开的组团。断开网络不意味着剪断单根 RNA |
+| 哪一对间隔更小 | `"closer":["kinA","subA","kinB","subB"]` | 先近的一对，后远的一对。每对内顺序可换，两对不可对调。均保留可见空隙，避免拼图状互补。已证实接触或结合的同一对实例使用 contact 或 bind |
+
+构建时检查实例数、同一特征的循环矛盾以及 closer 和接触、结合冲突。回读时按**看见的顺序**填同名字段，不从期望值反填。无法辨别时写 partial 和具体位置，不能用标题代答。若把顺序相反或对象不完整的记录填成 clear，review 标为 unchecked。工具对照填写记录，不能判断像素中的分子身份。
+
+**把局部功能留在图上。** 先写一句可独立成立的短标签，使读者知道哪个部位做了什么。若写某因素增强某过程，把作用词写入该边的 label 并登记在 labels。activate、inhibit、support 允许带词，required_for、regulate、fate 必须带词。其他限定语贴着它修饰的实体。仅在 cue 里要求线旁文字会使核对时缺少绑定。对支路逐一验明物种、干预、对象和结局。多方不可替代不代表直接结合、固定组装比例或各自充分。若终点只有增强因素的入线，检查是否遗漏有摘要证据的主输入。不能为了连通补出未知中间步骤。
+
 ## 时间、条件与接触
 
 **第一遍只读文字。** 用动词划出先后，圈出条件词和共同主语。检索记录里的上标要辨认来源。引文编号可能紧贴基因名，离子价态和科学计数也可能使用上标。对照原摘要字段和文中同名实体，不要一律保留或一律删除。
@@ -193,6 +207,20 @@
 
 ## 二维示意与层次
 
+常规新画先安排主形、作用位置、必要的内部结构和安静的背景。近似 BioRender 的风格下，按需把下列 `surface` 写在**实体**里，用 `what` 和 `where` 指出实际对象。字段只调整画法，不能替代身份、因果或定位证据。未指定的实体采用全图画风，其他自定义画风不套用这些局部设定。
+
+| surface | 画法与误读检查 | 画法参照 |
+|---|---|---|
+| membrane | 膜截面两侧清楚，载体处中断。只给已有的凹面较暗一阶，检查暗面是否吃掉穿膜箭头。未说明孔道时不要补孔 | [膜运输](https://www.biorender.com/template/different-types-of-membrane-transport) |
+| cell | 用薄膜带、浅底色、相邻结构的遮挡和褶面色差表现体积。保留细胞器的特征线，去掉重复白亮弧。核周片层、囊堆和线粒体各留可辨的边界 | [动物细胞结构](https://www.biorender.com/template/structural-overview-of-an-animal-cell)、[钙稳态](https://www.biorender.com/template/calcium-homeostasis-in-a-mammalian-cell) |
+| condensate | 分子局部富集，不用囊泡式双圈、空腔或水珠高光。无膜边缘适度减淡，缩小后仍要分清聚集与分散 | [染色质与微管，图 4c](https://www.nature.com/articles/s41586-022-05027-y/figures/4) 展示疏密和可达性的画法，不外推具体机制 |
+| filament | 孤立链条用连续走势，交叉处后层短暂被遮，保持前层方向。区分视觉交叉与生化连接。对比阶段靠相同地标定位 | [细胞骨架](https://www.biorender.com/template/cytoskeleton-components)、[转录阶段](https://www.biorender.com/template/eukaryotic-transcription) |
+| protein | 正面保留平整色块，真实凹面可少量加深。两分子相邻时检查边界。作用引线落到界面，避免悬空圆点伪装成配体 | [溶酶体调控](https://www.biorender.com/template/regulation-of-lysosome-functions-by-pip-enzymes) |
+
+以[胞质分裂图 4g](https://www.nature.com/articles/s41586-025-09915-x/figures/4)为例，固定视角、改变凹陷轮廓和收缩带长度就能说明动态过程。前后遮挡和时间循环各有独立含义。不要同时用同一种虚线表示背面、模型推测和时间。
+
+实看原图和最终尺寸，必要时再看约 480 像素宽的小样。新任务有 `surfaces` 时，每个实例都要写如 `{"ok":true,"seen":"跨膜载体两侧脂质线中断，内侧暗面未遮住入胞线。"}`。记录以实见为准。漏填、额外实例、空观察或失败均使画面待修。若双圈把凝聚体画成有膜结构，科学项也要另记。不要把局部色差当作美观阈值或按色差自动验收。
+
 默认参考 BioRender 的二维科学插图，用 ImageGen 画原创示意。对照官方[极性上皮细胞图](https://www.biorender.com/template/organization-of-the-cytoskeleton-in-polarized-epithelial-cells)、[小鼠嗅上皮图](https://www.biorender.com/template/mouse-olfactory-epithelium)和[通路绘图指南](https://www.biorender.com/learn/drawing-biological-pathways)。只借鉴线条、配色和视觉层级。跨物种重新核对解剖，不能把小鼠的结构套在鱼身上。未使用其素材或软件时不署为 BioRender 制作。
 
 | 对象 | 画法 | 回看时检查 |
@@ -235,6 +263,8 @@
 
 ## 回查各版
 
+从位图或生成结果转 SVG、PPTX 时走[图片转可编辑](editable.md)。`conversion` 单列原图绑定与识别状态。原图转格式不继承生图美化建议。
+
 用 `biofigure mechanism status 任务目录 --check-objects` 对同一任务的直接子目录逐版核验。标准文件名为 scene.json、figure.png、observations.json、figure.svg 与 figure.pptx，按模式选用。status 表示图像回读或文件状态，editable 单列可编辑稿是否就位，object_audit 只查当前 SVG 与可选 PPTX 首张的组、部件和必需独立标签。缺源文件不能声称已重建。多页文件用 check-objects 另查对应页。复核时确认文字实际归属、重复次数、颜色、每条边的线型及起点终点，结构通过不能代替试移。
 
 ## 两遍看图
@@ -243,13 +273,41 @@
 2. 并排看基准和本轮，按缩略图、原尺寸分别检查。readback.appearance.seen 写明先看到哪个对象、轮廓是否一致、层次能否读清、是否有光影抢过结构。相应 ok 按真实判断填布尔值。要求平面时按其目标看清晰度和形状层次。两项各自有记录且通过，其他校验也相符才保留为候选。空白、形式性勾选或用合成图自评代替偏好均不可取。旧记录没有这项检查，不能补算通过。
 3. 原有质感好，先用 ImageGen 改局部，保留其余内容。画面过于单薄时，先补主要解剖地标、区室边缘和层级，避免一律增加光影。反复错位则换视角、放大目标或展开剖面。只用 ImageGen 时不能用手画稿替换。任何返修都重查未要求改的部分。
 
+## 返修时保留原图优点
+
+1. 先确定比较的两幅图。用户偏好前稿时以该稿为起点。已有局部修正值得保留时核对它有无造成其他退步。保持 task 和图族，逐版存图。同一任务明确要求保留质感时可用 `biofigure agent feedback --family schematic-mechanism --task 同一ID --task-only --set mechanism_finish=preserve_detail`，撤回用 `mechanism_finish=reset`。再运行同任务的 `agent plan` 核对。仅记局部建议，不能跨任务自动套用或把相对偏好当作验收。指定参考、另选风格、盲画、禁用偏好时不应用旧建议。
+2. 把原图的长处写成可辨的特征。对同一细胞的两种体积状态，以核为定位点，保持细胞器的种类、朝向与相对位置，允许间距随体积改变。有证据表明发生转位、分裂或形态变化时，以证据为准。已画线粒体时保留内膜嵴，粗面内质网可用带核糖体的片层贴近细胞核，旁边的高尔基体用错开的扁囊堆表示。先用轮廓区分，再按需给折面加一阶近色。没有相关结构时不为美化硬加。胞器示意的数量、距离和大小不当作测量值。
+3. 将要保留、要改进的可见结果分别写进 scene，两个字典都需有内容，键全局唯一。例子适用于本来就有这些结构的成对细胞。
+
+```json
+{
+  "revision": {
+    "preserve": {
+      "geometry": "Keep the membrane arc, its transporter and the arrow endpoints.",
+      "detail": "Retain mitochondrial cristae and ribosome dots on the rough ER in both cells."
+    },
+    "improve": {
+      "pair": "Align corresponding organelles around the nucleus. Widen the gaps in the recovered cell.",
+      "depth": "Replace white glints with narrow same-hue planes at folds. Keep the broad faces matte."
+    }
+  }
+}
+```
+
+4. 仅用于 `imagegen` 或 `both` 的返修。执行 `biofigure mechanism build scene.json --output v02 --baseline v01/figure.png`。清单只绑定基准文件的 SHA-256，宿主还要实际打开并将同一文件作为 ImageGen 的编辑输入。提示词只放可交给生图工具的描述。首稿盲画禁止输入基准。揭图后返修另计。
+5. 对照基准与新图的同尺寸缩图，先看主形、疏密和阅读路径。原尺寸再看核周细节、膜和线端。运行 inspect 后在 comparison 中按键分别写 ok、seen。写清哪里保留、哪里改变、是否退步。漏项、失配、照搬同一文件或某项未通过时，review 要求返修。核对依赖看图人的观察，清单本身无法判断图像质量。画面和科学回读分别通过后，才可推荐新图。
+
 ## 试画校准
+
+对比同一任务的多版图时，保留较好版本的构图和细胞器细节，减少明显光效，复核无膜边界、配对的细胞器以及膜内外和分子间的间隙。返修结果与摘要首稿分别评价。
+
+摘要盲画时先按当前文字建场景，禁止调用下列测试原图作为输入。第七轮先做一次同场景双提示对照，再做跨论文盲画。对照中保留的做法是局部减光、表现无膜富集，同时保留细胞内从密到疏的变化。独立试画还发现，功能词缺失、两态间隙相似、增强作用被画成唯一输入都可能在缩图中改变结论。样本不用于估算一次成图概率。
 
 - 合成上皮定位图。早期平涂稿简化掉刷状缘，后来的强光影稿出现珠光和过多反射。当前[示例](example.json)保留微绒毛、囊泡膜和高尔基体轮廓，用青色强调两个位置的同一 T。K 到 T 用虚线，腔内 X 与 T 间不画联系。
 - 虚构鱼类信号图。把整条小鱼改成头部近景，画出眼和吻端之间的鼻部叶片，再由此放大组织。鱼头用少量蓝灰色阶，浅粉支持细胞衬托两个青、橙感觉神经元。例题把 C 画成独立示意节点，没有给它指定解剖位置。
 - 换题测试采用[拟南芥原始研究图 4 和相应结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC3091063/)的 gl1 弱光和强光条件。原图从近轴面观察，练习改用理想化横切面。将平周壁和垂周壁译成相同光轴下的上下壁与两侧壁。两图各画六枚是控制视觉比较的约定，不代表实测数量或全部叶绿体的位置。检验光线方向、液泡外定位、相对分布和等量示意，不推及其他品系。
 
-这两次风格试画在完整项目的 `work/2026-12-28-mechanism/biorender-study/`，对应 cell 和 fish。原始输出、实际提示词和观察记录按图保留。早期样本和叶绿体在相邻的 `imagegen-study/`。独立安装可能不含这些文件。宿主读图只反映本次核验，不代表用户验收或其他题材的效果。
+保留每一稿的实际提示词和观察记录。一次读图的结论只适用于当前样本，用户验收和跨题材评估另行记录。
 
 ## 复训范围
 

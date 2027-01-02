@@ -1,19 +1,23 @@
 ---
 name: biofigure-mechanism
-description: BioFigure 子流程。按研究证据从文字、图注或参考图画科研机制图、图形摘要与生物示意图。调用宿主 ImageGen 试画，或联用 Scientific Illustrator 与 cell_su7 重建可编辑源文件。Use for evidence-bounded mechanism illustrations, not quantitative plots or atomically accurate structures.
+description: BioFigure 子流程。按证据用 ImageGen 画机制图和图形摘要。图片转可编辑 SVG、PPTX 或画后转矢量统一走内置转换分支，整合 Scientific Illustrator 和 cell_su7。Evidence-bounded mechanism diagrams, image-to-editable conversion and review.
 ---
 
 # BioFigure 机制图
 
 用户只需描述科学问题和希望交付的版本。由宿主读材料、填场景、调用工具、实看、改错、交付。下列命令均由你执行。只咨询、审阅或要提示词时停在相应步骤，不自动生图。当前明确要求优先于模型与默认项。
 
-**新画默认用 ImageGen 生成接近 BioRender 的二维科研插图。** 先设计一个有辨识度的视觉中心，让主图、辅助图和文字有疏密与大小变化。用有机轮廓、结构遮挡、精细的内部线条和柔和局部明暗建立层次。浅色组织、白底、同色细轮廓，重点信号用少数强调色。避免珠光、强反射、光晕、立体投影和机械地均分画布。成对比较保持同尺度。用户指定其他风格时照办。单纯局部编辑沿用原图画风。只要求生图时全程使用 ImageGen，可编辑稿按需另做。
+**新画默认用 ImageGen 生成接近 BioRender 的二维科研插图。** 先安排主次与疏密。用特征轮廓、内部细线和遮挡体现体积，褶面只加一阶同色深浅。大面保持干净，去掉显眼光源、白亮斑、发光边和投影。减光时保留精细结构。同一细胞跨状态保持视角与观察尺度，先对齐细胞核，再逐一核对细胞器的形态、朝向和相对位置。只改变有证据支持的部分。用户指定其他风格时照办。局部改图沿用原图画风。要求矢量画风时可直接用 ImageGen，要求 SVG 或矢量文件时须交付真实矢量对象。
 
 ## 分流与读图
+
+**已有图转可编辑优先进入[图片转可编辑分支](references/editable.md)。** 用 `biofigure mechanism convert`。本分支已整合 Scientific Illustrator 的盘点、分组、审图、纠错规则和 cell_su7 的路径识别、原位合字、PPT 原生导出。只进入一次，无需分别调用两套 Skill。跳过下方新图设计、选色和美化。先画再转时，先按下文生成，审过实际图片后将那一张交给同一分支。只要 ImageGen 或要求等确认时不提前转换。
 
 **从论文新画机制图时，优先用文字摘要。** 没有现成图，用户给了摘要或要求摘要生图时，运行 `biofigure agent plan --request "仅根据文字摘要，用 ImageGen 画机制图" --no-search --no-preferences`。确认 abstract_only、blind 为 true，images、references、studies 为空。跳过下文的看图、查库和参考建议。只从摘要提炼机制与视觉对象，分句编号，scene 设 abstract_sentences 和带句子编号的 claims，按[摘要输入](references/method.md#摘要输入)执行。用户另给正文、结果或指定参考时按授权范围处理。普通画图无需查看作者原图。
 
 **盲画对照**按[盲画顺序](references/method.md#盲画顺序)隔离材料。明确只看正文则用过滤后的正文，要求只读摘要时不读正文。保存首稿和逐项回读后才打开指定作者模型，首稿不修饰、不调换。已读过原图或正文的论文不用于新的摘要盲测。普通复现仍按指定参考处理。
+
+已有分区有向路径与干预表、人体部位计数与锚点、植物声学处理和汇总值时，按[数据绘图流程](../../references/figure-execution-gates.md)核对方向、量纲和证据范围。论文只给上下调时不要估读效应量。位置锚点只表意。缺少中间环节时注明省略。纯文字任务仍走本子流程。
 
 - 运行 `biofigure agent plan --request "原话"`。可带 `--family schematic-mechanism`、`--case-id GA-…` 或逐张 `--reference-image 文件`。来源明确时直接打开指定图，按要求只借构图、配色或修改指定区，不重新选图。仅要相似画法时不得带入案例结论。指定可编辑图卡先取匹配的源文件。
 - 传入的原图、SVG 或 PPTX 与库中记录逐字节相符时，`exact_id` 给出编号。重导出位图的 `tentative_match` 只供找回源稿。再按该 ID 查卡，实看双方地标、文字和连线。保留用户改动，禁止自动替换。明确不查库用 `--no-search`，也跳过下条荐图。
@@ -22,6 +26,12 @@ description: BioFigure 子流程。按研究证据从文字、图注或参考图
 - 先用宿主视觉打开原图，读全图和关键局部。记录主体朝向、相对地标、区室边界、遮挡、标签逐字稿、每个线头与末端。检查箭头穿膜与局部放大是否指回正确位置。像素统计仅提示内容分布。无原图时以正文、图注和实验条件为准。难以确定的关键方向不猜，保留未决或只问真正改变结论的缺项。
 
 ## 从证据到场景
+
+**摘要的结论要能从图上读回来。** 逐句分出背景、发现、解释与具体表型。主张某个部位赋予活性时，把功能短语贴到该部位，仅标名称只能说明位置。把物种、条件和结果放在同一处。为节省版面删去的关键发现记入本机证据说明。倒着从结局找主作用与增强因素，避免辅助输入成了唯一可见来源。激活、抑制或维持线上需要写词时，把短语登记到该边的 `label` 及全图 `labels`，按原词回读。
+
+**遮住标签，先看发生了什么变化。** 对疏密、连通和空间邻近，在 claim 里分别用 `denser`、`more_connected`、`closer` 指明两组实例。只写有证据的差异。缩图看不出分散、解聚或失去邻近性时，即使标签全对也记录 partial。参照[比较两态](references/method.md#比较两态)。
+
+**明暗只服务于形态。** 在关键实体上按需设 `surface`，可选 membrane、cell、condensate、filament、protein。只给真正需要的局部加一阶同色暗面。膜和无膜区域不能共用圈线，分子靠近时留出间隙，交叉纤维只遮后层。按[二维示意与层次](references/method.md#二维示意与层次)实看原尺寸与缩图。inspect 如有 `surfaces`，按实例写 `ok` 与 `seen`。局部画法失败会影响画面回读。若改变科学含义，同时修正关联的 claim。
 
 论文中的“起源于”“其中一部分转变为”“随后促进进展”要分开核。先标出研究对象从哪里来，再说明哪些细胞改变身份、谁接收信号。单写群体缩写不能替代起源关系。首次出现的关键缩写在空间允许时就地展开，否则配简短图注。希望独立读图时，把必要限定直接放入画面。
 
@@ -51,6 +61,6 @@ description: BioFigure 子流程。按研究证据从文字、图注或参考图
 
 - **ImageGen**　用宿主的 `image_gen`（Codex 工具 `image_gen__imagegen`）把核过的 prompt.txt 作为 prompt 真正生成。新图不附参考参数。仅编辑明确指定或许可的图，先看本地原图，再用 `referenced_image_paths` 和“只改哪些，保留哪些”的局部指令。透明背景按要求。若宿主没有该工具，保留交接包并明确尚未生图。禁止自行换付费 API。保留原始导出，将本轮候选保存为 RUN/figure.png。
 - **审图**　运行 `biofigure mechanism inspect RUN`，绑定实际图和清单哈希，登记未评价的本机配色候选。按[两遍看图](references/method.md#两遍看图)回读到 RUN/observations.json。在 readback.meaning 和 readback.appearance 中分别写亲眼看到的 seen 和判断 ok。labels 填实际出现的不同字符串，locations 按实例填位置及身份是否正确，connectors 按[端点表](references/method.md#回读表)转录所有可见关系。checks 逐项按实填布尔值，issues 写问题列表，确无问题才填空列表。执行 `biofigure mechanism review RUN`。通过只说明与回读相符，不能代替看图和专业判断。
-- **返修**　图好看但有局部错误时以原始生成图为输入，用 ImageGen 限定修改部位，写明保留的结构、轮廓、颜色和标签。换画风时先清掉旧稿在画布、构图、实体和光照中的冲突描述，保留科学约束。位置反复失准时改变取景或显露关键地标。修后重查整张图。优先交付图意和画面两项均通过的版本。仍有问题时说明缺口，不把不合格的候选当成定稿。
-- **可编辑**　直接可编辑时用 Scientific Illustrator 的 design-scientific-figure。有原图或 both 以核过的图和证据表调用 recreate-scientific-figure。按[可编辑对象重建](../../references/schematic-mechanism.md#可编辑对象重建)在绘制前明确完整拖动单位和部件。文字、箭头和边界独立，SVG/PPTX 用相同 ID。运行 `biofigure check-objects --objects RUN/objects.json --svg RUN/figure.svg --pptx RUN/figure.pptx --slide 1`，仅 SVG 时省略 PPT 参数。用本机 cell_su7 校验器，不自动调用远程识别。draw.io 保留原生源并查对象和连接。用 audit-scientific-figure 与 correct-scientific-figure 复核修正，另记目标软件试移、改色、保存重开。未经许可不抢前台。
+- **返修**　同任务沿用原 task，用用户选定的较好版本作底稿。在 scene 的 `revision` 中分列保留项和改进项，build 加 `--baseline 基准图.png`。用 ImageGen 编辑这张图，逐项填写 [comparison](references/method.md#返修时保留原图优点)。只看摘要的首稿禁用此步骤。换画风时清除冲突的旧描述，保留科学约束。若新图丢失细节、构图或可读性，回到较好的基准继续修。科学项增加不能抵消画面退步。默认只交付两项都通过的候选，用户要求对比时再并排展示。仍有缺口须说明。
+- **可编辑**　无参考、直接设计原生稿时使用设计流程。已有图或 `both` 的后半段只走[图片转可编辑](references/editable.md)。原图锁定后不得另写图元、套模板重画、自动添色或补结构。没有真实路径或识别回执时保留当前状态。核对[对象分组](../../references/schematic-mechanism.md#可编辑对象重建)、实际渲染和目标编辑器试移。结构检查不证明还原度。
 - **管理与交付**　用 `biofigure mechanism status work/机制图/任务名 --check-objects` 回查各版、源文件、必需标签与对象。按[父 Skill](../../SKILL.md)逐关核验正式稿，未完成仅作候选。图注说明生成区域、线型、假说和证据来源。按投稿目标查当时期刊政策。认可、收藏、发布分别处理。

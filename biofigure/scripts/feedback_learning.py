@@ -2,13 +2,15 @@
 """Local feedback queue and advisory lessons; never render or alter CP gates."""
 from __future__ import annotations
 import argparse
-from contextlib import contextmanager
+from collections import Counter
+from contextlib import closing, contextmanager
 from datetime import datetime, timezone
 import hashlib
 import json
 import os
 from pathlib import Path
 import re
+import sqlite3
 import tempfile
 import uuid
 
@@ -394,10 +396,27 @@ def consume_gallery(profile_db, store=None):
                     cursor=page['next'], more=page['more'], packets=packets)
 
 
+def audit(store=None):
+    """Summarize feedback without exposing user quotes, data labels or paths."""
+    import personal_style as taste
+    rows = list_records(store)
+    report = dict(packets=len(rows), status=dict(Counter(r['status'] for r in rows)),
+                  acceptance_records=sum(r['accepted'] for r in rows))
+    if store is not None:
+        return report
+    report.update(style_events={}, request_threshold=taste.REQUESTS, window=taste.WINDOW)
+    path = taste.default_path()
+    if path.is_file():
+        with closing(sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True)) as db:
+            if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='taste_events'").fetchone():
+                report['style_events'] = dict(db.execute('SELECT source,count(*) FROM taste_events GROUP BY source'))
+    return report
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('enqueue', 'accept', 'publish', 'retrieve', 'retire', 'list', 'consume-gallery'):
+    for name in ('enqueue', 'accept', 'publish', 'retrieve', 'retire', 'list', 'audit', 'consume-gallery'):
         item = sub.add_parser(name)
         item.add_argument('--store', type=Path,
                           help='Feedback directory (default: <personal database>.feedback). '
@@ -435,6 +454,8 @@ def main():
             result = retire(args.id, args.reason, args.store)
         elif args.command == 'list':
             result = list_records(args.store)
+        elif args.command == 'audit':
+            result = audit(args.store)
         elif args.command == 'consume-gallery':
             from personal_style import default_path
             result = consume_gallery(args.gallery or default_path(), args.store)
@@ -442,7 +463,7 @@ def main():
             result = retrieve(dict(task_id=args.task_id, case_id=args.case_id, project=args.project,
                                    gallery_reference_id=args.gallery_reference_id,
                                    figure_family=args.family), args.store)
-    except (OSError, ValueError, KeyError, TypeError) as exc:
+    except (OSError, ValueError, KeyError, TypeError, sqlite3.Error) as exc:
         parser.exit(1, str(exc) + '\n')
     print(json.dumps(result, ensure_ascii=False, indent=2))
 

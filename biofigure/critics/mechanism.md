@@ -6,4 +6,4 @@ ImageGen 候选在当前原图上[逐边回读](../skills/biofigure-mechanism/re
 
 硬失败：虚构实验结果、数值或已证实关系；预测/假说未与直接证据区分。主问题：箭头方向不明、跨越过多、同一实体编码不一致、装饰压过证据链。逐边核查来源与证据等级，并确认 Illustrator 微调未改变科学含义。
 
-可编辑插图按[可编辑对象重建](../references/schematic-mechanism.md#可编辑对象重建)复核 Scientific Illustrator 对象清单与 cell_su7 校验。每个实例能整件移动，零件可单改。只检查分组数量不够。若抓住翅膀会带动整排或只拉走翅膀，判返修。检查 SVG、单页和合并 PPT 的实际层级与试移记录。
+已有图转可编辑时按[转换分支](../skills/biofigure-mechanism/references/editable.md)核原图、识别回执、实际渲染与[独立分组](../references/schematic-mechanism.md#可编辑对象重建)。禁用上面的生图美化规则。增删部件、自行调色、模板重画、只用结构校验代替识别都要退回。原图选错时重新绑定。修复后复核每个实例、字标与端点，再在目标软件试移、修改、撤销和重开。

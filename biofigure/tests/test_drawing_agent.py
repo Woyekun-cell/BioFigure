@@ -77,6 +77,46 @@ class DrawingAgentTests(unittest.TestCase):
     def feedback(self, task, text):
         return self.cli("agent", "feedback", "--family", "time-series", "--task", task, "--request", text)
 
+    def test_mechanism_finish_only_follows_the_named_revision(self):
+        family = ("--family","schematic-mechanism")
+        plan = (*family,"--no-search","--task","cell-A")
+        setting = "mechanism_finish=preserve_detail"
+        save = ("agent","feedback",*family,"--task-only","--set")
+        for task in ("cell-A","cell-A","cell-B","cell-C"):
+            row = self.cli(*save,setting,"--task",task)
+            self.assertEqual(row["task_only"],["mechanism_finish"])
+            self.assertFalse(row["defaults"])
+            self.assertFalse(row["accepted_artifact"])
+        self.assertEqual(self.cli("feedback","audit")["style_events"],{"task":3})
+        before = self.db.read_bytes()
+        same = self.plan("继续修改机制图",*plan)
+        self.assertEqual(same["task_id"],"cell-A")
+        self.assertEqual(same["style"]["task"],{"mechanism_finish":"preserve_detail"})
+        self.assertIn("质感", " ".join(same["needs_review"]))
+        other = self.plan("继续修改机制图",*family,"--no-search","--task","other")
+        self.assertFalse(other["style"]["task"])
+        self.assertFalse(other["style"]["learned"])
+        for q,flags in [("继续修改机制图",("--no-preferences",)),
+                        ("只根据摘要盲画机制图",()),("改成纯线稿机制图",())]:
+            row = self.plan(q,*plan,*flags)
+            self.assertNotIn("preserve_detail",json.dumps(row))
+            if "线稿" in q:
+                self.assertIn("线稿",row["art_direction"])
+        ref=self.work/"new.png"
+        Image.new("RGB",(128,128),"white").save(ref)
+        pinned=self.plan("按这张图改机制图",*plan,"--reference-image",ref)
+        self.assertTrue(pinned["pinned"])
+        self.assertNotIn("preserve_detail",json.dumps(pinned))
+        self.assertEqual(self.db.read_bytes(),before)
+        self.cli(*save,"mechanism_finish=reset","--task","cell-A")
+        self.assertFalse(self.plan("继续修改机制图",*plan)["style"]["task"])
+        self.assertEqual(self.cli("feedback","audit")["style_events"],{"task":2})
+
+    def test_mechanism_finish_rejects_unscoped_and_cross_family_votes(self):
+        for args in [("--family","matrix","--task-only"),("--family","schematic-mechanism")]:
+            self.cli("agent","feedback",*args,"--task","a","--set","mechanism_finish=preserve_detail",error=True)
+        self.assertFalse(self.db.exists())
+
     def test_unique_requests_revision_scope_and_read_only_fourth_plan(self):
         request = "低饱和，图例放右边。P < 0.05"
         first = self.feedback("one", request)

@@ -18,7 +18,7 @@ metadata:
 |---|---|
 | 蛋白设计、结构比较、密度、多视角、复合体组装 | 进入[蛋白设计专家](agents/protein-design.md)，用 `biofigure protein --request "绘图目的"` 匹配结构证据、相机、配色和组图方法。 |
 | 蛋白结构、对接图、互作放大 | [biofigure structure](references/protein-structure.md) 默认 Baker，锁视角。 |
-| 机制图、图形摘要、科研插图 | [机制图子 Skill](skills/biofigure-mechanism/SKILL.md) 按证据用 ImageGen 生成并逐边审图。复刻或转可编辑联用 **Scientific Illustrator** 与 **cell_su7**，[对象编组](references/schematic-mechanism.md#可编辑对象重建)后用 `biofigure check-objects` 并试移。 |
+| 机制图、图形摘要、插图 | [ImageGen](skills/biofigure-mechanism/SKILL.md) 生图。[图片转 SVG/PPTX](skills/biofigure-mechanism/references/editable.md) 已整合 Scientific Illustrator 和 cell_su7。按[编组](references/schematic-mechanism.md#可编辑对象重建)做 `biofigure check-objects` 和试移。 |
 | 咨询或指定图型 | 读[数据语义](references/semantic-context.md)后预览。只问建议则止于选图。 |
 | 已选图卡或同款换数据 | 按 ID 走第 2 步。 |
 | 首次复现指定原图或论文面板 | 用目标图、作者代码和输入[锁定范围](references/reference-modes.md)。 |

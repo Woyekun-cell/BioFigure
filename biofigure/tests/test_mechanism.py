@@ -73,6 +73,7 @@ class MechanismTests(unittest.TestCase):
                 self.assertTrue(p['blind'] and p['abstract_only'])
                 self.assertEqual(p['images']+p['studies']+p['references'],[])
                 self.assertIn('abstract only',p['steps'][0])
+                self.assertNotIn('按正文确定',' '.join(p['needs_review']))
         for q in ('根据论文全文生成机制图','参考作者的图形摘要生成机制图','不要只读摘要，参考全文画机制图','Use a graphical abstract as reference'):
             self.assertFalse(m.plan(q)['abstract_only'])
         p=self.cli('agent','plan','--request','只看论文摘要画机制图，不看原图')
@@ -247,6 +248,152 @@ class MechanismTests(unittest.TestCase):
         custom=m.prompt(dict(default,style='Watercolor study.',lighting='Explicit light.'))
         self.assertNotIn('BioRender',custom)
         self.assertIn('Explicit light.',custom)
+
+    def test_surface_direction_respects_local_changes(self):
+        for request in ('刚才那张机制图只改箭头','这张图去掉高光，其余保留','上一张 BioRender 机制图，只改箭头'):
+            direction=m.plan(request,no_search=True)['art_direction']
+            self.assertIn('保留其余',direction)
+            self.assertNotIn('保留体积和高光',direction)
+        self.assertIn('线稿',m.plan('BioRender 机制图，纯线稿')['art_direction'])
+        self.assertIn('水彩',m.plan('这张图改成水彩，不要高光')['art_direction'])
+        self.assertNotIn('高光层次',m.plan('画机制图，去掉高光')['art_direction'])
+        self.assertIn('BioRender',m.plan('不查库，画机制图')['art_direction'])
+
+    def test_surface_cues_only_style_named_instances(self):
+        a,b=list(self.scene['entities'])[:2]
+        baseline=m.prompt(self.scene)
+        self.assertIn('occlusion',baseline)
+        for surface,cue in [('membrane','pore'),('cell','pale wash'),('condensate','density'),
+                            ('filament','underpass'),('protein','recess')]:
+            self.scene['entities'][a]['surface']=surface
+            self.scene['entities'][b]['surface']=surface
+            m.validate(self.scene)
+            self.assertEqual(m.prompt(self.scene).count(cue),2)
+            custom=m.prompt(dict(self.scene,style='Line art only.'))
+            self.assertNotIn(cue,custom)
+            self.assertNotIn('strong color',custom)
+            self.assertNotIn('and colors',custom)
+        for invalid in ('',[],None,'shiny'):
+            self.scene['entities'][a]['surface']=invalid
+            with self.assertRaisesRegex(ValueError,'surface'):
+                m.validate(self.scene)
+
+    def test_surface_readback_checks_each_instance_independently(self):
+        for key in ('ts','xs'):
+            self.scene['entities'][key]['surface']='protein'
+        for version in ('old','custom','current','claims'):
+            run=self.work/version
+            s=dict(self.scene,mode='imagegen')
+            if version=='custom':
+                s['style']='Ink lines'
+            if version=='claims':
+                s['claims']={'where':dict(claim='Compare locations',source='S1',anchors=['ts','xs'])}
+            manifest=m.build(s,run)
+            if version=='old':
+                manifest.pop('check_surfaces',None)
+                (run/'manifest.json').write_text(m.pretty(manifest))
+            f=run/'figure.png'
+            Image.new('RGB',(96,128),'teal').save(f)
+            form=m.inspection(run,f)
+            form.update(labels=s['labels'],issues=[],checks=dict.fromkeys(m.CHECKS,True),
+                        locations=dict.fromkeys(s['entities'],True),
+                        connectors=[dict(start='k-protein',end='ts',tip='arrow',stroke='dashed')],
+                        readback={k:dict(ok=True,seen='Manually inspected.') for k in ('meaning','appearance')})
+            if version in ('old','custom'):
+                self.assertNotIn('surfaces',form)
+                self.assertEqual(m.compare(run,f,form)['status'],'matches_recorded_observations')
+                continue
+            if version=='claims':
+                form['claims']['where'].update(verdict='clear',seen='Distinct labels')
+            self.assertEqual(set(form['surfaces']),{'ts','xs'})
+            self.assertEqual(form['surfaces']['ts'],dict(ok=None,seen=''))
+            good={k:dict(ok=True,seen='Visible lobe on '+k) for k in ('ts','xs')}
+            for bad in (None,{},[1],dict(good,extra={}),dict(good,xs={}),dict(good,xs=dict(ok=1,seen='yes')),
+                        dict(good,ts=dict(ok=True,seen='  ')),dict(good,xs=dict(ok=False,seen='shine'))):
+                review=m.compare(run,f,dict(form,surfaces=bad))
+                self.assertEqual(review['readback'],dict(appearance=False,meaning=True))
+                self.assertEqual(review['status'],'revise')
+                if version=='claims':
+                    self.assertEqual(review['claim_counts'],{'clear':1})
+            self.assertEqual(m.compare(run,f,dict(form,surfaces=good))['status'],'matches_recorded_observations')
+
+    def test_detailed_mechanisms_keep_local_modelling(self):
+        s=dict(self.scene,mode='imagegen')
+        s['entities']['control']['surface']='cell'
+        s['entities']['tc']['surface']='membrane'
+        p=m.prompt(s)
+        for phrase in ('adjacent tones','internal landmarks','lipid heads','foreground','occlusion','vector'):
+            self.assertIn(phrase,p)
+        self.assertNotIn('broad soft highlights',p)
+        self.assertNotIn('Leave open faces even',p)
+        self.assertNotIn('Shrink side details first',p)
+        self.assertNotIn('adjacent tones',m.prompt(dict(s,style='Flat line art')))
+        plan=m.plan('上一张 WNK1 机制图质感不如第一张，保留结构，BioRender 风格重画',no_search=True)
+        self.assertIn('层次',plan['art_direction'])
+        self.assertIn('基准',' '.join(plan['needs_review']))
+        self.assertNotIn('高光层次',m.plan('BioRender 机制图，纯线稿')['art_direction'])
+
+    def test_vector_appearance_is_separate_from_file_format(self):
+        for phrase in ('矢量图的形式','矢量插图风格','矢量感','vector-style'):
+            q='用 ImageGen 画细胞机制图，'+phrase+'，稍微加一点立体感，不要明显光效'
+            a=m.plan(q,no_search=True)
+            self.assertEqual(a['mode'],'imagegen')
+            self.assertIn('相邻色阶',a['art_direction'])
+            self.assertNotIn('保留体积和高光',a['art_direction'])
+        self.assertEqual(m.mode_for('用 ImageGen 画机制图，同时交付矢量图格式'),'both')
+        self.assertEqual(m.mode_for('矢量图风格，输出可编辑 SVG 机制图'),'editable')
+        self.assertEqual(m.mode_for('转可编辑矢量图'),'editable')
+        self.assertNotIn('高光层次',m.art_direction('一点点立体感，去掉明显光效',False))
+        s=dict(self.scene)
+        s['entities']['control']['surface']='cell'
+        s['entities']['stimulus']['surface']='cell'
+        self.assertIn('same organelle landmarks',m.prompt(s))
+        self.assertNotIn('same organelle landmarks',m.prompt(dict(s,style='Line art only')))
+
+    def test_revision_checks_the_chosen_image_and_visual_losses(self):
+        src=self.work/'private-A.png'
+        Image.new('RGB',(130,98),'mintcream').save(src)
+        spec=dict(preserve={'landmarks':'Preserve local folds.'},improve={'flow':'Separate the arrow tips.'})
+        s=dict(self.scene,mode='imagegen',revision=spec)
+        for invalid in (None,{},dict(spec,preserve={}),dict(spec,improve=[]),dict(spec,improve={'flow':''}),
+                        dict(spec,improve={'landmarks':'Retain folds.'})):
+            with self.assertRaises(ValueError):
+                m.validate(dict(s,revision=invalid))
+        with self.assertRaises(ValueError):
+            m.build(s,self.run_dir)
+        with self.assertRaises(ValueError):
+            m.build(self.scene,self.run_dir,baseline=src)
+        input_file=self.work/'revision.json'
+        input_file.write_text(m.pretty(s))
+        manifest=self.cli('mechanism','build',input_file,'--output',self.run_dir,'--baseline',src)
+        self.assertEqual(manifest['baseline_sha256'],m.digest(src))
+        prompt=(self.run_dir/'prompt.txt').read_text()
+        self.assertIn('Preserve local folds.',prompt)
+        self.assertIn('Separate the arrow tips.',prompt)
+        self.assertNotIn('private-A',prompt)
+        self.assertNotIn(m.digest(src),prompt)
+        f=self.run_dir/'figure.png'
+        Image.new('RGB',(130,98),'azure').save(f)
+        form=m.inspection(self.run_dir,f)
+        self.assertEqual(form['baseline_sha256'],m.digest(src))
+        self.assertEqual(form['comparison']['landmarks'],dict(ok=None,seen=''))
+        form.update(labels=s['labels'],issues=[],locations=dict.fromkeys(s['entities'],True),
+                    checks=dict.fromkeys(m.CHECKS,True),
+                    readback={k:dict(ok=True,seen='checked') for k in form['readback']},
+                    connectors=[dict(start='k-protein',end='ts',tip='arrow',stroke='dashed')])
+        notes={'landmarks':dict(ok=True,seen='Same folds in A and the revision.'),
+               'flow':dict(ok=True,seen='Now two distinct tips.')}
+        form['comparison']=notes
+        self.assertEqual(m.compare(self.run_dir,f,form)['status'],'matches_recorded_observations')
+        for change in (dict(comparison={}),dict(comparison=dict(notes,extra={})),
+                       dict(comparison=dict(notes,landmarks=dict(ok=True,seen=' '))),
+                       dict(comparison=dict(notes,flow=dict(ok=False,seen='tips overlap'))),
+                       dict(baseline_sha256='0'*64),dict(comparison=None)):
+            result=m.compare(self.run_dir,f,{**form,**change})
+            self.assertEqual(result['status'],'revise')
+            self.assertEqual(result['readback'],dict(meaning=True,appearance=False))
+        form['image']=m.inspection(self.run_dir,src)['image']
+        self.assertEqual(m.compare(self.run_dir,src,form)['status'],'revise')
 
     def test_reexport_is_only_a_hint_and_respects_search_optout(self):
         f=self.work/'ref.png'
@@ -588,6 +735,79 @@ class MechanismTests(unittest.TestCase):
         q='只看摘要，画机制图，对比低占位和饱和时的运动'
         self.assertEqual(m.plan(q)['layout'],'paired')
         self.assertEqual(m.plan(q,layout='focus')['layout'],'focus')
+
+    def test_signed_edge_words_belong_to_one_connector(self):
+        scene=dict(self.scene,mode='imagegen',labels=self.scene['labels']+['enhances','dampens'])
+        promote=dict(start='k-protein',end='ts',kind='activate',label='enhances',source='S1',evidence='direct')
+        reduce=dict(start='xs',end='ts',kind='inhibit',label='dampens',source='S2',evidence='inferred')
+        scene.update(relations=[promote,reduce],claims={'diet':dict(claim='Specific enhancer',source='S1',
+                     anchors=['k-protein','ts'],links=[['k-protein','activate','ts']])})
+        m.build(scene,self.run_dir)
+        self.assertIn('Put "enhances" on this connector',m.prompt(scene))
+        self.assertIn('Put "dampens" on this connector',m.prompt(scene))
+        self.assertIn('activate (enhances)',m.caption(scene))
+        self.assertNotIn('label',m.mark({k:v for k,v in promote.items() if k!='label'}))
+        with self.assertRaises(ValueError):
+            m.validate(dict(scene,labels=self.scene['labels']))
+        f=self.run_dir/'figure.png'
+        Image.new('RGB',(96,128),'teal').save(f)
+        form=m.inspection(self.run_dir,f)
+        form.update(labels=scene['labels'],issues=[],locations=dict.fromkeys(scene['entities'],True),
+                    checks=dict.fromkeys(m.CHECKS,True),
+                    readback={k:dict(ok=True,seen='test') for k in form['readback']},
+                    connectors=[dict(start='k-protein',end='ts',tip='arrow',stroke='solid',label='enhances'),
+                                dict(start='xs',end='ts',tip='bar',stroke='dashed',label='dampens')])
+        form['claims']['diet'].update(verdict='clear',seen='on arrow')
+        self.assertEqual(m.compare(self.run_dir,f,form)['status'],'matches_recorded_observations')
+        form['connectors'][0]['label']='dampens'
+        self.assertEqual(m.compare(self.run_dir,f,form)['claim_counts'],{'unchecked':1})
+        del form['connectors'][0]['label']
+        self.assertEqual(m.compare(self.run_dir,f,form)['claim_counts'],{'unchecked':1})
+
+    def test_visual_contrasts_need_ordered_states_and_unordered_partners(self):
+        checks=' '.join(m.plan('只看摘要，画凝聚体解聚和两种分子邻近的机制图')['needs_review'])
+        for term in ('closer','denser','more_connected','surface'):
+            self.assertIn(term,checks)
+        views={'denser':['control','stimulus'],'more_connected':['tc','ts'],
+               'closer':['tc','control','ts','stimulus']}
+        claims={k:dict(claim='Private fact',source='S1',anchors=v,**{k:v}) for k,v in views.items()}
+        scene=dict(self.scene,mode='imagegen',relations=[],claims=claims)
+        m.build(scene,self.run_dir)
+        p=m.prompt(scene)
+        for term in ('Local density','Network continuity','small visible gap','No connectors'):
+            self.assertIn(term,p)
+        self.assertNotIn('Private fact',p)
+        self.assertNotIn('k-protein',p)
+        f=self.run_dir/'figure.png'
+        Image.new('RGB',(96,128),'teal').save(f)
+        form=m.inspection(self.run_dir,f)
+        form.update(labels=scene['labels'],issues=[],locations=dict.fromkeys(scene['entities'],True),
+                    checks=dict.fromkeys(m.CHECKS,True),
+                    readback={k:dict(ok=True,seen='test') for k in form['readback']})
+        for k,ids in views.items():
+            self.assertIsNone(form['claims'][k][k])
+            form['claims'][k].update(verdict='clear',seen='checked',**{k:ids})
+        form['claims']['closer']['closer']=['control','tc','stimulus','ts']
+        self.assertEqual(m.compare(self.run_dir,f,form)['status'],'matches_recorded_observations')
+        for k,ids in views.items():
+            for invalid in (None,list(reversed(ids)),ids[:-1],ids+['ts'],[{}]*len(ids)):
+                rows=dict(form['claims'])
+                rows[k]=dict(rows[k],**{k:invalid})
+                result=m.compare(self.run_dir,f,dict(form,claims=rows))
+                self.assertEqual(result['claim_counts'],{'clear':2,'unchecked':1})
+            for bad in (ids[:-1],ids+[ids[0]],['control','tc','stimulus']):
+                with self.assertRaises(ValueError):
+                    m.validate(dict(scene,claims={k:dict(claims[k],anchors=list(scene['entities']),**{k:bad})}))
+            with self.assertRaises(ValueError):
+                m.validate(dict(scene,claims={**claims,'reverse':dict(claims[k],**{k:ids[::-1]})}))
+        for kind in ('contact','bind'):
+            bad=dict(scene,claims=claims.copy())
+            if kind=='contact':
+                bad['claims']['touch']=dict(claim='touch',source='S2',anchors=['tc','control'],contact=['control','tc'])
+            else:
+                bad['relations']=[dict(start='stimulus',end='ts',kind='bind',source='S2',evidence='direct')]
+            with self.assertRaises(ValueError):
+                m.validate(bad)
 
     def test_stage_constraints_do_not_invent_edges(self):
         s=self.staged_case()

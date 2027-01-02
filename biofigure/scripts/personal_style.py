@@ -21,6 +21,7 @@ FEATURES = {
     "hue_range": ("multi", "cool", "warm"),
     "stack_outline": ("none", "outer"),
     "legend_position": ("top", "right", "bottom", "left"),
+    "mechanism_finish": ("preserve_detail", "reset"),
 }
 
 
@@ -61,7 +62,9 @@ def connect(path):
     return db
 
 
-def validate(feature, value):
+def validate(feature, value, *, family=None, source=None):
+    if feature == "mechanism_finish" and (family != "schematic-mechanism" or source != "task"):
+        raise ValueError("mechanism_finish 仅适用于 --family schematic-mechanism --task-only")
     if feature in ("categorical_palette", "sequential_palette", "diverging_palette") and isinstance(value,str):
         from palette_select import LIB, _library
         key = value.removeprefix("avoid/")
@@ -78,19 +81,26 @@ def observe(db, family, task, feature, value, source):
 
 def observe_many(db, family, task, settings, source="request"):
     """One revision per task and setting. Never learn a previously applied default."""
-    if not family.strip() or not task.strip() or not settings or source not in ("request", "output"):
-        raise ValueError("Need a figure family, stable task ID, visual setting and request/output origin")
+    family, task = family.strip(), task.strip()
+    if not family or not task or not settings or source not in ("request", "output", "task"):
+        raise ValueError("Need a figure family, stable task ID, visual setting and request/output/task origin")
     for feature, value in settings.items():
-        validate(feature, value)
+        validate(feature, value, family=family, source=source)
     evidence = {}
     with db:
         for feature, value in settings.items():
+            if feature == "mechanism_finish" and value == "reset":
+                db.execute("DELETE FROM taste_events WHERE family=? AND feature=? AND task=? AND source='task'",
+                           (family, feature, task))
+                evidence[feature] = {}
+                continue
             db.execute("""INSERT INTO taste_events(family,feature,task,value,source) VALUES(?,?,?,?,?)
                 ON CONFLICT(family,feature,task) DO UPDATE SET value=excluded.value,source=excluded.source
-                WHERE excluded.source='request' OR taste_events.source!='request'""",
+                WHERE excluded.source!='output' OR taste_events.source='output'""",
                        (family, feature, task, value, source))
             rows = db.execute("""SELECT value,source FROM taste_events WHERE family=? AND feature=?
-                                 ORDER BY seq DESC LIMIT ?""", (family,feature,WINDOW)).fetchall()
+                                 AND source IN ('request','output') ORDER BY seq DESC LIMIT ?""",
+                              (family,feature,WINDOW)).fetchall()
             # Recompute even after a correction that withdraws a former majority.
             db.execute("DELETE FROM taste_defaults WHERE family=? AND feature=?", (family,feature))
             counts = {}
@@ -117,7 +127,7 @@ def favorites(db, family):
     return [dict(id=r["id"],title=r["title"],image=r["image"],tags=json.loads(r["tags"] or "[]")) for r in rows]
 
 
-def snapshot(family, path=None):
+def snapshot(family, path=None, *, task=None):
     path = path or default_path()
     if not family or not path.is_file():
         return {"defaults": {}, "starred": []}
@@ -126,8 +136,14 @@ def snapshot(family, path=None):
     db.row_factory = sqlite3.Row
     try:
         tables = {row[0] for row in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
-        return {"defaults": preferences(db,family) if "taste_defaults" in tables else {},
-                "starred": favorites(db,family) if {"figures","reference_notes"} <= tables else []}
+        result = {"defaults": preferences(db,family) if "taste_defaults" in tables else {},
+                  "starred": favorites(db,family) if {"figures","reference_notes"} <= tables else []}
+        if task and "taste_events" in tables:
+            settings = dict(db.execute("""SELECT feature,value FROM taste_events
+                WHERE family=? AND task=? AND source='task'""",(family,task.strip())))
+            if settings:
+                result["task_settings"] = settings
+        return result
     finally:
         db.close()
 

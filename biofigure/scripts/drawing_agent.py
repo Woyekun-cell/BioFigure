@@ -23,19 +23,25 @@ def family_name(value):
 
 
 def learn(args):
+    family = family_name(args.family)
+    task = args.task.strip()
+    if not family or not task:
+        raise ValueError('返修需要图族和稳定的 --task ID')
+    origin = 'task' if args.task_only else 'request'
     settings = palette.visual_feedback(args.request)
     for pair in args.set:
         k,v = pair.split('=',1)
-        taste.validate(k,v)
+        taste.validate(k,v,family=family,source=origin)
         settings[k] = v
     if not settings:
         raise ValueError('没有识别到明确的视觉偏好。用 --set 键=值 指定，不从数据、统计或自动建议学习')
-    family = family_name(args.family)
     with closing(taste.connect(taste.default_path())) as db:
         before = taste.preferences(db,family)
-        evidence = taste.observe_many(db,family,args.task.strip(),settings)
+        evidence = taste.observe_many(db,family,task,settings,origin)
         after = taste.preferences(db,family)
-    return dict(agent='BioFigure',family=family,recorded=settings,task=args.task,
+        local = [r[0] for r in db.execute("SELECT feature FROM taste_events WHERE family=? AND task=? AND source='task'",
+                                         (family,task)) if r[0] in settings]
+    return dict(agent='BioFigure',family=family,recorded=settings,task=task,task_only=local,
                 votes=evidence,before=before,defaults=after,window=taste.WINDOW,
                 request_threshold=taste.REQUESTS,accepted_artifact=False)
 
@@ -47,11 +53,22 @@ def plan(args):
     note = {'agent':'BioFigure','advisory_only':True,'render_authorized':False}
     needs = []
     family = family_name(args.family)
-    from mechanism import plan as mechanism_plan, route as mechanism_request, FAMILY as mechanism_family
-    if family==mechanism_family or (family is None and mechanism_request(text,args.case_id)):
+    from mechanism import plan as mechanism_plan, route as mechanism_request, FAMILY as mechanism_family, art_direction, IMAGE_EXTENSIONS
+    image_input=bool(args.reference_image or (args.input and args.input.suffix.lower() in IMAGE_EXTENSIONS))
+    if family==mechanism_family or (family is None and mechanism_request(text,args.case_id,has_image=image_input)):
         result=mechanism_plan(text,args.case_id,args.reference_image,args.no_search,source=args.input)
+        task=(args.task or '').strip()
+        if task:
+            result['task_id']=task
+            result['style']=dict(explicit={},learned={},task={})
         if not args.no_preferences and not result['blind']:
             result['color_candidates']=color_history.entries(mechanism_family,limit=3)
+            # A correction applies to the same task, never a different reference or a requested restyle.
+            if task and not result['pinned'] and result['art_direction']==art_direction('',False):
+                local=taste.snapshot(mechanism_family,task=task).get('task_settings',{})
+                if local.get('mechanism_finish')=='preserve_detail':
+                    result['style']['task']['mechanism_finish']='preserve_detail'
+                    result['needs_review'].append('同一任务返修时，建议保留用户指定参考的结构层次和质感，按当前要求继续打磨。')
         return result
     from protein_design import route as protein_request, plan as protein_plan
     if family in (None,'multipanel') and protein_request(text,args.input,args.case_id):
@@ -391,6 +408,7 @@ def main():
     p.add_argument('--no-preferences',action='store_true')
     palette.add_arguments(p)
     f=cmds.add_parser('feedback',help='Record only explicit visual preferences')
+    f.add_argument('--task-only',action='store_true',help='Keep this revision out of cross-task defaults')
     f.add_argument('--task',required=True)
     f.add_argument('--family',required=True)
     f.add_argument('--request',default='')

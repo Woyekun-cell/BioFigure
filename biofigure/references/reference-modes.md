@@ -8,7 +8,7 @@
 
 `primary_source`、`learned_method_id`、`reusable_case_id`与`original`冲突；来源/复现沿用其绑定及资格边界。
 
-可编辑机制图、科研插图及图形摘要的一比一复现或返修，按[可编辑对象重建](schematic-mechanism.md#可编辑对象重建)联用 Scientific Illustrator 与 cell_su7。混合图中的数据面板仍逐项核实来源和数值。
+可编辑机制图、科研插图及图形摘要的一比一复现或返修，按[图片转可编辑](../skills/biofigure-mechanism/references/editable.md)统一执行，并核对[对象清单](schematic-mechanism.md#可编辑对象重建)。混合图中的数据面板仍逐项核实来源和数值。
 
 ## 写代码前的发现与审阅
 

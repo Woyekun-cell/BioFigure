@@ -14,9 +14,9 @@
 
 ## 可编辑对象重建
 
-一比一复现、复刻、转可编辑 SVG / PPTX、重编组和复核科研插图时，联用 Scientific Illustrator 和 `cell_su7`。指定原图直接对照。数据图仍按[复现证据](reference-modes.md)核代码和输入。
+一比一复现、复刻、转可编辑 SVG / PPTX、重编组和复核科研插图统一走[机制图的图片转可编辑分支](../skills/biofigure-mechanism/references/editable.md)。Scientific Illustrator 的方法与 cell_su7 的程序由同一分支管理。数据图仍按[复现证据](reference-modes.md)核代码和输入。
 
-1. **CP2 先定拖动单位。** 用 Scientific Illustrator 的 `recreate-scientific-figure` 盘点对象、部件、遮挡、连接和文字。先列 `objects.json`，键为每个独立物体的唯一 ID，值为需要核对的直属部件 ID 列表，如 `{"fly-1":["wings-1","body-1"],"fly-2":["wings-2","body-2"],"gut-1":["foregut","hindgut"]}`。按实例逐一列，禁止从成品倒推预期。
+1. **CP2 先定拖动单位。** 按原图逐区盘点对象、部件、遮挡、连接和文字。先列 `objects.json`，键为每个独立物体的唯一 ID，值为需要核对的直属部件 ID 列表，如 `{"fly-1":["wings-1","body-1"],"fly-2":["wings-2","body-2"],"gut-1":["foregut","hindgut"]}`。按实例逐一列，禁止从成品倒推预期。
 2. **默认点到部件，拖走整体。** 每只果蝇、每只鼠、每个独立展示的肠道各占一个 SVG 根级 `<g>` 和 PPT 幻灯片顶层原生 `p:grpSp`，两端同名。翅、腿、体内肠道等留作组内可编辑子对象。外部箭头、分隔线、图注和相邻实体独立。整排默认多选移动。仅在目标编辑器实测能依次选中整排、完整物体、部件时才保留外层大组，不能跳过物体直接选中零件。禁止用透明遮罩截获点击。
-3. **CP3 复现与结构检查。** 优先原始矢量和文字，位图参考按物体重建轮廓、贝塞尔曲线和可编辑文字。连续明暗用单个形状的纯色或渐变，保留复合路径、孔洞和科学色界，禁逐色描摹。以 `cell_su7` 本地矢量工具检查 SVG，导出后运行 `biofigure check-objects --objects objects.json --svg figure.svg --pptx figure.pptx --slide 1`。只有 SVG 时省略 PPT 参数。命令调用已核验的 `validate_vector_svg.py --strict-ids` 并核对两端的顶层组和部件。另装版本用 `--cell-su7` 指定可信脚本。工具不可用时说明缺项，不以其他检查冒充联用，不自动上传。
-4. **CP4 试移。** 按 Scientific Illustrator 的 `audit-scientific-figure` 和 `correct-scientific-figure` 复核。对最终文件副本，从未选中状态分别抓翅、腹和腿，确认整只移动，邻物、标签和箭头不动。再进入组内改一处填色、节点，撤销并重开复核。每种主物体至少试一个，重复实例逐一核组。与原图和改前渲染对照。整排被带动、只拖出零件或主体改色要逐块点选，均返修重验。结构、渲染和目标软件点按分开记录，文件检查不能代替界面实测。
+3. **CP3 原图转换与结构检查。** 已有原生矢量优先。位图从真实识别结果恢复，禁止自行另描。`biofigure mechanism convert` 负责锁定输入，接收、还原文字并按需导出 PPTX。运行 `biofigure check-objects --objects objects.json --svg figure.svg --pptx figure.pptx --slide 1`。只有 SVG 时省略 PPT 参数。该命令调用 `validate_vector_svg.py --strict-ids` 并核对两端的顶层组和部件，不能代替路径识别和原图对照。
+4. **CP4 试移。** 同尺寸逐区比对原稿和实渲图，发现任何结构增删或改色时定位到对应步骤修复并复核全图。对最终文件副本，从未选中状态分别抓翅、腹和腿，确认整只移动，邻物、标签和箭头不动。再进入组内改一处填色、节点，撤销并重开复核。每种主物体至少试一个，重复实例逐一核组。与原图和改前渲染对照。整排被带动、只拖出零件或主体改色要逐块点选，均返修重验。结构、渲染和目标软件点按分开记录，文件检查不能代替界面实测。

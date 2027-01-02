@@ -15,28 +15,57 @@ SKILL = 'skills/biofigure-mechanism/SKILL.md'
 MODES = ('imagegen','editable','both','prompt')
 DIAGRAM_STYLE = re.compile(r'bio[ -]?render',re.I)
 DIAGRAM_BRIEF = (
-    'An original BioRender-style 2D scientific illustration on white. Set a clear visual hierarchy: '
-    'give the key biological difference the strongest silhouette, color contrast and local detail. '
-    'Use quieter supporting views and intentional open space. Keep matched comparisons at the same scale. '
-    'Draw graceful, anatomically specific contours, fine interior linework and overlapping layers. '
-    'Use matte fills, subtle tonal transitions within forms and a few selective accents. '
-    'Keep peripheral labels and focal anatomy clear of the page edge. Use regular-weight charcoal Arial. '
-    'Place state words immediately beside the subject they qualify. Leave space for the longest label. '
-    'Text leaders end in small dots, never arrowheads. Reserve arrows for the specified relations. '
-    'No oversized headings, decorative panels, glossy highlights, glow, cast shadows or 3D rendering.')
+    'Polished original BioRender-style 2D vector illustration on white. Let the curved anatomy guide the eye. '
+    'Preserve internal landmarks even in small supporting views. Use fine, color-matched outlines on matte fills. '
+    'For subtle volume draw two or three adjacent tones of one hue, with a narrow inset color plane at folds. '
+    'Keep open faces clean and evenly colored. Use selective occlusion '
+    'and line weight: crisp foreground, subtler middle layer, delicate low-contrast background. '
+    'Concentrate detail at the action and open breathing room along the reading path. '
+    'Use compact regular charcoal Arial, directly beside each subject. Fine text leaders touch their targets, '
+    'never arrowheads or floating dots. Keep all lettering inside white margins. '
+    'No giant headings, decorative frames, light source, specular glints, glow, cast shadows or 3D rendering.')
+SURFACES = {
+    'membrane':'Keep both faces legible. At bilayer scale align lipid heads and delicate tails to the '
+               'membrane curvature. Nest any specified carrier between flanking lipids. Differentiate its '
+               'lobes by hue and a fine inner seam. Never invent a pore or hide a transport path.',
+    'cell':'Use a pale wash inside a finely layered contour. Retain the specified organelles and interior '
+           'texture at both scales. Keep background structures quiet but identifiable.',
+    'condensate':'Show a local increase in density. Leave small interstices between individually readable '
+                 'molecules within a pale shared tint. No enclosing line, solid clumps, lumen or liquid shine.',
+    'filament':'Keep the strand continuous and the rhythm fine. At a crossing use one clean underpass, '
+               'no dark junction dot or implicit binding.',
+    'protein':'Keep a distinctive lobed silhouette with a midtone face and a small deeper tone at a recess. '
+              'Preserve identifiable features and avoid puzzle-piece joints or implied atomic detail.',
+}
+
+
+def surface_keys(scene):
+    if DIAGRAM_STYLE.fullmatch(scene.get('style','BioRender')):
+        return [k for k,n in scene['entities'].items() if 'surface' in n]
+    return []
+
+
 REQUEST = re.compile(r'机制(?:示意|模式|假说)?图|机理图|图形摘要|图文摘要|科研插图|信号通路图|工作模型图|'
                      r'graphical abstract|mechanis(?:m|tic) (?:diagram|figure|illustration|model|schematic)|pathway diagram|'
                      r'(?:生物|信号|调控|通路|运输|跨膜转运|细胞通讯|受体|反馈)示意图|'
                      r'(?:image\s*gen|生图).{0,18}(?:机制|通路|细胞|生物插图)',re.I)
 CASE = re.compile(r'(?<![a-z0-9])GA-\d{3}(?!\d)',re.I)
-ABSTRACT_ONLY = re.compile(r'(?:读|看|用|给|基于|根据|通过|依靠|依据|从)(?:这(?:段|篇)|这份)?(?:论文|文章|文献)?的?(?:文字|中文|英文)?摘要|'
+ABSTRACT_ONLY = re.compile(r'(?:读|看|用|给|基于|根据|通过|依靠|依据|从|按)(?:这(?:段|篇)|这份)?(?:论文|文章|文献)?的?(?:文字|中文|英文)?摘要|'
                            r'(?:论文|文章|文字)的?摘要.{0,10}(?:生成|画|绘制)|(?<!图形)(?<!图文)摘要(?:生图|盲画|绘图)|'
                            r'(?<!graphical )\babstract[- ]only\b|(?:from|using) (?:just |only )?(?:the |this |an )?abstract\b',re.I)
 
 
 BLIND = re.compile(r'盲画|盲绘|盲测.{0,12}(?:机制图|图形摘要)|(?:先)?(?:不要|不|别)(?:提前|先)?看.{0,12}(?:原图|机制图|作者的图)|'
                    r'只(?:看|读|根据|依据)(?:论文的?)?(?:正文|文字)|blind (?:drawing|illustration)|without (?:seeing|viewing) the (?:original|figure)',re.I)
-EDITABLE = re.compile(r'可编辑|矢量|对象分组|重编组|原生对象|editable|draw\.?io|pptx?|svg|cell[_ -]?su7|scientific illustrator',re.I)
+CELL = re.compile(r'(?:cell|sell)[ _-]*(?:su|苏)\s*(?:7|七)',re.I)
+EDITABLE = re.compile(r'可编辑|矢量|对象分组|重编组|原生对象|editable|draw\.?io|pptx?|powerpoint|svg|scientific illustrator|'+CELL.pattern,re.I)
+IMAGE_FILE = re.compile(r'图片|位图|原图|上一次|上次|上一[张幅]|刚才|这张|这幅|现成|已[有经]|生成的图|画好的图|'
+                        r'png|jpe?g|webp|raster|image\b|(?:this|existing) (?:svg|diagram|illustration|figure)',re.I)
+CONVERT = re.compile(r'转(?:为|成|换)?|复刻|重建|重编组|复现|做成|convert|\bto\b',re.I)
+AFTER_DRAWING = re.compile(r'(?:画完|画好|生成完|生图后|出图后|先.{0,12}(?:生成|生图|画)(?!\s*(?:可编辑|矢量|svg|ppt))).{0,18}?(?:再|转|后|然后)|'
+                           r'(?:画|绘制|生成)(?:一张)?(?:科研)?(?:机制图|图形摘要).{0,8}(?:再|然后|并).{0,5}转',re.I)
+IMAGE_EXTENSIONS = ('.png','.jpg','.jpeg','.webp','.tiff','.tif','.svg','.pptx','.drawio','.pdf')
+VECTOR_LOOK = re.compile(r'矢量(?:插图|图)?(?:的)?(?:形式|风格|质感|画法|效果|感)|vector[ -]style',re.I)
 RASTER = re.compile(r'image\s*gen|生成底图|先.{0,5}生图|先出图|位图|栅格|raster|'
                     r'先(?:帮我|给我)?(?:生成|画|绘制)(?:(?!矢量|可编辑|svg|pptx).){0,26}(?:再|然后|之后|接着|后转)|'
                     r'(?:generate|draw|render) (?:an? |the )?(?:image|diagram|illustration|figure|mechanism diagram).{0,10}then',re.I)
@@ -54,7 +83,8 @@ LEVELS = {'direct':ACTION_KINDS|{'required_for'}, 'inferred':ACTION_KINDS, 'hypo
           'unresolved':{'unknown','coobserve'}}
 CHECKS = ['compartments_and_orientation','evidence_and_no_extra_claims','scale_and_condition',
           'type_and_clearance','colors_and_identity','no_invented_data']
-VIEW_FIELDS = ('sequence','together','contact')
+CONTRASTS = ('denser','more_connected','closer')
+VIEW_FIELDS = ('sequence','together','contact',*CONTRASTS)
 LENGTH = re.compile(r'(?<![\w.,<>≤≥~±])([1-9]\d*)(?:\s*[-–−]\s*([1-9]\d*))?\s*(nt|bp)\b')
 BASE_UNITS = {'nt':{'nt','nucleotide','nucleotides','碱基','核苷酸'},'bp':{'bp','base pair','base pairs','碱基对'}}
 STAGES = re.compile(r'先后募集|依次募集|有序阶段|时间序列|随时间|先.{1,12}(?:随后|再).{1,8}(?:释放|募集|解离|结合)|time course|stepwise recruitment',re.I)
@@ -76,7 +106,7 @@ def positives(text):
                   r'(?:(?!只要|只做|只画|而是|改用|直接|只给)[^，,。；;。\n]){0,30}',' ',text,flags=re.I)
 
 
-def route(text,case=None):
+def route(text,case=None,has_image=False):
     if case:
         return bool(CASE.fullmatch(case))
     active=positives(text)
@@ -84,9 +114,9 @@ def route(text,case=None):
         return True
     if BLIND.search(text) and REQUEST.search(text) and re.search(r'盲画|盲绘|image\s*gen|画一张|绘制',active,re.I):
         return True
-    previous=re.search(r'上一张|刚才那张|这张(?:插)?图|图形摘要|科研插图|这幅图',active)
+    previous=has_image or IMAGE_FILE.search(active) or CELL.search(active)
     restyle=DIAGRAM_STYLE.search(active) and re.search(r'示意图|插图|重画|改成|改为|通路|细胞|机制|schematic|illustration',active,re.I)
-    convert=previous and EDITABLE.search(active) and re.search(r'转|复刻|重建|分组|复现',active)
+    convert=(previous or AFTER_DRAWING.search(active)) and EDITABLE.search(VECTOR_LOOK.sub('',active))
     return bool(REQUEST.search(active) or CASE.search(active)
                 or ((restyle or convert) and not re.search(r'热图|散点图|柱状图|数据图|折线图|火山图|统计图',active)))
 
@@ -98,12 +128,15 @@ def mode_for(text):
                      r'(?:image\s*gen|生图|出图|画图|生成图(?!题|注|例|表)|绘制)|(?:without|no|do not|don.t)\s+(?:use |call )?(?:image\s*gen|render|generate|drawing|images?)',text,re.I)
     if wants_prompt and (forbid or not re.search(r'(?:然后|接着|再|并|and |then ).{0,12}(?:画|生成|出图|生图|render|generate)|image\s*gen\s*画完',wanted,re.I)):
         return 'prompt'
-    edit=EDITABLE.search(wanted)
-    raster=not forbid and RASTER.search(wanted)
+    edit=EDITABLE.search(VECTOR_LOOK.sub('',wanted))
+    raster=not forbid and (RASTER.search(wanted) or (edit and AFTER_DRAWING.search(wanted)))
     if raster and re.search(r'(?:只|仅)(?:想|需|要|让|通过|采用|调用|使用|用)*\s*(?:这个\s*)?image\s*gen|'
-                            r'(?:等我|待我|经我|等用户).{0,8}(?:确认|认可|同意|验收|批准).{0,8}(?:再|后)|'
+                            r'(?:(?:等我|待我|经我|等用户).{0,8})?(?:确认|认可|同意|验收|批准)后.{0,8}(?:再|转|做)|'
                             r'image\s*gen(?:erator)? only',wanted,re.I):
         return 'imagegen'
+    if edit and (CONVERT.search(wanted) or re.search(r'生成的|画好的|上一张|刚才',wanted)) and not AFTER_DRAWING.search(wanted):
+        if IMAGE_FILE.search(wanted) or re.search(r'现有|已生成|生成的|画好的|existing|previous',wanted,re.I):
+            return 'editable'
     if edit and raster:
         return 'both'
     if raster:
@@ -117,20 +150,29 @@ def mode_for(text):
 
 def art_direction(text,pinned):
     active=positives(text)
-    diagram='参照 BioRender 的二维科研示意风格。白底、同色细轮廓、浅色组织，关键分子用强调色。用遮挡和相邻色阶区分结构，避免镜面反光、光晕和立体投影。'
+    diagram='参照 BioRender 的二维矢量插图。同色相邻色阶、轮廓和局部遮挡形成轻微层次，去除亮斑和发光边。保留内部结构与疏密过渡，按关键实体指定 surface。'
+    keep='先看原图。只改所指部位，保留其余轮廓、配色、层次和标签。'
+    if pinned and re.search(r'只(?:改|动|调整|修)|其余保留|其他不变|局部修改',text):
+        return keep
+    if re.search(r'纯线稿|线描|line art',active,re.I):
+        return '按指定线稿处理，用线宽和留白区分前后。'
+    custom=re.search(r'水彩|手绘|写实|watercolor|photoreal',active,re.I)
+    if custom:
+        return '按指定的'+custom.group()+'画法与明暗限制处理，单独核对形态与科学关系。'
+    if re.search(r'纯平面|扁平|flat (?:design|art|colors?)',active,re.I):
+        return '按指定的平面画法，用轮廓、留白和色块分组引导视线。'
     if DIAGRAM_STYLE.search(active):
         return ('保留指定图的科学内容与相对位置。' if pinned else '')+diagram
-    if (re.search(r'纯平面|扁平|纯线稿|flat (?:design|art|colors?)|line art',active,re.I)
-            or re.search(r'不要(?:加)?(?:高光|阴影|立体)|不加高光|without highlights',text,re.I)):
-        return '按指定的平面画法，用轮廓、留白和明暗分组引导视线。'
-    if re.search(r'高光太|光影太|太多(?:的)?光影|太\s*AI|减少反光|去掉光泽|less glossy',text,re.I):
-        return diagram
+    if VECTOR_LOOK.search(active) or re.search(r'(?:稍微|一点|轻微).{0,9}立体感|(?:去掉|减少|不要|不加|太多).{0,10}光效',text):
+        return ('保留原图的结构、位置与标签。' if pinned else '')+diagram
+    if re.search(r'高光太|光影太|太多(?:的)?光影|太\s*AI|(?:去掉|减少|不要|不加)(?:加)?(?:反光|光泽|高光|阴影|立体)|without highlights|less glossy',text,re.I):
+        return keep if pinned else diagram
     if re.search(r'高光|立体感|三维插画|3D render|volumetric',active,re.I):
         return '按指定风格保留体积和高光层次，确保膜的交界与信号线清晰。'
-    if DIAGRAM_STYLE.search(text) or re.search(r'水彩|手绘|写实|watercolor|photoreal',active,re.I):
+    if DIAGRAM_STYLE.search(text):
         return '遵循明确指定的画法，单独核对形态与科学关系。'
     if pinned:
-        return '先看原图。只改所指部位，保留其余轮廓、配色、层次和标签。'
+        return keep
     return diagram
 
 
@@ -149,14 +191,15 @@ def plan(text,case=None,images=(),no_search=False,layout=None,mode=None,source=N
     abstract=abstract_only(text) or bool(paper_default)
     blind=abstract or bool(BLIND.search(text))
     selected=mode or mode_for(text)
-    if source and source.suffix.lower() in ('.png','.jpg','.jpeg','.webp','.tiff','.tif','.svg','.pptx','.drawio','.pdf'):
+    if source and source.suffix.lower() in IMAGE_EXTENSIONS:
         images=[*images,source]
     if blind and (case or images):
         raise ValueError('盲画须先隔离原图和图注，只传指定范围的文字。揭图后再指定图卡或图像。')
     if source and not source.exists():
         raise ValueError('输入不存在 '+str(source))
     avoid=bool(re.search(r'不参考|不查库|不另选|without references',text,re.I))
-    pinned=not blind and bool(case or images or avoid or re.search(r'上一张|刚才那张|这张图|原图',text))
+    anchored=not blind and bool(case or images or re.search(r'上一张|刚才那张|这张图|原图',text))
+    pinned=anchored or (not blind and avoid)
     active=positives(text)
     if not (case or images or layout):
         if STAGES.search(active):
@@ -168,15 +211,21 @@ def plan(text,case=None,images=(),no_search=False,layout=None,mode=None,source=N
             and not re.search(r'跨膜|囊泡|转运|vesicle|transport',active,re.I)):
         layout='circuit'
     hints=recommend(active,case,images,no_search or blind or avoid or (pinned and not images),layout)
-    checks=[hints['guide']['check']] if hints['guide'] else ['按正文确定主构图']
+    checks=[hints['guide']['check']] if hints['guide'] else ['按文字摘要确定主构图' if abstract else '按正文确定主构图']
+    if selected in ('imagegen','both') and not blind and (anchored or re.search(r'质感|层次|返修|美观|polish|refine',active,re.I)):
+        checks.append('返修先核对用户选定的基准图。用 revision 区分保留项和改进项，逐项比较原图与缩图。'
+                      '科学项增加、反光减少或版本较新都不能证明更美观。')
     if abstract:
         checks.append('仅用文字摘要。按摘要句子编号登记 abstract_sentences 和 claims 来源，禁用正文、图片、图注、结果摘录、图形摘要与图库。')
         checks.append('区分信号来源、介质和真正的响应者。结局必须读得出作用方向，不能用指回组织的标签线替代。')
+        checks.append('逐句核对机制与实际表型。功能不得只画成名称，分支写明对象和条件。记录删去的摘要结论及取舍。')
     elif blind:
         checks.append('仅用过滤后的正文。先列 claims 和评分规则，保留一次首稿及回读后再打开原图、图注或摘要图。')
     if any('tentative_match' in r for r in hints['images']):
         checks.append('发现相似的库内构图。按候选 ID 查原图，逐一核对地标、标签和箭头后再决定是否复用源文件。')
     for cue,check in [
+            (r'凝聚|相分离|密度|解聚|网络|支架|邻近|接近|聚集|condensate|phase separation|proximity|scaffold|density',
+             '按证据选 surface。两态局部疏密用 denser，网络连通差用 more_connected，两对分子近远用 closer。遮住字看缩图，勿把邻近画成结合。'),
             (r'动态|阶段|先后|依次|早期|晚期|占位|饱和|时序|时间序列|随时间|stepwise|occupancy|time course',
              '先分清时间、功能状态与占位条件。确有先后才登记 sequence。固定比例和方向，放大另设局部视图。'),
             (r'共同|协同|配合|多分子|复合物|共同募集|cooperat|concerted|together',
@@ -224,12 +273,28 @@ def plan(text,case=None,images=(),no_search=False,layout=None,mode=None,source=N
         steps+=['host image_gen with reviewed prompt only','inspect and transcribe the actual image',
                 'save first image and observations. Reveal the original only if a comparison was requested' if blind else
                 'review meaning and appearance separately, repair and recheck']
-    if selected in ('both','editable'):
-        steps+=['Scientific Illustrator design or recreate from approved scene','cell_su7 via biofigure check-objects','audit and trial move']
+    extra={}
+    style=art_direction(text,anchored)
+    # The same adapter handles approved ImageGen output and existing artwork.
+    supplied=anchored or (not blind and bool(IMAGE_FILE.search(active) or CELL.search(active)
+                                          or re.search(r'转(?:换)?(?:为|成|到)?\s*(?:可编辑|矢量|svg|ppt)',active,re.I)))
+    if selected=='both' or (selected=='editable' and supplied):
+        from mechanism_conversion import branch
+        conversion=branch(active,selected,hints['images'])
+        extra['conversion']=conversion
+        if selected=='editable':
+            style='逐区保留指定原图的轮廓、原色、细节、疏密与文字。禁止重新设计、另行描图或自行补画。'
+            steps=['lock the supplied source and inventory its visible objects and text']
+        checks+=['只用锁定的源图，分区检查增删、位置、颜色和连线。结构检查不能代替还原度。',
+                 '位图必须有 cell_su7 的识别回执。未获上传、费用授权时停在本地准备，不走替代绘图。']
+        steps+=['biofigure mechanism convert via '+conversion['branch'],
+                'review the source against each rendered region, native text, groups and trial edits']
+    elif selected=='editable':
+        steps+=['design new native artwork from the evidence, then audit and trial move']
     return dict(agent='BioFigure',family=FAMILY,skill=SKILL,mode=selected,source=str(source) if source else None,
                 advisory_only=True,render_authorized=False,needs_review=checks,
-                art_direction=art_direction(text,not blind and bool(images or case or re.search(r'这张图|原图|上一张',text))),
-                pinned=pinned,blind=blind,abstract_only=abstract,**hints,steps=steps)
+                art_direction=style,
+                pinned=pinned,blind=blind,abstract_only=abstract,**hints,steps=steps,**extra)
 
 
 def require(ok,msg):
@@ -263,7 +328,7 @@ def mark(edge):
         if key in edge:
             require(out['tip'] in ('arrow','bar'),'仅有向作用可指定线端位置 '+key)
             out[key]=field(edge,key)
-    if kind in VERBAL_ACTIONS:
+    if kind in VERBAL_ACTIONS or (kind in ('activate','inhibit','support') and 'label' in edge):
         out['label']=field(edge,'label')
     return out
 
@@ -312,6 +377,38 @@ def strand_lengths(scene):
     return spans
 
 
+def contrast_pair(kind,ids):
+    # For proximity keep the two conditions ordered, but either partner can be named first.
+    if kind=='closer':
+        return frozenset(ids[:2]),frozenset(ids[2:])
+    return tuple(ids)
+
+
+def view_matches(kind,actual,wanted):
+    if not (isinstance(actual,list) and len(actual)==len(wanted) and all(isinstance(v,str) for v in actual)):
+        return False
+    if kind in CONTRASTS:
+        return contrast_pair(kind,actual)==contrast_pair(kind,wanted)
+    return actual==wanted if kind=='sequence' else Counter(actual)==Counter(wanted)
+
+
+def revision_keys(scene):
+    revision=scene.get('revision')
+    if 'revision' not in scene:
+        return []
+    require(isinstance(revision,dict) and set(revision)=={'preserve','improve'}
+            and scene['mode'] in ('imagegen','both'),'revision 需为 ImageGen 返修分别列出 preserve、improve')
+    keys=[]
+    for group in ('preserve','improve'):
+        items=revision[group]
+        require(isinstance(items,dict) and items,'revision 缺少具体观察项 '+group)
+        for key in items:
+            require(isinstance(key,str) and ID.fullmatch(key) and key not in keys,'revision 项目 ID 无效或重复')
+            field(items,key)
+            keys.append(key)
+    return keys
+
+
 def validate(scene):
     require(isinstance(scene,dict),'需要 JSON 对象')
     for name in ('task','message','mode','layout','canvas','composition'):
@@ -320,6 +417,7 @@ def validate(scene):
         if name in scene:
             field(scene,name)
     require(scene['mode'] in MODES and scene['layout'] in LAYOUTS,'模式或构图不存在')
+    revision_keys(scene)
     labels=names(scene.get('labels'),'labels')
     nodes=scene.get('entities')
     require(isinstance(nodes,dict) and nodes,'需要实体及位置')
@@ -331,6 +429,8 @@ def validate(scene):
             field(row,name)
         if 'label' in row:
             require(field(row,'label') in labels,'未登记标签 '+key)
+        if 'surface' in row:
+            require(field(row,'surface') in SURFACES,'未知 surface '+key)
         if 'count' in row or 'unit' in row:
             field(row,'unit')
             require(type(row.get('count')) is int and row['count']>0,'结构数量必须是正整数 '+key)
@@ -345,6 +445,9 @@ def validate(scene):
         total=scene['abstract_sentences']
         require(type(total) is int and total>0 and scene.get('claims'),'摘要模式须记录句数和逐项结论')
     stages=TopologicalSorter()
+    contrasts=TopologicalSorter()
+    gaps=set()
+    contacts=set()
     if 'claims' in scene:
         claims=scene['claims']
         require(isinstance(claims,dict) and claims,'claims 需按结论 ID 记录')
@@ -367,6 +470,14 @@ def validate(scene):
                 require(len(ids)>=2 and set(ids)<=set(anchors),f'{key} {prop} 需要不同的可见锚点')
                 if prop=='contact':
                     require(len(ids)==2,'contact 只能是一对相接的锚点 '+key)
+                    contacts.add(frozenset(ids))
+                if prop in CONTRASTS:
+                    need=4 if prop=='closer' else 2
+                    require(len(ids)==need,f'{key} {prop} 需要 {need} 个不同的比较实例')
+                    high,low=contrast_pair(prop,ids)
+                    contrasts.add((prop,low),(prop,high))
+                    if prop=='closer':
+                        gaps.update((high,low))
                 if prop=='sequence':
                     for first,later in zip(ids,ids[1:]):
                         stages.add(later,first)
@@ -389,6 +500,13 @@ def validate(scene):
             require(not {edge['kind'],reverse} & {'unknown','coobserve','associate'},
                     '同一对实例中，无向相关、仅并列或方向未明与反向连接冲突。请先核条件和证据')
         seen[pair]=edge['kind']
+        if edge['kind']=='bind':
+            contacts.add(frozenset(pair))
+    require(not gaps.intersection(contacts),'closer 要保留间隙，与接触或结合冲突。不同状态需拆开实例。')
+    try:
+        contrasts.prepare()
+    except CycleError as exc:
+        raise ValueError('同一特征的两态比较方向矛盾，核对比较对象与条件。') from exc
     if any('sequence' in c for c in scene.get('claims',{}).values()):
         for (a,b),kind in seen.items():
             if kind=='order':
@@ -432,7 +550,7 @@ def caption(scene):
         lines.append(f"{key}  marks: {', '.join(tags) or 'unmarked'}")
     for e in scene['relations']:
         action=e['kind']+(' '+e['mark'] if e['kind'] in ('modify','deposit') else '')
-        if e['kind'] in VERBAL_ACTIONS:
+        if 'label' in mark(e):
             action+=f" ({e['label']})"
         for key in ('start_at','end_at'):
             if key in e:
@@ -452,15 +570,24 @@ def prompt(scene):
             return row['what']
         return label if counts[label]==1 else f"{label} ({row['where']})"
     lines=['Original qualitative scientific illustration for researchers. '+scene['canvas']]
+    if 'revision' in scene:
+        lines.append('Revise the supplied illustration. Preserve these specific strengths: '+
+                     ' '.join(scene['revision']['preserve'].values()))
+        lines.append('Make these visual corrections: '+' '.join(scene['revision']['improve'].values()))
     if 'focus' in scene:
         lines.append(scene['focus'])
     style=scene.get('style','BioRender')
     standard=DIAGRAM_STYLE.fullmatch(style)
+    surfaces=surface_keys(scene)
     lines.extend([scene['composition'],LAYOUTS[scene['layout']]['prompt'],DIAGRAM_BRIEF if standard else style])
+    if sum(nodes[k]['surface']=='cell' for k in surfaces)>1:
+        lines.append('For matched views of one cell preserve the same organelle landmarks, relative orientation, '
+                     'recognizable folds and color identity. Vary only the specified features. Keep a clear '
+                     'gap between neighboring organelles. No random rearrangement or added organelles.')
     if scene['layout'] in ('paired','sequence') or any('sequence' in c for c in scene.get('claims',{}).values()):
         lines.append('Keep repeated landmarks at the same magnification and polarity. Give labels room by '
                      'adjusting spacing. A change of scale belongs in a separate, clearly located close-up. '
-                     'Reserve distinct silhouettes and colors for different molecular identities.')
+                     'Reserve distinct silhouettes for different molecular identities.')
     if strand_lengths(scene):
         lines.append('Use continuous strands for labeled RNA and DNA lengths. Let the labels give exact lengths. '
                      'Omit countable ticks, teeth, beads or rungs unless an exact nucleotide or base-pair count '
@@ -480,10 +607,11 @@ def prompt(scene):
     if tags or len(actions)>=3:
         lines.append('Use one path per specified relation. A layout instruction and the same connection below '
                      'describe ONE stroke. No second shortcut to the outcome. Keep clear air around every tip. '
-                     'Reserve strong color for molecular identity and changed states, fine detail for key contacts.')
+                     'Reserve fine detail for key contacts.')
         if standard:
-            lines.append('Fit the whole composition inside a white margin of about 5% on each edge. '
-                         'Shrink side details first. Keep central labels legible on quiet matte fills without halos.')
+            lines.append('Reserve strong color for molecular identity and changed states. '
+                         'Fit the whole composition inside a white margin of about 5% on each edge. '
+                         'Keep all state-defining details. Reserve quiet space for labels along the contours.')
     targets={e['end'] for e in actions if e['kind']=='inhibit'}
     if any(e['end'] in targets and e['kind']=='activate' for e in actions):
         lines.append('Approach a shared readout from opposite sides. Face the arrowhead and flat stop inward '
@@ -510,7 +638,21 @@ def prompt(scene):
                          '. Show only these states. Order alone adds no arrows.')
         if 'together' in c:
             lines.append('Shared action: '+' and '.join(map(endpoint,c['together']))+
-                         '. Show each contribution at the common outcome. Grouping adds no binding or separate causal arrows.')
+                         '. Show each contribution at the common outcome. Grouping adds no binding or separate causal arrows. '
+                         'Avoid a rigid stoichiometric assembly. Use a common functional label for a collective effect.')
+        if 'denser' in c:
+            high,low=map(endpoint,c['denser'])
+            lines.append(f'Local density: {high} visibly denser than {low}. Vary spacing of the same motifs at '
+                         'matched scale. Keep sparse motifs visible. For redistribution alone, spread comparable '
+                         'motifs over a wider field without implying loss. No opacity trick or abrupt cutoff.')
+        if 'more_connected' in c:
+            high,low=map(endpoint,c['more_connected'])
+            lines.append(f'Network continuity: {high} has a connected path across several sites. In {low} '
+                         'leave broad gaps between groups with fewer bridges. Preserve the components themselves.')
+        if 'closer' in c:
+            a,b,x,y=map(endpoint,c['closer'])
+            lines.append(f'Keep a small visible gap between {a} and {b}. Place {x} and {y} far apart in the '
+                         'other view at the same scale. Make the contrast clear without words. No binding or distances.')
         if 'contact' in c:
             a,b=map(endpoint,c['contact'])
             lines.append(f'Show a readable contact boundary between {a} and {b}. Make both contours visible at '
@@ -518,10 +660,11 @@ def prompt(scene):
         if 'cue' in c:
             lines.append(c['cue'])
     lines.append('')
-    for row in nodes.values():
+    for key,row in nodes.items():
         label='Label '+json.dumps(row['label'],ensure_ascii=False)+'. ' if 'label' in row else ''
         count=f" Show exactly {row['count']} {row['unit']}. Count visually, no printed number." if 'count' in row else ''
-        lines.append(f"{label}{row['what']} — {row['where']}."+count)
+        cue=' '+SURFACES[row['surface']] if key in surfaces else ''
+        lines.append(f"{label}{row['what']} — {row['where']}."+count+cue)
     lines.append('\nUse only the connections specified below.' if scene['relations'] else
                  '\nIndependent observations. No connectors or arrows.')
     for edge in scene['relations']:
@@ -559,7 +702,8 @@ def prompt(scene):
         if kind in ('modify','deposit'):
             meaning='substrate modification' if kind=='modify' else 'mark deposition'
             meaning+=f". This path accounts for the {edge['mark'].replace('@',' at site ')} already assigned to the target. No extra copy"
-        lines.append(f"From {a} to {b}, draw a {m['stroke']} {how} ({meaning}).")
+        qualifier=(' Put '+json.dumps(m['label'],ensure_ascii=False)+' on this connector.') if 'label' in m else ''
+        lines.append(f"From {a} to {b}, draw a {m['stroke']} {how} ({meaning})."+qualifier)
     if scene['labels']:
         lines.append('Render only these exact strings, respecting case. Repeat only where assigned: '+
                      json.dumps(scene['labels'],ensure_ascii=False))
@@ -569,17 +713,22 @@ def prompt(scene):
     return '\n'.join(lines)+'\n'
 
 
-def build(scene,folder):
+def build(scene,folder,baseline=None):
     groups=validate(scene)
+    require(('revision' in scene)==(baseline is not None),'返修需同时提供 revision 和 --baseline 基准图')
     mode=scene['mode']
     files={'scene.json':pretty(scene),'evidence.txt':caption(scene),'objects.json':pretty(groups)}
     if mode!='editable':
         files['prompt.txt']=prompt(scene)
     manifest={'task':scene['task'],'mode':mode,'files':{},'render_authorized':False,'accepted':False}
+    if baseline is not None:
+        manifest['baseline_sha256']=inspect_image(baseline)['sha256']
     if mode in ('imagegen','both'):
         manifest['review_version']=4
         if strand_lengths(scene):
             manifest['check_lengths']=True
+        if surface_keys(scene):
+            manifest['check_surfaces']=True
     folder.mkdir(parents=True,exist_ok=False)
     for name,data in files.items():
         p=folder/name
@@ -603,9 +752,20 @@ def read_run(folder):
     return scene
 
 
-def check_sources(folder,scene,validator=None):
+def svg_texts(root):
+    labels=[''.join(t.itertext()).strip() for t in root.iterfind('.//{*}text')]
+    for group in root.iterfind('.//{*}g'):
+        lines=group.findall('{*}text')
+        prefix=group.get('id','')+'-line-'
+        if len(lines)>1 and all(t.get('id')==prefix+str(i) for i,t in enumerate(lines,1)):
+            labels.append(re.sub(r'- ', '-', ' '.join(''.join(t.itertext()).strip() for t in lines)))
+    return labels
+
+
+def check_sources(folder,scene,validator=None,source_dir=None):
     """Reuse the installed strict validator, then independently check required native labels."""
-    svg,pptx=folder/'figure.svg',folder/'figure.pptx'
+    outputs=source_dir or folder
+    svg,pptx=outputs/'figure.svg',outputs/'figure.pptx'
     require(svg.is_file(),'缺少 figure.svg，不能核查可编辑源')
     require(all(e.get('parts') for e in scene['entities'].values()),'先按可编辑模式列明部件')
     tool=Path(__file__).resolve().with_name('check_editable_groups.py')
@@ -618,15 +778,24 @@ def check_sources(folder,scene,validator=None):
     require(r.returncode==0,r.stderr.strip() or r.stdout.strip())
     audit=json.loads(r.stdout)
     from check_editable_groups import slide_tree
-    texts={'svg':[''.join(t.itertext()).strip() for t in ET.parse(svg).iterfind('.//{*}text')]}
+    texts={'svg':svg_texts(ET.parse(svg).getroot())}
     if pptx.exists():
+        slide=slide_tree(pptx,1)
         texts['pptx']=[''.join(t.text or '' for t in p.iterfind('.//{*}t')).strip()
-                       for p in slide_tree(pptx,1).iterfind('.//{*}p')]
+                       for p in slide.iterfind('.//{*}p')]
+        for group in slide.iterfind('.//{*}grpSp'):
+            key=group.find('{*}nvGrpSpPr/{*}cNvPr').get('name','')
+            lines=group.findall('{*}sp')
+            if len(lines)>1 and all(t.find('{*}nvSpPr/{*}cNvPr').get('name')==key+'-line-'+str(i)
+                                    for i,t in enumerate(lines,1)):
+                label=' '.join(''.join(p.itertext()).strip() for t in lines for p in t.iterfind('.//{*}t'))
+                texts['pptx'].append(label.replace('- ','-'))
         audit['pptx_sha256']=digest(pptx)
     for kind,labels in texts.items():
-        missed=set(scene['labels'])-set(labels)
+        missed=Counter(scene['labels'])-Counter(labels)
         require(not missed,kind+' 缺可编辑文字 '+str(sorted(missed)))
-    return dict(**audit,required_text_present=True,interaction_tested=False)
+    return dict(**audit,required_text_present=True,interaction_tested=False,
+                reference_fidelity='not_checked',recognition_verified=False)
 
 
 def status(root,check=False,validator=None):
@@ -643,12 +812,20 @@ def status(root,check=False,validator=None):
             row.update(task=scene['task'],mode=scene['mode'],layout=scene['layout'])
             image=folder/'figure.png'
             form=folder/'observations.json'
-            row['source_files']=[name for name in ('figure.svg','figure.pptx','figure.drawio') if (folder/name).is_file()]
-            if scene['mode'] in ('both','editable'):
+            outputs=folder
+            if (folder/'conversion'/'source.json').is_file():
+                from mechanism_conversion import conversion_status
+                row['conversion']=conversion_status(folder/'conversion',image if image.is_file() else None)
+                if row['conversion']['status']=='needs_review':
+                    outputs=folder/'conversion'
+            row['source_files']=[str((outputs/name).relative_to(folder)) for name in ('figure.svg','figure.pptx','figure.drawio') if (outputs/name).is_file()]
+            if scene['mode'] in ('both','editable') or 'conversion' in row:
                 row['editable']='files_present' if row['source_files'] else 'pending'
+            if row['source_files'] and image.is_file() and 'conversion' not in row:
+                row['conversion']={'status':'no_conversion_record','recognition_verified':False,'accepted':False}
             row['status']='source_present' if row['source_files'] else 'prepared'
-            if check and 'figure.svg' in row['source_files']:
-                row['object_audit']=check_sources(folder,scene,validator)
+            if check and (outputs/'figure.svg').is_file():
+                row['object_audit']=check_sources(folder,scene,validator,outputs)
             elif check and row['source_files']:
                 row['object_audit']={'status':'not_checked','reason':'需要 SVG 校验源或对应编辑器实测'}
             if form.is_file() and image.is_file():
@@ -682,8 +859,13 @@ def inspection(folder,path):
               checks={k:None for k in CHECKS},issues=None)
     manifest=json.loads((folder/'manifest.json').read_bytes())
     version=manifest.get('review_version')
+    if 'revision' in scene:
+        form['baseline_sha256']=field(manifest,'baseline_sha256')
+        form['comparison']={k:dict(ok=None,seen='') for k in revision_keys(scene)}
     if manifest.get('check_lengths'):
         form['lengths']=dict.fromkeys(strand_lengths(scene))
+    if manifest.get('check_surfaces'):
+        form['surfaces']={k:dict(ok=None,seen='') for k in surface_keys(scene)}
     if version in (2,3,4):
         form['readback']={k:dict(ok=None,seen='') for k in ('meaning','appearance')}
     if version in (3,4) and (tags:=target_marks(scene)):
@@ -698,6 +880,11 @@ def inspection(folder,path):
     if counted:
         form['counts']=counted
     return form
+
+
+def readback_ok(note):
+    return (isinstance(note,dict) and note.get('ok') is True
+            and isinstance(note.get('seen'),str) and bool(note['seen'].strip()))
 
 
 def compare(folder,path,observed):
@@ -733,10 +920,24 @@ def compare(folder,path,observed):
         notes=observed.get('readback')
         for key in expected['readback']:
             note=notes.get(key) if isinstance(notes,dict) else None
-            review[key]=bool(isinstance(note,dict) and note.get('ok') is True
-                             and isinstance(note.get('seen'),str) and note['seen'].strip())
+            review[key]=readback_ok(note)
             if not review[key]:
                 errors.append('readback '+key+' 未通过或缺少观察记录')
+    if 'comparison' in expected and (observed.get('baseline_sha256')!=expected['baseline_sha256']
+                                    or expected['image']['sha256']==expected['baseline_sha256']):
+        errors.append('基准图不匹配或返修图与基准图相同')
+        review['appearance']=False
+    for section,label in (('surfaces','surface'),('comparison','comparison')):
+        if section not in expected:
+            continue
+        notes=observed.get(section)
+        if not isinstance(notes,dict) or set(notes)!=set(expected[section]):
+            errors.append('逐实例回读 '+label+'，检查缺项或额外记录')
+            review['appearance']=False
+        for key in expected[section]:
+            if not readback_ok(notes.get(key) if isinstance(notes,dict) else None):
+                errors.append(label+' '+key+' 未通过或缺少观察记录')
+                review['appearance']=False
     bad_marks=set()
     if 'marks' in expected:
         seen=observed.get('marks')
@@ -800,8 +1001,7 @@ def compare(folder,path,observed):
                         if prop not in claim:
                             continue
                         values=row.get(prop)
-                        if not (isinstance(values,list) and all(isinstance(v,str) for v in values)
-                                and (values==claim[prop] if prop=='sequence' else Counter(values)==Counter(claim[prop]))):
+                        if not view_matches(prop,values,claim[prop]):
                             verdict='unchecked'
                             errors.append(f'结论 {key} 的 {prop} 回读与画面要求不符')
                 missing=[k for k in claim['anchors'] if 'label' in scene['entities'][k]
@@ -835,9 +1035,12 @@ def main():
     p.add_argument('--layout',choices=LAYOUTS)
     p.add_argument('--reference-image',type=Path,action='append',default=[])
     p.add_argument('--no-search',action='store_true')
+    from mechanism_conversion import add_command,convert
+    add_command(commands)
     b=commands.add_parser('build',help='Validate a scene and write a fresh host handoff')
     b.add_argument('scene',type=Path)
     b.add_argument('--output',type=Path,required=True)
+    b.add_argument('--baseline',type=Path,help='Bind the locally chosen reference image for a revision')
     s=commands.add_parser('status',help='Read one run or all immediate run folders for a task')
     s.add_argument('folder',type=Path)
     s.add_argument('--check-objects',action='store_true',help='Verify source groups, planned parts and native labels')
@@ -854,8 +1057,20 @@ def main():
             args.observations=args.observations or args.folder/'observations.json'
         if args.cmd=='plan':
             result=plan(args.request,args.case_id,args.reference_image,args.no_search,args.layout,args.mode)
+        elif args.cmd=='convert':
+            src=args.source.resolve()
+            expected_labels=None
+            if src.name=='figure.png' and (src.parent/'scene.json').is_file() and (src.parent/'manifest.json').is_file():
+                scene=read_run(src.parent)
+                if scene['mode'] in ('both','imagegen'):
+                    form=src.parent/'observations.json'
+                    answers=json.loads(form.read_bytes()) if form.is_file() else None
+                    require(answers and compare(src.parent,src,answers)['status']=='matches_recorded_observations',
+                            '转换前先核对本次生成图，禁止用未检查的底稿或旧 SVG 代替')
+                    expected_labels=answers['labels']
+            result=convert(args,expected_labels)
         elif args.cmd=='build':
-            result=build(json.loads(args.scene.read_bytes()),args.output)
+            result=build(json.loads(args.scene.read_bytes()),args.output,baseline=args.baseline)
         elif args.cmd=='status':
             result=status(args.folder,args.check_objects,args.cell_su7)
         elif args.cmd=='inspect':
@@ -869,7 +1084,7 @@ def main():
             result=compare(args.folder,args.image,json.loads(args.observations.read_bytes()))
         print(pretty(result),end='')
         return int(result.get('status')=='revise' or any(r['status']=='check_files' for r in result.get('runs',[])))
-    except (OSError,ValueError,KeyError,ImportError,TypeError) as exc:
+    except (OSError,ValueError,KeyError,ImportError,TypeError,ET.ParseError) as exc:
         cli.error(str(exc))
 
 
