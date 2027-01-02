@@ -1,0 +1,11 @@
+.gallery-pages:not([hidden]){display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px;margin:20px 0 8px;font-size:16px;line-height:1.2;font-variant-numeric:tabular-nums}
+.gallery-pages a,.gallery-pages span{display:grid;place-items:center;box-sizing:border-box;min-width:36px;height:40px;border-radius:7px;font-weight:600;text-decoration:none;color:#283e65}
+.gallery-pages a{background:#fff;border:1px solid #becee3;transition:background-color .12s ease}
+.gallery-pages a:hover{background:#eaf1fb}
+.gallery-pages a:focus-visible{outline:3px solid #3e70bd;outline-offset:2px}
+.gallery-pages [aria-current]{background:#183a70;color:#fff}
+.gallery-pages [aria-disabled]{color:#78879b}
+.gallery-pages .page-gap{min-width:12px}
+#catalog-title,#collection-heading{scroll-margin-top:84px}
+@media(max-width:400px){.gallery-pages:not([hidden]){gap:2px}.gallery-pages a,.gallery-pages span{min-width:30px}.gallery-pages .page-gap{min-width:8px}}
+@media(prefers-reduced-motion:reduce){.gallery-pages a{transition:none}}

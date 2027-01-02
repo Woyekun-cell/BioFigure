@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="996" viewBox="0 0 996 996">
+  <title>A tissue injury sensing and repair pathway distinct from host pathogen defense.</title>
+  <desc>Siqi Liu, Yun Ha Hur, Xin Cai, Qian Cong, Yihao Yang, Chiwei Xu, Angelina M. Bilate, Kevin Andrew Uy Gonzales, S. Martina Parigi, Christopher J. Cowley, Brian Hurwitz, Ji-Dung Luo, Tiffany Tseng, Shiri Gur-Cohen, Megan Sribour, Tatiana Omelchenko, John Levorse, Hilda Amalia Pasolli, Craig B. Thompson, Daniel Mucida, Elaine Fuchs. [Graphical abstract · A tissue injury sensing and repair pathway distinct from host pathogen defense](https://doi.org/10.1016/j.cell.2023.03.031). Cell 186(10), 2127–2143.e22 (2023). © 2023 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。 创缘细胞和放大框之间保留两条虚线，避免把分泌和细胞内调控混为一层。</desc>
+  <defs>
+    <linearGradient id="dermis" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE5E6"/>
+      <stop offset="29%" stop-color="#FFFCFD"/>
+      <stop offset="40%" stop-color="#F5FDFF"/>
+      <stop offset="100%" stop-color="#C9EFFA"/>
+    </linearGradient>
+    <linearGradient id="fibrin-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CBB9AF"/>
+      <stop offset="45%" stop-color="#E2D8D3"/>
+      <stop offset="100%" stop-color="#FFFDFD"/>
+    </linearGradient>
+    <radialGradient id="nuclear-gradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0.0%" stop-color="#FFF9F3"/>
+      <stop offset="50.0%" stop-color="#FFECD8"/>
+      <stop offset="100.0%" stop-color="#FBCDA2"/>
+    </radialGradient>
+  </defs>
+  <text id="title" x="321.265" y="78.5" font-size="40.1" font-family="Arial" font-weight="normal" fill="#000000">Skin Wound Repair</text>
+  <rect id="dermis-bed" x="6.5" y="443" width="979.5" height="544" fill="url(#dermis)"/>
+  <path id="wound-gap" d="M88 176 L986 207 L986 531 Q786 570 587 545 L249 492 L7 411 L7 173Z" fill="#FFFAFA" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="scab" d="M130 157 C232 119 262 134 350 142 C443 154 465 128 527 122 C575 118 620 146 689 146 C760 146 785 130 850 136 C899 140 961 147 986 150 V529 C808 552 712 574 537 532 C459 519 400 457 307 391 L141 283Z" fill="url(#fibrin-gradient)" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="scab-label" x="605.363" y="274" font-size="41.8" font-family="Arial" font-weight="normal" fill="#381600">Scab</text>
+  <g id="vessel">
+    <path id="vessel-wall" d="M7 360 C26 384 55 440 77 465 C91 480 113 500 104 469 C94 435 94 409 88 385 C85 373 78 337 91 339 C123 354 127 369 144 377 C180 396 190 428 218 416 C201 444 191 418 158 401 C133 387 90 332 90 369 C90 392 100 405 102 435 C105 479 131 517 150 540 Q176 575 190 578 C173 552 174 522 171 485 C166 469 152 443 196 464 C211 472 232 493 246 510 C219 496 197 467 173 463 C166 464 174 478 177 495 C178 530 176 549 196 576 C221 609 220 615 264 591 C249 604 227 618 219 608 C182 576 168 595 120 514 C108 491 96 491 76 476 Q67 469 69 489 C72 512 68 521 62 534 C57 552 68 569 76 585 L58 581 C54 555 51 545 60 525 C78 484 43 419 7 360 Z" fill="#FF665F" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="vessel-lumen" d="M16 375 C73 471 89 486 105 490 C123 496 122 533 174 575 Q139 548 108 500 C96 483 77 488 63 463 C48 430 38 418 16 375Z" fill="#FE8882" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="stromal-1">
+    <path id="stromal-1-body" d="M7 279 C37 294 73 309 73 348 C72 363 77 376 87 385 Q68 363 50 358 C29 350 10 314 7 279Z" fill="#CFD0D0" stroke="#A9A8A6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="stromal-1-nucleus" cx="41.5" cy="325" rx="30" ry="7" fill="#A6A6A6" transform="rotate(51 41.5 325)"/>
+  </g>
+  <g id="stromal-2">
+    <path id="stromal-2-body" d="M33 362 Q78 367 84 396 C87 418 87 441 94 471 C58 444 41 410 33 362Z" fill="#CFD0D0" stroke="#A9A8A6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="stromal-2-nucleus" cx="61.5" cy="404" rx="31" ry="7" fill="#A6A6A6" transform="rotate(58 61.5 404)"/>
+  </g>
+  <g id="stromal-3">
+    <path id="stromal-3-body" d="M7 387 C42 434 66 474 49 512 C22 472 7 440 7 411Z" fill="#CFD0D0" stroke="#A9A8A6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="stromal-3-nucleus" cx="28.5" cy="448" rx="31" ry="7.5" fill="#A6A6A6" transform="rotate(70 28.5 448)"/>
+  </g>
+  <g id="stromal-4">
+    <path id="stromal-4-body" d="M96 367 C127 382 179 397 189 431 Q193 457 212 473 C188 457 168 454 150 445 C124 427 111 403 96 367 Z" fill="#CFD0D0" stroke="#A9A8A6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="stromal-4-nucleus" cx="157.5" cy="425.5" rx="30" ry="7" fill="#A6A6A6" transform="rotate(42 157.5 425.5)"/>
+  </g>
+  <g id="stromal-5">
+    <path id="stromal-5-body" d="M111 408 C129 443 149 440 160 478 C169 508 155 524 166 556 C135 523 97 452 111 408Z" fill="#CFD0D0" stroke="#A9A8A6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="stromal-5-nucleus" cx="134" cy="480.5" rx="31.4" ry="7.4" fill="#A6A6A6" transform="rotate(70 134 480.5)"/>
+  </g>
+  <g id="stromal-6">
+    <path id="stromal-6-body" d="M175 470 Q225 494 220 533 C214 569 224 578 221 601 C196 558 175 553 179 512 Q181 483 175 470 Z" fill="#CFD0D0" stroke="#A9A8A6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="stromal-6-nucleus" cx="199" cy="526" rx="31.8" ry="7.6" fill="#A6A6A6" transform="rotate(81 199 526)"/>
+  </g>
+  <g id="stromal-7">
+    <path id="stromal-7-body" d="M73 482 Q106 490 124 520 C142 552 147 578 168 593 C145 589 125 586 111 571 Q83 526 73 482Z" fill="#CFD0D0" stroke="#A9A8A6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="stromal-7-nucleus" cx="111.5" cy="538.5" rx="31.4" ry="7" fill="#A6A6A6" transform="rotate(62 111.5 538.5)"/>
+  </g>
+  <path id="distal-epithelial-edge" d="M7 121 Q33 122 33 171 L19 268 L7 272 Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.66" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="epithelium-1">
+    <path id="epithelium-1-cell" d="M20 126 Q24 119 38 127 C75 150 90 141 112 151 L124 205 C90 207 73 231 33 207 Q6 199 20 126Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-1-nucleus" cx="68.7" cy="176.9" rx="22" ry="12.5" fill="#FDD0AB" transform="rotate(16 68.7 176.9)"/>
+  </g>
+  <g id="epithelium-2">
+    <path id="epithelium-2-cell" d="M119 200 Q101 195 107 157 Q109 147 130 140 C143 137 160 140 171 143 C185 145 211 189 210 207 Q204 225 173 220Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-2-nucleus" cx="149" cy="169" rx="21.8" ry="12.5" fill="#FDD0AB" transform="rotate(16 149 169)"/>
+  </g>
+  <g id="epithelium-3">
+    <path id="epithelium-3-cell" d="M21 270 Q9 239 26 204 Q32 195 42 201 C75 226 96 207 119 203 L115 261 C95 282 90 305 56 293 Q32 284 21 270Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-3-nucleus" cx="69" cy="241" rx="21.8" ry="12.5" fill="#FDD0AB" transform="rotate(16 69 241)"/>
+  </g>
+  <g id="epithelium-4">
+    <path id="epithelium-4-cell" d="M122 203 Q121 201 152 212 Q188 227 209 208 Q210 230 217 248 L164 284 L121 254 Q116 229 122 203Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-4-nucleus" cx="166" cy="235.6" rx="21.8" ry="12.5" fill="#FDD0AB" transform="rotate(16 166 235.6)"/>
+  </g>
+  <g id="epithelium-6">
+    <path id="epithelium-6-cell" d="M171 280 C164 274 207 262 216 246 Q219 239 228 251 C238 265 270 285 271 302 L232 343 L187 309Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-6-nucleus" cx="207" cy="308" rx="22" ry="12" fill="#FDD0AB" transform="rotate(42 207 308)"/>
+  </g>
+  <g id="epithelium-7">
+    <path id="epithelium-7-cell" d="M228 365 C222 352 254 299 273 302 C301 321 322 339 330 364 L295 421 L235 375Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-7-nucleus" cx="284.8" cy="359.7" rx="22" ry="12.6" fill="#FDD0AB" transform="rotate(41 284.8 359.7)"/>
+  </g>
+  <g id="epithelium-8">
+    <path id="epithelium-8-cell" d="M145 361 C145 352 177 335 186 298 C191 291 206 317 232 338 Q221 359 237 374 Q212 431 196 417 C173 403 145 374 145 361Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-8-nucleus" cx="190" cy="377.5" rx="22" ry="12" fill="#FDD0AB" transform="rotate(41 190 377.5)"/>
+  </g>
+  <g id="epithelium-5">
+    <path id="epithelium-5-cell" d="M82 302 C83 283 107 245 130 249 Q153 256 183 294 C189 312 153 366 132 356 Q80 322 82 302Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-5-nucleus" cx="122.5" cy="311.8" rx="21.3" ry="12.3" fill="#FDD0AB" transform="rotate(46 122.5 311.8)"/>
+  </g>
+  <g id="epithelium-10">
+    <path id="epithelium-10-cell" d="M297 408 C302 389 319 362 329 363 C338 362 348 382 361 392 Q382 409 394 441 L358 484 L304 468 Q313 442 297 408Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-10-nucleus" cx="353.4" cy="426.3" rx="22" ry="12.5" fill="#FDD0AB" transform="rotate(41 353.4 426.3)"/>
+  </g>
+  <g id="epithelium-11">
+    <path id="epithelium-11-cell" d="M216 422 Q223 445 256 465 C289 490 292 453 302 444 Q292 484 310 517 Q284 526 256 516 C229 508 203 431 216 422Z" fill="#FFC7A1" stroke="#FA9054" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-11-nucleus" cx="259.7" cy="489.8" rx="21.8" ry="13.1" fill="#FFA348" transform="rotate(41 259.7 489.8)"/>
+  </g>
+  <g id="epithelium-9">
+    <path id="epithelium-9-cell" d="M220 426 C217 404 233 372 248 369 C255 364 278 393 304 413 Q323 434 282 473 Q271 477 246 458 Q224 443 220 426Z" fill="#FFE7D6" stroke="#FA9054" stroke-width="0.86" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-9-nucleus" cx="258.7" cy="428.2" rx="22" ry="12.5" fill="#FDD0AB" transform="rotate(41 258.7 428.2)"/>
+  </g>
+  <g id="epithelium-12">
+    <path id="epithelium-12-cell" d="M308 518 Q286 483 299 443 L323 434 L331 448 Q373 461 392 479 L373 521 Q344 526 308 518Z" fill="#FFC7A1" stroke="#FA9054" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-12-nucleus" cx="337.5" cy="493.2" rx="21.3" ry="12.9" fill="#FFA348"/>
+    <path id="epithelium-12-outline" d="M308 518 Q285 488 298 443 L323 434 L331 448 L369 464 M308 518 Q335 524 370 520" fill="none" stroke="#080808" stroke-width="1.38" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+  </g>
+  <g id="epithelium-13">
+    <path id="epithelium-13-cell" d="M355 504 C348 484 379 436 398 441 Q414 444 438 466 C443 497 444 522 460 534 Q447 551 391 538 Q365 523 355 504Z" fill="#FFC7A1" stroke="#FA9054" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-13-nucleus" cx="412.4" cy="504.2" rx="22" ry="13" fill="#FFA348" transform="rotate(41 412.4 504.2)"/>
+    <path id="epithelium-13-outline" d="M369 464 Q387 430 409 446 Q427 454 438 467 M458 536 Q432 549 392 543 Q380 535 370 520 M369 464 Q340 492 370 520" fill="none" stroke="#080808" stroke-width="1.38" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+  </g>
+  <g id="epithelium-14">
+    <path id="epithelium-14-cell" d="M437 467 C457 468 490 485 506 499 C523 515 556 527 556 543 Q556 553 529 549 C509 544 473 547 458 535 Q439 513 437 467Z" fill="#FFC7A1" stroke="#FA9054" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-14-nucleus" cx="485.3" cy="513.4" rx="22" ry="13" fill="#FFA348" transform="rotate(41 485.3 513.4)"/>
+    <path id="epithelium-14-outline" d="M438 467 Q457 465 502 495 C523 516 566 532 554 548 C537 556 470 536 458 536 Q439 514 438 467" fill="none" stroke="#080808" stroke-width="1.38" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+  </g>
+  <g id="epithelium-15">
+    <path id="epithelium-15-cell" d="M799 554 C797 536 839 505 873 490 Q902 477 905 535 Q854 549 799 554Z" fill="#FFE7D6" stroke="#FFDCC3" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-15-nucleus" cx="854" cy="528" rx="23.7" ry="12.4" fill="#FFC78D" transform="rotate(-34 854 528)"/>
+  </g>
+  <g id="epithelium-16">
+    <path id="epithelium-16-cell" d="M893 488 C911 469 945 462 979 446 L986 529 Q934 549 895 532 Q873 521 893 488Z" fill="#FFE7D6" stroke="#FFDCC3" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-16-nucleus" cx="937.4" cy="507.8" rx="24" ry="13" fill="#FFC78D"/>
+  </g>
+  <g id="epithelium-17">
+    <path id="epithelium-17-cell" d="M942 462 C961 413 949 369 986 344 L986 438Z" fill="#FFE7D6" stroke="#FFDCC3" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="epithelium-17-nucleus" cx="981.8" cy="382" rx="4.1" ry="11.6" fill="#FFC78D" transform="rotate(13 981.8 382)"/>
+  </g>
+  <path id="zoom-leaders" d="M311 521 L535 593 M556 544 L981 593" fill="none" stroke="#080808" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <text id="edge-label-1" x="446" y="407.3" font-size="40.6" font-family="Arial" font-weight="normal" fill="#C03200">Migrating tongue</text>
+  <text id="edge-label-2" x="446" y="451.0" font-size="40.6" font-family="Arial" font-weight="normal" fill="#C03200">IL24+ epithelium</text>
+  <rect id="outcomes-ground" x="10.5" y="657.5" width="520.5" height="248" fill="#FFFEFC"/>
+  <text id="outcomes-title" x="13.559" y="702" font-size="38.9" font-family="Arial" font-weight="normal" fill="#000000">Coordinated TISSUE REPAIR</text>
+  <path id="outcomes-rule" d="M12 707.7 L529 707.7" fill="none" stroke="#080808" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="outcome-1" x="14.594" y="762.0" font-size="38.9" font-family="Arial" font-weight="normal" fill="#000000">Epithelial metabolic regulation</text>
+  <text id="outcome-2" x="153.513" y="820.3" font-size="39.8" font-family="Arial" font-weight="normal" fill="#000000">Angiogenesis</text>
+  <text id="outcome-3" x="62.759" y="878.6" font-size="39.2" font-family="Arial" font-weight="normal" fill="#000000">Stromal cell proliferation</text>
+  <rect id="magnified-frame" x="535.5" y="593" width="445" height="377.6" fill="none" stroke="#080808" stroke-width="1.68" stroke-dasharray="7 8"/>
+  <path id="paracrine-route" d="M565 626 C385 633 351 613 233 532" fill="none" stroke="#C03200" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="paracrine-head" d="M229 529 L252 534 Q240 536 240 550Z" fill="#C03200" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="signal-cell">
+    <path id="signal-cell-membrane" d="M558 958 C549 888 541 736 608 714 C666 695 863 698 908 718 C974 743 970 897 964 958Z" fill="#FFE7DC" stroke="#FFBB88" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="signal-cell-nucleus" d="M582 957 C530 841 620 718 759 718 C890 719 985 838 934 957Z" fill="url(#nuclear-gradient)" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text id="ligand" x="570.616" y="635.6" font-size="40.7" font-family="Arial" font-weight="normal" fill="#C03200">IL-24</text>
+  <text id="receptor-name" x="719.419" y="635.6" font-size="41.7" font-family="Arial" font-weight="normal" fill="#000000">IL-24R</text>
+  <text id="hypoxia" x="816.48" y="680.8" font-size="40.7" font-family="Arial" font-weight="normal" fill="#418AAC">Hypoxia</text>
+  <ellipse id="ligand-1" cx="589.4" cy="655.6" rx="10.4" ry="11.7" fill="#C03200"/>
+  <ellipse id="ligand-2" cx="580.2" cy="686.7" rx="10.4" ry="11.7" fill="#C03200"/>
+  <ellipse id="ligand-3" cx="619.6" cy="693.4" rx="10.4" ry="11.7" fill="#C03200"/>
+  <ellipse id="ligand-4" cx="713" cy="652.6" rx="10.4" ry="11.7" fill="#C03200"/>
+  <path id="activation" d="M673 624 C679 604 703 610 706 629" fill="none" stroke="#C03200" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="activation-head" d="M705 638 L695 617 Q707 626 715 617Z" fill="#C03200" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="IL24R">
+    <path id="IL24R-binding" d="M691 644 Q692 665 697 669 L707 672 M718 672 Q738 672 739 645" fill="none" stroke="#080808" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="IL24R-stems" d="M707 672 L707 701 M718 672 L718 701" fill="none" stroke="#080808" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path id="receptor-signalling-shaft" d="M713 710 L713.0 743.0" fill="none" stroke="#080808" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/>
+  <path id="receptor-signalling-arrow" d="M713.5 743.0 713.5 743.0 720.4 743.0 713.0 753.0 705.6 743.0 712.5 743.0 712.5 743.0 Z" fill="#080808" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="phosphorylation-shaft" d="M712 794 L712.0 842.0" fill="none" stroke="#080808" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/>
+  <path id="phosphorylation-arrow" d="M712.5 842.0 712.5 842.0 719.4 842.0 712.0 852.0 704.6 842.0 711.5 842.0 711.5 842.0 Z" fill="#080808" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="hypoxic-shaft" d="M889 693 L848.5528931586672 772.0965644897174" fill="none" stroke="#080808" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/>
+  <path id="hypoxic-arrow" d="M848.998 772.324 848.998 772.324 855.141 775.466 844.0 781.0 841.964 768.727 848.108 771.869 848.108 771.869 Z" fill="#080808" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="transcription-shaft" d="M812 828 L797.8123819371909 847.8626652879326" fill="none" stroke="#080808" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/>
+  <path id="transcription-arrow" d="M798.219 848.153 798.219 848.153 803.834 852.164 792.0 856.0 791.791 843.562 797.406 847.572 797.406 847.572 Z" fill="#080808" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="secretory-route" d="M691 885 Q628 847 616 828 Q603 811 600 719" fill="none" stroke="#080808" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/>
+  <path id="secretory-head" d="M593 721.5 600.3 712 607.2 721.5 Z" fill="#080808" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="stat3" x="639.706" y="787.3" font-size="41.6" font-family="Arial" font-weight="normal" fill="#000000">pSTAT3</text>
+  <text id="hif" x="789.137" y="818" font-size="40.7" font-family="Arial" font-weight="normal" fill="#000000">HIF1α</text>
+  <text id="gene-expression" x="753.225" y="897" font-size="41.4" font-family="Arial" font-weight="normal" font-style="italic" fill="#C03200">Il24</text>
+  <path id="promoter" d="M707 904 L707 876.6 L750 876.6" fill="none" stroke="#080808" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="transcription-start" d="M748 873 754 876.6 748 880.3 Z" fill="#080808" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="Il24-locus">
+    <path id="Il24-locus-forward" d="M624 937 C657 869 656 920 682 945 C703 964 715 885 731 907 S751 965 773 935 S797 886 818 946" fill="none" stroke="#080808" stroke-width="1.02" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="Il24-locus-reverse" d="M646 937 C679 869 678 920 704 945 C725 964 737 885 753 907 S773 965 795 935 S819 886 840 946" fill="none" stroke="#080808" stroke-width="1.02" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

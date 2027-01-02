@@ -1,0 +1,14 @@
+GA-077 · Cell II · 07/10
+
+Markus Arnoldini, Richa Sharma, Claudia Moresi, Griffin Chure, Julien Chabbey, Emma Slack, Jonas Cremer. [Graphical abstract · Quantifying the varying harvest of fermentation products from the human gut microbiota](https://doi.org/10.1016/j.cell.2025.07.005). Cell 188(19), 5332–5342.e16 (2025). © 2025 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S0092867425007949
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S0092867425007949-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  研究者综合饮食、肠道微生物组成、培养实验和粪便细菌量，估算人体从微生物发酵中获得的产物，并比较个体差异。
+绘图方法  左边分三层交代数据来源。中间收拢到不同颜色的代谢物，右边用人体轮廓标出产物去向。先看流向，再回头核对每一项估算依赖的数据。
+解读边界  从三个输入汇聚到发酵产物，再到人体去向。区分测量、估计和生理意义。色带、扇区和曲面均为摘要图示，不能从图上反推代谢通量或比例。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx

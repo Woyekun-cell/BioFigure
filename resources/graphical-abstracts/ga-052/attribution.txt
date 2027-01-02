@@ -1,0 +1,8 @@
+B · Nascent transcriptome of embryonic genome activation reveals a regulatory axis linking transcriptional priming to early lineage specification in mouse embryos
+Yue Hu, Yuxiang Wang, Maosheng Ye, Yuanlin He, Zhangyi Ouyang, Chao Ren, Tianyin Miao, Siqi Wang, Ou Zhong, Li Liu, Wenjie Shu, Ran Huo (2026). Nucleic Acids Research.
+Article: https://doi.org/10.1093/nar/gkag173
+Published graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC12956342.1/gkag173figgra1.jpg
+License: https://creativecommons.org/licenses/by-nc/4.0/
+Changes: Source vector elements regrouped and labels made independently editable.
+Source PDF: https://pmc-oa-opendata.s3.amazonaws.com/PMC12956342.1/PMC12956342.1.pdf#page=1
+Distributed for noncommercial educational use under CC BY-NC 4.0.

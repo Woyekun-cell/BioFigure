@@ -1,0 +1,316 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="996" viewBox="0 0 996 996">
+  <title>RNA recoding in cephalopods tailors microtubule motor protein function.</title>
+  <desc>Kavita J. Rangan, Samara L. Reck-Peterson. [Graphical abstract · RNA recoding in cephalopods tailors microtubule motor protein function](https://doi.org/10.1016/j.cell.2023.04.032). Cell 186(12), 2531–2543.e11 (2023). © 2023 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。 两侧的颜色对应温度和马达变体，箭头长短无定量标尺。</desc>
+  <defs>
+    <linearGradient id="temp-scale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#2D408C"/>
+      <stop offset="16.667%" stop-color="#2362A8"/>
+      <stop offset="33.333%" stop-color="#2076BB"/>
+      <stop offset="50.0%" stop-color="#71818A"/>
+      <stop offset="66.667%" stop-color="#F39241"/>
+      <stop offset="83.333%" stop-color="#ED713D"/>
+      <stop offset="100.0%" stop-color="#F04636"/>
+    </linearGradient>
+    <linearGradient id="tubulin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B6BECA"/>
+      <stop offset="46%" stop-color="#E1E4EB"/>
+      <stop offset="98%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect id="frame" x="1.6" y="1.6" width="992.8" height="992.8" fill="none" stroke="#989898" stroke-width="2.4" rx="10" ry="10"/>
+  <g id="squid">
+    <path id="squid-fin" d="M325 82 C324 95 339 105 348 114 C359 128 363 132 377 124 Q399 113 414 108 L350 78 Z" fill="#E1C7A9" stroke="#070707" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="squid-mantle" d="M324.5 80 C326 68 355 62 375 56 Q402 49 425 52 C439 55 450 63 465 57 Q473 53 479 57 C492 65 508 58 523 61 C545 64 570 77 599 90 Q640 109 670 123 C657 134 631 136 606 132 C580 128 520 107 498 108 C482 107 480 116 466 121 C456 124 450 115 437 118 C418 123 397 121 377 116 C350 109 326 92 324.5 80 Z" fill="#E1C7A9" stroke="#070707" stroke-width="1.66" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="squid-arms">
+      <path id="squid-arms-arm-1" d="M516 72 C540 68 563 85 582 92 C609 100 640 119 666 123" fill="none" stroke="#070707" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="squid-arms-arm-2" d="M514 80 C533 84 549 84 565 94 C578 100 592 98 618 111 Q653 126 669 123" fill="none" stroke="#070707" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="squid-arms-arm-3" d="M504 93 C520 85 536 92 552 99 C568 106 589 105 611 115 C632 122 650 129 665 125" fill="none" stroke="#070707" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="squid-arms-arm-4" d="M502 103 C526 100 552 113 575 116 C613 120 640 135 664 126" fill="none" stroke="#070707" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="squid-fin-groove" d="M351 90 C373 89 395 100 415 95 M378 124 Q405 105 430 109" fill="none" stroke="#070707" stroke-width="1.52" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="squid-eye">
+      <path id="squid-eye-sclera" d="M456 111 C456 106 468 104 471 108 C475 114 456 119 456 111Z" fill="#E1C7A9" stroke="#070707" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse id="squid-eye-pupil" cx="464" cy="110.8" rx="2.7" ry="4.1" fill="#E1C7A9" stroke="#070707" stroke-width="1.5"/>
+      <path id="squid-eye-iris" d="M462 107 L465 114" fill="none" stroke="#070707" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text id="temperature-title" x="275.291" y="210" font-size="46.1" font-family="Arial" font-weight="normal" fill="#000000">seawater temperature</text>
+  <rect id="temperature-scale" x="296.6" y="263.5" width="401.5" height="44.5" fill="url(#temp-scale)" stroke="#070707" stroke-width="1.65"/>
+  <path id="cold-response" d="M283 282 C224 283 165 338 151 418 L137 411 L151 453 L172 413 L157 419 C175 333 233 289 283 289 Z" fill="#5273B9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="warm-response" d="M711 282 C771 283 830 338 844 418 L858 410 L844 453 L823 413 L838 420 C820 333 762 289 711 289 Z" fill="#DB7041" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="editing-site">
+    <path id="editing-site-rna" d="M360 449 C382 425 429 440 475 445 Q532 451 557 432" fill="none" stroke="#070707" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="editing-site-star" d="M458.872 420.346 474.0 428.058 489.372 420.346 486.2 436.975 498.4 450.23 480.588 452.399 474.0 467.1 467.168 452.399 449.6 450.23 462.044 436.975 Z" fill="#FFF270" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="editing-site-switch" d="M438 421 Q483 463 506 404 L494 409 M506 404 L511 416" fill="none" stroke="#070707" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="editing-site-adenosine" x="411.293" y="413.5" font-size="45.6" font-family="Arial" font-weight="normal" fill="#000000">A</text>
+    <text id="editing-site-inosine" x="500.179" y="392" font-size="45.5" font-family="Arial" font-weight="normal" fill="#000000">I</text>
+    <text id="editing-site-five-prime" x="315.215" y="470" font-size="45.7" font-family="Arial" font-weight="normal" fill="#000000">5’</text>
+    <text id="editing-site-poly-A" x="568" y="438" font-size="44.6" font-family="Arial" font-weight="normal" fill="#000000" transform="rotate(-14.8 568 438)">AAAA</text>
+  </g>
+  <g id="cold-rna-1">
+    <path id="cold-rna-1-strand" d="M30 509 C61 469 152 535 199.5 489" fill="none" stroke="#070707" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-1-edit-1" d="M42.77 479.96 53.0 485.08 63.395 479.96 61.25 491.0 69.5 499.8 57.455 501.24 53.0 511 48.38 501.24 36.5 499.8 44.915 491.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-1-edit-2" d="M83.77 479.96 94.0 485.08 104.395 479.96 102.25 491.0 110.5 499.8 98.455 501.24 94.0 511 89.38 501.24 77.5 499.8 85.915 491.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-1-edit-3" d="M145.77 485.96 156.0 491.08 166.395 485.96 164.25 497.0 172.5 505.8 160.455 507.24 156.0 517 151.38 507.24 139.5 505.8 147.915 497.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="cold-rna-2">
+    <path id="cold-rna-2-strand" d="M102 550 C131 511 228 575 272 530" fill="none" stroke="#070707" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-2-edit-1" d="M121.77 520.96 132.0 526.08 142.395 520.96 140.25 532.0 148.5 540.8 136.455 542.24 132.0 552 127.38 542.24 115.5 540.8 123.915 532.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-2-edit-2" d="M175.77 528.96 186.0 534.08 196.395 528.96 194.25 540.0 202.5 548.8 190.455 550.24 186.0 560 181.38 550.24 169.5 548.8 177.915 540.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-2-edit-3" d="M211.77 530.96 222.0 536.08 232.395 530.96 230.25 542.0 238.5 550.8 226.455 552.24 222.0 562 217.38 552.24 205.5 550.8 213.915 542.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="cold-rna-3">
+    <path id="cold-rna-3-strand" d="M30.5 592 C63 550 157 619 200 572" fill="none" stroke="#070707" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-3-edit-1" d="M53.77 565.96 64.0 571.08 74.395 565.96 72.25 577.0 80.5 585.8 68.455 587.24 64.0 597 59.38 587.24 47.5 585.8 55.915 577.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-3-edit-2" d="M97.77 565.96 108.0 571.08 118.395 565.96 116.25 577.0 124.5 585.8 112.455 587.24 108.0 597 103.38 587.24 91.5 585.8 99.915 577.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-3-edit-3" d="M131.77 569.96 142.0 575.08 152.395 569.96 150.25 581.0 158.5 589.8 146.455 591.24 142.0 601 137.38 591.24 125.5 589.8 133.915 581.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-3-edit-4" d="M167.77 569.96 178.0 575.08 188.395 569.96 186.25 581.0 194.5 589.8 182.455 591.24 178.0 601 173.38 591.24 161.5 589.8 169.915 581.0 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="cold-rna-4">
+    <path id="cold-rna-4-strand" d="M85 625 C115 582 211 652 255 605" fill="none" stroke="#070707" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-4-edit-1" d="M170.27 604.46 180.5 609.58 190.895 604.46 188.75 615.5 197.0 624.3 184.955 625.74 180.5 635.5 175.88 625.74 164.0 624.3 172.415 615.5 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cold-rna-4-edit-2" d="M206.77 604.46 217.0 609.58 227.395 604.46 225.25 615.5 233.5 624.3 221.455 625.74 217.0 635.5 212.38 625.74 200.5 624.3 208.915 615.5 Z" fill="#5273B9" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="warm-rna-1">
+    <path id="warm-rna-1-strand" d="M762 498 C788 454 871 522 913 478" fill="none" stroke="#070707" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="warm-rna-2">
+    <path id="warm-rna-2-strand" d="M747 543 C788 501 869 568 897 524" fill="none" stroke="#070707" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="warm-rna-2-edit-1" d="M767.27 515.46 777.5 520.58 787.895 515.46 785.75 526.5 794.0 535.3 781.955 536.74 777.5 546.5 772.88 536.74 761.0 535.3 769.415 526.5 Z" fill="#DB7041" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="warm-rna-2-edit-2" d="M801.27 514.96 811.5 520.08 821.895 514.96 819.75 526.0 828.0 534.8 815.955 536.24 811.5 546 806.88 536.24 795.0 534.8 803.415 526.0 Z" fill="#DB7041" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="warm-rna-3">
+    <path id="warm-rna-3-strand" d="M817 573 C848 530 924 599 967 554" fill="none" stroke="#070707" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="warm-rna-3-edit-1" d="M835.27 547.26 845.5 552.38 855.895 547.26 853.75 558.3 862.0 567.1 849.955 568.54 845.5 578.3 840.88 568.54 829.0 567.1 837.415 558.3 Z" fill="#DB7041" stroke="#070707" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="warm-rna-4">
+    <path id="warm-rna-4-strand" d="M762.5 611 C789 567 873 637 913 592" fill="none" stroke="#070707" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text id="recoding-label-1" x="390.961" y="537.8" font-size="46.4" font-family="Arial" font-weight="normal" fill="#000000">differential</text>
+  <text id="recoding-label-2" x="353.578" y="592.9" font-size="46.4" font-family="Arial" font-weight="normal" fill="#000000">RNA recoding</text>
+  <path id="relation" d="M444 657 551.5 657 551.5 705 595 705 497.5 786 400 705 444 705 Z" fill="#E1E1E1" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="cold-microtubule" transform="translate(0 0)">
+    <g id="cold-microtubule-row-1">
+      <ellipse id="cold-microtubule-row-1-unit-1" cx="49.2" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-2" cx="60.5" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-3" cx="71.8" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-4" cx="83.1" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-5" cx="94.4" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-6" cx="105.7" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-7" cx="117.0" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-8" cx="128.3" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-9" cx="139.6" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-10" cx="150.9" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-11" cx="162.2" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-12" cx="173.5" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-13" cx="184.8" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-14" cx="196.1" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-15" cx="207.4" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-16" cx="218.7" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-17" cx="230.0" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-18" cx="241.3" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-19" cx="252.6" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-1-unit-20" cx="263.9" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+    </g>
+    <g id="cold-microtubule-row-2">
+      <ellipse id="cold-microtubule-row-2-unit-1" cx="54.6" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-2" cx="65.9" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-3" cx="77.2" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-4" cx="88.5" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-5" cx="99.8" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-6" cx="111.1" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-7" cx="122.4" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-8" cx="133.7" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-9" cx="145.0" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-10" cx="156.3" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-11" cx="167.6" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-12" cx="178.9" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-13" cx="190.2" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-14" cx="201.5" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-15" cx="212.8" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-16" cx="224.1" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-17" cx="235.4" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-18" cx="246.7" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="cold-microtubule-row-2-unit-19" cx="258.0" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+    </g>
+    <g id="cold-microtubule-row-3">
+      <path id="cold-microtubule-row-3-unit-1" d="M43.7 946.5 C43.7 937 54.7 937 54.7 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-2" d="M55.0 946.5 C55.0 937 66.0 937 66.0 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-3" d="M66.30000000000001 946.5 C66.30000000000001 937 77.30000000000001 937 77.30000000000001 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-4" d="M77.60000000000001 946.5 C77.60000000000001 937 88.60000000000001 937 88.60000000000001 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-5" d="M88.9 946.5 C88.9 937 99.9 937 99.9 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-6" d="M100.2 946.5 C100.2 937 111.2 937 111.2 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-7" d="M111.50000000000001 946.5 C111.50000000000001 937 122.50000000000001 937 122.50000000000001 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-8" d="M122.80000000000001 946.5 C122.80000000000001 937 133.8 937 133.8 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-9" d="M134.10000000000002 946.5 C134.10000000000002 937 145.10000000000002 937 145.10000000000002 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-10" d="M145.4 946.5 C145.4 937 156.4 937 156.4 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-11" d="M156.7 946.5 C156.7 937 167.7 937 167.7 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-12" d="M168.0 946.5 C168.0 937 179.0 937 179.0 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-13" d="M179.3 946.5 C179.3 937 190.3 937 190.3 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-14" d="M190.60000000000002 946.5 C190.60000000000002 937 201.60000000000002 937 201.60000000000002 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-15" d="M201.90000000000003 946.5 C201.90000000000003 937 212.90000000000003 937 212.90000000000003 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-16" d="M213.2 946.5 C213.2 937 224.2 937 224.2 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-17" d="M224.5 946.5 C224.5 937 235.5 937 235.5 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-18" d="M235.8 946.5 C235.8 937 246.8 937 246.8 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-19" d="M247.10000000000002 946.5 C247.10000000000002 937 258.1 937 258.1 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-microtubule-row-3-unit-20" d="M258.40000000000003 946.5 C258.40000000000003 937 269.40000000000003 937 269.40000000000003 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="cold-previous" transform="translate(0 0)">
+    <g id="cold-previous-cargo">
+      <ellipse id="cold-previous-cargo-tail-0" cx="29" cy="707" rx="13.4" ry="13.7" fill="#C6C6C6"/>
+      <ellipse id="cold-previous-cargo-tail-1" cx="52.4" cy="697" rx="13.4" ry="13.7" fill="#C6C6C6"/>
+    </g>
+    <g id="cold-previous-stalk">
+      <path id="cold-previous-stalk-coil-0" d="M36 708 L73 739" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-previous-stalk-coil-1" d="M45 709 L68 741" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-previous-stalk-coil-2" d="M70 745 L88 776" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-previous-stalk-coil-3" d="M77 744 L86 781" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-previous-stalk-coil-4" d="M90 782 L90 814" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-previous-stalk-coil-5" d="M88 784 L95 814" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-previous-stalk-coil-6" d="M90 820 L87 851" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-previous-stalk-coil-7" d="M94 820 L95 850" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="cold-previous-feet">
+      <path id="cold-previous-feet-back" d="M45 837 Q58 821 75 830 C82 834 86 862 80 861 Q73 861 49 847 Q42 844 45 837 Z" fill="#C6C6C6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-previous-feet-front" d="M97 856 Q110 827 132 849 Q145 863 137 868 Q116 867 100 863 Q95 862 97 856 Z" fill="#C6C6C6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-previous-feet-joint" d="M91 853 Q99 831 105 835 L103 853 Z" fill="#C6C6C6" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="cold-motor" transform="translate(0 0)">
+    <g id="cold-motor-stalk">
+      <path id="cold-motor-stalk-coil-1" d="M101 779 L114 792 L134 812 L132 815 L104 790 Z" fill="#4180C1" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-motor-stalk-coil-2" d="M98 789 Q129 818 141 812 L139 810 L110 794 Z" fill="#4180C1" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-motor-stalk-coil-3" d="M134 818 L138 816 L159 846 L156 848 Z" fill="#4180C1" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-motor-stalk-coil-4" d="M143 815 L146 817 L155 842 L151 836 Z" fill="#4180C1" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-motor-stalk-coil-5" d="M154 851 L158 849 L174 885 L170 887 Z" fill="#4180C1" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-motor-stalk-coil-6" d="M159 849 L163 850 L168 884 L165 885 Z" fill="#4180C1" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-motor-stalk-coil-7" d="M165 889 L169 888 L174 923 L170 923 Z" fill="#4180C1" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-motor-stalk-coil-8" d="M172 888 L175 889 L177 921 L174 923 Z" fill="#4180C1" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="cold-motor-cargo">
+      <ellipse id="cold-motor-cargo-lobe-1" cx="90" cy="788" rx="13.7" ry="13.5" fill="#797979" stroke="#191919" stroke-width="0.9"/>
+      <ellipse id="cold-motor-cargo-lobe-2" cx="111" cy="774" rx="13.7" ry="13.5" fill="#797979" stroke="#191919" stroke-width="0.9"/>
+    </g>
+    <g id="cold-motor-feet">
+      <path id="cold-motor-feet-trail" d="M126 914 C133 900 150 895 159 911 Q173 928 166 932 Q152 932 129 922 Q122 919 126 914 Z" fill="#4180C1" stroke="#070707" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-motor-feet-neck" d="M175 923 Q181 896 184 903 Q190 920 176 923Z" fill="#4180C1" stroke="#070707" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="cold-motor-feet-lead" d="M181 919 Q194 892 218 919 Q230 932 212 931 L189 931 Q174 931 181 919Z" fill="#4180C1" stroke="#070707" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="warm-microtubule" transform="translate(698 0)">
+    <g id="warm-microtubule-row-1">
+      <ellipse id="warm-microtubule-row-1-unit-1" cx="49.2" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-2" cx="60.5" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-3" cx="71.8" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-4" cx="83.1" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-5" cx="94.4" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-6" cx="105.7" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-7" cx="117.0" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-8" cx="128.3" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-9" cx="139.6" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-10" cx="150.9" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-11" cx="162.2" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-12" cx="173.5" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-13" cx="184.8" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-14" cx="196.1" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-15" cx="207.4" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-16" cx="218.7" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-17" cx="230.0" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-18" cx="241.3" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-19" cx="252.6" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-1-unit-20" cx="263.9" cy="927.0" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+    </g>
+    <g id="warm-microtubule-row-2">
+      <ellipse id="warm-microtubule-row-2-unit-1" cx="54.6" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-2" cx="65.9" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-3" cx="77.2" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-4" cx="88.5" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-5" cx="99.8" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-6" cx="111.1" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-7" cx="122.4" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-8" cx="133.7" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-9" cx="145.0" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-10" cx="156.3" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-11" cx="167.6" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-12" cx="178.9" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-13" cx="190.2" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-14" cx="201.5" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-15" cx="212.8" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-16" cx="224.1" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-17" cx="235.4" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-18" cx="246.7" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+      <ellipse id="warm-microtubule-row-2-unit-19" cx="258.0" cy="936.9" rx="5.85" ry="7.6" fill="url(#tubulin)" stroke="#292929" stroke-width="0.8"/>
+    </g>
+    <g id="warm-microtubule-row-3">
+      <path id="warm-microtubule-row-3-unit-1" d="M43.7 946.5 C43.7 937 54.7 937 54.7 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-2" d="M55.0 946.5 C55.0 937 66.0 937 66.0 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-3" d="M66.30000000000001 946.5 C66.30000000000001 937 77.30000000000001 937 77.30000000000001 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-4" d="M77.60000000000001 946.5 C77.60000000000001 937 88.60000000000001 937 88.60000000000001 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-5" d="M88.9 946.5 C88.9 937 99.9 937 99.9 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-6" d="M100.2 946.5 C100.2 937 111.2 937 111.2 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-7" d="M111.50000000000001 946.5 C111.50000000000001 937 122.50000000000001 937 122.50000000000001 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-8" d="M122.80000000000001 946.5 C122.80000000000001 937 133.8 937 133.8 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-9" d="M134.10000000000002 946.5 C134.10000000000002 937 145.10000000000002 937 145.10000000000002 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-10" d="M145.4 946.5 C145.4 937 156.4 937 156.4 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-11" d="M156.7 946.5 C156.7 937 167.7 937 167.7 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-12" d="M168.0 946.5 C168.0 937 179.0 937 179.0 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-13" d="M179.3 946.5 C179.3 937 190.3 937 190.3 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-14" d="M190.60000000000002 946.5 C190.60000000000002 937 201.60000000000002 937 201.60000000000002 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-15" d="M201.90000000000003 946.5 C201.90000000000003 937 212.90000000000003 937 212.90000000000003 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-16" d="M213.2 946.5 C213.2 937 224.2 937 224.2 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-17" d="M224.5 946.5 C224.5 937 235.5 937 235.5 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-18" d="M235.8 946.5 C235.8 937 246.8 937 246.8 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-19" d="M247.10000000000002 946.5 C247.10000000000002 937 258.1 937 258.1 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-microtubule-row-3-unit-20" d="M258.40000000000003 946.5 C258.40000000000003 937 269.40000000000003 937 269.40000000000003 946.5" fill="url(#tubulin)" stroke="#242424" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="warm-previous" transform="translate(706 0)">
+    <g id="warm-previous-cargo">
+      <ellipse id="warm-previous-cargo-tail-0" cx="29" cy="707" rx="13.4" ry="13.7" fill="#C6C6C6"/>
+      <ellipse id="warm-previous-cargo-tail-1" cx="52.4" cy="697" rx="13.4" ry="13.7" fill="#C6C6C6"/>
+    </g>
+    <g id="warm-previous-stalk">
+      <path id="warm-previous-stalk-coil-0" d="M36 708 L73 739" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-previous-stalk-coil-1" d="M45 709 L68 741" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-previous-stalk-coil-2" d="M70 745 L88 776" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-previous-stalk-coil-3" d="M77 744 L86 781" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-previous-stalk-coil-4" d="M90 782 L90 814" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-previous-stalk-coil-5" d="M88 784 L95 814" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-previous-stalk-coil-6" d="M90 820 L87 851" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-previous-stalk-coil-7" d="M94 820 L95 850" fill="none" stroke="#C6C6C6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="warm-previous-feet">
+      <path id="warm-previous-feet-back" d="M45 837 Q58 821 75 830 C82 834 86 862 80 861 Q73 861 49 847 Q42 844 45 837 Z" fill="#C6C6C6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-previous-feet-front" d="M97 856 Q110 827 132 849 Q145 863 137 868 Q116 867 100 863 Q95 862 97 856 Z" fill="#C6C6C6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-previous-feet-joint" d="M91 853 Q99 831 105 835 L103 853 Z" fill="#C6C6C6" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="warm-motor" transform="translate(708 0)">
+    <g id="warm-motor-stalk">
+      <path id="warm-motor-stalk-coil-1" d="M101 779 L114 792 L134 812 L132 815 L104 790 Z" fill="#EE7045" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-motor-stalk-coil-2" d="M98 789 Q129 818 141 812 L139 810 L110 794 Z" fill="#EE7045" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-motor-stalk-coil-3" d="M134 818 L138 816 L159 846 L156 848 Z" fill="#EE7045" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-motor-stalk-coil-4" d="M143 815 L146 817 L155 842 L151 836 Z" fill="#EE7045" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-motor-stalk-coil-5" d="M154 851 L158 849 L174 885 L170 887 Z" fill="#EE7045" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-motor-stalk-coil-6" d="M159 849 L163 850 L168 884 L165 885 Z" fill="#EE7045" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-motor-stalk-coil-7" d="M165 889 L169 888 L174 923 L170 923 Z" fill="#EE7045" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-motor-stalk-coil-8" d="M172 888 L175 889 L177 921 L174 923 Z" fill="#EE7045" stroke="#171717" stroke-width="1.08" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="warm-motor-cargo">
+      <ellipse id="warm-motor-cargo-lobe-1" cx="90" cy="788" rx="13.7" ry="13.5" fill="#797979" stroke="#191919" stroke-width="0.9"/>
+      <ellipse id="warm-motor-cargo-lobe-2" cx="111" cy="774" rx="13.7" ry="13.5" fill="#797979" stroke="#191919" stroke-width="0.9"/>
+    </g>
+    <g id="warm-motor-feet">
+      <path id="warm-motor-feet-trail" d="M126 914 C133 900 150 895 159 911 Q173 928 166 932 Q152 932 129 922 Q122 919 126 914 Z" fill="#EE7045" stroke="#070707" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-motor-feet-neck" d="M175 923 Q181 896 184 903 Q190 920 176 923Z" fill="#EE7045" stroke="#070707" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="warm-motor-feet-lead" d="M181 919 Q194 892 218 919 Q230 932 212 931 L189 931 Q174 931 181 919Z" fill="#EE7045" stroke="#070707" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <path id="cold-advance" d="M175.0 822.75 244.0 822.75 244.0 788.0 301.5 845.5 244.0 903.0 244.0 868.25 175.0 868.25 Z" fill="#5273B9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="cold-step" d="M104.65 869.0 104.65 898.5 125.0 898.5 85.5 925.0 46.0 898.5 66.35 898.5 66.35 869.0 Z" fill="#5273B9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="warm-advance" d="M883.0 844.9 921.5 844.9 921.5 831.5 935.5 850.5 921.5 869.5 921.5 856.1 883.0 856.1 Z" fill="#DB7041" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="motor-label-1" x="371.385" y="854.4" font-size="46.3" font-family="Arial" font-weight="normal" fill="#000000">regulation of</text>
+  <text id="motor-label-2" x="348.28" y="909.6" font-size="46.3" font-family="Arial" font-weight="normal" fill="#000000">kinesin motility</text>
+</svg>

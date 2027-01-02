@@ -1,0 +1,544 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="996" viewBox="0 0 996 996">
+  <title>Contrasting somatic mutation patterns in aging human neurons and oligodendrocytes.</title>
+  <desc>Javier Ganz, Lovelace J. Luquette, Sara Bizzotto, Michael B. Miller, Zinan Zhou, Craig L. Bohrson, Hu Jin, Antuan V. Tran, Vinayak V. Viswanadham, Gannon McDonough, Katherine Brown, Yasmine Chahine, Brian Chhouk, Alon Galor, Peter J. Park, Christopher A. Walsh. [Graphical abstract · Contrasting somatic mutation patterns in aging human neurons and oligodendrocytes](https://doi.org/10.1016/j.cell.2024.02.025). Cell 187(8), 1955–1970.e23 (2024). © 2024 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。 颜色始终区分细胞，线型区分突变类别，圆面积表达特征强弱。共享颜色图例置于比较面板上方。趋势和散点依图示重建，不能用于定量分析。下方保留原图神经元 SBS32 的空白格。</desc>
+  <defs>
+    <filter id="soft-shadow" x="-45%" y="-55%" width="190%" height="225%">
+      <feDropShadow dx="-4" dy="5" stdDeviation="5.1" flood-color="#121619" flood-opacity=".48"/>
+    </filter>
+    <linearGradient id="cortical-grey" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CDCDCD"/>
+      <stop offset="67%" stop-color="#B5B5B5"/>
+      <stop offset="100%" stop-color="#87898A"/>
+    </linearGradient>
+    <linearGradient id="cerebellar-grey" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#989898"/>
+      <stop offset="50.0%" stop-color="#BFBFBF"/>
+      <stop offset="100.0%" stop-color="#868686"/>
+    </linearGradient>
+    <linearGradient id="top-flow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#D2E9EF"/>
+      <stop offset="100.0%" stop-color="#8BB7BF"/>
+    </linearGradient>
+    <linearGradient id="bend-flow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#E1F3F7"/>
+      <stop offset="100.0%" stop-color="#8BB7BF"/>
+    </linearGradient>
+  </defs>
+  <rect id="background" x="0" y="0" width="996" height="996" fill="#F2FAFC"/>
+  <rect id="cell-card" x="335.6" y="12.8" width="241.1" height="252.8" fill="#E1F3F7" stroke="#78CCD4" stroke-width="1.2" rx="13.7" ry="13.7"/>
+  <path id="sample-1" d="M77.4 89 L77.4 173" fill="none" stroke="#383635" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="sample-2" d="M120.5 117 L120.5 173" fill="none" stroke="#383635" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="sample-3" d="M158.7 83 L158.7 173" fill="none" stroke="#383635" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="sample-4" d="M196.8 111 L196.8 173" fill="none" stroke="#383635" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="sample-5" d="M239.5 89 L239.5 173" fill="none" stroke="#383635" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="sample-6" d="M277.4 114 L277.4 173" fill="none" stroke="#383635" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="age-direction" d="M64.9 172.29 284.2 172.29 284.2 168.74 292.5 174.0 284.2 179.26 284.2 175.71 64.9 175.71 Z" fill="#040407" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="age-annotation" x="10.8" y="176.2" font-size="23.9" font-family="Arial" font-weight="normal" fill="#040407">Age</text>
+  <g id="brain-1" transform="translate(39.3 45.5)">
+    <path id="brain-1-stem" d="M34 42 Q44 49 48 60 L52 62 L54 59 L50 50 C53 47 51 43 45 40Z" fill="url(#cerebellar-grey)" stroke="#848484" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-1-cerebellum" d="M35 36 C39 24 64 29 66 38 C73 53 47 58 41 47 Q38 44 35 36Z" fill="url(#cerebellar-grey)" stroke="#797B7C" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <path id="brain-1-sulci" d="M43 39 Q45 48 59 42 Q62 41 67 44 M43 41 Q47 47 58 45 Q64 43 66 45 M45 46 Q49 50 60 47 L64 48 M48 49 Q55 52 62 49 M47 51 L50 59" fill="none" stroke="#777879" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-1-cortex" d="M1 27 Q-2 18 6 14 Q7 9 16 7 Q22 2 29 3 Q34 -1 42 1 Q49 -1 56 4 Q64 5 67 14 Q73 18 72 26 C76 35 68 43 60 40 Q53 43 48 40 Q44 41 40 40 Q37 46 31 45 C23 49 14 45 13 39 Q5 39 5 34 Q0 33 1 27Z" fill="url(#cortical-grey)" stroke="#858687" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <g id="brain-1-folds">
+      <path id="brain-1-folds-light-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-1-folds-grey-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-1-folds-light-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-1-folds-grey-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-1-folds-light-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-1-folds-grey-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-1-folds-light-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-1-folds-grey-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-1-folds-light-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-1-folds-grey-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-1-folds-light-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-1-folds-grey-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-1-folds-light-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-1-folds-grey-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="brain-2" transform="translate(120.8 44.7)">
+    <path id="brain-2-stem" d="M34 42 Q44 49 48 60 L52 62 L54 59 L50 50 C53 47 51 43 45 40Z" fill="url(#cerebellar-grey)" stroke="#848484" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-2-cerebellum" d="M35 36 C39 24 64 29 66 38 C73 53 47 58 41 47 Q38 44 35 36Z" fill="url(#cerebellar-grey)" stroke="#797B7C" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <path id="brain-2-sulci" d="M43 39 Q45 48 59 42 Q62 41 67 44 M43 41 Q47 47 58 45 Q64 43 66 45 M45 46 Q49 50 60 47 L64 48 M48 49 Q55 52 62 49 M47 51 L50 59" fill="none" stroke="#777879" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-2-cortex" d="M1 27 Q-2 18 6 14 Q7 9 16 7 Q22 2 29 3 Q34 -1 42 1 Q49 -1 56 4 Q64 5 67 14 Q73 18 72 26 C76 35 68 43 60 40 Q53 43 48 40 Q44 41 40 40 Q37 46 31 45 C23 49 14 45 13 39 Q5 39 5 34 Q0 33 1 27Z" fill="url(#cortical-grey)" stroke="#858687" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <g id="brain-2-folds">
+      <path id="brain-2-folds-light-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-2-folds-grey-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-2-folds-light-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-2-folds-grey-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-2-folds-light-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-2-folds-grey-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-2-folds-light-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-2-folds-grey-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-2-folds-light-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-2-folds-grey-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-2-folds-light-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-2-folds-grey-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-2-folds-light-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-2-folds-grey-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="brain-3" transform="translate(200 45.6)">
+    <path id="brain-3-stem" d="M34 42 Q44 49 48 60 L52 62 L54 59 L50 50 C53 47 51 43 45 40Z" fill="url(#cerebellar-grey)" stroke="#848484" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-3-cerebellum" d="M35 36 C39 24 64 29 66 38 C73 53 47 58 41 47 Q38 44 35 36Z" fill="url(#cerebellar-grey)" stroke="#797B7C" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <path id="brain-3-sulci" d="M43 39 Q45 48 59 42 Q62 41 67 44 M43 41 Q47 47 58 45 Q64 43 66 45 M45 46 Q49 50 60 47 L64 48 M48 49 Q55 52 62 49 M47 51 L50 59" fill="none" stroke="#777879" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-3-cortex" d="M1 27 Q-2 18 6 14 Q7 9 16 7 Q22 2 29 3 Q34 -1 42 1 Q49 -1 56 4 Q64 5 67 14 Q73 18 72 26 C76 35 68 43 60 40 Q53 43 48 40 Q44 41 40 40 Q37 46 31 45 C23 49 14 45 13 39 Q5 39 5 34 Q0 33 1 27Z" fill="url(#cortical-grey)" stroke="#858687" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <g id="brain-3-folds">
+      <path id="brain-3-folds-light-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-3-folds-grey-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-3-folds-light-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-3-folds-grey-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-3-folds-light-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-3-folds-grey-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-3-folds-light-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-3-folds-grey-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-3-folds-light-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-3-folds-grey-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-3-folds-light-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-3-folds-grey-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-3-folds-light-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-3-folds-grey-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="brain-4" transform="translate(82.7 75.5)">
+    <path id="brain-4-stem" d="M34 42 Q44 49 48 60 L52 62 L54 59 L50 50 C53 47 51 43 45 40Z" fill="url(#cerebellar-grey)" stroke="#848484" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-4-cerebellum" d="M35 36 C39 24 64 29 66 38 C73 53 47 58 41 47 Q38 44 35 36Z" fill="url(#cerebellar-grey)" stroke="#797B7C" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <path id="brain-4-sulci" d="M43 39 Q45 48 59 42 Q62 41 67 44 M43 41 Q47 47 58 45 Q64 43 66 45 M45 46 Q49 50 60 47 L64 48 M48 49 Q55 52 62 49 M47 51 L50 59" fill="none" stroke="#777879" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-4-cortex" d="M1 27 Q-2 18 6 14 Q7 9 16 7 Q22 2 29 3 Q34 -1 42 1 Q49 -1 56 4 Q64 5 67 14 Q73 18 72 26 C76 35 68 43 60 40 Q53 43 48 40 Q44 41 40 40 Q37 46 31 45 C23 49 14 45 13 39 Q5 39 5 34 Q0 33 1 27Z" fill="url(#cortical-grey)" stroke="#858687" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <g id="brain-4-folds">
+      <path id="brain-4-folds-light-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-4-folds-grey-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-4-folds-light-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-4-folds-grey-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-4-folds-light-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-4-folds-grey-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-4-folds-light-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-4-folds-grey-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-4-folds-light-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-4-folds-grey-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-4-folds-light-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-4-folds-grey-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-4-folds-light-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-4-folds-grey-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="brain-5" transform="translate(159.6 74.8)">
+    <path id="brain-5-stem" d="M34 42 Q44 49 48 60 L52 62 L54 59 L50 50 C53 47 51 43 45 40Z" fill="url(#cerebellar-grey)" stroke="#848484" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-5-cerebellum" d="M35 36 C39 24 64 29 66 38 C73 53 47 58 41 47 Q38 44 35 36Z" fill="url(#cerebellar-grey)" stroke="#797B7C" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <path id="brain-5-sulci" d="M43 39 Q45 48 59 42 Q62 41 67 44 M43 41 Q47 47 58 45 Q64 43 66 45 M45 46 Q49 50 60 47 L64 48 M48 49 Q55 52 62 49 M47 51 L50 59" fill="none" stroke="#777879" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-5-cortex" d="M1 27 Q-2 18 6 14 Q7 9 16 7 Q22 2 29 3 Q34 -1 42 1 Q49 -1 56 4 Q64 5 67 14 Q73 18 72 26 C76 35 68 43 60 40 Q53 43 48 40 Q44 41 40 40 Q37 46 31 45 C23 49 14 45 13 39 Q5 39 5 34 Q0 33 1 27Z" fill="url(#cortical-grey)" stroke="#858687" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <g id="brain-5-folds">
+      <path id="brain-5-folds-light-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-5-folds-grey-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-5-folds-light-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-5-folds-grey-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-5-folds-light-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-5-folds-grey-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-5-folds-light-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-5-folds-grey-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-5-folds-light-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-5-folds-grey-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-5-folds-light-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-5-folds-grey-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-5-folds-light-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-5-folds-grey-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="brain-6" transform="translate(239.9 76)">
+    <path id="brain-6-stem" d="M34 42 Q44 49 48 60 L52 62 L54 59 L50 50 C53 47 51 43 45 40Z" fill="url(#cerebellar-grey)" stroke="#848484" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-6-cerebellum" d="M35 36 C39 24 64 29 66 38 C73 53 47 58 41 47 Q38 44 35 36Z" fill="url(#cerebellar-grey)" stroke="#797B7C" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <path id="brain-6-sulci" d="M43 39 Q45 48 59 42 Q62 41 67 44 M43 41 Q47 47 58 45 Q64 43 66 45 M45 46 Q49 50 60 47 L64 48 M48 49 Q55 52 62 49 M47 51 L50 59" fill="none" stroke="#777879" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="brain-6-cortex" d="M1 27 Q-2 18 6 14 Q7 9 16 7 Q22 2 29 3 Q34 -1 42 1 Q49 -1 56 4 Q64 5 67 14 Q73 18 72 26 C76 35 68 43 60 40 Q53 43 48 40 Q44 41 40 40 Q37 46 31 45 C23 49 14 45 13 39 Q5 39 5 34 Q0 33 1 27Z" fill="url(#cortical-grey)" stroke="#858687" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft-shadow)"/>
+    <g id="brain-6-folds">
+      <path id="brain-6-folds-light-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-6-folds-grey-0" d="M3 20 C12 22 9 11 16 12 Q23 13 23 7 L27 4 M2 25 Q11 19 15 24 Q17 25 20 21 C17 10 29 16 30 8 Q32 3 37 3" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-6-folds-light-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-6-folds-grey-1" d="M35 7 C37 14 27 13 28 22 Q24 27 17 26 C8 23 7 30 8 33 M8 12 Q9 18 14 16 T19 15 M18 6 Q23 6 19 11" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-6-folds-light-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-6-folds-grey-2" d="M45 1 Q48 5 42 8 C38 11 42 14 37 17 L34 21 Q32 27 26 25 M51 5 L53 12 Q57 19 48 20 Q43 20 41 24" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-6-folds-light-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-6-folds-grey-3" d="M63 10 Q53 4 49 9 L45 14 Q39 16 42 20 M68 16 Q59 11 58 15 Q55 17 60 20 Q62 24 57 27 L50 26 Q45 26 40 29" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-6-folds-light-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-6-folds-grey-4" d="M65 19 Q62 27 66 29 Q72 33 68 38 M71 24 L66 26 M11 37 C12 31 24 29 26 34 M3 29 Q8 29 6 34" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-6-folds-light-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-6-folds-grey-5" d="M16 41 Q16 36 24 33 Q32 32 33 28 Q35 23 43 25 M22 44 C25 38 31 39 32 35 Q36 31 43 31 L49 30 Q62 28 63 35 Q66 37 68 37" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="brain-6-folds-light-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#C4C4C4" stroke-width="1.18" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.8 0.9)"/>
+      <path id="brain-6-folds-grey-6" d="M30 45 Q28 38 38 38 Q44 32 53 34 Q56 39 60 36 M34 44 Q35 39 40 40 M41 36 Q51 37 52 41" fill="none" stroke="#9B9B9D" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <ellipse id="brain-6-selection" cx="13.3" cy="23.1" rx="8.7" ry="8.7" fill="#5D8EA4" stroke="#2B5672" stroke-width="1.92"/>
+  </g>
+  <path id="zoom-0" d="M264 81 L332 26" fill="none" stroke="#174965" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+  <path id="zoom-1" d="M264 113 L334 248" fill="none" stroke="#174965" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+  <g id="age-1">
+    <path id="age-1-body" d="M67 203 L77 202 Q83 202 84 213 L86 222 Q90 220 91 230 L98 232 Q100 236 93 235 L85 234 L81 231 Q80 236 75 237 Q71 235 64 235 C54 234 54 227 59 225 L61 211 Q61 205 67 203Z" fill="#344E65" stroke="#263E50" stroke-width="0.74" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="age-1-head" d="M64 195 C63 182 80 181 80 194 Q83 197 79 198 L77 204 H67 L65 200 Q62 198 64 195Z" fill="#344E65" stroke="#263E50" stroke-width="0.73" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="age-1-arm" d="M63 210 L65 222 L72 226 M79 210 L81 222 L83 226 M67 230 L78 228 L84 229" fill="none" stroke="#263D4F" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="age-2" transform="translate(132.8 189.4)">
+    <ellipse id="age-2-head" cx="0" cy="0" rx="7.5" ry="7.5" fill="#325A72" stroke="#174361" stroke-width="1.15"/>
+    <path id="age-2-body" d="M-7.6 10.7 H7.6 V53.599999999999994 Q7.6 58.599999999999994 3.0 55.599999999999994 V25.6 H-3.0 V55.599999999999994 Q-7.6 58.599999999999994 -7.6 53.599999999999994Z" fill="#325A72" stroke="#174361" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="age-2-arms" d="M-19.6 26.7 L-6.6 11.7 H6.6 L19.6 26.7" fill="none" stroke="#325A72" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="age-3" transform="translate(191.8 188.2)">
+    <ellipse id="age-3-head" cx="0" cy="0" rx="7.7" ry="7.7" fill="#325A72" stroke="#174361" stroke-width="1.15"/>
+    <path id="age-3-body" d="M-9.16 13.1 H9.16 V67.5 Q9.16 72.5 4.5600000000000005 69.5 V41 H-4.5600000000000005 V69.5 Q-9.16 72.5 -9.16 67.5Z" fill="#325A72" stroke="#174361" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="age-3-arms" d="M-23.5 29.1 L-8.16 14.1 H8.16 L23.5 29.1" fill="none" stroke="#325A72" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="age-4" transform="translate(255.9 190.6)">
+    <ellipse id="age-4-head" cx="0" cy="0" rx="8.3" ry="8.3" fill="#325A72" stroke="#174361" stroke-width="1.15"/>
+    <path id="age-4-body" d="M-11 9 Q-7 5 -4 6 H5 Q11 5 14 12 L18 34 Q16 37 14 34 L10 13 L9 30 L10 45 L9 68 Q8 74 3 69 L2 40 H-2 L-3 68 Q-5 73 -9 69 L-10 47 L-8 31 L-9 14 L-15 35 Q-19 38 -18 33Z" fill="#325A72" stroke="#174361" stroke-width="0.93" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="age-4-cane" d="M15.6 70 V39 C15.6 33 22.4 32 22.4 39" fill="none" stroke="#163E58" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path id="upper-sampling-path" d="M539 55 611.8 57.5 611.8 43 630.3 66.1 611.8 89.3 611.8 74.3 537 70.3 Z" fill="url(#top-flow)" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="lower-sampling-path" d="M528 203 Q539 153 562 100 Q572 73 594 65 L608 74 Q585 73 574 111 Q552 170 547 203Z" fill="url(#bend-flow)" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="glia-type" x="351" y="44.3" font-size="26.856" font-family="Arial" font-weight="normal" fill="#DA0829">Oligodendrocytes</text>
+  <text id="neuron-type" x="351" y="153.5" font-size="26.6" font-family="Arial" font-weight="normal" fill="#040407">Neurons</text>
+  <g id="glia-1" transform="translate(390.3 64.3)">
+    <path id="glia-1-branches" d="M-23 21 Q-23 12 -16 10 Q-9 8 -6 1 M12 21 Q10 19 11 11 Q10 4 6 2" fill="none" stroke="#DA0829" stroke-width="1.32" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="glia-1-soma" d="M-8 3 Q-4 -8 2 -6 Q8 -5 10 4 Q3 3 3 6 L-2 6 Q-4 3 -8 3Z" fill="#DA0829" stroke="#A40016" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="glia-1-nucleus" cx="-0.1" cy="0" rx="2.8" ry="2.1" fill="#AC0928"/>
+    <rect id="glia-1-left" x="-36" y="19.54" width="28.9" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+    <rect id="glia-1-right" x="-2.5" y="19.54" width="28.1" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+  </g>
+  <g id="glia-2" transform="translate(463.4 64.9)">
+    <path id="glia-2-branches" d="M-23 21 Q-23 12 -16 10 Q-9 8 -6 1 M12 21 Q10 19 11 11 Q10 4 6 2" fill="none" stroke="#DA0829" stroke-width="1.32" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="glia-2-soma" d="M-8 3 Q-4 -8 2 -6 Q8 -5 10 4 Q3 3 3 6 L-2 6 Q-4 3 -8 3Z" fill="#DA0829" stroke="#A40016" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="glia-2-nucleus" cx="-0.1" cy="0" rx="2.8" ry="2.1" fill="#AC0928"/>
+    <rect id="glia-2-left" x="-36" y="19.54" width="28.9" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+    <rect id="glia-2-right" x="-2.5" y="19.54" width="28.1" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+  </g>
+  <g id="glia-3" transform="translate(537.1 64.2)">
+    <path id="glia-3-branches" d="M-23 21 Q-23 12 -16 10 Q-9 8 -6 1 M12 21 Q10 19 11 11 Q10 4 6 2" fill="none" stroke="#DA0829" stroke-width="1.32" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="glia-3-soma" d="M-8 3 Q-4 -8 2 -6 Q8 -5 10 4 Q3 3 3 6 L-2 6 Q-4 3 -8 3Z" fill="#DA0829" stroke="#A40016" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="glia-3-nucleus" cx="-0.1" cy="0" rx="2.8" ry="2.1" fill="#AC0928"/>
+    <rect id="glia-3-left" x="-36" y="19.54" width="28.9" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+    <rect id="glia-3-right" x="-2.5" y="19.54" width="28.1" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+    <ellipse id="glia-3-selection" cx="0.55" cy="0" rx="8.3" ry="8.2" fill="#3C7291" stroke="#234D67" stroke-width="1.8" fill-opacity="0.7"/>
+  </g>
+  <g id="glia-4" transform="translate(388.1 100.7)">
+    <path id="glia-4-branches" d="M-23 21 Q-23 12 -16 10 Q-9 8 -6 1 M12 21 Q10 19 11 11 Q10 4 6 2" fill="none" stroke="#DA0829" stroke-width="1.32" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="glia-4-soma" d="M-8 3 Q-4 -8 2 -6 Q8 -5 10 4 Q3 3 3 6 L-2 6 Q-4 3 -8 3Z" fill="#DA0829" stroke="#A40016" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="glia-4-nucleus" cx="-0.1" cy="0" rx="2.8" ry="2.1" fill="#AC0928"/>
+    <rect id="glia-4-left" x="-36" y="19.54" width="28.9" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+    <rect id="glia-4-right" x="-2.5" y="19.54" width="28.1" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+  </g>
+  <g id="glia-5" transform="translate(460.1 102.6)">
+    <path id="glia-5-branches" d="M-23 21 Q-23 12 -16 10 Q-9 8 -6 1 M12 21 Q10 19 11 11 Q10 4 6 2" fill="none" stroke="#DA0829" stroke-width="1.32" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="glia-5-soma" d="M-8 3 Q-4 -8 2 -6 Q8 -5 10 4 Q3 3 3 6 L-2 6 Q-4 3 -8 3Z" fill="#DA0829" stroke="#A40016" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="glia-5-nucleus" cx="-0.1" cy="0" rx="2.8" ry="2.1" fill="#AC0928"/>
+    <rect id="glia-5-left" x="-36" y="19.54" width="28.9" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+    <rect id="glia-5-right" x="-2.5" y="19.54" width="28.1" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+  </g>
+  <g id="glia-6" transform="translate(533.1 101.2)">
+    <path id="glia-6-branches" d="M-23 21 Q-23 12 -16 10 Q-9 8 -6 1 M12 21 Q10 19 11 11 Q10 4 6 2" fill="none" stroke="#DA0829" stroke-width="1.32" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="glia-6-soma" d="M-8 3 Q-4 -8 2 -6 Q8 -5 10 4 Q3 3 3 6 L-2 6 Q-4 3 -8 3Z" fill="#DA0829" stroke="#A40016" stroke-width="0.57" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="glia-6-nucleus" cx="-0.1" cy="0" rx="2.8" ry="2.1" fill="#AC0928"/>
+    <rect id="glia-6-left" x="-36" y="19.54" width="28.9" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+    <rect id="glia-6-right" x="-2.5" y="19.54" width="28.1" height="3.64" fill="#DA0829" stroke="#9E1128" stroke-width="0.45" rx="1.81" ry="1.81"/>
+  </g>
+  <g id="neuron-1" transform="translate(373 200.9)">
+    <path id="neuron-1-axon" d="M0 2 C-4 15 2 25 0 42 Q-1 47 -8 48 L-12 51 M0 40 Q0 46 7 49 L11 50 M-6 48 Q-3 51 -9 55 M6 48 L3 55 M0 44 Q-4 51 0 57 M0 44 L3 50 M7 49 L9 55" fill="none" stroke="#322F31" stroke-width="1.03" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="neuron-1-dendrites">
+      <path id="neuron-1-dendrites-apical" d="M0 2 L-2 -15 M-2 -15 L-7 -20 L-8 -24 M-2 -15 L-3 -23 L-2 -30 M-2 -15 L3 -20 L5 -25 M2 -19 L1 -24 M-3 -20 L-5 -24 M-6 -20 L-5 -23" fill="none" stroke="#322F31" stroke-width="0.76" stroke-linejoin="round" stroke-linecap="round"/>
+      <g id="neuron-1-dendrites-basal--1">
+        <path id="neuron-1-dendrites-basal--1-primary" d="M0 0 L-10 1 L-16 -1 L-21 0 M-7 0 L-11 -5 L-11 -9 M-10 -4 L-16 -6 L-18 -9 M-8 1 L-11 4 L-17 4 M-13 1 L-17 2 L-19 4 M-15 -1 L-21 -4 M-15 -4 L-15 -2 M-5 1 L-4 4 M-14 4 L-11 7 M-10 -3 L-8 -6 M-17 -2 L-17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-1-dendrites-basal--1-terminal-0" cx="-12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-1-dendrites-basal--1-terminal-1" cx="-9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-1-dendrites-basal--1-terminal-2" cx="-2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+      <g id="neuron-1-dendrites-basal-1">
+        <path id="neuron-1-dendrites-basal-1-primary" d="M0 0 L10 1 L16 -1 L21 0 M7 0 L11 -5 L11 -9 M10 -4 L16 -6 L18 -9 M8 1 L11 4 L17 4 M13 1 L17 2 L19 4 M15 -1 L21 -4 M15 -4 L15 -2 M5 1 L4 4 M14 4 L11 7 M10 -3 L8 -6 M17 -2 L17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-1-dendrites-basal-1-terminal-0" cx="12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-1-dendrites-basal-1-terminal-1" cx="9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-1-dendrites-basal-1-terminal-2" cx="2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+    </g>
+    <path id="neuron-1-soma" d="M-3 1 Q-1 -1 0 -5 Q.5 -2 3 1 Q1 5 -3 1Z" fill="#322F31" stroke="#322F31" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="neuron-2" transform="translate(414.5 186.2)">
+    <path id="neuron-2-axon" d="M0 2 C-4 15 2 25 0 42 Q-1 47 -8 48 L-12 51 M0 40 Q0 46 7 49 L11 50 M-6 48 Q-3 51 -9 55 M6 48 L3 55 M0 44 Q-4 51 0 57 M0 44 L3 50 M7 49 L9 55" fill="none" stroke="#322F31" stroke-width="1.03" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="neuron-2-dendrites">
+      <path id="neuron-2-dendrites-apical" d="M0 2 L-2 -15 M-2 -15 L-7 -20 L-8 -24 M-2 -15 L-3 -23 L-2 -30 M-2 -15 L3 -20 L5 -25 M2 -19 L1 -24 M-3 -20 L-5 -24 M-6 -20 L-5 -23" fill="none" stroke="#322F31" stroke-width="0.76" stroke-linejoin="round" stroke-linecap="round"/>
+      <g id="neuron-2-dendrites-basal--1">
+        <path id="neuron-2-dendrites-basal--1-primary" d="M0 0 L-10 1 L-16 -1 L-21 0 M-7 0 L-11 -5 L-11 -9 M-10 -4 L-16 -6 L-18 -9 M-8 1 L-11 4 L-17 4 M-13 1 L-17 2 L-19 4 M-15 -1 L-21 -4 M-15 -4 L-15 -2 M-5 1 L-4 4 M-14 4 L-11 7 M-10 -3 L-8 -6 M-17 -2 L-17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-2-dendrites-basal--1-terminal-0" cx="-12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-2-dendrites-basal--1-terminal-1" cx="-9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-2-dendrites-basal--1-terminal-2" cx="-2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+      <g id="neuron-2-dendrites-basal-1">
+        <path id="neuron-2-dendrites-basal-1-primary" d="M0 0 L10 1 L16 -1 L21 0 M7 0 L11 -5 L11 -9 M10 -4 L16 -6 L18 -9 M8 1 L11 4 L17 4 M13 1 L17 2 L19 4 M15 -1 L21 -4 M15 -4 L15 -2 M5 1 L4 4 M14 4 L11 7 M10 -3 L8 -6 M17 -2 L17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-2-dendrites-basal-1-terminal-0" cx="12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-2-dendrites-basal-1-terminal-1" cx="9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-2-dendrites-basal-1-terminal-2" cx="2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+    </g>
+    <path id="neuron-2-soma" d="M-3 1 Q-1 -1 0 -5 Q.5 -2 3 1 Q1 5 -3 1Z" fill="#322F31" stroke="#322F31" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="neuron-3" transform="translate(456.6 201.8)">
+    <path id="neuron-3-axon" d="M0 2 C-4 15 2 25 0 42 Q-1 47 -8 48 L-12 51 M0 40 Q0 46 7 49 L11 50 M-6 48 Q-3 51 -9 55 M6 48 L3 55 M0 44 Q-4 51 0 57 M0 44 L3 50 M7 49 L9 55" fill="none" stroke="#322F31" stroke-width="1.03" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="neuron-3-dendrites">
+      <path id="neuron-3-dendrites-apical" d="M0 2 L-2 -15 M-2 -15 L-7 -20 L-8 -24 M-2 -15 L-3 -23 L-2 -30 M-2 -15 L3 -20 L5 -25 M2 -19 L1 -24 M-3 -20 L-5 -24 M-6 -20 L-5 -23" fill="none" stroke="#322F31" stroke-width="0.76" stroke-linejoin="round" stroke-linecap="round"/>
+      <g id="neuron-3-dendrites-basal--1">
+        <path id="neuron-3-dendrites-basal--1-primary" d="M0 0 L-10 1 L-16 -1 L-21 0 M-7 0 L-11 -5 L-11 -9 M-10 -4 L-16 -6 L-18 -9 M-8 1 L-11 4 L-17 4 M-13 1 L-17 2 L-19 4 M-15 -1 L-21 -4 M-15 -4 L-15 -2 M-5 1 L-4 4 M-14 4 L-11 7 M-10 -3 L-8 -6 M-17 -2 L-17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-3-dendrites-basal--1-terminal-0" cx="-12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-3-dendrites-basal--1-terminal-1" cx="-9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-3-dendrites-basal--1-terminal-2" cx="-2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+      <g id="neuron-3-dendrites-basal-1">
+        <path id="neuron-3-dendrites-basal-1-primary" d="M0 0 L10 1 L16 -1 L21 0 M7 0 L11 -5 L11 -9 M10 -4 L16 -6 L18 -9 M8 1 L11 4 L17 4 M13 1 L17 2 L19 4 M15 -1 L21 -4 M15 -4 L15 -2 M5 1 L4 4 M14 4 L11 7 M10 -3 L8 -6 M17 -2 L17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-3-dendrites-basal-1-terminal-0" cx="12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-3-dendrites-basal-1-terminal-1" cx="9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-3-dendrites-basal-1-terminal-2" cx="2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+    </g>
+    <path id="neuron-3-soma" d="M-3 1 Q-1 -1 0 -5 Q.5 -2 3 1 Q1 5 -3 1Z" fill="#322F31" stroke="#322F31" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="neuron-4" transform="translate(497.9 186.6)">
+    <path id="neuron-4-axon" d="M0 2 C-4 15 2 25 0 42 Q-1 47 -8 48 L-12 51 M0 40 Q0 46 7 49 L11 50 M-6 48 Q-3 51 -9 55 M6 48 L3 55 M0 44 Q-4 51 0 57 M0 44 L3 50 M7 49 L9 55" fill="none" stroke="#322F31" stroke-width="1.03" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="neuron-4-dendrites">
+      <path id="neuron-4-dendrites-apical" d="M0 2 L-2 -15 M-2 -15 L-7 -20 L-8 -24 M-2 -15 L-3 -23 L-2 -30 M-2 -15 L3 -20 L5 -25 M2 -19 L1 -24 M-3 -20 L-5 -24 M-6 -20 L-5 -23" fill="none" stroke="#322F31" stroke-width="0.76" stroke-linejoin="round" stroke-linecap="round"/>
+      <g id="neuron-4-dendrites-basal--1">
+        <path id="neuron-4-dendrites-basal--1-primary" d="M0 0 L-10 1 L-16 -1 L-21 0 M-7 0 L-11 -5 L-11 -9 M-10 -4 L-16 -6 L-18 -9 M-8 1 L-11 4 L-17 4 M-13 1 L-17 2 L-19 4 M-15 -1 L-21 -4 M-15 -4 L-15 -2 M-5 1 L-4 4 M-14 4 L-11 7 M-10 -3 L-8 -6 M-17 -2 L-17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-4-dendrites-basal--1-terminal-0" cx="-12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-4-dendrites-basal--1-terminal-1" cx="-9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-4-dendrites-basal--1-terminal-2" cx="-2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+      <g id="neuron-4-dendrites-basal-1">
+        <path id="neuron-4-dendrites-basal-1-primary" d="M0 0 L10 1 L16 -1 L21 0 M7 0 L11 -5 L11 -9 M10 -4 L16 -6 L18 -9 M8 1 L11 4 L17 4 M13 1 L17 2 L19 4 M15 -1 L21 -4 M15 -4 L15 -2 M5 1 L4 4 M14 4 L11 7 M10 -3 L8 -6 M17 -2 L17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-4-dendrites-basal-1-terminal-0" cx="12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-4-dendrites-basal-1-terminal-1" cx="9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-4-dendrites-basal-1-terminal-2" cx="2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+    </g>
+    <path id="neuron-4-soma" d="M-3 1 Q-1 -1 0 -5 Q.5 -2 3 1 Q1 5 -3 1Z" fill="#322F31" stroke="#322F31" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="neuron-5" transform="translate(540.5 201.8)">
+    <path id="neuron-5-axon" d="M0 2 C-4 15 2 25 0 42 Q-1 47 -8 48 L-12 51 M0 40 Q0 46 7 49 L11 50 M-6 48 Q-3 51 -9 55 M6 48 L3 55 M0 44 Q-4 51 0 57 M0 44 L3 50 M7 49 L9 55" fill="none" stroke="#322F31" stroke-width="1.03" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="neuron-5-dendrites">
+      <path id="neuron-5-dendrites-apical" d="M0 2 L-2 -15 M-2 -15 L-7 -20 L-8 -24 M-2 -15 L-3 -23 L-2 -30 M-2 -15 L3 -20 L5 -25 M2 -19 L1 -24 M-3 -20 L-5 -24 M-6 -20 L-5 -23" fill="none" stroke="#322F31" stroke-width="0.76" stroke-linejoin="round" stroke-linecap="round"/>
+      <g id="neuron-5-dendrites-basal--1">
+        <path id="neuron-5-dendrites-basal--1-primary" d="M0 0 L-10 1 L-16 -1 L-21 0 M-7 0 L-11 -5 L-11 -9 M-10 -4 L-16 -6 L-18 -9 M-8 1 L-11 4 L-17 4 M-13 1 L-17 2 L-19 4 M-15 -1 L-21 -4 M-15 -4 L-15 -2 M-5 1 L-4 4 M-14 4 L-11 7 M-10 -3 L-8 -6 M-17 -2 L-17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-5-dendrites-basal--1-terminal-0" cx="-12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-5-dendrites-basal--1-terminal-1" cx="-9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-5-dendrites-basal--1-terminal-2" cx="-2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+      <g id="neuron-5-dendrites-basal-1">
+        <path id="neuron-5-dendrites-basal-1-primary" d="M0 0 L10 1 L16 -1 L21 0 M7 0 L11 -5 L11 -9 M10 -4 L16 -6 L18 -9 M8 1 L11 4 L17 4 M13 1 L17 2 L19 4 M15 -1 L21 -4 M15 -4 L15 -2 M5 1 L4 4 M14 4 L11 7 M10 -3 L8 -6 M17 -2 L17 -4" fill="none" stroke="#322F31" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse id="neuron-5-dendrites-basal-1-terminal-0" cx="12" cy="51" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-5-dendrites-basal-1-terminal-1" cx="9" cy="55" rx="0.97" ry="0.97" fill="#322F31"/>
+        <ellipse id="neuron-5-dendrites-basal-1-terminal-2" cx="2" cy="58" rx="0.97" ry="0.97" fill="#322F31"/>
+      </g>
+    </g>
+    <path id="neuron-5-soma" d="M-3 1 Q-1 -1 0 -5 Q.5 -2 3 1 Q1 5 -3 1Z" fill="#322F31" stroke="#322F31" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="neuron-5-selection" cx="0" cy="0" rx="8.2" ry="8.2" fill="#538399" stroke="#254967" stroke-width="1.9" fill-opacity="0.66"/>
+  </g>
+  <path id="PTA-down" d="M821.2 118.5 821.2 131.9 843.5 131.9 808.5 150.5 773.5 131.9 795.8 131.9 795.8 118.5 Z" fill="#8BB7BF" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="PTA">
+    <rect id="PTA-frame" x="632.1" y="12.2" width="352.9" height="107.3" fill="#E1F3F7" stroke="#78CCD4" stroke-width="1.34" rx="10.8" ry="10.8"/>
+    <text id="PTA-line-1" x="748.589" y="42.1" font-size="26.2" font-family="Arial" font-weight="normal" fill="#040407">Single cell</text>
+    <text id="PTA-line-2" x="646.642" y="74.5" font-size="26.2" font-family="Arial" font-weight="normal" fill="#040407">whole genome amplification</text>
+    <text id="PTA-line-3" x="774.098" y="106.9" font-size="26.2" font-family="Arial" font-weight="normal" fill="#040407">(PTA)</text>
+  </g>
+  <path id="SCAN2-down" d="M821.2 246.35 821.2 264.1 843.5 264.1 808.5 282.7 773.5 264.1 795.8 264.1 795.8 246.35 Z" fill="#8BB7BF" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="SCAN2">
+    <rect id="SCAN2-frame" x="632.1" y="153.7" width="352.9" height="93.65" fill="#E1F3F7" stroke="#78CCD4" stroke-width="1.34" rx="10.8" ry="10.8"/>
+    <text id="SCAN2-line-1" x="666.317" y="193.3" font-size="26.2" font-family="Arial" font-weight="normal" fill="#040407">Somatic mutation calling</text>
+    <text id="SCAN2-line-2" x="755.894" y="225.7" font-size="26.2" font-family="Arial" font-weight="normal" fill="#040407">(SCAN2)</text>
+  </g>
+  <rect id="panel-field" x="12" y="286.8" width="973.4" height="692.2" fill="#EAFAF0" rx="15.7" ry="15.7"/>
+  <path id="integrated-header" d="M12 344 L12 302 Q12 286 28 286 H969 Q985.6 286 985.6 302 V344Z" fill="#E1F3F7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect id="legend-field" x="12" y="343" width="973.3" height="31.3" fill="#D2E6ED"/>
+  <rect id="comparison-1" x="12" y="374.1" width="324.5" height="382.3" fill="#E5EDF8"/>
+  <rect id="comparison-2" x="336.3" y="374.1" width="324.5" height="382.3" fill="#F9EDED"/>
+  <rect id="comparison-3" x="661" y="374.1" width="324.5" height="382.3" fill="#F9E8FA"/>
+  <rect id="study-frame" x="11.8" y="286.5" width="973.7" height="692.7" fill="none" stroke="#78CCD4" stroke-width="2.17" rx="15.7" ry="15.7"/>
+  <text id="integrative" x="90.341" y="326.1" font-size="30.5" font-family="Arial" font-weight="bold" fill="#040407">Integrative analysis of scWGS, snRNA-seq, snATAC-seq</text>
+  <g id="cell-key-1" transform="translate(326.9 350)">
+    <rect id="cell-key-1-chip" x="0" y="0" width="16.3" height="16.3" fill="#F33E64" rx="2.6" ry="2.6"/>
+    <text id="cell-key-1-label" x="25.8" y="15.5" font-size="22.45" font-family="Arial" font-weight="normal" fill="#040407">Oligodendrocytes</text>
+  </g>
+  <g id="cell-key-2" transform="translate(556.4 350)">
+    <rect id="cell-key-2-chip" x="0" y="0" width="16.3" height="16.3" fill="#040407" rx="2.6" ry="2.6"/>
+    <text id="cell-key-2-label" x="25.8" y="15.5" font-size="22.45" font-family="Arial" font-weight="normal" fill="#040407">Neurons</text>
+  </g>
+  <text id="age-heading-1" x="76.896" y="418.1" font-size="26.65" font-family="Arial" font-weight="normal" fill="#040407">Accumulation of</text>
+  <text id="age-heading-2" x="60.598" y="449.9" font-size="26.65" font-family="Arial" font-weight="normal" fill="#040407">mutations with age</text>
+  <g id="age-axes">
+    <path id="age-axes-x" d="M76.68 669.855 276.9 669.855 276.9 665.57 288.6 672.1 276.9 678.63 276.9 674.345 76.68 674.345 Z" fill="#040407" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="age-axes-y" d="M76.52 674.27 76.52 474.39 72.17 474.39 78.8 463.0 85.43 474.39 81.08 474.39 81.08 674.27 Z" fill="#040407" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text id="age-ylabel" x="-18.494" y="573.6" font-size="23.65" font-family="Arial" font-weight="normal" fill="#040407" transform="rotate(-90 61.699999999999996 573.6)">Mutation Count</text>
+  <text id="cancer-heading-1" x="353.417" y="418.1" font-size="26.65" font-family="Arial" font-weight="normal" fill="#040407">Correlation with somatic</text>
+  <text id="cancer-heading-2" x="380.06" y="449.9" font-size="26.65" font-family="Arial" font-weight="normal" fill="#040407">mutations in cancer</text>
+  <g id="cancer-axes">
+    <path id="cancer-axes-x" d="M401.18 670.055 601.4 670.055 601.4 665.77 613.1 672.3 601.4 678.83 601.4 674.545 401.18 674.545 Z" fill="#040407" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="cancer-axes-y" d="M401.02 674.47 401.02 474.59 396.67 474.59 403.3 463.2 409.93 474.59 405.58 474.59 405.58 674.47 Z" fill="#040407" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text id="cancer-ylabel" x="293.83" y="573.6" font-size="23.65" font-family="Arial" font-weight="normal" fill="#040407" transform="rotate(-90 381.90000000000003 573.6)">Mutation Density</text>
+  <text id="position-heading-1" x="730.648" y="418.1" font-size="26.65" font-family="Arial" font-weight="normal" fill="#040407">Biased mutation</text>
+  <text id="position-heading-2" x="695.832" y="449.9" font-size="26.65" font-family="Arial" font-weight="normal" fill="#040407">distribution in genome</text>
+  <g id="position-axes">
+    <path id="position-axes-x" d="M725.08 668.355 925.3 668.355 925.3 664.07 937.0 670.6 925.3 677.13 925.3 672.845 725.08 672.845 Z" fill="#040407" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="position-axes-y" d="M724.92 672.77 724.92 472.89 720.57 472.89 727.2 461.5 733.83 472.89 729.48 472.89 729.48 672.77 Z" fill="#040407" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text id="position-ylabel" x="629.906" y="573.6" font-size="23.65" font-family="Arial" font-weight="normal" fill="#040407" transform="rotate(-90 710.1 573.6)">Mutation Count</text>
+  <text id="age-x" x="165.504" y="704.1" font-size="23.6" font-family="Arial" font-weight="normal" fill="#040407">Age</text>
+  <text id="genome-x" x="414.375" y="704.1" font-size="23.55" font-family="Arial" font-weight="normal" fill="#040407">Genome Position</text>
+  <path id="glial-snvs" d="M82.1 664 L258.8 529.9" fill="none" stroke="#F33E64" stroke-width="3.54" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="neuronal-snvs" d="M82.1 664 L277 589.7" fill="none" stroke="#040407" stroke-width="3.54" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="glial-indels" d="M82.1 666 L277.8 651.8" fill="none" stroke="#F33E64" stroke-width="3.54" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.5 10.3"/>
+  <path id="neuronal-indels" d="M82.1 666 L276 627.1" fill="none" stroke="#040407" stroke-width="3.54" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.8 10.2"/>
+  <g id="variant-key-1" transform="translate(74.3 732.6)">
+    <path id="variant-key-1-line" d="M0 0 L28.4 0" fill="none" stroke="#5C5E61" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+    <text id="variant-key-1-label" x="33.2" y="6.2" font-size="19.5" font-family="Arial" font-weight="normal" fill="#040407">sSNVs</text>
+  </g>
+  <g id="variant-key-2" transform="translate(186.8 732.6)">
+    <path id="variant-key-2-line" d="M0 0 L28.4 0" fill="none" stroke="#5C5E61" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+    <text id="variant-key-2-label" x="33.2" y="6.2" font-size="19.5" font-family="Arial" font-weight="normal" fill="#040407">sIndels</text>
+  </g>
+  <g id="red-density">
+    <path id="red-density-trend" d="M410 587 C423 577 440 540 459 570 C475 594 479 626 501 632 C528 639 536 517 561 540 C576 555 588 589 603 624" fill="none" stroke="#F33E64" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="red-density-points">
+      <ellipse id="red-density-points-point-1" cx="426" cy="566" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-2" cx="432.2" cy="576" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-3" cx="439.5" cy="553.1" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-4" cx="449" cy="562" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-5" cx="457" cy="563" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-6" cx="462.8" cy="563.4" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-7" cx="484.3" cy="624.7" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-8" cx="498.6" cy="641.8" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-9" cx="509" cy="632" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-10" cx="517.8" cy="624.2" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-11" cx="526.6" cy="604.6" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-12" cx="541" cy="562" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-13" cx="553.2" cy="515.8" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-14" cx="557.2" cy="489.4" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-15" cx="566.5" cy="529.6" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-16" cx="587.1" cy="565.6" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-density-points-point-17" cx="596.5" cy="606.2" rx="2.81" ry="2.81" fill="#F33E64"/>
+    </g>
+  </g>
+  <g id="gray-density">
+    <path id="gray-density-trend" d="M410 587 C431 568 449 551 465 577 C478 600 480 628 503 631 C519 629 547 527 565 524 C580 521 585 569 599 608" fill="none" stroke="#BABCBE" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="gray-density-points">
+      <ellipse id="gray-density-points-point-1" cx="428" cy="559" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-2" cx="437" cy="567" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-3" cx="455.8" cy="566" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-4" cx="478.5" cy="608" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-5" cx="492" cy="628.6" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-6" cx="503" cy="628.3" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-7" cx="516" cy="608" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-8" cx="534.7" cy="581.1" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-9" cx="538.6" cy="546.4" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-10" cx="542.6" cy="565" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-11" cx="570.9" cy="520.5" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-12" cx="580.2" cy="515.8" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+      <ellipse id="gray-density-points-point-13" cx="587.6" cy="571.6" rx="2.81" ry="2.81" fill="#D0CFD0"/>
+    </g>
+  </g>
+  <g id="black-density">
+    <path id="black-density-trend" d="M409.5 589.3 Q434 589 447 589 C468 584 483 589 508 588 Q535 586 562 586.5 Q582 585 602.3 590.8" fill="none" stroke="#040407" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="black-density-points">
+      <ellipse id="black-density-points-point-1" cx="410" cy="589" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-2" cx="428" cy="591.5" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-3" cx="434" cy="587.3" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-4" cx="439.3" cy="592.5" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-5" cx="446.5" cy="596.2" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-6" cx="452.9" cy="590.3" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-7" cx="465.3" cy="579.7" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-8" cx="470.2" cy="589.3" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-9" cx="481.6" cy="583.8" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-10" cx="493.8" cy="592.4" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-11" cx="505.5" cy="589.7" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-12" cx="516.6" cy="586.4" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-13" cx="526.1" cy="592.8" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-14" cx="531" cy="585.7" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-15" cx="543.5" cy="590.7" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-16" cx="549.8" cy="586.2" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-17" cx="562.7" cy="584.4" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-18" cx="572.3" cy="586.1" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-19" cx="582.5" cy="586.9" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-density-points-point-20" cx="594.6" cy="596.7" rx="2.81" ry="2.81" fill="#040407"/>
+    </g>
+  </g>
+  <g id="cancer-key">
+    <rect id="cancer-key-chip" x="422.5" y="724.5" width="14.3" height="14.9" fill="#BABBBB" rx="2.4" ry="2.4"/>
+    <text id="cancer-key-label" x="442.6" y="738.8" font-size="19.4" font-family="Arial" font-weight="normal" fill="#040407">Cancer Mutations</text>
+  </g>
+  <g id="red-distribution">
+    <path id="red-distribution-trend" d="M747 522.8 L914.7 614.8" fill="none" stroke="#F33E64" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="red-distribution-points">
+      <ellipse id="red-distribution-points-point-1" cx="779" cy="530" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-distribution-points-point-2" cx="783.5" cy="551.8" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-distribution-points-point-3" cx="828.1" cy="531.1" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-distribution-points-point-4" cx="838" cy="576.5" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-distribution-points-point-5" cx="854.7" cy="595.4" rx="2.81" ry="2.81" fill="#F33E64"/>
+      <ellipse id="red-distribution-points-point-6" cx="900.6" cy="600.7" rx="2.81" ry="2.81" fill="#F33E64"/>
+    </g>
+  </g>
+  <g id="black-distribution">
+    <path id="black-distribution-trend" d="M745.2 612.1 L913.4 520.2" fill="none" stroke="#040407" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="black-distribution-points">
+      <ellipse id="black-distribution-points-point-1" cx="770.6" cy="627.1" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-distribution-points-point-2" cx="795.8" cy="589.2" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-distribution-points-point-3" cx="813.3" cy="568.7" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-distribution-points-point-4" cx="863.6" cy="555.9" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-distribution-points-point-5" cx="872.4" cy="534.9" rx="2.81" ry="2.81" fill="#040407"/>
+      <ellipse id="black-distribution-points-point-6" cx="897.8" cy="520.6" rx="2.81" ry="2.81" fill="#040407"/>
+    </g>
+  </g>
+  <path id="continuum-1" d="M730.5 696.1 751.7 679.7 751.7 685.35 902.5 685.35 902.5 679.7 923.7 696.1 902.5 712.5 902.5 706.85 751.7 706.85 751.7 712.5 Z" fill="#D1C1D0" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="dimension-1" x="772.638" y="704.4" font-size="23.7" font-family="Arial" font-weight="normal" font-style="italic" fill="#040407">Chromatin</text>
+  <text id="low-1" x="668.646" y="703.0" font-size="19.1" font-family="Arial" font-weight="normal" fill="#040407">Closed</text>
+  <text id="high-1" x="927.2" y="703.0" font-size="19.1" font-family="Arial" font-weight="normal" fill="#040407">Open</text>
+  <path id="continuum-2" d="M730.5 728.9 751.7 712.5 751.7 718.15 902.5 718.15 902.5 712.5 923.7 728.9 902.5 745.3 902.5 739.65 751.7 739.65 751.7 745.3 Z" fill="#D1C1D0" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="dimension-2" x="758.81" y="737.2" font-size="23.7" font-family="Arial" font-weight="normal" font-style="italic" fill="#040407">Transcription</text>
+  <text id="low-2" x="693.062" y="735.8" font-size="19.1" font-family="Arial" font-weight="normal" fill="#040407">Low</text>
+  <text id="high-2" x="927.2" y="735.8" font-size="19.1" font-family="Arial" font-weight="normal" fill="#040407">High</text>
+  <text id="matrix-title" x="402.908" y="793.4" font-size="26.3" font-family="Arial" font-weight="normal" fill="#040407">Mutational Signatures</text>
+  <text id="snv-caption" x="279.814" y="826.6" font-size="22.85" font-family="Arial" font-weight="normal" font-style="italic" fill="#040407">SNV Signatures</text>
+  <text id="indel-caption" x="607.531" y="826.6" font-size="22.85" font-family="Arial" font-weight="normal" font-style="italic" fill="#040407">Indel Signatures</text>
+  <g id="matrix">
+    <path id="matrix-rows" d="M208 919 H855.7" fill="none" stroke="#BCDCCB" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="matrix-columns" d="M284.2 867.4 V970.2 M366.6 867.4 V970.2 M449 867.4 V970.2 M612.1 867.4 V970.2 M694.1 867.4 V970.2 M776.9 867.4 V970.2 M855.9 867.4 V970.2" fill="none" stroke="#BCDCCB" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="matrix-divider" d="M206.7 970.1 V867.1 H856.1 M531.6 842.2 V970.1" fill="none" stroke="#040407" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text id="row-neuron" x="112.954" y="899.8" font-size="22.95" font-family="Arial" font-weight="normal" fill="#040407">Neurons</text>
+  <text id="row-glia" x="24.6" y="952.7" font-size="22.5" font-family="Arial" font-weight="normal" fill="#F33E64">Oligodendrocytes</text>
+  <text id="signature-SBS1" x="215.977" y="858.2" font-size="22.7" font-family="Arial" font-weight="normal" fill="#040407">SBS1</text>
+  <ellipse id="neurons-SBS1" cx="245" cy="893.6" rx="5.26" ry="5.26" fill="#040407"/>
+  <ellipse id="oligodendrocytes-SBS1" cx="245" cy="946.6" rx="9.04" ry="9.04" fill="#F33E64"/>
+  <text id="signature-SBS5" x="296.377" y="858.2" font-size="22.7" font-family="Arial" font-weight="normal" fill="#040407">SBS5</text>
+  <ellipse id="neurons-SBS5" cx="325.4" cy="893.6" rx="13.29" ry="13.29" fill="#040407"/>
+  <ellipse id="oligodendrocytes-SBS5" cx="325.4" cy="946.6" rx="13.29" ry="13.29" fill="#F33E64"/>
+  <text id="signature-SBS16" x="372.164" y="858.2" font-size="22.7" font-family="Arial" font-weight="normal" fill="#040407">SBS16</text>
+  <ellipse id="neurons-SBS16" cx="407.5" cy="893.6" rx="9.04" ry="9.04" fill="#040407"/>
+  <ellipse id="oligodendrocytes-SBS16" cx="407.5" cy="946.6" rx="5.26" ry="5.26" fill="#F33E64"/>
+  <text id="signature-SBS32" x="453.964" y="858.2" font-size="22.7" font-family="Arial" font-weight="normal" fill="#040407">SBS32</text>
+  <ellipse id="oligodendrocytes-SBS32" cx="489.3" cy="946.6" rx="9.04" ry="9.04" fill="#F33E64"/>
+  <text id="signature-ID4" x="555.238" y="858.2" font-size="22.7" font-family="Arial" font-weight="normal" fill="#040407">ID4</text>
+  <ellipse id="neurons-ID4" cx="572.9" cy="893.6" rx="13.29" ry="13.29" fill="#040407"/>
+  <ellipse id="oligodendrocytes-ID4" cx="572.9" cy="946.6" rx="5.26" ry="5.26" fill="#F33E64"/>
+  <text id="signature-ID5" x="636.838" y="858.2" font-size="22.7" font-family="Arial" font-weight="normal" fill="#040407">ID5</text>
+  <ellipse id="neurons-ID5" cx="654.5" cy="893.6" rx="13.29" ry="13.29" fill="#040407"/>
+  <ellipse id="oligodendrocytes-ID5" cx="654.5" cy="946.6" rx="13.29" ry="13.29" fill="#F33E64"/>
+  <text id="signature-ID8" x="720.238" y="858.2" font-size="22.7" font-family="Arial" font-weight="normal" fill="#040407">ID8</text>
+  <ellipse id="neurons-ID8" cx="737.9" cy="893.6" rx="13.29" ry="13.29" fill="#040407"/>
+  <ellipse id="oligodendrocytes-ID8" cx="737.9" cy="946.6" rx="13.29" ry="13.29" fill="#F33E64"/>
+  <text id="signature-ID9" x="798.338" y="858.2" font-size="22.7" font-family="Arial" font-weight="normal" fill="#040407">ID9</text>
+  <ellipse id="neurons-ID9" cx="816" cy="893.6" rx="5.26" ry="5.26" fill="#040407"/>
+  <ellipse id="oligodendrocytes-ID9" cx="816" cy="946.6" rx="13.29" ry="13.29" fill="#F33E64"/>
+  <g id="scale-Low">
+    <ellipse id="scale-Low-dot" cx="883.7" cy="888.6" rx="5.25" ry="5.25" fill="#A3A8A9"/>
+    <text id="scale-Low-label" x="902.4" y="895.3" font-size="20.7" font-family="Arial" font-weight="normal" fill="#040407">Low</text>
+  </g>
+  <g id="scale-Medium">
+    <ellipse id="scale-Medium-dot" cx="883.7" cy="916.3" rx="8.93" ry="8.93" fill="#A3A8A9"/>
+    <text id="scale-Medium-label" x="902.4" y="923.0" font-size="20.7" font-family="Arial" font-weight="normal" fill="#040407">Medium</text>
+  </g>
+  <g id="scale-High">
+    <ellipse id="scale-High-dot" cx="883.7" cy="948.3" rx="13.2" ry="13.2" fill="#A3A8A9"/>
+    <text id="scale-High-label" x="902.4" y="955.0" font-size="20.7" font-family="Arial" font-weight="normal" fill="#040407">High</text>
+  </g>
+</svg>

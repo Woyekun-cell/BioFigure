@@ -1,0 +1,7 @@
+A · Engineered intestinal crypt geometry uncovers YAP1-dependent fetal-to-adult transition
+Martti Maimets, Mikhail Nikolaev, Cecilia Lövkvist, Fabien Bertillot, Hjalte List Larsen, Raul Bardini Bressan, Antonios Georgantzoglou, Nikolce Gjorevski, Eirini Filidou, Maureen Zøylner, Stine Lind Hansen, Astrid M. Baattrup, Isidora Banjac, Jordi Guiu, Sara A. Wickström, Matthias P. Lutolf, Kim B. Jensen (2026). Cell Stem Cell.
+Article: https://doi.org/10.1016/j.stem.2026.01.006
+Published graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S1934590926000299-fx1_lrg.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Source vector elements regrouped and labels made independently editable.
+Source PDF: https://curis.ku.dk/ws/portalfiles/portal/540057081/Engineered.pdf#page=2

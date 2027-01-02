@@ -1,0 +1,14 @@
+GA-074 · Cell II · 04/10
+
+Tyler R. Huycke, Teemu J. Häkkinen, Hikaru Miyazaki, Vasudha Srivastava, Emilie Barruet, Christopher S. McGinnis, Ali Kalantari, Jake Cornwall-Scoones, Dedeepya Vaka, Qin Zhu, Hyunil Jo, Roger Oria, Valerie M. Weaver, William F. DeGrado, Matt Thomson, Krishna Garikipati, Dario Boffelli, Ophir D. Klein, Zev J. Gartner. [Graphical abstract · Patterning and folding of intestinal villi by active mesenchymal dewetting](https://doi.org/10.1016/j.cell.2024.04.039). Cell 187(12), 3072–3089.e20 (2024). © 2024 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S0092867424004653
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S0092867424004653-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  肠上皮下方的间充质细胞聚集后产生力，推动上皮折叠。研究者用液膜收缩成液滴的现象，解释这些细胞团如何形成空间图案。
+绘图方法  先看最上方的液滴，再把组织和细胞两行竖着对照。每一列对应相近的发育阶段，绿色始终指向聚集的细胞，粉色保留给上皮。
+解读边界  同一列沿发育时序对齐。分开处理组织折叠、细胞聚集与重建实验。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx

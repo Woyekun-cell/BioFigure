@@ -1,0 +1,7 @@
+I · Spatiotemporal single-cell roadmap of human skin wound healing
+Zhuang Liu, Xiaowei Bian, Lihua Luo, Åsa K. Björklund, Li Li, Letian Zhang, Yongjian Chen, Lei Guo, Juan Gao, Chunyan Cao, Jiating Wang, Wenjun He, Yunting Xiao, Liping Zhu, Karl Annusver, Nusayhah Hudaa Gopee, Daniela Basurto-Lozada, David Horsfall, Clare L. Bennett, Maria Kasper, Muzlifah Haniffa, Pehr Sommar, Dongqing Li, Ning Xu Landén (2024). Cell Stem Cell.
+Article: https://doi.org/10.1016/j.stem.2024.11.013
+Published graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S1934590924004120-fx1_lrg.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Graphical abstract reconstructed as editable groups and text.
+Source PDF: https://research.chalmers.se/publication/545501/file/545501_Fulltext.pdf#page=2

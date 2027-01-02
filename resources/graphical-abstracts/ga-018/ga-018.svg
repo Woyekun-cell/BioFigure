@@ -1,0 +1,648 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="ga-018" width="996" height="996" viewBox="0 0 996 996" version="1.1">
+  <title>Stromal lipid species dictate melanoma metastasis and tropism</title>
+  <desc>Editable graphical abstract study. Redrawn and grouped by scientific object. Original: Shilpa Gurung, Timothy Budden, Karthik Mallela, Benjamin Jenkins, Alex von Kriegsheim, Esperanza Manrique, David Millán-Esteban, Isabel Romero-Camarero, Fabio Amaral, Sarah Craig, Pedro Durao, Joanna Pozniak, Laura Stennett, Duncan Smith, Garry Ashton, Alex Baker, Kang Zeng, Gilbert Fruhwirth, Victoria Sanz-Moreno, Jair Marques, Albert Koulman, Jean-Christophe Marine, Tim C.P. Somervaille, Luisa Motta, Caroline Gaudy-Marqueste, Eduardo Nagore, Amaya Virós, https://doi.org/10.1016/j.ccell.2025.04.001. Source and adaptation: https://creativecommons.org/licenses/by/4.0/.</desc>
+  <metadata>{"doi": "10.1016/j.ccell.2025.04.001", "title": "Stromal lipid species dictate melanoma metastasis and tropism", "credit": "Shilpa Gurung, Timothy Budden, Karthik Mallela, Benjamin Jenkins, Alex von Kriegsheim, Esperanza Manrique, David Millán-Esteban, Isabel Romero-Camarero, Fabio Amaral, Sarah Craig, Pedro Durao, Joanna Pozniak, Laura Stennett, Duncan Smith, Garry Ashton, Alex Baker, Kang Zeng, Gilbert Fruhwirth, Victoria Sanz-Moreno, Jair Marques, Albert Koulman, Jean-Christophe Marine, Tim C.P. Somervaille, Luisa Motta, Caroline Gaudy-Marqueste, Eduardo Nagore, Amaya Virós", "license": "https://creativecommons.org/licenses/by/4.0/", "adaptation": "BioFigure scientific object-level vector reconstruction for review."}</metadata>
+  <defs>
+    <linearGradient id="lung-color" x1="0%" y1="0%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#f5c3c4"/>
+      <stop offset="100%" stop-color="#e8959f"/>
+    </linearGradient>
+    <linearGradient id="liver-color" x1="0%" y1="0%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#e4c6ba"/>
+      <stop offset="100%" stop-color="#deb0a8"/>
+    </linearGradient>
+    <linearGradient id="cell-color" x1="0%" y1="0%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#fce7e6"/>
+      <stop offset="100%" stop-color="#f8d6d6"/>
+    </linearGradient>
+    <linearGradient id="fat-color" x1="0%" y1="0%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#fffae4"/>
+      <stop offset="100%" stop-color="#fff1b5"/>
+    </linearGradient>
+  </defs>
+  <g id="white-canvas">
+    <title>white canvas</title>
+    <rect x="0" y="0" width="996" height="996" rx="0" fill="white" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="young">
+    <title>young</title>
+    <rect x="12" y="5" width="535" height="72" rx="0" fill="#dbe4f3" stroke="none" stroke-width="1"/>
+    <g id="young-title">
+      <title>young title</title>
+      <text x="43" y="54.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="normal" text-anchor="start">Young tumor microenvironment</text>
+    </g>
+    <g id="young-adipose">
+      <title>young adipose</title>
+      <g id="young-adipose-adipocyte-1">
+        <title>young adipose adipocyte 1</title>
+        <ellipse cx="90" cy="211" rx="18" ry="18" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-2">
+        <title>young adipose adipocyte 2</title>
+        <ellipse cx="121" cy="203" rx="21" ry="18" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-3">
+        <title>young adipose adipocyte 3</title>
+        <ellipse cx="144" cy="216" rx="20" ry="19" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-4">
+        <title>young adipose adipocyte 4</title>
+        <ellipse cx="68" cy="232" rx="17" ry="18" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-5">
+        <title>young adipose adipocyte 5</title>
+        <ellipse cx="88" cy="246" rx="24" ry="24" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-6">
+        <title>young adipose adipocyte 6</title>
+        <ellipse cx="121" cy="243" rx="21" ry="22" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-7">
+        <title>young adipose adipocyte 7</title>
+        <ellipse cx="151" cy="248" rx="18" ry="21" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-8">
+        <title>young adipose adipocyte 8</title>
+        <ellipse cx="164" cy="253" rx="17" ry="18" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-9">
+        <title>young adipose adipocyte 9</title>
+        <ellipse cx="76" cy="273" rx="20" ry="24" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-10">
+        <title>young adipose adipocyte 10</title>
+        <ellipse cx="103" cy="281" rx="26" ry="24" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-11">
+        <title>young adipose adipocyte 11</title>
+        <ellipse cx="132" cy="297" rx="16" ry="25" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="young-adipose-adipocyte-12">
+        <title>young adipose adipocyte 12</title>
+        <ellipse cx="149" cy="282" rx="23" ry="22" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+    </g>
+    <g id="young-melanoma">
+      <title>young melanoma</title>
+      <path d="M528.73,258.00 C529.2,263.0 517.9,268.3 514.5,273.2 C511.0,278.1 507.0,281.8 508.1,287.4 C509.2,293.1 521.0,301.7 521.1,307.2 C521.3,312.7 512.3,315.7 509.0,320.2 C505.7,324.8 504.9,330.5 501.4,334.6 C497.9,338.8 490.6,340.1 488.1,345.3 C485.7,350.4 490.1,361.2 486.9,365.6 C483.6,370.0 474.3,369.2 468.8,371.6 C463.3,373.9 458.4,376.0 454.1,379.7 C449.8,383.5 447.8,391.0 443.1,394.1 C438.5,397.2 431.4,396.3 426.0,398.3 C420.6,400.4 416.0,404.7 410.5,406.4 C405.0,408.2 398.9,408.3 393.1,408.8 C387.3,409.3 381.4,409.5 375.7,409.4 C369.9,409.2 364.1,408.9 358.4,408.0 C352.8,407.0 346.6,407.3 341.8,403.8 C336.9,400.3 334.6,388.5 329.3,386.8 C324.0,385.1 316.4,392.4 309.9,393.7 C303.5,395.0 295.8,396.7 290.5,394.8 C285.1,393.0 282.3,386.2 277.8,382.6 C273.3,379.1 268.0,376.9 263.4,373.6 C258.8,370.3 253.4,367.4 250.2,362.8 C247.0,358.3 247.9,350.7 244.3,346.4 C240.8,342.0 230.3,341.9 228.7,336.9 C227.0,331.8 234.2,322.0 234.5,316.1 C234.9,310.2 234.7,305.8 230.8,301.5 C226.8,297.2 213.9,295.2 210.9,290.6 C207.8,286.0 210.1,279.4 212.4,273.9 C214.8,268.5 224.8,263.3 224.9,258.0 C224.9,252.7 215.9,247.7 212.8,242.1 C209.6,236.5 205.3,229.8 205.9,224.4 C206.5,219.0 212.7,214.5 216.2,209.9 C219.8,205.2 224.0,201.2 227.3,196.7 C230.5,192.3 233.4,188.0 235.7,183.1 C238.0,178.2 237.7,171.4 241.1,167.3 C244.4,163.1 250.0,160.0 255.8,158.2 C261.7,156.4 272.3,160.5 276.0,156.5 C279.7,152.4 274.0,136.5 278.1,133.8 C282.3,131.0 295.1,140.4 301.0,140.1 C307.0,139.7 309.7,135.3 313.9,131.6 C318.0,127.9 321.3,121.0 326.0,118.1 C330.7,115.2 336.8,117.0 342.1,114.2 C347.5,111.4 352.4,102.6 358.0,101.2 C363.6,99.8 370.2,102.8 375.7,105.8 C381.2,108.9 385.4,118.2 390.9,119.6 C396.5,120.9 403.8,113.2 409.2,113.9 C414.6,114.6 419.5,119.4 423.5,123.7 C427.4,128.1 429.2,136.0 433.0,140.0 C436.8,144.0 440.1,146.8 446.1,147.5 C452.1,148.2 465.2,141.0 469.1,144.1 C473.0,147.2 465.7,162.0 469.3,166.1 C473.0,170.2 484.9,166.6 491.0,168.6 C497.2,170.7 502.3,174.5 506.2,178.6 C510.1,182.8 513.9,187.7 514.3,193.4 C514.6,199.2 509.5,207.0 508.2,212.9 C506.8,218.8 505.8,223.9 506.3,228.9 C506.9,234.0 507.8,238.3 511.6,243.1 C515.3,247.9 528.2,253.0 528.7,258.0 Z" fill="url(#cell-color)" stroke="#dbafae" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="young-melanoma-nucleus">
+        <title>young melanoma nucleus</title>
+        <path d="M454.63,274.00 C453.7,280.9 447.8,287.2 444.8,293.9 C441.9,300.5 441.5,308.5 437.0,313.9 C432.4,319.3 424.5,322.8 417.6,326.2 C410.8,329.7 403.4,333.2 395.9,334.4 C388.3,335.6 379.9,334.8 372.3,333.4 C364.7,332.1 357.3,329.5 350.4,326.2 C343.5,323.0 336.3,319.2 330.8,314.1 C325.3,309.0 319.5,302.4 317.5,295.7 C315.5,289.0 318.6,281.2 318.7,274.0 C318.8,266.8 316.0,259.1 318.0,252.5 C320.1,245.8 325.8,239.4 331.1,234.2 C336.5,229.0 343.3,224.9 350.1,221.3 C356.9,217.7 364.2,214.1 371.9,212.5 C379.6,211.0 388.4,210.8 396.2,212.1 C404.0,213.3 412.1,216.2 418.8,220.0 C425.4,223.8 430.7,229.5 436.0,234.9 C441.3,240.3 447.3,245.8 450.4,252.3 C453.5,258.8 455.6,267.1 454.6,274.0 Z" fill="#eec9ca" stroke="#e5bcbf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <ellipse cx="357.55728064503717" cy="153.8106970056549" rx="3.216705265098237" ry="1.9217143656811826" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="385.37681435423985" cy="342.9195341339149" rx="1.745111148462568" ry="2.078372710961308" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="309.68741059380733" cy="181.67855482420543" rx="2.0747490574691843" ry="2.6249719574262724" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="404.50812539209994" cy="158.05845022785067" rx="2.2784258780805864" ry="2.0176712997364943" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="425.55806298030296" cy="176.5760393670827" rx="3.072118064566446" ry="2.8216245013713452" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="240.49915859236006" cy="228.44488412470045" rx="2.343508441254201" ry="2.572856883782518" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="416.2732538002653" cy="169.7594078961452" rx="3.164901730528321" ry="2.608293003359467" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="314.577324062629" cy="199.38807763337408" rx="2.3293076440987006" ry="2.0933098430800827" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="353.5490018721074" cy="376.01066554419066" rx="2.801660154919209" ry="2.6527834079337835" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="420.47540875611594" cy="349.64611563594184" rx="1.9777842393952783" ry="2.331237618460707" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="472.0136535607427" cy="249.12414529804025" rx="2.6468145644168986" ry="2.7584599513858246" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="430.5913221955491" cy="164.15859720401278" rx="2.0893817223389775" ry="1.8449403414656529" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="398.09327475726917" cy="373.44785391070855" rx="3.1898249650035373" ry="2.240549033117869" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="320.5261337053982" cy="191.09815067482054" rx="3.254730902558924" ry="2.4423925936223583" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="304.4610545092403" cy="232.06573645684804" rx="2.6937961833800186" ry="3.0569520370434677" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="460.90693287110776" cy="254.34009454874948" rx="1.8545460006954495" ry="1.8659629255946284" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="447.4772900443723" cy="318.7680822730517" rx="3.046534919417039" ry="2.3910239535195577" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="462.67531422439737" cy="253.50196700275754" rx="3.3508332419431506" ry="3.0050915831282974" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="478.4150582736084" cy="263.6263043325892" rx="2.858907627345177" ry="2.5517584625723133" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="355.973343828437" cy="355.2865000171632" rx="1.88963869511299" ry="2.4086713509367472" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="young-vessel" transform="translate(0 0)">
+      <title>young vessel</title>
+      <path d="M507 246 C525 248 537 249 552 245 S581 238 599 245 S627 255 645 246 S672 244 692 240" fill="none" stroke="#af4a46" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="young-vessel-branch-0">
+        <title>young vessel branch 0</title>
+        <path d="M536 247 Q548 237 552 228 L561 220 M548 235 L546 227 M551 230 L563 225" fill="none" stroke="#ae4a47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-vessel-branch-1">
+        <title>young vessel branch 1</title>
+        <path d="M542 247 Q545 255 557 259 L565 269 M551 256 L562 255 M558 260 L560 275" fill="none" stroke="#ae4a47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-vessel-branch-2">
+        <title>young vessel branch 2</title>
+        <path d="M593 244 Q604 238 608 225 L614 218 M607 228 L599 218" fill="none" stroke="#ae4a47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-vessel-branch-3">
+        <title>young vessel branch 3</title>
+        <path d="M615 249 Q623 256 626 266 L633 270 M626 264 L620 269" fill="none" stroke="#ae4a47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-vessel-branch-4">
+        <title>young vessel branch 4</title>
+        <path d="M687 241 Q694 231 704 222 Q711 218 723 212 M695 231 L707 228 L723 219 M697 235 L712 235 L724 227" fill="none" stroke="#ae4a47" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-vessel-branch-5">
+        <title>young vessel branch 5</title>
+        <path d="M688 241 Q709 241 724 237 M691 244 Q709 253 723 248 M698 250 Q714 260 725 260 M708 252 L718 255" fill="none" stroke="#ae4a47" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="young-circulating-cell-1">
+      <title>young circulating cell 1</title>
+      <path d="M700.91,269.00 C701.0,270.6 701.3,272.4 701.1,274.0 C700.9,275.6 700.6,277.4 699.7,278.8 C698.9,280.2 697.1,281.0 695.9,282.1 C694.7,283.2 693.7,284.2 692.7,285.4 C691.8,286.6 691.2,288.4 690.1,289.4 C688.9,290.4 687.2,290.4 685.9,291.3 C684.5,292.2 683.4,294.1 681.9,294.7 C680.4,295.2 678.6,294.8 677.0,294.7 C675.4,294.6 673.8,294.3 672.2,293.9 C670.7,293.5 669.2,292.9 667.7,292.3 C666.3,291.7 664.5,291.4 663.3,290.3 C662.2,289.2 662.0,287.0 660.9,285.7 C659.9,284.5 658.1,284.0 657.2,282.8 C656.4,281.5 656.8,279.5 656.0,278.1 C655.1,276.7 652.3,275.7 652.0,274.2 C651.8,272.7 654.5,270.7 654.6,269.0 C654.6,267.3 652.1,265.4 652.3,263.9 C652.6,262.4 655.6,261.6 656.2,260.0 C656.9,258.5 655.8,256.1 656.5,254.7 C657.2,253.3 659.2,252.8 660.4,251.8 C661.7,250.7 662.7,249.7 663.9,248.5 C665.0,247.3 665.9,245.1 667.3,244.7 C668.8,244.3 671.0,246.1 672.7,246.3 C674.3,246.4 675.4,246.2 677.0,245.6 C678.6,245.1 680.4,242.9 682.0,243.0 C683.5,243.0 684.9,244.8 686.2,245.9 C687.5,247.0 688.0,248.8 689.5,249.5 C691.0,250.2 693.7,249.2 695.2,250.0 C696.7,250.8 697.8,252.5 698.3,254.2 C698.7,255.8 697.6,258.3 697.9,260.0 C698.2,261.7 699.8,262.7 700.3,264.2 C700.8,265.7 700.8,267.4 700.9,269.0 Z" fill="#f7b0ad" stroke="#e89797" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M691.84,271.00 C691.9,272.7 691.5,274.7 690.6,276.0 C689.6,277.4 687.8,278.5 686.2,279.2 C684.7,279.9 682.8,280.3 681.2,280.3 C679.6,280.3 678.2,279.5 676.6,279.1 C675.0,278.7 672.6,278.9 671.4,277.9 C670.2,277.0 669.9,275.0 669.4,273.4 C668.9,271.8 668.2,269.9 668.6,268.4 C669.0,267.0 670.8,265.8 672.0,264.6 C673.2,263.3 674.3,261.5 675.8,261.0 C677.4,260.5 679.4,261.5 681.2,261.7 C683.1,261.8 685.2,261.4 686.7,262.1 C688.3,262.9 689.5,264.6 690.3,266.1 C691.2,267.6 691.8,269.3 691.8,271.0 Z" fill="#d77e7f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="672.2965301114857" cy="249.6858591808144" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="685.6369361163656" cy="288.12847541052713" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="683.4438374075085" cy="286.55064442791866" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="693.1849783662141" cy="279.5212653622115" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="688.0179879079766" cy="284.4127567589833" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="673.8609350873651" cy="249.89456083373415" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="658.2952513188843" cy="276.24929625151566" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="691.7628314227593" cy="267.8295643602178" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="656.4058448442865" cy="266.8399457121276" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="675.7942760144924" cy="251.93308619524288" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="young-lungs" transform="translate(0 0)">
+      <title>young lungs</title>
+      <path d="M793 136 C781 139 768 163 754 187 C744 206 735 240 742 259 C744 267 753 260 763 254 C775 249 794 251 801 241 C806 233 801 217 805 202 C807 192 805 162 797 144 Z" fill="url(#lung-color)" stroke="#df9da3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M827 141 C835 131 854 156 864 175 C878 198 882 222 883 250 Q885 271 874 260 C860 246 840 250 827 240 C818 235 820 227 823 219 Q828 207 822 192 Q818 162 827 141 Z" fill="url(#lung-color)" stroke="#df9da3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M798 197 Q778 223 747 219 M827 197 Q843 218 872 228" fill="none" stroke="#dc999c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="young-lungs-trachea">
+        <title>young lungs trachea</title>
+        <path d="M804 96 Q807 106 812 102 L818 95 Q821 91 821 99 L817 116 L817 182 L822 193 L816 192 L811 185 L806 193 L802 191 L808 179 L807 114 L801 102 Z" fill="#819dc2" stroke="#8096b2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 117 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 123 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 129 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 135 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 141 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 147 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 153 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 159 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 165 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 171 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 177 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-lungs-focus-1" transform="translate(785 177) scale(1.04)">
+        <title>young lungs focus 1</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-lungs-focus-2" transform="translate(771 204) scale(1.04)">
+        <title>young lungs focus 2</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-lungs-focus-3" transform="translate(765 232) scale(1.04)">
+        <title>young lungs focus 3</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-lungs-focus-4" transform="translate(844 176) scale(1.04)">
+        <title>young lungs focus 4</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-lungs-focus-5" transform="translate(858 204) scale(1.04)">
+        <title>young lungs focus 5</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="young-lungs-focus-6" transform="translate(860 231) scale(1.04)">
+        <title>young lungs focus 6</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="young-liver" transform="translate(0 0)">
+      <title>young liver</title>
+      <ellipse cx="790" cy="366" rx="12" ry="9" fill="#b8ceb1" stroke="none" stroke-width="1"/>
+      <path d="M748 315 C760 291 780 288 807 291 Q825 293 834 294 Q860 291 883 294 Q901 295 893 305 Q879 320 861 337 Q844 350 826 347 Q813 352 800 363 Q774 365 756 386 Q742 399 741 383 L740 352 Q739 331 748 315 Z" fill="url(#liver-color)" stroke="#d9bab1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M826 296 Q818 315 824 347 Q827 354 828 359" fill="none" stroke="#f1d5c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="young-liver-focus-1" transform="translate(791 319) scale(1.03)">
+        <title>young liver focus 1</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="young-metastasis">
+      <title>young metastasis</title>
+      <text x="627" y="123.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">Inefficient metastasis</text>
+    </g>
+    <g id="young-tropism">
+      <title>young tropism</title>
+      <text x="812" y="440.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="normal" text-anchor="middle">Tropism</text>
+    </g>
+    <g id="young-tropism-arrow-to-lung">
+      <title>young tropism arrow to lung</title>
+      <path d="M886 322 Q975 287 944 243 L926 222 L932 214 L882 213 L906 250 L911 241 Q957 276 886 322 Z" fill="#272727" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="young-adipocyte-label">
+      <title>young adipocyte label</title>
+      <text x="141" y="417.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">Young subcutaneous</text>
+      <text x="141" y="441.86" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">adipocytes</text>
+    </g>
+    <g id="young-lipid-quantity">
+      <title>young lipid quantity</title>
+      <text x="194" y="108.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">Abundant</text>
+      <text x="194" y="132.86" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">lipids</text>
+    </g>
+    <g id="young-lipid-1">
+      <title>young lipid 1</title>
+      <ellipse cx="156" cy="180" rx="10" ry="10" fill="#c94038" stroke="#36313b" stroke-width="1"/>
+    </g>
+    <g id="young-lipid-2">
+      <title>young lipid 2</title>
+      <ellipse cx="187" cy="190" rx="10" ry="10" fill="#70ae4c" stroke="#36313b" stroke-width="1"/>
+    </g>
+    <g id="young-lipid-3">
+      <title>young lipid 3</title>
+      <ellipse cx="192" cy="214" rx="10" ry="10" fill="#3285bc" stroke="#36313b" stroke-width="1"/>
+    </g>
+    <g id="young-lipid-4">
+      <title>young lipid 4</title>
+      <ellipse cx="208" cy="237" rx="10" ry="10" fill="#3285bc" stroke="#36313b" stroke-width="1"/>
+    </g>
+    <g id="young-lipid-5">
+      <title>young lipid 5</title>
+      <ellipse cx="252" cy="168" rx="10" ry="10" fill="#70ae4c" stroke="#36313b" stroke-width="1"/>
+    </g>
+    <g id="young-lipid-6">
+      <title>young lipid 6</title>
+      <ellipse cx="252" cy="215" rx="10" ry="10" fill="#3285bc" stroke="#36313b" stroke-width="1"/>
+    </g>
+    <g id="young-uptake-0">
+      <title>young uptake 0</title>
+      <path d="M183 167 Q203 149 225 164" fill="none" stroke="#34343a" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M231.00 167.00 L221.47 164.44 L226.12 163.01 L226.60 158.17 Z" fill="#34343a" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="young-uptake-1">
+      <title>young uptake 1</title>
+      <path d="M183 208 Q203 190 225 205" fill="none" stroke="#34343a" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M231.00 208.00 L221.47 205.44 L226.12 204.01 L226.60 199.17 Z" fill="#34343a" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="young-phosphatidylcholine">
+      <title>young phosphatidylcholine</title>
+      <text x="271" y="177.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="start">Phosphatidylcholine</text>
+    </g>
+    <g id="young-lipid-oxidation">
+      <title>young lipid oxidation</title>
+      <text x="289" y="224.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">Lipid</text>
+      <text x="289" y="248.86" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">oxidation</text>
+    </g>
+    <g id="young-signal-0">
+      <title>young signal 0</title>
+      <path d="M297 254 L297 276" fill="none" stroke="#33343a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M297.00 286.00 L292.50 276.00 L297.00 279.00 L301.50 276.00 Z" fill="#33343a" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="young-signal-1">
+      <title>young signal 1</title>
+      <path d="M415 187 L415 276" fill="none" stroke="#33343a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M415.00 286.00 L410.50 276.00 L415.00 279.00 L419.50 276.00 Z" fill="#33343a" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="young-metabolism">
+      <title>young metabolism</title>
+      <text x="353" y="314.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="middle">High OXPHOS/ROS</text>
+    </g>
+  </g>
+  <g id="aged">
+    <title>aged</title>
+    <rect x="12" y="505" width="535" height="72" rx="0" fill="#fae7da" stroke="none" stroke-width="1"/>
+    <g id="aged-title">
+      <title>aged title</title>
+      <text x="43" y="554.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="normal" text-anchor="start">Aged tumor microenvironment</text>
+    </g>
+    <g id="aged-adipose">
+      <title>aged adipose</title>
+      <g id="aged-adipose-adipocyte-1">
+        <title>aged adipose adipocyte 1</title>
+        <ellipse cx="90" cy="711" rx="18" ry="18" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+        <ellipse cx="89" cy="711" rx="15.84" ry="15.48" fill="#c79d56" stroke="#ba9e70" stroke-width="1"/>
+      </g>
+      <g id="aged-adipose-adipocyte-2">
+        <title>aged adipose adipocyte 2</title>
+        <ellipse cx="121" cy="703" rx="21" ry="18" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+        <ellipse cx="120" cy="703" rx="18.48" ry="15.48" fill="#f1cc64" stroke="#ba9e70" stroke-width="1"/>
+      </g>
+      <g id="aged-adipose-adipocyte-3">
+        <title>aged adipose adipocyte 3</title>
+        <ellipse cx="144" cy="716" rx="20" ry="19" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="aged-adipose-adipocyte-4">
+        <title>aged adipose adipocyte 4</title>
+        <ellipse cx="68" cy="732" rx="17" ry="18" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="aged-adipose-adipocyte-5">
+        <title>aged adipose adipocyte 5</title>
+        <ellipse cx="88" cy="746" rx="24" ry="24" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+        <ellipse cx="87" cy="746" rx="21.12" ry="20.64" fill="#f1cc64" stroke="#ba9e70" stroke-width="1"/>
+      </g>
+      <g id="aged-adipose-adipocyte-6">
+        <title>aged adipose adipocyte 6</title>
+        <ellipse cx="121" cy="743" rx="21" ry="22" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+        <ellipse cx="120" cy="743" rx="18.48" ry="18.919999999999998" fill="#dac17e" stroke="#ba9e70" stroke-width="1"/>
+      </g>
+      <g id="aged-adipose-adipocyte-7">
+        <title>aged adipose adipocyte 7</title>
+        <ellipse cx="151" cy="748" rx="18" ry="21" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="aged-adipose-adipocyte-8">
+        <title>aged adipose adipocyte 8</title>
+        <ellipse cx="164" cy="753" rx="17" ry="18" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="aged-adipose-adipocyte-9">
+        <title>aged adipose adipocyte 9</title>
+        <ellipse cx="76" cy="773" rx="20" ry="24" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+      <g id="aged-adipose-adipocyte-10">
+        <title>aged adipose adipocyte 10</title>
+        <ellipse cx="103" cy="781" rx="26" ry="24" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+        <ellipse cx="102" cy="781" rx="22.88" ry="20.64" fill="#c79d56" stroke="#ba9e70" stroke-width="1"/>
+      </g>
+      <g id="aged-adipose-adipocyte-11">
+        <title>aged adipose adipocyte 11</title>
+        <ellipse cx="132" cy="797" rx="16" ry="25" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+        <ellipse cx="131" cy="797" rx="14.08" ry="21.5" fill="#f1cc64" stroke="#ba9e70" stroke-width="1"/>
+      </g>
+      <g id="aged-adipose-adipocyte-12">
+        <title>aged adipose adipocyte 12</title>
+        <ellipse cx="149" cy="782" rx="23" ry="22" fill="url(#fat-color)" stroke="#e8d7ad" stroke-width="1.4"/>
+      </g>
+    </g>
+    <g id="aged-melanoma">
+      <title>aged melanoma</title>
+      <path d="M528.73,758.00 C529.2,763.0 517.9,768.3 514.5,773.2 C511.0,778.1 507.0,781.8 508.1,787.4 C509.2,793.1 521.0,801.7 521.1,807.2 C521.3,812.7 512.3,815.7 509.0,820.2 C505.7,824.8 504.9,830.5 501.4,834.6 C497.9,838.8 490.6,840.1 488.1,845.3 C485.7,850.4 490.1,861.2 486.9,865.6 C483.6,870.0 474.3,869.2 468.8,871.6 C463.3,873.9 458.4,876.0 454.1,879.7 C449.8,883.5 447.8,891.0 443.1,894.1 C438.5,897.2 431.4,896.3 426.0,898.3 C420.6,900.4 416.0,904.7 410.5,906.4 C405.0,908.2 398.9,908.3 393.1,908.8 C387.3,909.3 381.4,909.5 375.7,909.4 C369.9,909.2 364.1,908.9 358.4,908.0 C352.8,907.0 346.6,907.3 341.8,903.8 C336.9,900.3 334.6,888.5 329.3,886.8 C324.0,885.1 316.4,892.4 309.9,893.7 C303.5,895.0 295.8,896.7 290.5,894.8 C285.1,893.0 282.3,886.2 277.8,882.6 C273.3,879.1 268.0,876.9 263.4,873.6 C258.8,870.3 253.4,867.4 250.2,862.8 C247.0,858.3 247.9,850.7 244.3,846.4 C240.8,842.0 230.3,841.9 228.7,836.9 C227.0,831.8 234.2,822.0 234.5,816.1 C234.9,810.2 234.7,805.8 230.8,801.5 C226.8,797.2 213.9,795.2 210.9,790.6 C207.8,786.0 210.1,779.4 212.4,773.9 C214.8,768.5 224.8,763.3 224.9,758.0 C224.9,752.7 215.9,747.7 212.8,742.1 C209.6,736.5 205.3,729.8 205.9,724.4 C206.5,719.0 212.7,714.5 216.2,709.9 C219.8,705.2 224.0,701.2 227.3,696.7 C230.5,692.3 233.4,688.0 235.7,683.1 C238.0,678.2 237.7,671.4 241.1,667.3 C244.4,663.1 250.0,660.0 255.8,658.2 C261.7,656.4 272.3,660.5 276.0,656.5 C279.7,652.4 274.0,636.5 278.1,633.8 C282.3,631.0 295.1,640.4 301.0,640.1 C307.0,639.7 309.7,635.3 313.9,631.6 C318.0,627.9 321.3,621.0 326.0,618.1 C330.7,615.2 336.8,617.0 342.1,614.2 C347.5,611.4 352.4,602.6 358.0,601.2 C363.6,599.8 370.2,602.8 375.7,605.8 C381.2,608.9 385.4,618.2 390.9,619.6 C396.5,620.9 403.8,613.2 409.2,613.9 C414.6,614.6 419.5,619.4 423.5,623.7 C427.4,628.1 429.2,636.0 433.0,640.0 C436.8,644.0 440.1,646.8 446.1,647.5 C452.1,648.2 465.2,641.0 469.1,644.1 C473.0,647.2 465.7,662.0 469.3,666.1 C473.0,670.2 484.9,666.6 491.0,668.6 C497.2,670.7 502.3,674.5 506.2,678.6 C510.1,682.8 513.9,687.7 514.3,693.4 C514.6,699.2 509.5,707.0 508.2,712.9 C506.8,718.8 505.8,723.9 506.3,728.9 C506.9,734.0 507.8,738.3 511.6,743.1 C515.3,747.9 528.2,753.0 528.7,758.0 Z" fill="url(#cell-color)" stroke="#dbafae" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="aged-melanoma-nucleus">
+        <title>aged melanoma nucleus</title>
+        <path d="M454.63,774.00 C453.7,780.9 447.8,787.2 444.8,793.9 C441.9,800.5 441.5,808.5 437.0,813.9 C432.4,819.3 424.5,822.8 417.6,826.2 C410.8,829.7 403.4,833.2 395.9,834.4 C388.3,835.6 379.9,834.8 372.3,833.4 C364.7,832.1 357.3,829.5 350.4,826.2 C343.5,823.0 336.3,819.2 330.8,814.1 C325.3,809.0 319.5,802.4 317.5,795.7 C315.5,789.0 318.6,781.2 318.7,774.0 C318.8,766.8 316.0,759.1 318.0,752.5 C320.1,745.8 325.8,739.4 331.1,734.2 C336.5,729.0 343.3,724.9 350.1,721.3 C356.9,717.7 364.2,714.1 371.9,712.5 C379.6,711.0 388.4,710.8 396.2,712.1 C404.0,713.3 412.1,716.2 418.8,720.0 C425.4,723.8 430.7,729.5 436.0,734.9 C441.3,740.3 447.3,745.8 450.4,752.3 C453.5,758.8 455.6,767.1 454.6,774.0 Z" fill="#eec9ca" stroke="#e5bcbf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <ellipse cx="357.55728064503717" cy="653.8106970056549" rx="3.216705265098237" ry="1.9217143656811826" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="385.37681435423985" cy="842.9195341339149" rx="1.745111148462568" ry="2.078372710961308" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="309.68741059380733" cy="681.6785548242054" rx="2.0747490574691843" ry="2.6249719574262724" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="404.50812539209994" cy="658.0584502278507" rx="2.2784258780805864" ry="2.0176712997364943" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="425.55806298030296" cy="676.5760393670827" rx="3.072118064566446" ry="2.8216245013713452" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="240.49915859236006" cy="728.4448841247005" rx="2.343508441254201" ry="2.572856883782518" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="416.2732538002653" cy="669.7594078961451" rx="3.164901730528321" ry="2.608293003359467" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="314.577324062629" cy="699.3880776333741" rx="2.3293076440987006" ry="2.0933098430800827" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="353.5490018721074" cy="876.0106655441907" rx="2.801660154919209" ry="2.6527834079337835" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="420.47540875611594" cy="849.6461156359419" rx="1.9777842393952783" ry="2.331237618460707" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="472.0136535607427" cy="749.1241452980403" rx="2.6468145644168986" ry="2.7584599513858246" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="430.5913221955491" cy="664.1585972040127" rx="2.0893817223389775" ry="1.8449403414656529" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="398.09327475726917" cy="873.4478539107085" rx="3.1898249650035373" ry="2.240549033117869" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="320.5261337053982" cy="691.0981506748205" rx="3.254730902558924" ry="2.4423925936223583" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="304.4610545092403" cy="732.0657364568481" rx="2.6937961833800186" ry="3.0569520370434677" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="460.90693287110776" cy="754.3400945487494" rx="1.8545460006954495" ry="1.8659629255946284" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="447.4772900443723" cy="818.7680822730517" rx="3.046534919417039" ry="2.3910239535195577" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="462.67531422439737" cy="753.5019670027575" rx="3.3508332419431506" ry="3.0050915831282974" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="478.4150582736084" cy="763.6263043325891" rx="2.858907627345177" ry="2.5517584625723133" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+      <ellipse cx="355.973343828437" cy="855.2865000171632" rx="1.88963869511299" ry="2.4086713509367472" fill="#f0c7c9" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="aged-vessel" transform="translate(0 500)">
+      <title>aged vessel</title>
+      <path d="M507 246 C525 248 537 249 552 245 S581 238 599 245 S627 255 645 246 S672 244 692 240" fill="none" stroke="#af4a46" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="aged-vessel-branch-0">
+        <title>aged vessel branch 0</title>
+        <path d="M536 247 Q548 237 552 228 L561 220 M548 235 L546 227 M551 230 L563 225" fill="none" stroke="#ae4a47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-vessel-branch-1">
+        <title>aged vessel branch 1</title>
+        <path d="M542 247 Q545 255 557 259 L565 269 M551 256 L562 255 M558 260 L560 275" fill="none" stroke="#ae4a47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-vessel-branch-2">
+        <title>aged vessel branch 2</title>
+        <path d="M593 244 Q604 238 608 225 L614 218 M607 228 L599 218" fill="none" stroke="#ae4a47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-vessel-branch-3">
+        <title>aged vessel branch 3</title>
+        <path d="M615 249 Q623 256 626 266 L633 270 M626 264 L620 269" fill="none" stroke="#ae4a47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-vessel-branch-4">
+        <title>aged vessel branch 4</title>
+        <path d="M687 241 Q694 231 704 222 Q711 218 723 212 M695 231 L707 228 L723 219 M697 235 L712 235 L724 227" fill="none" stroke="#ae4a47" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-vessel-branch-5">
+        <title>aged vessel branch 5</title>
+        <path d="M688 241 Q709 241 724 237 M691 244 Q709 253 723 248 M698 250 Q714 260 725 260 M708 252 L718 255" fill="none" stroke="#ae4a47" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="aged-circulating-cell-1">
+      <title>aged circulating cell 1</title>
+      <path d="M598.91,771.00 C599.0,772.6 599.3,774.4 599.1,776.0 C598.9,777.6 598.6,779.4 597.7,780.8 C596.9,782.2 595.1,783.0 593.9,784.1 C592.7,785.2 591.7,786.2 590.7,787.4 C589.8,788.6 589.2,790.4 588.1,791.4 C586.9,792.4 585.2,792.4 583.9,793.3 C582.5,794.2 581.4,796.1 579.9,796.7 C578.4,797.2 576.6,796.8 575.0,796.7 C573.4,796.6 571.8,796.3 570.2,795.9 C568.7,795.5 567.2,794.9 565.7,794.3 C564.3,793.7 562.5,793.4 561.3,792.3 C560.2,791.2 560.0,789.0 558.9,787.7 C557.9,786.5 556.1,786.0 555.2,784.8 C554.4,783.5 554.8,781.5 554.0,780.1 C553.1,778.7 550.3,777.7 550.0,776.2 C549.8,774.7 552.5,772.7 552.6,771.0 C552.6,769.3 550.1,767.4 550.3,765.9 C550.6,764.4 553.6,763.6 554.2,762.0 C554.9,760.5 553.8,758.1 554.5,756.7 C555.2,755.3 557.2,754.8 558.4,753.8 C559.7,752.7 560.7,751.7 561.9,750.5 C563.0,749.3 563.9,747.1 565.3,746.7 C566.8,746.3 569.0,748.1 570.7,748.3 C572.3,748.4 573.4,748.2 575.0,747.6 C576.6,747.1 578.4,744.9 580.0,745.0 C581.5,745.0 582.9,746.8 584.2,747.9 C585.5,749.0 586.0,750.8 587.5,751.5 C589.0,752.2 591.7,751.2 593.2,752.0 C594.7,752.8 595.8,754.5 596.3,756.2 C596.7,757.8 595.6,760.3 595.9,762.0 C596.2,763.7 597.8,764.7 598.3,766.2 C598.8,767.7 598.8,769.4 598.9,771.0 Z" fill="#f7b0ad" stroke="#e89797" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M589.84,773.00 C589.9,774.7 589.5,776.7 588.6,778.0 C587.6,779.4 585.8,780.5 584.2,781.2 C582.7,781.9 580.8,782.3 579.2,782.3 C577.6,782.3 576.2,781.5 574.6,781.1 C573.0,780.7 570.6,780.9 569.4,779.9 C568.2,779.0 567.9,777.0 567.4,775.4 C566.9,773.8 566.2,771.9 566.6,770.4 C567.0,769.0 568.8,767.8 570.0,766.6 C571.2,765.3 572.3,763.5 573.8,763.0 C575.4,762.5 577.4,763.5 579.2,763.7 C581.1,763.8 583.2,763.4 584.7,764.1 C586.3,764.9 587.5,766.6 588.3,768.1 C589.2,769.6 589.8,771.3 589.8,773.0 Z" fill="#d77e7f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="570.2965301114857" cy="751.6858591808144" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="583.6369361163656" cy="790.1284754105271" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="581.4438374075085" cy="788.5506444279187" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="591.1849783662141" cy="781.5212653622115" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="586.0179879079766" cy="786.4127567589833" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="571.8609350873651" cy="751.8945608337342" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="556.2952513188843" cy="778.2492962515157" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="589.7628314227593" cy="769.8295643602178" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="554.4058448442865" cy="768.8399457121276" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="573.7942760144924" cy="753.9330861952428" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="aged-circulating-cell-2">
+      <title>aged circulating cell 2</title>
+      <path d="M648.91,721.00 C649.0,722.6 649.3,724.4 649.1,726.0 C648.9,727.6 648.6,729.4 647.7,730.8 C646.9,732.2 645.1,733.0 643.9,734.1 C642.7,735.2 641.7,736.2 640.7,737.4 C639.8,738.6 639.2,740.4 638.1,741.4 C636.9,742.4 635.2,742.4 633.9,743.3 C632.5,744.2 631.4,746.1 629.9,746.7 C628.4,747.2 626.6,746.8 625.0,746.7 C623.4,746.6 621.8,746.3 620.2,745.9 C618.7,745.5 617.2,744.9 615.7,744.3 C614.3,743.7 612.5,743.4 611.3,742.3 C610.2,741.2 610.0,739.0 608.9,737.7 C607.9,736.5 606.1,736.0 605.2,734.8 C604.4,733.5 604.8,731.5 604.0,730.1 C603.1,728.7 600.3,727.7 600.0,726.2 C599.8,724.7 602.5,722.7 602.6,721.0 C602.6,719.3 600.1,717.4 600.3,715.9 C600.6,714.4 603.6,713.6 604.2,712.0 C604.9,710.5 603.8,708.1 604.5,706.7 C605.2,705.3 607.2,704.8 608.4,703.8 C609.7,702.7 610.7,701.7 611.9,700.5 C613.0,699.3 613.9,697.1 615.3,696.7 C616.8,696.3 619.0,698.1 620.7,698.3 C622.3,698.4 623.4,698.2 625.0,697.6 C626.6,697.1 628.4,694.9 630.0,695.0 C631.5,695.0 632.9,696.8 634.2,697.9 C635.5,699.0 636.0,700.8 637.5,701.5 C639.0,702.2 641.7,701.2 643.2,702.0 C644.7,702.8 645.8,704.5 646.3,706.2 C646.7,707.8 645.6,710.3 645.9,712.0 C646.2,713.7 647.8,714.7 648.3,716.2 C648.8,717.7 648.8,719.4 648.9,721.0 Z" fill="#f7b0ad" stroke="#e89797" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M639.84,723.00 C639.9,724.7 639.5,726.7 638.6,728.0 C637.6,729.4 635.8,730.5 634.2,731.2 C632.7,731.9 630.8,732.3 629.2,732.3 C627.6,732.3 626.2,731.5 624.6,731.1 C623.0,730.7 620.6,730.9 619.4,729.9 C618.2,729.0 617.9,727.0 617.4,725.4 C616.9,723.8 616.2,721.9 616.6,720.4 C617.0,719.0 618.8,717.8 620.0,716.6 C621.2,715.3 622.3,713.5 623.8,713.0 C625.4,712.5 627.4,713.5 629.2,713.7 C631.1,713.8 633.2,713.4 634.7,714.1 C636.3,714.9 637.5,716.6 638.3,718.1 C639.2,719.6 639.8,721.3 639.8,723.0 Z" fill="#d77e7f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="620.2965301114857" cy="701.6858591808144" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="633.6369361163656" cy="740.1284754105271" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="631.4438374075085" cy="738.5506444279187" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="641.1849783662141" cy="731.5212653622115" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="636.0179879079766" cy="736.4127567589833" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="621.8609350873651" cy="701.8945608337342" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="606.2952513188843" cy="728.2492962515157" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="639.7628314227593" cy="719.8295643602178" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="604.4058448442865" cy="718.8399457121276" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="623.7942760144924" cy="703.9330861952428" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="aged-circulating-cell-3">
+      <title>aged circulating cell 3</title>
+      <path d="M701.91,772.00 C702.0,773.6 702.3,775.4 702.1,777.0 C701.9,778.6 701.6,780.4 700.7,781.8 C699.9,783.2 698.1,784.0 696.9,785.1 C695.7,786.2 694.7,787.2 693.7,788.4 C692.8,789.6 692.2,791.4 691.1,792.4 C689.9,793.4 688.2,793.4 686.9,794.3 C685.5,795.2 684.4,797.1 682.9,797.7 C681.4,798.2 679.6,797.8 678.0,797.7 C676.4,797.6 674.8,797.3 673.2,796.9 C671.7,796.5 670.2,795.9 668.7,795.3 C667.3,794.7 665.5,794.4 664.3,793.3 C663.2,792.2 663.0,790.0 661.9,788.7 C660.9,787.5 659.1,787.0 658.2,785.8 C657.4,784.5 657.8,782.5 657.0,781.1 C656.1,779.7 653.3,778.7 653.0,777.2 C652.8,775.7 655.5,773.7 655.6,772.0 C655.6,770.3 653.1,768.4 653.3,766.9 C653.6,765.4 656.6,764.6 657.2,763.0 C657.9,761.5 656.8,759.1 657.5,757.7 C658.2,756.3 660.2,755.8 661.4,754.8 C662.7,753.7 663.7,752.7 664.9,751.5 C666.0,750.3 666.9,748.1 668.3,747.7 C669.8,747.3 672.0,749.1 673.7,749.3 C675.3,749.4 676.4,749.2 678.0,748.6 C679.6,748.1 681.4,745.9 683.0,746.0 C684.5,746.0 685.9,747.8 687.2,748.9 C688.5,750.0 689.0,751.8 690.5,752.5 C692.0,753.2 694.7,752.2 696.2,753.0 C697.7,753.8 698.8,755.5 699.3,757.2 C699.7,758.8 698.6,761.3 698.9,763.0 C699.2,764.7 700.8,765.7 701.3,767.2 C701.8,768.7 701.8,770.4 701.9,772.0 Z" fill="#f7b0ad" stroke="#e89797" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M692.84,774.00 C692.9,775.7 692.5,777.7 691.6,779.0 C690.6,780.4 688.8,781.5 687.2,782.2 C685.7,782.9 683.8,783.3 682.2,783.3 C680.6,783.3 679.2,782.5 677.6,782.1 C676.0,781.7 673.6,781.9 672.4,780.9 C671.2,780.0 670.9,778.0 670.4,776.4 C669.9,774.8 669.2,772.9 669.6,771.4 C670.0,770.0 671.8,768.8 673.0,767.6 C674.2,766.3 675.3,764.5 676.8,764.0 C678.4,763.5 680.4,764.5 682.2,764.7 C684.1,764.8 686.2,764.4 687.7,765.1 C689.3,765.9 690.5,767.6 691.3,769.1 C692.2,770.6 692.8,772.3 692.8,774.0 Z" fill="#d77e7f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="673.2965301114857" cy="752.6858591808144" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="686.6369361163656" cy="791.1284754105271" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="684.4438374075085" cy="789.5506444279187" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="694.1849783662141" cy="782.5212653622115" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="689.0179879079766" cy="787.4127567589833" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="674.8609350873651" cy="752.8945608337342" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="659.2952513188843" cy="779.2492962515157" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="692.7628314227593" cy="770.8295643602178" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="657.4058448442865" cy="769.8399457121276" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="676.7942760144924" cy="754.9330861952428" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="aged-circulating-cell-4">
+      <title>aged circulating cell 4</title>
+      <path d="M730.91,691.00 C731.0,692.6 731.3,694.4 731.1,696.0 C730.9,697.6 730.6,699.4 729.7,700.8 C728.9,702.2 727.1,703.0 725.9,704.1 C724.7,705.2 723.7,706.2 722.7,707.4 C721.8,708.6 721.2,710.4 720.1,711.4 C718.9,712.4 717.2,712.4 715.9,713.3 C714.5,714.2 713.4,716.1 711.9,716.7 C710.4,717.2 708.6,716.8 707.0,716.7 C705.4,716.6 703.8,716.3 702.2,715.9 C700.7,715.5 699.2,714.9 697.7,714.3 C696.3,713.7 694.5,713.4 693.3,712.3 C692.2,711.2 692.0,709.0 690.9,707.7 C689.9,706.5 688.1,706.0 687.2,704.8 C686.4,703.5 686.8,701.5 686.0,700.1 C685.1,698.7 682.3,697.7 682.0,696.2 C681.8,694.7 684.5,692.7 684.6,691.0 C684.6,689.3 682.1,687.4 682.3,685.9 C682.6,684.4 685.6,683.6 686.2,682.0 C686.9,680.5 685.8,678.1 686.5,676.7 C687.2,675.3 689.2,674.8 690.4,673.8 C691.7,672.7 692.7,671.7 693.9,670.5 C695.0,669.3 695.9,667.1 697.3,666.7 C698.8,666.3 701.0,668.1 702.7,668.3 C704.3,668.4 705.4,668.2 707.0,667.6 C708.6,667.1 710.4,664.9 712.0,665.0 C713.5,665.0 714.9,666.8 716.2,667.9 C717.5,669.0 718.0,670.8 719.5,671.5 C721.0,672.2 723.7,671.2 725.2,672.0 C726.7,672.8 727.8,674.5 728.3,676.2 C728.7,677.8 727.6,680.3 727.9,682.0 C728.2,683.7 729.8,684.7 730.3,686.2 C730.8,687.7 730.8,689.4 730.9,691.0 Z" fill="#f7b0ad" stroke="#e89797" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M721.84,693.00 C721.9,694.7 721.5,696.7 720.6,698.0 C719.6,699.4 717.8,700.5 716.2,701.2 C714.7,701.9 712.8,702.3 711.2,702.3 C709.6,702.3 708.2,701.5 706.6,701.1 C705.0,700.7 702.6,700.9 701.4,699.9 C700.2,699.0 699.9,697.0 699.4,695.4 C698.9,693.8 698.2,691.9 698.6,690.4 C699.0,689.0 700.8,687.8 702.0,686.6 C703.2,685.3 704.3,683.5 705.8,683.0 C707.4,682.5 709.4,683.5 711.2,683.7 C713.1,683.8 715.2,683.4 716.7,684.1 C718.3,684.9 719.5,686.6 720.3,688.1 C721.2,689.6 721.8,691.3 721.8,693.0 Z" fill="#d77e7f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="702.2965301114857" cy="671.6858591808144" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="715.6369361163656" cy="710.1284754105271" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="713.4438374075085" cy="708.5506444279187" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="723.1849783662141" cy="701.5212653622115" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="718.0179879079766" cy="706.4127567589833" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="703.8609350873651" cy="671.8945608337342" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="688.2952513188843" cy="698.2492962515157" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="721.7628314227593" cy="689.8295643602178" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="686.4058448442865" cy="688.8399457121276" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+      <ellipse cx="705.7942760144924" cy="673.9330861952428" rx="0.85" ry="0.95" fill="#e78f90" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="aged-lungs" transform="translate(0 500)">
+      <title>aged lungs</title>
+      <path d="M793 136 C781 139 768 163 754 187 C744 206 735 240 742 259 C744 267 753 260 763 254 C775 249 794 251 801 241 C806 233 801 217 805 202 C807 192 805 162 797 144 Z" fill="url(#lung-color)" stroke="#df9da3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M827 141 C835 131 854 156 864 175 C878 198 882 222 883 250 Q885 271 874 260 C860 246 840 250 827 240 C818 235 820 227 823 219 Q828 207 822 192 Q818 162 827 141 Z" fill="url(#lung-color)" stroke="#df9da3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M798 197 Q778 223 747 219 M827 197 Q843 218 872 228" fill="none" stroke="#dc999c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="aged-lungs-trachea">
+        <title>aged lungs trachea</title>
+        <path d="M804 96 Q807 106 812 102 L818 95 Q821 91 821 99 L817 116 L817 182 L822 193 L816 192 L811 185 L806 193 L802 191 L808 179 L807 114 L801 102 Z" fill="#819dc2" stroke="#8096b2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 117 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 123 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 129 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 135 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 141 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 147 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 153 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 159 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 165 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 171 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M808 177 q4 3 9 0" fill="none" stroke="#a8bbca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-lungs-focus-1" transform="translate(785 177) scale(1.04)">
+        <title>aged lungs focus 1</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="aged-liver" transform="translate(0 500)">
+      <title>aged liver</title>
+      <ellipse cx="790" cy="366" rx="12" ry="9" fill="#b8ceb1" stroke="none" stroke-width="1"/>
+      <path d="M748 315 C760 291 780 288 807 291 Q825 293 834 294 Q860 291 883 294 Q901 295 893 305 Q879 320 861 337 Q844 350 826 347 Q813 352 800 363 Q774 365 756 386 Q742 399 741 383 L740 352 Q739 331 748 315 Z" fill="url(#liver-color)" stroke="#d9bab1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M826 296 Q818 315 824 347 Q827 354 828 359" fill="none" stroke="#f1d5c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="aged-liver-focus-1" transform="translate(791 319) scale(1.03)">
+        <title>aged liver focus 1</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-liver-focus-2" transform="translate(822 305) scale(1.03)">
+        <title>aged liver focus 2</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-liver-focus-3" transform="translate(855 322) scale(1.03)">
+        <title>aged liver focus 3</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-liver-focus-4" transform="translate(821 344) scale(1.03)">
+        <title>aged liver focus 4</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="aged-liver-focus-5" transform="translate(776 352) scale(1.03)">
+        <title>aged liver focus 5</title>
+        <path d="M10.56,0.00 C10.6,0.8 7.8,1.0 8.2,2.4 C8.5,3.9 13.3,8.2 12.7,8.9 C12.0,9.5 5.9,5.5 4.0,6.2 C2.2,6.9 2.6,12.8 1.6,12.9 C0.5,12.9 -0.8,7.3 -2.4,6.5 C-4.0,5.7 -6.9,8.4 -7.9,8.0 C-8.8,7.6 -7.6,4.9 -8.1,3.8 C-8.6,2.8 -10.4,2.5 -10.9,1.6 C-11.4,0.7 -11.8,-0.8 -11.2,-1.6 C-10.6,-2.4 -7.6,-2.1 -7.3,-3.5 C-7.0,-4.8 -10.4,-9.2 -9.6,-9.8 C-8.8,-10.3 -4.3,-6.6 -2.5,-6.8 C-0.7,-6.9 -0.1,-10.3 1.3,-10.7 C2.7,-11.1 4.3,-9.5 5.8,-9.0 C7.3,-8.4 10.0,-8.3 10.3,-7.2 C10.7,-6.1 7.8,-3.5 7.8,-2.3 C7.8,-1.1 10.5,-0.8 10.6,0.0 Z" fill="#b87959" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-1.87,0.00 C-1.8,0.9 -1.8,2.4 -2.5,3.0 C-3.2,3.5 -5.0,3.2 -6.0,3.1 C-7.0,3.0 -8.1,2.8 -8.6,2.2 C-9.2,1.7 -9.4,0.8 -9.5,0.0 C-9.6,-0.8 -9.8,-2.2 -9.2,-2.7 C-8.6,-3.3 -7.1,-3.3 -6.0,-3.2 C-4.9,-3.2 -3.6,-3.2 -2.9,-2.6 C-2.2,-2.1 -1.9,-0.9 -1.9,0.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.77,2.00 C11.0,3.0 10.1,4.9 9.2,5.5 C8.2,6.2 6.2,6.1 5.0,5.9 C3.8,5.7 2.9,5.1 2.2,4.4 C1.4,3.8 0.4,2.9 0.3,2.0 C0.2,1.1 0.9,-0.0 1.7,-0.8 C2.5,-1.5 4.0,-2.7 5.0,-2.6 C6.0,-2.5 6.8,-1.1 7.7,-0.3 C8.7,0.4 10.5,1.0 10.8,2.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.79,-4.00 C4.0,-2.9 4.1,-0.9 3.3,-0.3 C2.5,0.3 0.2,-0.1 -1.0,-0.3 C-2.2,-0.5 -3.0,-0.9 -4.0,-1.5 C-4.9,-2.1 -6.7,-3.0 -6.9,-4.0 C-7.1,-5.0 -6.1,-6.8 -5.2,-7.5 C-4.2,-8.2 -2.2,-8.3 -1.0,-8.1 C0.2,-8.0 1.4,-7.4 2.2,-6.7 C3.0,-6.0 3.6,-5.1 3.8,-4.0 Z" fill="#8b4a37" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3.39,5.00 C3.4,5.9 3.0,7.3 2.3,7.8 C1.5,8.2 -0.0,8.0 -1.0,7.9 C-2.0,7.8 -3.1,7.8 -3.7,7.3 C-4.3,6.8 -4.5,5.7 -4.4,5.0 C-4.3,4.3 -3.8,3.7 -3.3,3.1 C-2.7,2.4 -1.9,1.1 -1.0,0.9 C-0.1,0.8 1.6,1.5 2.3,2.2 C3.1,2.9 3.4,4.1 3.4,5.0 Z" fill="#874635" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6.58,-4.00 C6.6,-3.3 7.0,-2.2 6.5,-1.9 C6.1,-1.5 4.8,-1.8 4.0,-1.8 C3.2,-1.8 2.0,-1.6 1.7,-2.0 C1.3,-2.4 1.7,-3.3 1.6,-4.0 C1.6,-4.7 1.2,-5.7 1.6,-6.1 C2.0,-6.4 3.2,-6.2 4.0,-6.1 C4.8,-6.1 5.7,-6.2 6.1,-5.8 C6.6,-5.5 6.5,-4.7 6.6,-4.0 Z" fill="#61382d" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="aged-metastasis">
+      <title>aged metastasis</title>
+      <text x="627" y="623.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">Efficient metastasis</text>
+    </g>
+    <g id="aged-tropism">
+      <title>aged tropism</title>
+      <text x="812" y="940.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="normal" text-anchor="middle">Tropism</text>
+    </g>
+    <g id="aged-tropism-arrow-to-liver">
+      <title>aged tropism arrow to liver</title>
+      <path d="M894 714 Q977 744 952 793 L936 812 L947 818 L891 827 L917 789 L923 801 Q978 759 894 714 Z" fill="#272727" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="aged-adipocyte-label">
+      <title>aged adipocyte label</title>
+      <text x="129" y="931.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">Aged subcutaneous</text>
+      <text x="129" y="955.86" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">adipocytes</text>
+    </g>
+    <g id="aged-lipid-quantity">
+      <title>aged lipid quantity</title>
+      <text x="193" y="613.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">Few</text>
+      <text x="193" y="637.86" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">lipids</text>
+    </g>
+    <g id="aged-melanoma-label">
+      <title>aged melanoma label</title>
+      <text x="376" y="951.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="middle">Melanoma</text>
+    </g>
+    <g id="aged-secreted-ceramide">
+      <title>aged secreted ceramide</title>
+      <ellipse cx="148" cy="684" rx="10" ry="10" fill="#f017aa" stroke="#36313b" stroke-width="1"/>
+    </g>
+    <g id="aged-ceramide">
+      <title>aged ceramide</title>
+      <ellipse cx="256" cy="670" rx="10" ry="10" fill="#f017aa" stroke="#36313b" stroke-width="1"/>
+    </g>
+    <g id="aged-uptake">
+      <title>aged uptake</title>
+      <path d="M187 669 Q211 651 235 668" fill="none" stroke="#34343a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M239.00 670.00 L229.23 668.58 L233.68 666.62 L233.58 661.75 Z" fill="#34343a" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="aged-ceramide-label">
+      <title>aged ceramide label</title>
+      <text x="290" y="678.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="normal" text-anchor="start">Ceramides</text>
+    </g>
+    <g id="aged-signal">
+      <title>aged signal</title>
+      <path d="M343 695 L343 779" fill="none" stroke="#33343a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M343.00 789.00 L338.05 778.00 L343.00 781.30 L347.95 778.00 Z" fill="#33343a" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="aged-metabolism">
+      <title>aged metabolism</title>
+      <text x="351" y="815.0" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="middle">S1P-AKT-IL-6</text>
+      <text x="351" y="840.99" fill="#211f22" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="middle">Low OXPHOS/ROS</text>
+    </g>
+  </g>
+  <g id="panel-borders">
+    <title>panel borders</title>
+    <rect x="11" y="4" width="973" height="988" rx="0" fill="none" stroke="#1b1b1b" stroke-width="3.2"/>
+    <path d="M12 498H983" fill="none" stroke="#1d1d1d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<metadata id="biofigure-source-credit">{"source_title": "Stromal lipid species dictate melanoma metastasis and tropism", "original_creators": "Shilpa Gurung, Timothy Budden, Karthik Mallela, Benjamin Jenkins, Alex von Kriegsheim, Esperanza Manrique, David Millán-Esteban, Isabel Romero-Camarero, Fabio Amaral, Sarah Craig, Pedro Durao, Joanna Pozniak, Laura Stennett, Duncan Smith, Garry Ashton, Alex Baker, Kang Zeng, Gilbert Fruhwirth, Victoria Sanz-Moreno, Jair Marques, Albert Koulman, Jean-Christophe Marine, Tim C.P. Somervaille, Luisa Motta, Caroline Gaudy-Marqueste, Eduardo Nagore, Amaya Virós", "source_journal": "Cancer Cell", "source_year": 2025, "source_doi": "https://doi.org/10.1016/j.ccell.2025.04.001", "source_image": "https://ars.els-cdn.com/content/image/1-s2.0-S1535610825001382-fx1_lrg.jpg", "source_file_sha256": "a7282a861dac9530a0d5dab0f6087499b481c8e8533fed07743e7afd0aa89327", "adaptation": "BioFigure. Scientific subjects, annotations and relationships rebuilt as editable groups for figure study. Quantitative and structural limitations are described in the case review.", "reuse": "https://creativecommons.org/licenses/by/4.0/"}</metadata>
+</svg>

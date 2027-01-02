@@ -1,0 +1,800 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="996" viewBox="0 0 996 996">
+  <title>Patterning and folding of intestinal villi by active mesenchymal dewetting.</title>
+  <desc>Tyler R. Huycke, Teemu J. Häkkinen, Hikaru Miyazaki, Vasudha Srivastava, Emilie Barruet, Christopher S. McGinnis, Ali Kalantari, Jake Cornwall-Scoones, Dedeepya Vaka, Qin Zhu, Hyunil Jo, Roger Oria, Valerie M. Weaver, William F. DeGrado, Matt Thomson, Krishna Garikipati, Dario Boffelli, Ophir D. Klein, Zev J. Gartner. [Graphical abstract · Patterning and folding of intestinal villi by active mesenchymal dewetting](https://doi.org/10.1016/j.cell.2024.04.039). Cell 187(12), 3072–3089.e20 (2024). © 2024 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。 同一列沿发育时序对齐。分开处理组织折叠、细胞聚集与重建实验。</desc>
+  <defs>
+    <linearGradient id="olive-tissue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#AABB15"/>
+      <stop offset="33.333%" stop-color="#4A9129"/>
+      <stop offset="66.667%" stop-color="#125E2D"/>
+      <stop offset="100.0%" stop-color="#426F23"/>
+    </linearGradient>
+    <linearGradient id="substrate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#9CAE24"/>
+      <stop offset="100.0%" stop-color="#2B7441"/>
+    </linearGradient>
+    <radialGradient id="specular" cx="50%" cy="50%" r="50%">
+      <stop offset="0.0%" stop-color="#F5FEFF"/>
+      <stop offset="50.0%" stop-color="#5ACBFF"/>
+      <stop offset="100.0%" stop-color="#00ABF0"/>
+    </radialGradient>
+    <linearGradient id="liquid-shading" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4ECFB"/>
+      <stop offset="8%" stop-color="#0DAEF0"/>
+      <stop offset="92%" stop-color="#00AAE8"/>
+      <stop offset="100%" stop-color="#D4ECFB"/>
+    </linearGradient>
+    <linearGradient id="droplet-depth" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DDEFFE"/>
+      <stop offset="39%" stop-color="#00AFF0"/>
+      <stop offset="75%" stop-color="#00A5EE"/>
+      <stop offset="100%" stop-color="#00A6E9"/>
+    </linearGradient>
+    <linearGradient id="gut-wall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#60B77B"/>
+      <stop offset="33.333%" stop-color="#63B990"/>
+      <stop offset="66.667%" stop-color="#18502C"/>
+      <stop offset="100.0%" stop-color="#162718"/>
+    </linearGradient>
+    <linearGradient id="pink-blur" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EAF9EC"/>
+      <stop offset="12%" stop-color="#F696A7"/>
+      <stop offset="88%" stop-color="#F696A7"/>
+      <stop offset="100%" stop-color="#EAF9EC"/>
+    </linearGradient>
+    <linearGradient id="green-blur" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E7F9EE"/>
+      <stop offset="12%" stop-color="#B5DECB"/>
+      <stop offset="88%" stop-color="#B5DECB"/>
+      <stop offset="100%" stop-color="#E7F9EE"/>
+    </linearGradient>
+    <linearGradient id="cell-layer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B8DFC5"/>
+      <stop offset="12%" stop-color="#6EB949"/>
+      <stop offset="88%" stop-color="#6EB949"/>
+      <stop offset="100%" stop-color="#B8DFC5"/>
+    </linearGradient>
+    <linearGradient id="engineering-epithelium" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDEBE2"/>
+      <stop offset="12%" stop-color="#F696A7"/>
+      <stop offset="88%" stop-color="#F696A7"/>
+      <stop offset="100%" stop-color="#FDEBE2"/>
+    </linearGradient>
+    <linearGradient id="engineering-mesenchyme" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDEBE2"/>
+      <stop offset="12%" stop-color="#B5DECB"/>
+      <stop offset="88%" stop-color="#B5DECB"/>
+      <stop offset="100%" stop-color="#FDEBE2"/>
+    </linearGradient>
+  </defs>
+  <rect id="water-field" x="3.2" y="4" width="988.8" height="151.5" fill="#DAEBFD"/>
+  <rect id="tissue-field" x="3.2" y="156" width="988.8" height="234" fill="#E7F9EE"/>
+  <rect id="cell-field" x="3.2" y="387" width="988.8" height="355" fill="#F4F1ED"/>
+  <rect id="engineering-field" x="3.2" y="742" width="988.8" height="250" fill="#FDEBE2"/>
+  <path id="section-1" d="M4 155.8 L991 155.8" fill="none" stroke="#808084" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="section-2" d="M4 742 L991 742" fill="none" stroke="#808084" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="engineering-split-1" d="M433.3 743 L433.3 977.5" fill="none" stroke="#828083" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="engineering-split-2" d="M717.8 743 L717.8 977.5" fill="none" stroke="#828083" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="leaf">
+    <path id="leaf-blade" d="M60 120 C34 93 44 71 68 55 Q76 54 77 48 Q84 43 90 45 Q92 40 100 40 C124 35 135 33 137 26 C132 38 134 60 128 80 Q125 100 117 107 C109 125 77 141 60 120Z" fill="url(#olive-tissue)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="leaf-lobe" d="M58 118 Q71 101 96 81 C83 75 88 49 81 49 Q66 59 61 64 Q50 94 58 118Z" fill="#96B628" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.75"/>
+    <path id="leaf-lower-lamina" d="M71 109 L98 81 L122 83 Q113 112 86 124Z" fill="#297421" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="leaf-veins">
+      <path id="leaf-veins-midrib" d="M39 138 C61 120 90 83 137 28" fill="none" stroke="#0C7836" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="leaf-veins-petiole" d="M39 138 L52 126" fill="none" stroke="#82A612" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="leaf-veins-secondary-0" d="M66 112 L61 87 M66 110 L98 116" fill="none" stroke="#114F21" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="leaf-veins-secondary-1" d="M79 96 L73 64 M80 97 L116 91" fill="none" stroke="#114F21" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="leaf-veins-secondary-2" d="M92 78 L89 56 M92 79 L114 74" fill="none" stroke="#114F21" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="leaf-veins-secondary-3" d="M108 60 L109 45 M109 58 L128 56" fill="none" stroke="#114F21" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="leaf-veins-secondary-4" d="M121 45 L120 38" fill="none" stroke="#114F21" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="leaf-water-4">
+      <ellipse id="leaf-water-4-body" cx="64" cy="84" rx="3.7" ry="4.1" fill="#02AEEB"/>
+      <ellipse id="leaf-water-4-glint" cx="65.2" cy="83.75" rx="1.295" ry="1.968" fill="#D0F5FF" transform="rotate(-30 65.2 83.75)"/>
+    </g>
+    <g id="leaf-water-5">
+      <ellipse id="leaf-water-5-body" cx="100" cy="96" rx="4" ry="4.3" fill="#02AEEB"/>
+      <ellipse id="leaf-water-5-glint" cx="101.2" cy="95.75" rx="1.4" ry="2.064" fill="#D0F5FF" transform="rotate(-30 101.2 95.75)"/>
+    </g>
+    <g id="leaf-water-6">
+      <ellipse id="leaf-water-6-body" cx="105" cy="111" rx="4.6" ry="4.6" fill="#02AEEB"/>
+      <ellipse id="leaf-water-6-glint" cx="106.2" cy="110.75" rx="1.61" ry="2.208" fill="#D0F5FF" transform="rotate(-30 106.2 110.75)"/>
+    </g>
+    <g id="leaf-water-7">
+      <ellipse id="leaf-water-7-body" cx="82" cy="60" rx="3" ry="3.5" fill="#02AEEB"/>
+      <ellipse id="leaf-water-7-glint" cx="83.2" cy="59.75" rx="1.05" ry="1.68" fill="#D0F5FF" transform="rotate(-30 83.2 59.75)"/>
+    </g>
+    <g id="leaf-water-8">
+      <ellipse id="leaf-water-8-body" cx="104" cy="51" rx="2.9" ry="2.8" fill="#02AEEB"/>
+      <ellipse id="leaf-water-8-glint" cx="105.2" cy="50.75" rx="1.015" ry="1.344" fill="#D0F5FF" transform="rotate(-30 105.2 50.75)"/>
+    </g>
+    <g id="leaf-water-9">
+      <ellipse id="leaf-water-9-body" cx="96" cy="63" rx="2.8" ry="2.8" fill="#02AEEB"/>
+      <ellipse id="leaf-water-9-glint" cx="97.2" cy="62.75" rx="0.98" ry="1.344" fill="#D0F5FF" transform="rotate(-30 97.2 62.75)"/>
+    </g>
+    <g id="leaf-water-10">
+      <ellipse id="leaf-water-10-body" cx="109" cy="83" rx="2.9" ry="2.6" fill="#02AEEB"/>
+      <ellipse id="leaf-water-10-glint" cx="110.2" cy="82.75" rx="1.015" ry="1.248" fill="#D0F5FF" transform="rotate(-30 110.2 82.75)"/>
+    </g>
+    <g id="leaf-water-11">
+      <ellipse id="leaf-water-11-body" cx="77" cy="107" rx="3.7" ry="2.4" fill="#02AEEB"/>
+      <ellipse id="leaf-water-11-glint" cx="78.2" cy="106.75" rx="1.295" ry="1.152" fill="#D0F5FF" transform="rotate(-30 78.2 106.75)"/>
+    </g>
+    <g id="leaf-water-12">
+      <ellipse id="leaf-water-12-body" cx="91" cy="124" rx="3.2" ry="1.7" fill="#02AEEB"/>
+      <ellipse id="leaf-water-12-glint" cx="92.2" cy="123.75" rx="1.12" ry="0.816" fill="#D0F5FF" transform="rotate(-30 92.2 123.75)"/>
+    </g>
+    <g id="leaf-water-13">
+      <ellipse id="leaf-water-13-body" cx="122" cy="54" rx="2.8" ry="2.6" fill="#02AEEB"/>
+      <ellipse id="leaf-water-13-glint" cx="123.2" cy="53.75" rx="0.98" ry="1.248" fill="#D0F5FF" transform="rotate(-30 123.2 53.75)"/>
+    </g>
+    <ellipse id="leaf-illumination-0" cx="53" cy="98" rx="2" ry="3" fill="#D3E9A1" transform="rotate(-36 53 98)"/>
+    <ellipse id="leaf-illumination-1" cx="88" cy="64" rx="2" ry="3" fill="#D3E9A1" transform="rotate(-36 88 64)"/>
+    <ellipse id="leaf-illumination-2" cx="122" cy="70" rx="2" ry="3" fill="#D3E9A1" transform="rotate(-36 122 70)"/>
+    <ellipse id="leaf-illumination-3" cx="89" cy="43" rx="2" ry="3" fill="#D3E9A1" transform="rotate(-36 89 43)"/>
+  </g>
+  <g id="water-1">
+    <path id="water-1-body" d="M58 14.3 C51.2 29 56.8 30.8 59.4 28.22 Q64.8 26.0 58 14.3Z" fill="#02AEEB" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="water-1-glint" cx="59.2" cy="22.75" rx="1.4" ry="2.88" fill="#D0F5FF" transform="rotate(-30 59.2 22.75)"/>
+  </g>
+  <g id="water-2">
+    <path id="water-2-body" d="M74 22.85 C65.5 40 72.5 42.1 75.75 39.09 Q82.5 36.5 74 22.85Z" fill="#02AEEB" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="water-2-glint" cx="75.2" cy="32.75" rx="1.75" ry="3.36" fill="#D0F5FF" transform="rotate(-30 75.2 32.75)"/>
+  </g>
+  <g id="water-3">
+    <path id="water-3-body" d="M51 35.660000000000004 C39.78 58.2 49.02 60.96 53.31 57.004 Q62.22 53.6 51 35.660000000000004Z" fill="#02AEEB" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="water-3-glint" cx="52.2" cy="48.75" rx="2.31" ry="4.416" fill="#D0F5FF" transform="rotate(-30 52.2 48.75)"/>
+  </g>
+  <g id="wetting-caption">
+    <text id="wetting-caption-run-1" x="320.543" y="45.5" font-size="21.4" font-family="Arial" font-weight="bold" font-style="italic" fill="#727272">Dewetting of a thin liquid film into</text>
+    <text id="wetting-caption-run-2" x="670.038" y="45.5" font-size="21.4" font-family="Arial" font-weight="bold" font-style="italic" fill="#02AEEB">droplets</text>
+  </g>
+  <g id="film">
+    <rect id="film-liquid" x="200" y="74.6" width="154" height="14.8" fill="url(#liquid-shading)"/>
+    <rect id="film-substrate" x="201.5" y="89" width="151.5" height="23" fill="url(#substrate)"/>
+  </g>
+  <g id="undulating-film">
+    <path id="undulating-film-liquid" d="M429 89 Q433 78 451 74 C483 67 498 91 525 78 C545 64 572 67 590 80 Q617 66 640 78 L649 89Z" fill="url(#liquid-shading)" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="undulating-film-gleam-0" cx="472" cy="78.5" rx="12" ry="4.7" fill="url(#specular)" transform="rotate(10 472 78.5)" opacity="0.7"/>
+    <ellipse id="undulating-film-gleam-1" cx="559" cy="76" rx="12" ry="4.7" fill="url(#specular)" transform="rotate(10 559 76)" opacity="0.7"/>
+    <ellipse id="undulating-film-gleam-2" cx="628" cy="78" rx="12" ry="4.7" fill="url(#specular)" transform="rotate(10 628 78)" opacity="0.7"/>
+    <rect id="undulating-film-substrate" x="429" y="89" width="219" height="22" fill="url(#substrate)"/>
+  </g>
+  <rect id="separated-substrate" x="713" y="88.7" width="228" height="21.6" fill="url(#substrate)"/>
+  <g id="drop-1">
+    <path id="drop-1-body" d="M715.5 89 C715.5 54.025999999999996 776.5 54.025999999999996 776.5 89Z" fill="url(#droplet-depth)" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="drop-1-glint" cx="751.3" cy="72.035" rx="16.8" ry="7.8" fill="url(#specular)" transform="rotate(27 751.3 72.035)"/>
+  </g>
+  <g id="drop-2">
+    <path id="drop-2-body" d="M809.6 89 C809.6 46.12 870.4 46.12 870.4 89Z" fill="#00A7ED" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="drop-2-glint" cx="845.3" cy="68.2" rx="16.8" ry="7.8" fill="url(#specular)" transform="rotate(27 845.3 68.2)"/>
+  </g>
+  <g id="drop-3">
+    <path id="drop-3-body" d="M883.6 89 C883.6 54.025999999999996 944.4 54.025999999999996 944.4 89Z" fill="#00A7ED" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="drop-3-glint" cx="919.3" cy="72.035" rx="16.8" ry="7.8" fill="url(#specular)" transform="rotate(27 919.3 72.035)"/>
+  </g>
+  <path id="first-beading" d="M372.5 92.25 405.9 92.25 405.9 87.5 415.9 93.4 405.9 99.3 405.9 94.55 372.5 94.55 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="final-beading" d="M653.0 89.65 692.0 89.65 692.0 84.9 702.0 90.8 692.0 96.7 692.0 91.95 653.0 91.95 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="tissue-title" x="7.9" y="177.3" font-size="20.3" font-family="Arial" font-weight="bold" fill="#231F20">Tissue Scale</text>
+  <g id="tissue-caption">
+    <text id="tissue-caption-run-1" x="231.19" y="195.6" font-size="21.4" font-family="Arial" font-weight="bold" font-style="italic" fill="#727272">Dewetting of intestinal mesenchyme into active cell</text>
+    <text id="tissue-caption-run-2" x="760.391" y="195.6" font-size="21.4" font-family="Arial" font-weight="bold" font-style="italic" fill="#65BD48">droplets</text>
+  </g>
+  <g id="fetal-gut">
+    <path id="fetal-gut-tube" d="M49 238 L83 229 C145 218 152 308 98 315 L65 321Z" fill="url(#gut-wall)" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fetal-gut-cross-section" cx="61.7" cy="277.6" rx="41.7" ry="43.5" fill="#C7DEBA" stroke="#37A96A" stroke-width="1.22"/>
+    <ellipse id="fetal-gut-epithelium" cx="61.7" cy="278" rx="21.2" ry="21.4" fill="#FFB8C6" stroke="#F77994" stroke-width="0.8"/>
+    <ellipse id="fetal-gut-lumen" cx="61.7" cy="278" rx="14.4" ry="14.3" fill="#F4F5F4"/>
+  </g>
+  <rect id="tissue-sampling" x="39.7" y="282.8" width="44.1" height="41.8" fill="none" stroke="#6F6D74" stroke-width="2.45" stroke-dasharray="4 4"/>
+  <path id="tissue-projection" d="M84 283 L142 221 M84 325 L141 332" fill="none" stroke="#6F6D74" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <text id="gut-label" x="17.108" y="350.5" font-size="19.6" font-family="Arial" font-weight="bold" font-style="italic" fill="#727272">Fetal Intestine</text>
+  <g id="tissue-1">
+    <rect id="tissue-1-mesenchyme" x="149" y="248" width="206" height="77" fill="url(#green-blur)"/>
+    <rect id="tissue-1-epithelium" x="149" y="221" width="206" height="26" fill="url(#pink-blur)"/>
+    <rect id="tissue-1-high-layer" x="149" y="247" width="206" height="20" fill="url(#cell-layer)"/>
+    <rect id="tissue-1-sample-box" x="142.5" y="245.5" width="214.4" height="22" fill="none" stroke="#585759" stroke-width="1.1" stroke-dasharray="2 2"/>
+  </g>
+  <g id="tissue-2">
+    <rect id="tissue-2-mesenchyme" x="429" y="247" width="218" height="70" fill="url(#green-blur)"/>
+    <path id="tissue-2-high-layer" d="M429 247 L646 247 L646 257 Q628 273 593 260 Q573 255 551 262 Q536 269 504 260 Q494 256 478 262 Q450 270 429 257Z" fill="url(#cell-layer)" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect id="tissue-2-epithelium" x="429" y="221" width="218" height="28.1" fill="url(#pink-blur)"/>
+  </g>
+  <g id="tissue-3">
+    <path id="tissue-3-mesenchyme" d="M706 256 C721 209 758 200 783 270 Q786 279 804 244 C826 196 850 208 876 269 Q881 277 894 238 Q918 194 966 253 L966 318 H706Z" fill="url(#green-blur)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="tissue-3-epithelium" d="M706 256 C721 202 757 203 779 248 Q786 266 793 244 C818 188 850 203 873 251 Q880 269 888 240 C908 186 954 214 966 252 L966 285 Q938 246 922 247 Q909 243 900 276 C887 298 863 285 854 266 Q830 216 812 261 C803 291 782 295 769 280 Q741 239 722 275 L706 287Z" fill="url(#pink-blur)" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path id="aggregate-0" d="M720.5 263 C721.94 233.6 765.62 237.2 768.5 263 C770.9 288.0 717.14 288.4 720.5 263Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="aggregate-1" d="M808 257.5 C809.44 228.1 853.12 231.7 856 257.5 C858.4 282.5 804.64 282.9 808 257.5Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="aggregate-2" d="M900.2 259 C901.688 229.6 946.824 233.2 949.8 259 C952.28 284.0 896.728 284.4 900.2 259Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="enriched">
+    <text id="enriched-run-1" x="188.938" y="265" font-size="24" font-family="Arial" font-weight="bold" fill="#000000">PDGFRA</text>
+    <text id="enriched-run-2" x="290.27" y="255.64" font-size="13.68" font-family="Arial" font-weight="bold" fill="#000000">High</text>
+  </g>
+  <g id="depleted">
+    <text id="depleted-run-1" x="199.236" y="303" font-size="20.8" font-family="Arial" font-weight="bold" fill="#231F20">PDGFRA</text>
+    <text id="depleted-run-2" x="287.057" y="294.888" font-size="11.856" font-family="Arial" font-weight="bold" fill="#231F20">Low</text>
+  </g>
+  <text id="epithelium" x="485.245" y="243" font-size="20.7" font-family="Arial" font-weight="bold" fill="#C91084">epithelium</text>
+  <text id="mesenchyme" x="471.413" y="296" font-size="20.7" font-family="Arial" font-weight="bold" fill="#00A952">mesenchyme</text>
+  <path id="prepattern" d="M372.6 279.95 405.6 279.95 405.6 275.2 415.6 281.1 405.6 287.0 405.6 282.25 372.6 282.25 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="folding" d="M653.4 268.65 692.3 268.65 692.3 263.9 702.3 269.8 692.3 275.7 692.3 270.95 653.4 270.95 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="dewetting-text">
+    <text id="dewetting-text-run-1" x="437.388" y="343.3" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">PDGFRA</text>
+    <text id="dewetting-text-run-2" x="512.394" y="336.2" font-size="10.3" font-family="Arial" font-weight="normal" fill="#231F20">High</text>
+    <text id="dewetting-text-run-3" x="538.579" y="343.3" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">dewets from</text>
+  </g>
+  <g id="low-text">
+    <text id="low-text-run-1" x="465.038" y="365" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">PDGFRA</text>
+    <text id="low-text-run-2" x="540.044" y="357.9" font-size="10.3" font-family="Arial" font-weight="normal" fill="#231F20">Low</text>
+    <text id="low-text-run-3" x="563.94" y="365" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">tissue</text>
+  </g>
+  <g id="aggregation-text">
+    <text id="aggregation-text-run-1" x="694.86" y="343.3" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">Fluid-like PDGFRA</text>
+    <text id="aggregation-text-run-2" x="846.885" y="336.2" font-size="10.3" font-family="Arial" font-weight="normal" fill="#231F20">High</text>
+    <text id="aggregation-text-run-3" x="873.069" y="343.3" font-size="18" font-family="Arial" font-weight="normal" fill="#65BD48">aggregates</text>
+  </g>
+  <g id="villi-text">
+    <text id="villi-text-run-1" x="702.433" y="365.1" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">fold the</text>
+    <text id="villi-text-run-2" x="766.479" y="365.1" font-size="18" font-family="Arial" font-weight="normal" fill="#F696A7">epithelium</text>
+    <text id="villi-text-run-3" x="853.526" y="365.1" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">to initiate villi</text>
+  </g>
+  <path id="time-line-0" d="M8 392.8 L414 392.8" fill="none" stroke="#231F20" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+  <path id="time-line-1" d="M625 392.8 L957 392.8" fill="none" stroke="#231F20" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+  <path id="time-point" d="M955.4 376.5 984.4 392.8 955.4 409.3 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="development" x="433.418" y="399.2" font-size="20.8" font-family="Arial" font-weight="normal" font-style="italic" fill="#231F20">developmental time</text>
+  <text id="cell-title" x="10" y="415.8" font-size="20.3" font-family="Arial" font-weight="bold" fill="#231F20">Cell Scale</text>
+  <text id="solid-title" x="201.136" y="445" font-size="20.5" font-family="Arial" font-weight="bold" font-style="italic" fill="#808084">Solid-like</text>
+  <g id="fluid-title-0">
+    <text id="fluid-title-0-run-1" x="442.055" y="445.2" font-size="20.55" font-family="Arial" font-weight="bold" font-style="italic" fill="#808084">Fluid-like</text>
+    <text id="fluid-title-0-run-2" x="537.962" y="445.2" font-size="20.55" font-family="Arial" font-weight="bold" font-style="italic" fill="#7597D9">(dewetting)</text>
+  </g>
+  <g id="fluid-title-1">
+    <text id="fluid-title-1-run-1" x="747.085" y="445.2" font-size="20.55" font-family="Arial" font-weight="bold" font-style="italic" fill="#808084">Fluid-like</text>
+    <text id="fluid-title-1-run-2" x="842.991" y="445.2" font-size="20.55" font-family="Arial" font-weight="bold" font-style="italic" fill="#7597D9">(droplet)</text>
+  </g>
+  <path id="legend-bracket" d="M102 451.7 H9.3 V683 H101.4" fill="none" stroke="#808084" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="legend-0" x="30.8" y="680" font-size="19.9" font-family="Arial" font-weight="bold" fill="#703317" transform="rotate(-90 30.8 680)">Fibrillar ECM</text>
+  <text id="legend-1" x="54.7" y="680" font-size="19.9" font-family="Arial" font-weight="bold" fill="#F36E26" transform="rotate(-90 54.7 680)">Non-Fibrillar ECM</text>
+  <text id="legend-2" x="78.5" y="680" font-size="19.8" font-family="Arial" font-weight="bold" fill="#68BF46" transform="rotate(-90 78.5 680)">PDGFRA</text>
+  <text id="legend-level-2" x="70.0" y="597.3" font-size="11.8" font-family="Arial" font-weight="bold" fill="#68BF46" transform="rotate(-90 70.0 597.3)">High</text>
+  <text id="legend-3" x="102.1" y="680" font-size="19.8" font-family="Arial" font-weight="bold" fill="#A1BB9B" transform="rotate(-90 102.1 680)">PDGFRA</text>
+  <text id="legend-level-3" x="93.6" y="597.3" font-size="11.8" font-family="Arial" font-weight="bold" fill="#A1BB9B" transform="rotate(-90 93.6 597.3)">Low</text>
+  <rect id="cell-background-0" x="105.6" y="451.8" width="283.5" height="230.8" fill="#EFE9E6"/>
+  <rect id="cell-background-1" x="401.8" y="451.8" width="283.5" height="230.8" fill="#EFE9E6"/>
+  <rect id="cell-background-2" x="697.1" y="451.8" width="283.5" height="230.8" fill="#EFE9E6"/>
+  <g id="aligned-fiber-0">
+    <path id="aligned-fiber-0-soft-edge" d="M107 508 Q194 527 277 514 T387 516" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="aligned-fiber-0-core" d="M107 508 Q194 527 277 514 T387 516" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="aligned-fiber-1">
+    <path id="aligned-fiber-1-soft-edge" d="M107 532 Q161 525 228 546 C274 554 303 527 388 543" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="aligned-fiber-1-core" d="M107 532 Q161 525 228 546 C274 554 303 527 388 543" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="aligned-fiber-2">
+    <path id="aligned-fiber-2-soft-edge" d="M107 582 Q178 565 251 579 T388 576" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="aligned-fiber-2-core" d="M107 582 Q178 565 251 579 T388 576" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="aligned-fiber-3">
+    <path id="aligned-fiber-3-soft-edge" d="M107 596 Q187 606 239 596 Q328 590 389 616" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="aligned-fiber-3-core" d="M107 596 Q187 606 239 596 Q328 590 389 616" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="aligned-fiber-4">
+    <path id="aligned-fiber-4-soft-edge" d="M107 631 Q179 608 264 640 Q334 661 389 632" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="aligned-fiber-4-core" d="M107 631 Q179 608 264 640 Q334 661 389 632" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <path id="matrix-adhesion-0" d="M109 492 Q141 506 190 500 T275 511" fill="none" stroke="#166640" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73"/>
+  <path id="matrix-adhesion-1" d="M121 552 Q161 537 221 554 T374 550" fill="none" stroke="#166640" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73"/>
+  <path id="matrix-adhesion-2" d="M117 585 Q154 577 202 575 T373 596" fill="none" stroke="#166640" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73"/>
+  <path id="matrix-adhesion-3" d="M113 633 Q170 646 228 631 T379 643" fill="none" stroke="#166640" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73"/>
+  <path id="matrix-adhesion-4" d="M136 663 Q184 654 207 654 T323 650" fill="none" stroke="#166640" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73"/>
+  <g id="aligned-support-1">
+    <path id="aligned-support-1-cytoplasm" d="M109.0 495.0 C119.5 493.44 137.22 496.95 154.5 490.97 C162.83 475.5 194.435 475.63 203.5 489.93 C224.3 493.05 242.0 493.57 249.0 496.56 C244.1 498.64 218.06 493.96 203.5 499.16 C193.7 513.98 163.075 514.24 154.5 500.07 C139.62 496.82 113.9 498.12 109.0 495.0Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-1-nucleus" cx="179" cy="495" rx="22.54" ry="11.83" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15"/>
+  </g>
+  <g id="aligned-support-2">
+    <path id="aligned-support-2-cytoplasm" d="M204.217 496.032 C212.87 495.223 225.724 499.871 238.439 494.981 C247.577 480.251 277.123 482.967 284.354 497.954 C300.819 502.526 319.402 504.674 325.617 508.219 C320.903 509.895 295.718 502.993 283.55 507.149 C273.093 521.111 244.43 518.864 237.646 504.046 C227.429 499.89 207.92 499.488 204.217 496.032Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-2-nucleus" cx="261" cy="501" rx="21.16" ry="11.83" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(5 261 501)"/>
+  </g>
+  <g id="aligned-support-3">
+    <path id="aligned-support-3-cytoplasm" d="M285.0 523.0 C293.55 521.56 307.4 524.8 320.0 519.28 C327.48 505.0 355.86 505.12 364.0 518.32 C373.6 521.2 383.4 521.68 388.0 524.44 C384.78 526.36 370.72 522.04 364.0 526.84 C355.2 540.52 327.7 540.76 320.0 527.68 C309.15 524.68 288.99 525.88 285.0 523.0Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-3-nucleus" cx="342" cy="523" rx="20.24" ry="10.92" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15"/>
+  </g>
+  <g id="aligned-support-4">
+    <path id="aligned-support-4-cytoplasm" d="M222.266 551.101 C232.584 548.56 249.202 550.792 268.023 542.866 C274.64 526.041 305.108 523.512 315.148 537.651 C337.348 538.985 354.63 538.019 361.876 540.525 C357.184 543.12 330.856 540.508 315.989 547.27 C307.896 563.541 278.408 566.394 268.852 552.349 C251.88 550.421 227.432 553.925 222.266 551.101Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-4-nucleus" cx="292" cy="545" rx="21.804" ry="12.376" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-5 292 545)"/>
+  </g>
+  <g id="aligned-support-5">
+    <path id="aligned-support-5-cytoplasm" d="M106.08 537.302 C110.918 535.52 113.867 538.562 117.792 532.754 C123.918 518.011 150.951 516.241 159.622 528.867 C173.39 530.791 188.287 530.23 193.966 532.6 C190.26 534.784 169.379 531.913 160.217 537.366 C152.791 551.598 126.622 553.669 118.378 541.133 C114.457 538.4 108.586 540.014 106.08 537.302Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-5-nucleus" cx="139" cy="535" rx="19.32" ry="10.92" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-4 139 535)"/>
+  </g>
+  <g id="aligned-support-6">
+    <path id="aligned-support-6-cytoplasm" d="M110.0 561.0 C120.5 559.344 139.44 563.07 156.0 556.722 C164.16 540.3 195.12 540.438 204.0 555.618 C229.6 558.93 243.0 559.482 250.0 562.656 C245.1 564.864 221.92 559.896 204.0 565.416 C194.4 581.148 164.4 581.424 156.0 566.382 C141.74 562.932 114.9 564.312 110.0 561.0Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-6-nucleus" cx="180" cy="561" rx="22.08" ry="12.558" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15"/>
+  </g>
+  <g id="aligned-support-7">
+    <path id="aligned-support-7-cytoplasm" d="M269.096 593.664 C279.494 591.436 297.886 594.258 314.806 586.922 C322.083 569.858 353.008 568.377 362.681 583.291 C372.843 586.123 382.959 586.154 388.021 589.113 C384.713 591.53 369.899 587.259 363.202 593.218 C354.45 609.658 324.506 611.508 315.319 596.709 C300.276 593.992 274.165 596.762 269.096 593.664Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-7-nucleus" cx="339" cy="590" rx="22.08" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-3 339 590)"/>
+  </g>
+  <g id="aligned-support-8">
+    <path id="aligned-support-8-cytoplasm" d="M175.096 617.336 C185.669 616.208 202.229 620.861 221.26 615.41 C230.281 599.2 261.191 600.96 269.253 616.804 C290.248 621.268 307.994 622.759 314.816 626.341 C309.806 628.322 283.845 621.914 268.733 626.73 C258.311 642.166 228.337 640.875 220.747 625.196 C204.832 620.858 179.813 620.948 175.096 617.336Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-8-nucleus" cx="245" cy="621" rx="22.08" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(3 245 621)"/>
+  </g>
+  <g id="aligned-support-9">
+    <path id="aligned-support-9-cytoplasm" d="M109.037 660.906 C118.09 659.541 131.35 663.786 144.167 657.79 C153.243 641.437 185.468 642.702 194.175 658.416 C216.045 662.542 232.015 663.66 238.899 667.122 C233.924 669.19 209.414 663.291 193.828 668.35 C183.278 683.951 152.037 683.14 143.825 667.584 C133.103 663.708 113.117 664.411 109.037 660.906Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-9-nucleus" cx="169" cy="663" rx="23.0" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(2 169 663)"/>
+  </g>
+  <g id="aligned-support-10">
+    <path id="aligned-support-10-cytoplasm" d="M218.0 654.0 C228.5 652.32 243.56 656.1 263.0 649.66 C271.5 633.0 303.75 633.14 313.0 648.54 C338.2 651.9 351.0 652.46 358.0 655.68 C353.1 657.92 330.64 652.88 313.0 658.48 C303.0 674.44 271.75 674.72 263.0 659.46 C246.26 655.96 222.9 657.36 218.0 654.0Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-support-10-nucleus" cx="288" cy="654" rx="23.0" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15"/>
+  </g>
+  <g id="aligned-cell-1">
+    <path id="aligned-cell-1-cytoplasm" d="M223.057 501.754 C237.058 500.526 260.079 505.194 281.176 499.348 C293.663 482.757 338.78 484.476 351.173 500.648 C365.845 504.594 380.815 505.689 387.896 509.228 C382.779 511.338 361.372 505.44 350.819 510.795 C336.259 526.598 292.525 525.357 280.827 509.352 C262.982 505.152 229.443 505.411 223.057 501.754Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-1-nucleus" cx="316" cy="505" rx="32.2" ry="13.013" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(2 316 505)"/>
+  </g>
+  <g id="aligned-cell-2">
+    <path id="aligned-cell-2-cytoplasm" d="M106.0 516.0 C117.85 514.2 134.8 518.25 151.0 511.35 C162.56 493.5 206.42 493.65 219.0 510.15 C243.4 513.75 270.5 514.35 280.0 517.8 C273.35 520.2 236.08 514.8 219.0 520.8 C205.4 537.9 162.9 538.2 151.0 521.85 C137.05 518.1 111.53 519.6 106.0 516.0Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-2-nucleus" cx="185" cy="516" rx="31.28" ry="13.65" fill="#70B744" stroke="#006734" stroke-width="1.6"/>
+  </g>
+  <g id="aligned-cell-3">
+    <path id="aligned-cell-3-cytoplasm" d="M134.234 531.303 C148.718 530.596 172.391 536.122 194.397 531.067 C207.794 514.945 254.111 518.327 266.301 534.948 C285.614 539.739 306.423 541.767 314.673 545.641 C308.578 547.508 279.679 540.327 265.593 545.076 C250.091 560.334 205.181 557.48 193.699 541.052 C175.393 536.188 140.698 535.196 134.234 531.303Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-3-nucleus" cx="230" cy="538" rx="33.12" ry="13.013" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(4 230 538)"/>
+  </g>
+  <g id="aligned-cell-4">
+    <path id="aligned-cell-4-cytoplasm" d="M280.188 547.629 C291.818 546.878 310.697 551.717 328.352 546.957 C339.267 532.212 376.577 534.952 386.283 549.965 C386.863 553.133 384.932 553.52 387.816 556.719 C385.506 558.642 386.561 554.025 385.639 559.173 C373.034 573.148 336.854 570.878 327.717 556.035 C313.1 551.755 285.347 551.117 280.188 547.629Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-4-nucleus" cx="357" cy="553" rx="26.68" ry="11.83" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(4 357 553)"/>
+  </g>
+  <g id="aligned-cell-5">
+    <path id="aligned-cell-5-cytoplasm" d="M182.514 573.386 C196.417 571.912 219.591 576.178 240.583 569.966 C252.608 553.156 297.104 554.076 309.592 570.026 C332.729 573.862 358.265 574.88 367.456 578.33 C360.942 580.505 325.752 574.742 309.415 580.177 C295.332 596.236 252.209 595.769 240.408 579.974 C222.493 576.086 188.928 576.93 182.514 573.386Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-5-nucleus" cx="275" cy="575" rx="31.74" ry="13.013" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(1 275 575)"/>
+  </g>
+  <g id="aligned-cell-6">
+    <path id="aligned-cell-6-cytoplasm" d="M103.512 587.422 C115.703 585.361 132.988 589.218 149.422 581.846 C161.17 563.312 206.961 562.667 220.39 579.375 C243.651 582.666 269.108 582.838 278.518 586.216 C272.017 588.794 236.711 583.865 220.581 590.308 C206.689 608.109 162.326 609.191 149.61 592.625 C135.285 589.024 109.281 591.018 103.512 587.422Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-6-nucleus" cx="185" cy="586" rx="32.66" ry="14.014" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(-1 185 586)"/>
+  </g>
+  <g id="aligned-cell-7">
+    <path id="aligned-cell-7-cytoplasm" d="M221.013 607.449 C233.429 605.408 253.687 609.159 271.923 601.847 C282.485 583.572 323.762 583.004 335.892 599.514 C356.752 602.799 379.559 603.009 388.019 606.358 C382.182 608.892 350.532 603.972 336.08 610.305 C323.584 627.854 283.596 628.856 272.108 612.486 C256.234 608.962 226.885 610.995 221.013 607.449Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-7-nucleus" cx="304" cy="606" rx="29.44" ry="13.832" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(-1 304 606)"/>
+  </g>
+  <g id="aligned-cell-8">
+    <path id="aligned-cell-8-cytoplasm" d="M106.626 618.499 C113.138 616.854 112.301 621.039 115.789 613.98 C127.99 595.831 171.818 597.518 183.792 615.106 C204.448 619.574 227.013 620.986 235.482 624.872 C229.379 627.157 198.174 620.447 183.405 626.176 C169.193 643.474 126.708 642.303 115.408 624.894 C112.756 620.899 109.504 622.346 106.626 618.499Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-8-nucleus" cx="149.6" cy="620" rx="31.28" ry="14.196" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(2 149.6 620)"/>
+  </g>
+  <g id="aligned-cell-9">
+    <path id="aligned-cell-9-cytoplasm" d="M236.013 635.534 C248.639 634.158 267.333 638.076 285.077 632.267 C297.252 616.65 342.392 617.571 355.085 632.425 C367.428 635.833 379.416 636.574 385.962 639.748 C381.306 641.795 363.692 636.698 354.92 641.866 C340.658 656.782 296.91 656.284 284.915 641.575 C269.785 637.986 241.836 638.828 236.013 635.534Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-9-nucleus" cx="320" cy="637" rx="32.2" ry="12.103" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(1 320 637)"/>
+  </g>
+  <g id="aligned-cell-10">
+    <path id="aligned-cell-10-cytoplasm" d="M112.514 636.386 C126.417 634.9 149.591 639.193 170.583 632.935 C182.61 616.006 227.106 616.927 239.593 632.987 C262.729 636.847 288.265 637.869 297.456 641.342 C290.942 643.533 255.752 637.734 239.414 643.209 C225.33 659.382 182.206 658.917 170.407 643.013 C152.493 639.1 118.928 639.954 112.514 636.386Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="aligned-cell-10-nucleus" cx="205" cy="638" rx="31.74" ry="13.104" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(1 205 638)"/>
+  </g>
+  <path id="aligned-ribbon-0" d="M222 493 C272 499 247 522 302 507" fill="none" stroke="#70BA41" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="aligned-ribbon-1" d="M131 545 C171 562 218 522 257 562" fill="none" stroke="#70BA41" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="aligned-ribbon-2" d="M246 583 C291 611 321 544 385 575" fill="none" stroke="#70BA41" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="aligned-ribbon-3" d="M107 648 Q171 640 203 618 T271 610" fill="none" stroke="#70BA41" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="aligned-ribbon-4" d="M282 529 C312 558 324 567 369 572" fill="none" stroke="#70BA41" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="mesenchyme-legend" x="111.7" y="472.1" font-size="17.8" font-family="Arial" font-weight="normal" fill="#231F20">Subepithelial mesenchyme</text>
+  <g id="fluid-support-1">
+    <path id="fluid-support-1-cytoplasm" d="M404.089 486.598 C413.914 485.431 429.544 490.035 444.261 484.358 C453.622 468.165 485.82 469.993 494.251 485.856 C507.657 489.923 522.108 491.241 527.831 494.766 C523.59 496.786 503.531 490.688 493.731 495.782 C482.91 511.197 451.688 509.841 443.749 494.144 C431.549 490.0 408.457 490.192 404.089 486.598Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-1-nucleus" cx="469" cy="490" rx="23.0" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(3 469 490)"/>
+  </g>
+  <g id="fluid-support-2">
+    <path id="fluid-support-2-cytoplasm" d="M487.129 500.697 C494.948 498.55 507.06 501.303 517.766 494.422 C524.124 478.111 552.444 476.264 561.585 490.291 C578.566 492.303 597.358 491.523 603.955 494.128 C599.635 496.563 573.604 493.584 562.243 499.711 C554.522 515.45 527.108 517.634 518.415 503.709 C508.597 501.062 491.053 503.623 487.129 500.697Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-2-nucleus" cx="540" cy="497" rx="20.24" ry="12.103" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-4 540 497)"/>
+  </g>
+  <g id="fluid-support-3">
+    <path id="fluid-support-3-cytoplasm" d="M589.0 527.0 C596.95 525.32 608.2 529.1 619.0 522.66 C626.82 506.0 656.49 506.14 665.0 521.54 C672.2 524.9 678.9 525.46 683.0 528.68 C680.13 530.92 670.04 525.88 665.0 531.48 C655.8 547.44 627.05 547.72 619.0 532.46 C609.7 528.96 592.71 530.36 589.0 527.0Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-3-nucleus" cx="642" cy="527" rx="21.16" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15"/>
+  </g>
+  <g id="fluid-support-4">
+    <path id="fluid-support-4-cytoplasm" d="M403.296 532.645 C411.176 530.127 422.61 532.726 432.678 525.192 C439.052 507.771 469.857 504.674 480.298 519.061 C499.346 520.438 519.494 518.883 526.792 521.354 C522.153 524.094 493.839 522.002 481.337 528.947 C473.458 545.823 443.651 549.237 433.702 534.939 C424.087 532.43 407.406 535.591 403.296 532.645Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-4-nucleus" cx="457" cy="527" rx="22.08" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-6 457 527)"/>
+  </g>
+  <g id="fluid-support-5">
+    <path id="fluid-support-5-cytoplasm" d="M429.296 542.355 C437.502 541.77 448.839 546.219 460.515 541.896 C469.785 528.512 499.28 531.733 506.363 545.75 C521.179 550.203 537.737 552.426 543.515 555.808 C539.068 557.271 516.556 550.562 505.473 554.223 C494.893 566.867 466.275 564.1 459.637 550.25 C450.393 546.262 432.754 545.615 429.296 542.355Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-5-nucleus" cx="483" cy="548" rx="21.16" ry="10.92" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(6 483 548)"/>
+  </g>
+  <g id="fluid-support-6">
+    <path id="fluid-support-6-cytoplasm" d="M595.301 587.251 C603.669 586.562 616.738 591.465 629.536 586.797 C638.254 572.158 665.182 575.119 671.415 590.153 C675.067 593.674 677.897 594.494 680.667 597.792 C678.292 599.634 673.778 594.453 670.45 599.332 C660.547 613.193 634.414 610.708 628.585 595.847 C618.443 591.513 598.804 590.756 595.301 587.251Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-6-nucleus" cx="650" cy="593" rx="19.32" ry="11.83" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(6 650 593)"/>
+  </g>
+  <g id="fluid-support-7">
+    <path id="fluid-support-7-cytoplasm" d="M506.0 609.0 C514.1 607.68 527.12 610.65 539.0 605.59 C546.14 592.5 573.23 592.61 581.0 604.71 C597.4 607.35 615.8 607.79 622.0 610.32 C617.66 612.08 592.48 608.12 581.0 612.52 C572.6 625.06 546.35 625.28 539.0 613.29 C528.77 610.54 509.78 611.64 506.0 609.0Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-7-nucleus" cx="560" cy="609" rx="19.32" ry="10.01" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15"/>
+  </g>
+  <g id="fluid-support-8">
+    <path id="fluid-support-8-cytoplasm" d="M403.526 653.515 C411.313 650.724 423.465 652.834 433.62 644.903 C439.045 627.317 468.446 623.326 479.016 637.392 C494.536 638.604 511.151 636.834 517.64 639.174 C513.723 641.987 490.157 640.209 480.4 647.235 C473.51 664.32 445.079 668.599 434.984 654.608 C424.98 652.479 407.736 656.317 403.526 653.515Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-8-nucleus" cx="457" cy="646" rx="21.16" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-8 457 646)"/>
+  </g>
+  <g id="fluid-support-9">
+    <path id="fluid-support-9-cytoplasm" d="M497.0 643.0 C506.75 641.56 522.6 644.8 537.0 639.28 C545.5 625.0 577.75 625.12 587.0 638.32 C609.8 641.2 625.0 641.68 632.0 644.44 C627.1 646.36 602.96 642.04 587.0 646.84 C577.0 660.52 545.75 660.76 537.0 647.68 C524.6 644.68 501.55 645.88 497.0 643.0Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-9-nucleus" cx="562" cy="643" rx="23.0" ry="10.92" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15"/>
+  </g>
+  <g id="fluid-support-10">
+    <path id="fluid-support-10-cytoplasm" d="M402.019 589.117 C406.766 587.51 409.758 590.648 413.882 584.98 C420.18 570.472 445.968 569.691 453.824 582.625 C464.319 585.14 475.329 585.236 480.022 587.834 C476.871 589.865 461.23 586.089 454.122 591.14 C446.604 605.091 421.628 606.203 414.176 593.375 C410.353 590.507 404.359 591.917 402.019 589.117Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-support-10-nucleus" cx="434" cy="588" rx="18.4" ry="10.92" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-2 434 588)"/>
+  </g>
+  <g id="fluid-cell-1">
+    <path id="fluid-cell-1-cytoplasm" d="M421.636 485.193 C433.082 488.894 452.921 502.806 473.884 505.813 C488.391 494.22 515.46 507.58 516.442 525.315 C525.385 533.442 536.067 539.28 539.355 544.491 C535.069 544.911 521.824 532.804 512.054 534.313 C496.595 544.657 470.181 532.088 469.558 514.685 C455.5 503.906 425.148 490.671 421.636 485.193Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-1-nucleus" cx="493" cy="520" rx="21.528" ry="12.831" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(26 493 520)"/>
+  </g>
+  <g id="fluid-cell-2">
+    <path id="fluid-cell-2-cytoplasm" d="M498.273 529.376 C503.485 524.938 513.013 524.557 517.915 514.899 C516.68 496.7 540.163 485.405 553.728 496.167 C562.412 495.724 569.834 492.736 574.879 493.909 C573.345 497.185 560.691 497.669 558.148 505.229 C557.982 523.321 535.412 534.645 522.272 523.833 C514.029 523.903 502.548 531.083 498.273 529.376Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-2-nucleus" cx="538" cy="510" rx="18.584" ry="12.922" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(-26 538 510)"/>
+  </g>
+  <g id="fluid-cell-3">
+    <path id="fluid-cell-3-cytoplasm" d="M550.103 518.338 C556.217 515.438 562.44 518.08 567.926 510.453 C572.991 492.496 604.295 486.554 616.204 499.927 C625.484 501.546 633.964 500.469 639.163 502.738 C636.381 505.561 623.079 503.012 618.101 509.685 C611.448 527.237 581.194 533.403 569.796 520.073 C563.346 517.761 553.747 521.053 550.103 518.338Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-3-nucleus" cx="593" cy="510" rx="22.724" ry="12.74" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(-11 593 510)"/>
+  </g>
+  <g id="fluid-cell-4">
+    <path id="fluid-cell-4-cytoplasm" d="M562.268 523.989 C567.912 526.267 570.557 533.13 579.912 532.267 C595.527 523.325 615.772 539.319 612.122 556.011 C616.357 563.584 622.317 568.95 623.486 573.95 C619.901 573.992 613.863 562.878 606.002 563.844 C589.872 571.495 569.999 556.324 573.878 539.989 C571.392 533.605 562.35 528.318 562.268 523.989Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-4-nucleus" cx="593" cy="548" rx="18.4" ry="12.74" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(38 593 548)"/>
+  </g>
+  <g id="fluid-cell-5">
+    <path id="fluid-cell-5-cytoplasm" d="M591.291 531.79 C599.191 535.335 606.554 545.624 619.876 546.887 C636.967 537.535 662.449 556.232 660.214 574.731 C667.187 584.188 676.183 591.456 678.429 597.296 C674.064 597.051 663.86 583.051 654.037 583.232 C636.192 591.122 611.242 573.36 613.786 555.269 C607.936 546.445 592.402 536.988 591.291 531.79Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-5-nucleus" cx="637" cy="565" rx="22.54" ry="13.468" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(36 637 565)"/>
+  </g>
+  <g id="fluid-cell-6">
+    <path id="fluid-cell-6-cytoplasm" d="M508.075 551.854 C516.899 554.049 527.457 563.292 541.695 562.572 C556.537 550.454 585.12 563.942 586.594 582.229 C594.549 589.778 603.866 594.762 607.033 599.919 C602.849 600.528 591.293 589.379 582.244 591.559 C566.376 602.399 538.498 589.719 537.406 571.771 C529.104 563.9 510.379 556.768 508.075 551.854Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-6-nucleus" cx="562" cy="577" rx="22.54" ry="13.195" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(25 562 577)"/>
+  </g>
+  <g id="fluid-cell-7">
+    <path id="fluid-cell-7-cytoplasm" d="M416.414 626.239 C422.723 618.092 437.953 608.985 444.945 593.785 C439.912 576.024 463.403 554.306 480.467 559.15 C492.087 552.843 502.352 544.026 508.67 542.474 C507.268 546.8 489.938 556.168 487.149 566.316 C490.623 584.587 468.14 605.931 451.533 600.85 C439.431 607.418 422.144 625.425 416.414 626.239Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-7-nucleus" cx="466" cy="580" rx="22.816" ry="12.558" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(-43 466 580)"/>
+  </g>
+  <g id="fluid-cell-8">
+    <path id="fluid-cell-8-cytoplasm" d="M447.146 594.185 C456.002 591.81 473.475 594.54 487.731 586.81 C492.963 569.028 517.423 567.464 525.557 582.994 C534.979 585.848 544.596 585.761 549.02 588.818 C546.25 591.353 532.297 587.06 526.28 593.335 C519.859 610.469 496.187 612.417 488.443 597.006 C475.51 594.251 451.58 597.388 447.146 594.185Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-8-nucleus" cx="507" cy="590" rx="17.48" ry="13.286" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(-4 507 590)"/>
+  </g>
+  <g id="fluid-cell-9">
+    <path id="fluid-cell-9-cytoplasm" d="M572.901 583.984 C580.961 587.921 588.113 598.819 601.864 600.514 C620.052 591.317 645.878 611.691 642.816 630.936 C650.927 641.994 661.538 651.071 663.953 657.482 C659.2 656.915 647.139 640.411 636.041 639.608 C617.124 647.252 591.815 627.872 595.184 609.064 C589.508 599.712 573.838 589.436 572.901 583.984Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-9-nucleus" cx="619" cy="620" rx="23.46" ry="14.105" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(38 619 620)"/>
+  </g>
+  <g id="fluid-cell-10">
+    <path id="fluid-cell-10-cytoplasm" d="M458.823 643.509 C466.229 641.259 475.573 644.503 484.448 637.242 C491.494 619.571 522.775 617.528 532.849 632.703 C543.465 635.425 554.049 635.262 559.298 638.215 C555.946 640.759 540.423 636.648 533.562 642.902 C525.011 659.956 494.73 662.362 485.151 647.297 C476.859 644.268 462.576 646.711 458.823 643.509Z" fill="#158345" stroke="#086C37" stroke-width="1.16" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="fluid-cell-10-nucleus" cx="509" cy="640" rx="22.356" ry="13.104" fill="#70B744" stroke="#006734" stroke-width="1.6" transform="rotate(-4 509 640)"/>
+  </g>
+  <g id="fluid-fiber-0">
+    <path id="fluid-fiber-0-soft-edge" d="M437 529 Q449 517 466 526" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-0-core" d="M437 529 Q449 517 466 526" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-1">
+    <path id="fluid-fiber-1-soft-edge" d="M467 501 Q509 495 513 481" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-1-core" d="M467 501 Q509 495 513 481" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-2">
+    <path id="fluid-fiber-2-soft-edge" d="M560 486 L565 501" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-2-core" d="M560 486 L565 501" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-3">
+    <path id="fluid-fiber-3-soft-edge" d="M625 541 Q642 550 638 532" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-3-core" d="M625 541 Q642 550 638 532" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-4">
+    <path id="fluid-fiber-4-soft-edge" d="M632 527 L669 540" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-4-core" d="M632 527 L669 540" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-5">
+    <path id="fluid-fiber-5-soft-edge" d="M424 564 Q448 589 457 550" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-5-core" d="M424 564 Q448 589 457 550" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-6">
+    <path id="fluid-fiber-6-soft-edge" d="M477 626 Q485 603 509 620" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-6-core" d="M477 626 Q485 603 509 620" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-7">
+    <path id="fluid-fiber-7-soft-edge" d="M450 652 L479 637" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-7-core" d="M450 652 L479 637" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-8">
+    <path id="fluid-fiber-8-soft-edge" d="M597 606 Q608 584 619 584" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-8-core" d="M597 606 Q608 584 619 584" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-9">
+    <path id="fluid-fiber-9-soft-edge" d="M571 651 Q551 634 533 638" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-9-core" d="M571 651 Q551 634 533 638" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="fluid-fiber-10">
+    <path id="fluid-fiber-10-soft-edge" d="M655 581 Q668 580 674 589" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="fluid-fiber-10-core" d="M655 581 Q668 580 674 589" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <path id="mesenchymal-filament-0" d="M423 494 Q454 509 473 500" fill="none" stroke="#62AB40" stroke-width="5.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="mesenchymal-filament-1" d="M464 551 Q517 531 535 563 Q547 586 598 597" fill="none" stroke="#62AB40" stroke-width="5.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="mesenchymal-filament-2" d="M583 529 C569 533 559 563 522 546" fill="none" stroke="#62AB40" stroke-width="5.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="mesenchymal-filament-3" d="M405 604 Q475 584 513 614 Q560 647 603 632" fill="none" stroke="#62AB40" stroke-width="5.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-0-path" d="M502 524 L522.2240217128394 529.2432648885139" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-0-point" d="M521.432 528.315 521.432 528.315 522.41 524.54 529.0 531.0 520.102 533.445 521.08 529.67 521.08 529.67 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-1-path" d="M548 521 L567.2406896903553 515.8198143141351" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-1-point" d="M566.093 515.404 566.093 515.404 565.079 511.638 574.0 514.0 567.471 520.522 566.457 516.756 566.457 516.756 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-2-path" d="M592 515 L567.0329186323438 539.1348453220677" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-2-point" d="M568.238 538.943 568.238 538.943 570.949 541.747 562.0 544.0 564.555 535.132 567.265 537.937 567.265 537.937 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-3-path" d="M618 564 L637.3044611521207 595.0550027229767" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-3-point" d="M637.371 593.836 637.371 593.836 640.683 591.777 641.0 601.0 632.87 596.634 636.182 594.575 636.182 594.575 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-4-path" d="M552 561 L588.048143973185 583.3155176976859" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-4-point" d="M587.566 582.194 587.566 582.194 589.619 578.878 594.0 587.0 584.777 586.7 586.829 583.384 586.829 583.384 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-5-path" d="M482 578 L471.3775112464429 548.5838772978419" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-5-point" d="M471.059 549.762 471.059 549.762 467.391 551.087 469.0 542.0 476.044 547.962 472.376 549.287 472.376 549.287 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-6-path" d="M525 599 L535.3603713717298 581.979389889301" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-6-point" d="M534.242 582.47 534.242 582.47 530.911 580.442 539.0 576.0 538.77 585.225 535.438 583.198 535.438 583.198 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-7-path" d="M530 629 L556.9336428018809 613.4927511140686" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-7-point" d="M555.718 613.385 555.718 613.385 553.772 610.005 563.0 610.0 558.362 617.978 556.416 614.598 556.416 614.598 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-8-path" d="M607 621 L584.3875652716047 610.8633913286503" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-8-point" d="M585.014 611.911 585.014 611.911 583.418 615.47 578.0 608.0 587.182 607.075 585.586 610.634 585.586 610.634 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="motility-9-path" d="M593 561 L599.2425649099458 575.5659847898736" fill="none" stroke="#282529" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 3.1"/>
+  <path id="motility-9-point" d="M599.492 574.371 599.492 574.371 603.077 572.835 602.0 582.0 594.621 576.459 598.205 574.923 598.205 574.923 Z" fill="#27262A" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="proximal-axis" x="410" y="472.6" font-size="17.7" font-family="Arial" font-weight="normal" fill="#231F20">Proximal-distal axis</text>
+  <path id="bidirectional-axis" d="M582.5 467.6 601.9 456.3 601.9 466.35 644.9 466.35 644.9 456.3 664.3 467.6 644.9 478.9 644.9 468.85 601.9 468.85 601.9 478.9 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="packed-support-1">
+    <path id="packed-support-1-cytoplasm" d="M698.04 496.268 C707.728 494.321 723.694 497.384 737.87 490.721 C745.809 474.488 778.044 473.496 787.802 487.905 C805.904 490.491 825.91 490.328 833.013 493.164 C828.191 495.478 800.54 491.616 788.134 497.413 C778.674 513.029 747.452 514.387 738.198 500.095 C725.688 497.18 702.699 499.324 698.04 496.268Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-1-nucleus" cx="763" cy="494" rx="23.0" ry="12.194" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-2 763 494)"/>
+  </g>
+  <g id="packed-support-2">
+    <path id="packed-support-2-cytoplasm" d="M784.0 500.0 C793.0 498.344 807.04 502.07 820.0 495.722 C828.16 479.3 859.12 479.438 868.0 494.618 C884.8 497.93 903.4 498.482 910.0 501.656 C905.38 503.864 879.76 498.896 868.0 504.416 C858.4 520.148 828.4 520.424 820.0 505.382 C808.84 501.932 788.2 503.312 784.0 500.0Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-2-nucleus" cx="844" cy="500" rx="22.08" ry="12.558" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15"/>
+  </g>
+  <g id="packed-support-3">
+    <path id="packed-support-3-cytoplasm" d="M861.01 526.9 C870.487 525.386 885.929 529.436 900.079 523.242 C908.529 506.727 939.482 507.407 948.092 522.96 C960.031 526.529 972.619 527.308 977.962 530.622 C974.144 532.796 956.415 527.446 947.918 532.898 C938.041 548.688 908.041 548.445 899.908 533.04 C887.881 529.33 865.36 530.337 861.01 526.9Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-3-nucleus" cx="924" cy="528" rx="22.08" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(1 924 528)"/>
+  </g>
+  <g id="packed-support-4">
+    <path id="packed-support-4-cytoplasm" d="M697.723 529.674 C703.477 528.23 706.606 532.04 711.863 525.918 C720.587 509.91 751.523 511.127 759.872 526.498 C774.148 530.286 789.72 531.378 795.606 534.737 C791.332 536.781 769.797 531.094 759.532 536.219 C749.393 551.492 719.402 550.719 711.528 535.502 C707.31 531.928 700.267 533.053 697.723 529.674Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-4-nucleus" cx="735.7" cy="531" rx="22.08" ry="12.467" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(2 735.7 531)"/>
+  </g>
+  <g id="packed-support-5">
+    <path id="packed-support-5-cytoplasm" d="M703.514 576.409 C713.582 573.48 732.356 574.983 747.65 566.617 C753.719 549.087 784.465 545.453 795.156 559.656 C805.888 561.723 816.477 560.987 821.832 563.574 C818.631 566.224 802.91 563.076 796.367 569.522 C788.784 586.533 759.041 590.467 748.844 576.344 C734.572 574.57 708.718 579.155 703.514 576.409Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-5-nucleus" cx="772" cy="568" rx="22.08" ry="12.74" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-7 772 568)"/>
+  </g>
+  <g id="packed-support-6">
+    <path id="packed-support-6-cytoplasm" d="M865.139 574.024 C873.784 572.968 885.425 577.517 897.359 571.989 C906.984 556.199 939.146 558.587 947.315 574.375 C957.458 578.404 967.894 579.688 972.76 583.21 C969.045 585.163 954.278 579.15 946.631 584.149 C935.558 599.145 904.365 597.241 896.685 581.625 C887.03 577.491 868.888 577.606 865.139 574.024Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-6-nucleus" cx="922" cy="578" rx="23.0" ry="12.558" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(4 922 578)"/>
+  </g>
+  <g id="packed-support-7">
+    <path id="packed-support-7-cytoplasm" d="M907.0 618.0 C915.25 616.44 930.04 619.95 943.0 613.97 C949.46 598.5 973.97 598.63 981.0 612.93 C981.0 616.05 979.1 616.57 981.0 619.56 C979.67 621.64 981.0 616.96 981.0 622.16 C973.4 636.98 949.65 637.24 943.0 623.07 C931.84 619.82 910.85 621.12 907.0 618.0Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-7-nucleus" cx="962" cy="618" rx="17.48" ry="11.83" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15"/>
+  </g>
+  <g id="packed-support-8">
+    <path id="packed-support-8-cytoplasm" d="M700.071 632.279 C707.951 630.961 717.854 635.373 728.267 629.286 C737.312 612.601 768.222 614.365 776.261 630.648 C794.455 635.062 814.997 636.715 821.814 640.389 C816.8 642.434 788.89 635.78 775.726 640.858 C765.28 656.749 735.306 655.466 727.739 639.352 C719.259 635.303 703.525 635.92 700.071 632.279Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-8-nucleus" cx="752" cy="635" rx="22.08" ry="13.104" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(3 752 635)"/>
+  </g>
+  <g id="packed-support-9">
+    <path id="packed-support-9-cytoplasm" d="M799.209 634.794 C807.302 632.64 819.768 634.802 830.763 628.299 C837.309 613.392 866.877 610.925 876.505 623.333 C894.289 624.668 913.955 623.43 920.871 625.595 C916.366 627.917 889.102 625.965 877.247 631.821 C869.274 646.251 840.655 648.995 831.495 636.667 C821.352 634.543 803.296 637.327 799.209 634.794Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-9-nucleus" cx="854" cy="630" rx="21.16" ry="10.92" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(-5 854 630)"/>
+  </g>
+  <g id="packed-support-10">
+    <path id="packed-support-10-cytoplasm" d="M760.122 648.512 C767.712 647.479 776.585 651.618 786.34 646.306 C795.559 631.443 826.434 633.732 834.295 648.617 C846.447 652.594 859.479 654.026 864.757 657.393 C860.771 659.199 842.673 653.242 833.651 657.824 C823.041 671.938 793.096 670.105 785.705 655.383 C777.891 651.579 763.396 651.869 760.122 648.512Z" fill="#F6F4EB" stroke="#70BB8B" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse id="packed-support-10-nucleus" cx="810" cy="652" rx="22.08" ry="11.83" fill="#C4DBBB" stroke="#49A56F" stroke-width="1.15" transform="rotate(4 810 652)"/>
+  </g>
+  <path id="cohesion" d="M799 531 C812 513 874 517 884 538 Q904 569 883 603 Q866 623 824 620 Q780 614 788 571Z" fill="#2F9948" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="packed-cell-1">
+    <ellipse id="packed-cell-1-cytoplasm" cx="821" cy="536" rx="23.1" ry="16.7" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(-9 821 536)"/>
+    <ellipse id="packed-cell-1-nucleus" cx="821" cy="536" rx="20.5" ry="14.2" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(-9 821 536)"/>
+  </g>
+  <g id="packed-cell-2">
+    <ellipse id="packed-cell-2-cytoplasm" cx="851" cy="538" rx="17.6" ry="14.5" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(41 851 538)"/>
+    <ellipse id="packed-cell-2-nucleus" cx="851" cy="538" rx="15" ry="12" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(41 851 538)"/>
+  </g>
+  <g id="packed-cell-3">
+    <ellipse id="packed-cell-3-cytoplasm" cx="872" cy="544" rx="25.1" ry="14.5" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(39 872 544)"/>
+    <ellipse id="packed-cell-3-nucleus" cx="872" cy="544" rx="22.5" ry="12" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(39 872 544)"/>
+  </g>
+  <g id="packed-cell-4">
+    <ellipse id="packed-cell-4-cytoplasm" cx="817" cy="562" rx="21.6" ry="15.5" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(-9 817 562)"/>
+    <ellipse id="packed-cell-4-nucleus" cx="817" cy="562" rx="19" ry="13" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(-9 817 562)"/>
+  </g>
+  <g id="packed-cell-5">
+    <ellipse id="packed-cell-5-cytoplasm" cx="841" cy="563" rx="21.6" ry="15.5" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(32 841 563)"/>
+    <ellipse id="packed-cell-5-nucleus" cx="841" cy="563" rx="19" ry="13" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(32 841 563)"/>
+  </g>
+  <g id="packed-cell-6">
+    <ellipse id="packed-cell-6-cytoplasm" cx="873" cy="569" rx="19.6" ry="16.9" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(-25 873 569)"/>
+    <ellipse id="packed-cell-6-nucleus" cx="873" cy="569" rx="17" ry="14.4" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(-25 873 569)"/>
+  </g>
+  <g id="packed-cell-7">
+    <ellipse id="packed-cell-7-cytoplasm" cx="810" cy="581" rx="20.0" ry="18.4" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(-13 810 581)"/>
+    <ellipse id="packed-cell-7-nucleus" cx="810" cy="581" rx="17.4" ry="15.9" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(-13 810 581)"/>
+  </g>
+  <g id="packed-cell-8">
+    <ellipse id="packed-cell-8-cytoplasm" cx="840" cy="590" rx="22.6" ry="18.1" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(25 840 590)"/>
+    <ellipse id="packed-cell-8-nucleus" cx="840" cy="590" rx="20" ry="15.6" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(25 840 590)"/>
+  </g>
+  <g id="packed-cell-9">
+    <ellipse id="packed-cell-9-cytoplasm" cx="875" cy="589" rx="17.6" ry="15.5" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(-31 875 589)"/>
+    <ellipse id="packed-cell-9-nucleus" cx="875" cy="589" rx="15" ry="13" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(-31 875 589)"/>
+  </g>
+  <g id="packed-cell-10">
+    <ellipse id="packed-cell-10-cytoplasm" cx="827" cy="606" rx="19.2" ry="12.5" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(25 827 606)"/>
+    <ellipse id="packed-cell-10-nucleus" cx="827" cy="606" rx="16.6" ry="10" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(25 827 606)"/>
+  </g>
+  <g id="packed-cell-11">
+    <ellipse id="packed-cell-11-cytoplasm" cx="858" cy="603" rx="19.8" ry="13.5" fill="#158442" stroke="#0C7836" stroke-width="1" transform="rotate(-20 858 603)"/>
+    <ellipse id="packed-cell-11-nucleus" cx="858" cy="603" rx="17.2" ry="11" fill="#6FBA43" stroke="#146C38" stroke-width="1" transform="rotate(-20 858 603)"/>
+  </g>
+  <g id="packed-fiber-0">
+    <path id="packed-fiber-0-soft-edge" d="M777 500 Q797 498 800 482" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-0-core" d="M777 500 Q797 498 800 482" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-1">
+    <path id="packed-fiber-1-soft-edge" d="M842 485 Q841 493 850 511" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-1-core" d="M842 485 Q841 493 850 511" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-2">
+    <path id="packed-fiber-2-soft-edge" d="M919 496 Q920 518 909 529" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-2-core" d="M919 496 Q920 518 909 529" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-3">
+    <path id="packed-fiber-3-soft-edge" d="M713 540 Q742 535 756 546" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-3-core" d="M713 540 Q742 535 756 546" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-4">
+    <path id="packed-fiber-4-soft-edge" d="M733 581 Q756 588 737 591" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-4-core" d="M733 581 Q756 588 737 591" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-5">
+    <path id="packed-fiber-5-soft-edge" d="M751 616 L783 611" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-5-core" d="M751 616 L783 611" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-6">
+    <path id="packed-fiber-6-soft-edge" d="M732 652 L765 637" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-6-core" d="M732 652 L765 637" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-7">
+    <path id="packed-fiber-7-soft-edge" d="M870 630 Q888 614 910 616" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-7-core" d="M870 630 Q888 614 910 616" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-8">
+    <path id="packed-fiber-8-soft-edge" d="M914 551 Q931 539 940 552" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-8-core" d="M914 551 Q931 539 940 552" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-9">
+    <path id="packed-fiber-9-soft-edge" d="M956 566 L963 579" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-9-core" d="M956 566 L963 579" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <g id="packed-fiber-10">
+    <path id="packed-fiber-10-soft-edge" d="M918 632 Q928 611 951 618" fill="none" stroke="#B6A08A" stroke-width="5.9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.36"/>
+    <path id="packed-fiber-10-core" d="M918 632 Q928 611 951 618" fill="none" stroke="#765337" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78"/>
+  </g>
+  <ellipse id="contact-1" cx="805" cy="526" rx="2.6" ry="2.6" fill="#EF5329"/>
+  <ellipse id="contact-2" cx="818" cy="522" rx="2.2" ry="2.2" fill="#EF5329"/>
+  <ellipse id="contact-3" cx="843" cy="525" rx="2.7" ry="2.7" fill="#EF5329"/>
+  <ellipse id="contact-4" cx="856" cy="522" rx="2.4" ry="2.4" fill="#EF5329"/>
+  <ellipse id="contact-5" cx="872" cy="524" rx="2.1" ry="2.1" fill="#EF5329"/>
+  <ellipse id="contact-6" cx="892" cy="545" rx="2.2" ry="2.2" fill="#EF5329"/>
+  <ellipse id="contact-7" cx="798" cy="544" rx="2.6" ry="2.6" fill="#EF5329"/>
+  <ellipse id="contact-8" cx="806" cy="553" rx="2.5" ry="2.5" fill="#EF5329"/>
+  <ellipse id="contact-9" cx="818" cy="552" rx="2.5" ry="2.5" fill="#EF5329"/>
+  <ellipse id="contact-10" cx="828" cy="551" rx="3" ry="3" fill="#EF5329"/>
+  <ellipse id="contact-11" cx="838" cy="547" rx="2.4" ry="2.4" fill="#EF5329"/>
+  <ellipse id="contact-12" cx="848" cy="555" rx="2.4" ry="2.4" fill="#EF5329"/>
+  <ellipse id="contact-13" cx="862" cy="555" rx="2.5" ry="2.5" fill="#EF5329"/>
+  <ellipse id="contact-14" cx="885" cy="558" rx="2.5" ry="2.5" fill="#EF5329"/>
+  <ellipse id="contact-15" cx="793" cy="562" rx="2" ry="2" fill="#EF5329"/>
+  <ellipse id="contact-16" cx="791" cy="579" rx="2.1" ry="2.1" fill="#EF5329"/>
+  <ellipse id="contact-17" cx="807" cy="568" rx="1.9" ry="1.9" fill="#EF5329"/>
+  <ellipse id="contact-18" cx="826" cy="569" rx="2.3" ry="2.3" fill="#EF5329"/>
+  <ellipse id="contact-19" cx="850" cy="577" rx="3.2" ry="3.2" fill="#EF5329"/>
+  <ellipse id="contact-20" cx="861" cy="579" rx="2.6" ry="2.6" fill="#EF5329"/>
+  <ellipse id="contact-21" cx="877" cy="580" rx="2.8" ry="2.8" fill="#EF5329"/>
+  <ellipse id="contact-22" cx="892" cy="580" rx="2.3" ry="2.3" fill="#EF5329"/>
+  <ellipse id="contact-23" cx="796" cy="598" rx="2.2" ry="2.2" fill="#EF5329"/>
+  <ellipse id="contact-24" cx="810" cy="599" rx="2.7" ry="2.7" fill="#EF5329"/>
+  <ellipse id="contact-25" cx="827" cy="595" rx="2.5" ry="2.5" fill="#EF5329"/>
+  <ellipse id="contact-26" cx="839" cy="595" rx="2.8" ry="2.8" fill="#EF5329"/>
+  <ellipse id="contact-27" cx="853" cy="607" rx="2.8" ry="2.8" fill="#EF5329"/>
+  <ellipse id="contact-28" cx="869" cy="598" rx="2.6" ry="2.6" fill="#EF5329"/>
+  <ellipse id="contact-29" cx="884" cy="599" rx="2.2" ry="2.2" fill="#EF5329"/>
+  <ellipse id="contact-30" cx="817" cy="613" rx="2.5" ry="2.5" fill="#EF5329"/>
+  <ellipse id="contact-31" cx="840" cy="615" rx="2.9" ry="2.9" fill="#EF5329"/>
+  <ellipse id="contact-32" cx="864" cy="613" rx="2.1" ry="2.1" fill="#EF5329"/>
+  <rect id="view-0" x="105.6" y="451.8" width="283.5" height="230.8" fill="none" stroke="#231F20" stroke-width="2.4"/>
+  <rect id="view-1" x="401.8" y="451.8" width="283.5" height="230.8" fill="none" stroke="#231F20" stroke-width="2.4"/>
+  <rect id="view-2" x="697.1" y="451.8" width="283.5" height="230.8" fill="none" stroke="#231F20" stroke-width="2.4"/>
+  <text id="aligned-caption-1" x="149.95" y="703.9" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">Highly aligned &amp; elastic</text>
+  <text id="aligned-caption-2" x="158.48" y="725.8" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">cell-matrix composite</text>
+  <text id="fluid-caption" x="460.596" y="702.6" font-size="18.1" font-family="Arial" font-weight="normal" fill="#231F20">Tissue fluidization by</text>
+  <g id="matrix-caption">
+    <text id="matrix-caption-run-1" x="409.706" y="724.7" font-size="17.9" font-family="Arial" font-weight="normal" fill="#231F20">MMP-mediated</text>
+    <text id="matrix-caption-run-2" x="536.038" y="724.7" font-size="17.9" font-family="Arial" font-weight="normal" fill="#795338">matrix</text>
+    <text id="matrix-caption-run-3" x="589.738" y="724.7" font-size="17.9" font-family="Arial" font-weight="normal" fill="#231F20">remodeling</text>
+  </g>
+  <text id="packing-caption" x="750.159" y="702.6" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">Formation of cohesive</text>
+  <g id="cohesive-caption">
+    <text id="cohesive-caption-run-1" x="730.771" y="724.7" font-size="18.1" font-family="Arial" font-weight="normal" fill="#65BD48">mesenchymal</text>
+    <text id="cohesive-caption-run-2" x="847.458" y="724.7" font-size="18.1" font-family="Arial" font-weight="normal" fill="#231F20">aggregates</text>
+  </g>
+  <text id="engineering-title" x="12" y="765.3" font-size="20.3" font-family="Arial" font-weight="bold" fill="#231F20">Engineering</text>
+  <text id="approaches-title" x="12" y="789.8" font-size="20.3" font-family="Arial" font-weight="bold" fill="#231F20">Approaches</text>
+  <g id="baseline">
+    <rect id="baseline-upper" x="174" y="755" width="104" height="20.6" fill="url(#engineering-epithelium)"/>
+    <rect id="baseline-lower" x="174" y="775.6" width="104" height="30" fill="url(#engineering-mesenchyme)"/>
+  </g>
+  <path id="line-fraction-0" d="M162.5 808 L141 830.4" fill="none" stroke="#231F20" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="fraction-direction-0" d="M122.701 850.333 111.652 862.569 116.739 867.163 101.5 872.4 105.161 856.708 110.249 861.302 121.299 849.067 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="line-fraction-1" d="M281.3 808 L302.5 830.4" fill="none" stroke="#231F20" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="fraction-direction-1" d="M322.192 849.057 333.693 861.429 338.714 856.762 342.6 872.4 327.287 867.383 332.308 862.716 320.808 850.343 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="more-label">
+    <text id="more-label-run-1" x="77.208" y="847.6" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">More PDGFRA</text>
+    <text id="more-label-run-2" x="198.225" y="840.7" font-size="10" font-family="Arial" font-weight="normal" fill="#231F20">High</text>
+  </g>
+  <g id="less-label">
+    <text id="less-label-run-1" x="246.403" y="847.6" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">Less PDGFRA</text>
+    <text id="less-label-run-2" x="364.431" y="840.7" font-size="10" font-family="Arial" font-weight="normal" fill="#231F20">High</text>
+  </g>
+  <g id="more-folds">
+    <path id="more-folds-mesenchyme" d="M22 916 Q60 885 91 913 C115 938 136 884 186 918 L186 946 H22Z" fill="url(#engineering-mesenchyme)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="more-folds-epithelium" d="M22 908 C48 853 89 892 100 907 Q106 914 120 891 C142 858 180 886 186 903 L186 923 Q167 909 154 906 C125 907 125 920 110 923 C88 929 81 901 53 910 L22 923Z" fill="url(#engineering-epithelium)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="more-folds-aggregate-0" d="M39.1 913 C40.594 881.395 85.912 885.265 88.9 913 C91.39 939.875 35.614000000000004 940.305 39.1 913Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="more-folds-aggregate-1" d="M124.1 913 C125.594 881.395 170.912 885.265 173.9 913 C176.39 939.875 120.614 940.305 124.1 913Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="less-folds">
+    <path id="less-folds-mesenchyme" d="M246 908 Q264 895 279 917 Q293 905 301 900 Q315 907 324 919 Q343 886 357 915 Q369 924 384 900 Q391 893 407 910 V946 H246Z" fill="url(#engineering-mesenchyme)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="less-folds-epithelium" d="M246 899 Q260 865 278 902 Q281 913 288 893 C296 874 311 874 318 899 Q323 917 328 896 Q346 863 362 905 Q369 922 375 894 Q387 868 407 890 V911 C383 892 382 915 373 922 Q361 934 353 910 Q345 893 335 916 Q325 939 309 906 Q303 898 295 911 Q282 940 270 911 Q264 901 246 920Z" fill="url(#engineering-epithelium)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="less-folds-aggregate-0" d="M250.9 905 C251.566 890.594 271.768 892.358 273.1 905 C274.21 917.25 249.346 917.446 250.9 905Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="less-folds-aggregate-1" d="M291.9 905 C292.566 890.594 312.768 892.358 314.1 905 C315.21 917.25 290.346 917.446 291.9 905Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="less-folds-aggregate-2" d="M332.9 905 C333.566 890.594 353.768 892.358 355.1 905 C356.21 917.25 331.346 917.446 332.9 905Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="less-folds-aggregate-3" d="M378.9 905 C379.566 890.594 399.768 892.358 401.1 905 C402.21 917.25 377.346 917.446 378.9 905Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text id="size-caption" x="92.426" y="972" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">Control of fold size and spacing</text>
+  <path id="reconstitution-axis-0" d="M659 769.4 L659 906" fill="none" stroke="#231F20" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 14"/>
+  <path id="reconstitution-head-0" d="M650.6 908 667.4 908 659 922.6 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="reconstitution-axis-1" d="M945.7 769.4 L945.7 906" fill="none" stroke="#231F20" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 14"/>
+  <path id="reconstitution-head-1" d="M937.3 908 954.1 908 945.7 922.6 Z" fill="#231F20" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect id="culture-1" x="520.6" y="763" width="114" height="26" fill="url(#engineering-mesenchyme)"/>
+  <rect id="culture-2" x="520.6" y="830" width="114" height="26" fill="url(#engineering-mesenchyme)"/>
+  <rect id="culture-3" x="520.6" y="896.8" width="114" height="26" fill="url(#engineering-mesenchyme)"/>
+  <path id="initial-surface" d="M520.1 763.3 L635.4 763.3" fill="none" stroke="#666666" stroke-width="1.87" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 5.6"/>
+  <path id="early-cluster-0" d="M526.1 830.1 C526.7900000000001 815.547 547.72 817.3290000000001 549.1 830.1 C550.25 842.475 524.49 842.673 526.1 830.1Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="early-cluster-1" d="M567.2 830.1 C567.8900000000001 815.547 588.82 817.3290000000001 590.2 830.1 C591.35 842.475 565.59 842.673 567.2 830.1Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="early-cluster-2" d="M608.5 830.1 C609.19 815.547 630.12 817.3290000000001 631.5 830.1 C632.65 842.475 606.89 842.673 608.5 830.1Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="late-cluster" d="M553.5 895.2 C554.916 869.3280000000001 597.868 872.4960000000001 600.7 895.2 C603.0600000000001 917.2 550.196 917.552 553.5 895.2Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <text id="pattern-caption-1" x="478.636" y="954.9" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">Self-organized patterning</text>
+  <text id="pattern-caption-2" x="517.655" y="976.5" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">and coarsening</text>
+  <g id="seed-1">
+    <ellipse id="seed-1-cytoplasm" cx="824" cy="766" rx="6.1" ry="5.2" fill="#159651" transform="rotate(-26 824 766)"/>
+    <ellipse id="seed-1-nucleus" cx="824" cy="766" rx="5.0" ry="4.15" fill="#77B936" transform="rotate(-26 824 766)"/>
+  </g>
+  <g id="seed-2">
+    <ellipse id="seed-2-cytoplasm" cx="843" cy="762.7" rx="5.9" ry="5.1" fill="#159651" transform="rotate(-30 843 762.7)"/>
+    <ellipse id="seed-2-nucleus" cx="843" cy="762.7" rx="4.8" ry="4.05" fill="#77B936" transform="rotate(-30 843 762.7)"/>
+  </g>
+  <g id="seed-3">
+    <ellipse id="seed-3-cytoplasm" cx="854" cy="753" rx="6.3" ry="4.9" fill="#159651" transform="rotate(32 854 753)"/>
+    <ellipse id="seed-3-nucleus" cx="854" cy="753" rx="5.2" ry="3.85" fill="#77B936" transform="rotate(32 854 753)"/>
+  </g>
+  <g id="seed-4">
+    <ellipse id="seed-4-cytoplasm" cx="873" cy="773" rx="7.8" ry="4.8" fill="#159651" transform="rotate(58 873 773)"/>
+    <ellipse id="seed-4-nucleus" cx="873" cy="773" rx="6.7" ry="3.75" fill="#77B936" transform="rotate(58 873 773)"/>
+  </g>
+  <g id="seed-5">
+    <ellipse id="seed-5-cytoplasm" cx="821" cy="780" rx="7.8" ry="4.6" fill="#159651" transform="rotate(-40 821 780)"/>
+    <ellipse id="seed-5-nucleus" cx="821" cy="780" rx="6.7" ry="3.55" fill="#77B936" transform="rotate(-40 821 780)"/>
+  </g>
+  <g id="seed-6">
+    <ellipse id="seed-6-cytoplasm" cx="843" cy="784" rx="5.7" ry="4.8" fill="#159651" transform="rotate(30 843 784)"/>
+    <ellipse id="seed-6-nucleus" cx="843" cy="784" rx="4.6" ry="3.75" fill="#77B936" transform="rotate(30 843 784)"/>
+  </g>
+  <g id="seed-7">
+    <ellipse id="seed-7-cytoplasm" cx="853" cy="774" rx="5.7" ry="5.3" fill="#159651" transform="rotate(-20 853 774)"/>
+    <ellipse id="seed-7-nucleus" cx="853" cy="774" rx="4.6" ry="4.25" fill="#77B936" transform="rotate(-20 853 774)"/>
+  </g>
+  <g id="seed-8">
+    <ellipse id="seed-8-cytoplasm" cx="829" cy="796" rx="5.6" ry="4.7" fill="#159651" transform="rotate(37 829 796)"/>
+    <ellipse id="seed-8-nucleus" cx="829" cy="796" rx="4.5" ry="3.65" fill="#77B936" transform="rotate(37 829 796)"/>
+  </g>
+  <g id="seed-9">
+    <ellipse id="seed-9-cytoplasm" cx="857" cy="796" rx="7.6" ry="4.8" fill="#159651" transform="rotate(-53 857 796)"/>
+    <ellipse id="seed-9-nucleus" cx="857" cy="796" rx="6.5" ry="3.75" fill="#77B936" transform="rotate(-53 857 796)"/>
+  </g>
+  <path id="matrix-thread" d="M810 791 Q819 784 815 782 Q818 767 837 776 M843 805 Q859 805 864 784 M874 789 Q882 771 864 760" fill="none" stroke="#0C7836" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="attached-cluster" d="M827.3000000000001 839.5 C828.458 814.951 863.5840000000001 817.957 865.9 839.5 C867.83 860.375 824.5980000000001 860.709 827.3000000000001 839.5Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="folded-cluster" d="M825.4 904.6 C826.552 880.7860000000001 861.496 883.702 863.8000000000001 904.6 C865.72 924.85 822.712 925.174 825.4 904.6Z" fill="#6DB948" stroke="#55AF3B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="scaffold-0">
+    <path id="scaffold-0-edge" d="M781 860 Q838 858 914 858" fill="none" stroke="#CEB8A9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.63"/>
+    <path id="scaffold-0-core" d="M781 860 Q838 858 914 858" fill="none" stroke="#988573" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="scaffold-1">
+    <path id="scaffold-1-edge" d="M784 910 L814 910 Q822 911 824 918 C833 937 869 928 873 902 Q875 899 913 905" fill="none" stroke="#CEB8A9" stroke-width="8.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.63"/>
+    <path id="scaffold-1-core" d="M784 910 L814 910 Q822 911 824 918 C833 937 869 928 873 902 Q875 899 913 905" fill="none" stroke="#988573" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text id="fold-caption-1" x="777.961" y="957.6" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">Reconstitution of</text>
+  <text id="fold-caption-2" x="777.46" y="979.4" font-size="18" font-family="Arial" font-weight="normal" fill="#231F20">interfacial folding</text>
+</svg>

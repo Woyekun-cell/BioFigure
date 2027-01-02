@@ -1,0 +1,14 @@
+GA-076 · Cell II · 06/10
+
+Erica L. Huey, Josef Turecek, Michelle M. Delisle, Ofer Mazor, Gabriel E. Romero, Malvika Dua, Zoe K. Sarafis, Alexis Hobble, Kevin T. Booth, Lisa V. Goodrich, David P. Corey, David D. Ginty. [Graphical abstract · The auditory midbrain mediates tactile vibration sensing](https://doi.org/10.1016/j.cell.2024.11.014). Cell 188(1), 104–120.e18 (2025). © 2024 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S009286742401331X
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S009286742401331X-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  在小鼠中，皮肤感受器检测到的高频振动信号可以传到中脑下丘外侧皮层（LCIC），在那里与听觉输入汇合。
+绘图方法  上半部用波形疏密和两种颜色区分振动频率。下半部沿用绿色追踪高频触觉输入，再用洋红色加入听觉通路，两条路径在同一个脑区相遇。
+解读边界  区分频率与来源。沿用高频触觉的绿色，听觉支路用另一颜色，汇合处不画成单向因果。波形按原图的频率和包络关系示意，鼠脑细小分区不作为解剖边界数据。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx

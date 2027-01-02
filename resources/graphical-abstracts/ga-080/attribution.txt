@@ -1,0 +1,14 @@
+GA-080 · Cell II · 10/10
+
+Javier Ganz, Lovelace J. Luquette, Sara Bizzotto, Michael B. Miller, Zinan Zhou, Craig L. Bohrson, Hu Jin, Antuan V. Tran, Vinayak V. Viswanadham, Gannon McDonough, Katherine Brown, Yasmine Chahine, Brian Chhouk, Alon Galor, Peter J. Park, Christopher A. Walsh. [Graphical abstract · Contrasting somatic mutation patterns in aging human neurons and oligodendrocytes](https://doi.org/10.1016/j.cell.2024.02.025). Cell 187(8), 1955–1970.e23 (2024). © 2024 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S0092867424002277
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S0092867424002277-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  研究比较了人脑神经元与少突胶质细胞。随年龄增长，少突胶质细胞积累的单核苷酸变异更多，小片段插入和缺失更少。
+绘图方法  从上到下依次看样本、分析、比较和突变特征。粉红与黑色始终代表同一对细胞类型。底部点阵把大小留给特征强弱，颜色仍用来区分细胞。
+解读边界  颜色始终区分细胞，线型区分突变类别，圆面积表达特征强弱。共享颜色图例置于比较面板上方。趋势和散点依图示重建，不能用于定量分析。下方保留原图神经元 SBS32 的空白格。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx

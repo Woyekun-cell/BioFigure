@@ -1,0 +1,6 @@
+J · EPLINα controls integrin recycling from Rab21 endosomes to drive breast cancer cell migration
+Niklas Z. Jäntti, Paulina Moreno-Layseca, Megan R. Chastney, Michal Dibus, James R.W. Conway, Veli-Matti Leppänen, Hellyeh Hamidi, Kathrin Eylmann, Leticia Oliveira-Ferrer, Stefan Veltel, Johanna Ivaska (2025). Developmental Cell.
+Article: https://doi.org/10.1016/j.devcel.2025.06.025
+Published graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S1534580725004034-fx1_lrg.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Graphical abstract reconstructed as editable groups and text.

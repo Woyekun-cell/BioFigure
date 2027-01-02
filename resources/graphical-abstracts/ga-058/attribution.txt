@@ -1,0 +1,7 @@
+H · Repeated extrinsic and anisotropic mechanical inputs promote C. elegans polarized adherens junction elongation
+Xinyi Yang, Teresa Ferraro, Kelly Molnar, Julien Pontabry, Sam-Rayden Malanda, Nicola Maghelli, Loïc Royer, Stephan W. Grill, Gene Myers, Silvia Grigolon, Michel Labouesse (2025). Developmental Cell.
+Article: https://doi.org/10.1016/j.devcel.2025.06.012
+Published graphical abstract: https://pmc-oa-opendata.s3.amazonaws.com/PMC12549353.1/fx1.jpg
+License: https://creativecommons.org/licenses/by-nc/4.0/
+Changes: Graphical abstract reconstructed as editable groups and text.
+Distributed for noncommercial educational use under CC BY-NC 4.0.

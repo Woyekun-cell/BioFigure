@@ -1,0 +1,14 @@
+GA-072 · Cell II · 02/10
+
+Siqi Liu, Yun Ha Hur, Xin Cai, Qian Cong, Yihao Yang, Chiwei Xu, Angelina M. Bilate, Kevin Andrew Uy Gonzales, S. Martina Parigi, Christopher J. Cowley, Brian Hurwitz, Ji-Dung Luo, Tiffany Tseng, Shiri Gur-Cohen, Megan Sribour, Tatiana Omelchenko, John Levorse, Hilda Amalia Pasolli, Craig B. Thompson, Daniel Mucida, Elaine Fuchs. [Graphical abstract · A tissue injury sensing and repair pathway distinct from host pathogen defense](https://doi.org/10.1016/j.cell.2023.03.031). Cell 186(10), 2127–2143.e22 (2023). © 2023 The Authors. Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 根据原图重新构建可编辑矢量、文字和分组，细部为示意。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S0092867423003288
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S0092867423003288-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  小鼠皮肤受伤后，创缘的上皮干细胞产生 IL-24。这个信号把上皮的代谢变化与血管生成、基质细胞增殖联系起来。
+绘图方法  先用剖面定位伤口，再用虚线把创缘细胞接到右下角的放大图。暖橙色同时标出产生信号的细胞和 IL-24，读者能顺着颜色找到分子的来源。
+解读边界  创缘细胞和放大框之间保留两条虚线，避免把分泌和细胞内调控混为一层。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx

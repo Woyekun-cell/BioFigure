@@ -1,0 +1,333 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 664" width="664" height="664" font-family="Arial, Helvetica, sans-serif">
+  <title>Repeated extrinsic and anisotropic mechanical inputs promote C. elegans polarized adherens junction elongation</title>
+  <desc>Object-level vector reconstruction for review. Source: https://doi.org/10.1016/j.devcel.2025.06.012.</desc>
+  <rect x="0" y="0" width="664" height="664" fill="white" stroke-width="1" />
+  <g id="H-three-scale-backgrounds">
+    <rect x="0" y="1" width="664" height="228" fill="#f8f9fd" stroke-width="1" />
+    <rect x="0" y="229" width="664" height="189" fill="#edf4fc" stroke-width="1" />
+    <rect x="0" y="418" width="664" height="245" fill="#dce3e9" stroke-width="1" />
+    <path d="M 0,229 L 664,229" fill="none" stroke="#141516" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 0,418 L 664,418" fill="none" stroke="#141516" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="H-mesoscopic-category">
+    <rect x="239" y="24" width="186" height="30" fill="#101111" stroke-width="1" />
+    <text x="332" y="45" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle" fill="white" id="H-text-mesoscopic-view">Mesoscopic view</text>
+  </g>
+  <g id="H-cellular-category">
+    <rect x="239" y="241" width="186" height="30" fill="#101111" stroke-width="1" />
+    <text x="332" y="262" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle" fill="white" id="H-text-cellular-view">Cellular view</text>
+  </g>
+  <g id="H-molecular-category">
+    <rect x="239" y="430" width="186" height="55" fill="#101111" stroke-width="1" />
+    <text x="332" y="451" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle" fill="white" id="H-text-molecular-view">Molecular view</text>
+    <text x="332" y="471" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle" fill="white" id="H-text-modeling">&amp; modeling</text>
+  </g>
+  <g id="H-resting-embryo" transform="translate(180 143)">
+    <g id="H-resting-embryo-eggshell">
+      <path d="M-75 1 C-74 -18 -54 -36 -24 -44 C1 -50 34 -48 54 -36 C75 -24 83 1 77 17 C71 39 47 47 14 49 C-17 50 -50 46 -65 33 C-76 22 -80 12 -75 1Z" fill="#faf9fe" stroke="#646568" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-resting-embryo-dorsal-epidermis">
+      <path d="M-71 3 C-64 -18 -50 -29 -22 -38 C4 -47 26 -44 47 -36 Q74 -27 73 -1 Q74 26 48 36 Q25 47 -10 45 Q-47 43 -64 29 Q-74 19 -71 3Z" fill="#ded3f1" stroke="#4d5056" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-67 -8 Q-59 -4 -57 10 L-58 28" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-61 -17 Q-48 -8 -48 8 L-47 31" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-45 -29 Q-36 -18 -36 0" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-28 -36 Q-20 -28 -18 -10" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-10 -40 Q-6 -32 -4 -16" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M10 -42 Q14 -33 16 -18" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M30 -40 Q37 -34 37 -23" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M49 -33 Q50 -23 56 -15" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-56 27 Q-40 18 -32 20 Q-25 32 -26 42" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-40 28 Q-41 36 -38 39" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-18 24 Q-19 35 -17 44" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M4 22 Q1 35 3 43" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M21 21 Q22 29 28 38" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M43 13 Q41 20 51 29" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-resting-embryo-lateral-cell-band">
+      <path d="M-55 0 Q-42 -12 -18 -18 Q3 -25 24 -29 Q42 -36 54 -29 Q64 -20 64 -8 Q66 2 57 10 Q45 18 37 17 Q28 29 15 28 Q3 31 -5 29 Q-14 35 -22 29 Q-27 25 -23 20 Q-11 15 4 16 Q20 14 27 7 Q38 8 45 1 Q48 -5 44 -12 Q40 -19 26 -14 Q3 -11 -11 -3 Q-31 6 -47 15 Q-57 20 -57 10Z" fill="#f9d08d" stroke="#4f4642" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-43 -8 Q-40 0 -40 10" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-28 -14 Q-23 -8 -23 3" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-9 -20 Q-6 -14 -4 -7" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M10 -26 Q14 -19 14 -13" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M29 -31 Q35 -26 36 -17" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M49 -30 Q44 -22 47 -14" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M63 -13 L46 -8" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M61 5 Q54 1 48 1" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M50 15 Q45 9 39 6" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M29 22 Q23 17 24 12" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M7 29 Q2 24 4 16" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-10 32 Q-15 26 -12 20" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-resting-embryo-muscle-fibres">
+      <path d="M-5 -37 Q0 -30 2 -18 M3 -9 L6 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-2 -37 Q3 -30 5 -18 M6 -9 L9 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M1 -37 Q6 -30 8 -18 M9 -9 L12 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M4 -37 Q9 -30 11 -18 M12 -9 L15 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M7 -37 Q12 -30 14 -18 M15 -9 L18 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-resting-embryo-junction">
+      <path d="M-32 23 Q-12 10 9 4 Q35 -3 47 -13" fill="none" stroke="#392e45" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-resting-embryo-cell-label">
+      <text x="-50" y="11" font-family="Arial" font-size="13" font-weight="400" text-anchor="start" fill="#141516" transform="rotate(-18 -50 11)" id="H-text-left-lateral-cells">left lateral cells</text>
+    </g>
+  </g>
+  <g id="H-rotating-embryo" transform="translate(486 143)">
+    <g id="H-rotating-embryo-eggshell">
+      <path d="M-75 1 C-74 -18 -54 -36 -24 -44 C1 -50 34 -48 54 -36 C75 -24 83 1 77 17 C71 39 47 47 14 49 C-17 50 -50 46 -65 33 C-76 22 -80 12 -75 1Z" fill="#faf9fe" stroke="#646568" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-rotating-embryo-dorsal-epidermis">
+      <path d="M-71 3 C-64 -18 -50 -29 -22 -38 C4 -47 26 -44 47 -36 Q74 -27 73 -1 Q74 26 48 36 Q25 47 -10 45 Q-47 43 -64 29 Q-74 19 -71 3Z" fill="#ded3f1" stroke="#4d5056" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-67 -8 Q-59 -4 -57 10 L-58 28" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-61 -17 Q-48 -8 -48 8 L-47 31" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-45 -29 Q-36 -18 -36 0" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-28 -36 Q-20 -28 -18 -10" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-10 -40 Q-6 -32 -4 -16" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M10 -42 Q14 -33 16 -18" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M30 -40 Q37 -34 37 -23" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M49 -33 Q50 -23 56 -15" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-56 27 Q-40 18 -32 20 Q-25 32 -26 42" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-40 28 Q-41 36 -38 39" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-18 24 Q-19 35 -17 44" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M4 22 Q1 35 3 43" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M21 21 Q22 29 28 38" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M43 13 Q41 20 51 29" fill="none" stroke="#40444a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-rotating-embryo-lateral-cell-band">
+      <path d="M-55 0 Q-42 -12 -18 -18 Q3 -25 24 -29 Q42 -36 54 -29 Q64 -20 64 -8 Q66 2 57 10 Q45 18 37 17 Q28 29 15 28 Q3 31 -5 29 Q-14 35 -22 29 Q-27 25 -23 20 Q-11 15 4 16 Q20 14 27 7 Q38 8 45 1 Q48 -5 44 -12 Q40 -19 26 -14 Q3 -11 -11 -3 Q-31 6 -47 15 Q-57 20 -57 10Z" fill="#f9d08d" stroke="#4f4642" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-43 -8 Q-40 0 -40 10" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-28 -14 Q-23 -8 -23 3" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-9 -20 Q-6 -14 -4 -7" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M10 -26 Q14 -19 14 -13" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M29 -31 Q35 -26 36 -17" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M49 -30 Q44 -22 47 -14" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M63 -13 L46 -8" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M61 5 Q54 1 48 1" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M50 15 Q45 9 39 6" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M29 22 Q23 17 24 12" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M7 29 Q2 24 4 16" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-10 32 Q-15 26 -12 20" fill="none" stroke="#55453b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-rotating-embryo-muscle-fibres">
+      <path d="M-5 -37 Q0 -30 2 -18 M3 -9 L6 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-2 -37 Q3 -30 5 -18 M6 -9 L9 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M1 -37 Q6 -30 8 -18 M9 -9 L12 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M4 -37 Q9 -30 11 -18 M12 -9 L15 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M7 -37 Q12 -30 14 -18 M15 -9 L18 0" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-rotating-embryo-junction">
+      <path d="M-32 23 Q-12 10 9 4 Q35 -3 47 -13" fill="none" stroke="#392e45" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-rotating-embryo-cell-label">
+      <text x="-50" y="11" font-family="Arial" font-size="13" font-weight="400" text-anchor="start" fill="#141516" transform="rotate(-18 -50 11)" id="H-text-left-lateral-cells-2">left lateral cells</text>
+    </g>
+  </g>
+  <g id="H-embryo-anatomy-labels">
+    <text x="149" y="84" font-family="Arial" font-size="16" font-weight="700" text-anchor="start" fill="#141516" id="H-text-left-side">Left side</text>
+    <text x="455" y="84" font-family="Arial" font-size="16" font-weight="700" text-anchor="start" fill="#141516" id="H-text-left-side-2">Left side</text>
+    <text x="64" y="97" font-family="Arial" font-size="12.5" font-weight="400" text-anchor="start" fill="#dc3343" id="H-text-actin-bundles">actin bundles</text>
+    <path d="M 137,94 L 175.17885643723463,105.81726508771548" fill="none" stroke="#dc3343" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M179,107 l-4.111141065296684,-3.627811894411182 l-1.3305767763200886,4.298786508111056 Z" fill="#dc3343" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="83" y="139" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#141414" id="H-text-anterior">Anterior</text>
+    <text x="83" y="153" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#141414" id="H-text-a">(A)</text>
+    <text x="288" y="139" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#141414" id="H-text-posterior">Posterior</text>
+    <text x="288" y="153" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#141414" id="H-text-p">(P)</text>
+    <text x="267" y="75" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#685849" id="H-text-underlying">underlying</text>
+    <text x="267" y="90" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#685849" id="H-text-muscles">muscles</text>
+    <path d="M 237,87 L 210,108" fill="none" stroke="#c59356" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 239,88 L 224,124" fill="none" stroke="#c59356" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="263" y="112" font-family="Arial" font-size="13" font-weight="400" text-anchor="start" fill="#141516" id="H-text-junctions">junctions</text>
+    <path d="M 258,111 L 239,119" fill="none" stroke="#141516" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="207" y="203" font-family="Arial" font-size="13" font-weight="400" text-anchor="start" fill="#b6a1ef" id="H-text-dorsal-epidermis">dorsal epidermis</text>
+    <path d="M 249,190 L 231,177" fill="none" stroke="#b6a1ef" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="586" y="77" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle" fill="#665445" id="H-text-underlying-2">underlying</text>
+    <text x="586" y="95" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle" fill="#665445" id="H-text-muscles-2">muscles</text>
+    <text x="586" y="113" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle" fill="#665445" id="H-text-contract">contract</text>
+    <path d="M 547,88 L 523,106" fill="none" stroke="#c59356" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 547,88 L 533,114" fill="none" stroke="#c59356" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="H-embryo-rotation-arrow">
+    <path d="M396 125 Q384 150 404 173" fill="none" stroke="#c78100" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M411,178 l-7.183993046875879,-13.430943522420122 l-7.496340570653091,9.370425713316363 Z" fill="#c78100" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="406" y="194" font-family="Arial" font-size="14.5" font-weight="700" text-anchor="middle" fill="#c78100" id="H-text-muscle-induced">muscle-induced</text>
+    <text x="406" y="211" font-family="Arial" font-size="14.5" font-weight="700" text-anchor="middle" fill="#c78100" id="H-text-embryo-rotations">embryo rotations</text>
+  </g>
+  <g id="H-resting-cell-strip" transform="translate(88 299)">
+    <g id="H-resting-cell-strip-muscle-rows">
+      <path d="M52 18 L161 18 L111 76 L0 76Z" fill="#d6cde8" stroke="#646875" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M44 29 l110 0 -5 7 -110 0Z" fill="#b0a2cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M29 44 l110 0 -5 7 -110 0Z" fill="#b0a2cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M14 59 l110 0 -5 7 -110 0Z" fill="#b0a2cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M111 76 L161 18 L161 30 L111 88Z" fill="#eceaf8" stroke="#9095a0" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-resting-cell-strip-right-lateral-cell">
+      <path d="M62 0 L174 0 L159 18 L47 18Z" fill="#f9d08d" stroke="#141516" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M159 18 L174 0 L174 14 L159 32Z" fill="#fffdf5" stroke="#939393" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-resting-cell-strip-left-lateral-cell">
+      <path d="M14 58 L126 58 L111 76 L0 76Z" fill="#f9d08d" stroke="#141516" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M0 76 L111 76 L111 88 L0 88Z" fill="#f8fbff" stroke="#818687" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-resting-cell-strip-actin-bundles">
+      <path d="M18 57 Q28 46 32 43 Q42 31 51 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M28 57 Q38 46 42 43 Q52 31 61 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M38 57 Q48 46 52 43 Q62 31 71 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M48 57 Q58 46 62 43 Q72 31 81 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M58 57 Q68 46 72 43 Q82 31 91 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M68 57 Q78 46 82 43 Q92 31 101 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M78 57 Q88 46 92 43 Q102 31 111 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M88 57 Q98 46 102 43 Q112 31 121 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M98 57 Q108 46 112 43 Q122 31 131 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M108 57 Q118 46 122 43 Q132 31 141 19" fill="none" stroke="#dc3343" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="107" y="13" font-family="Arial" font-size="12.5" font-weight="400" text-anchor="middle" fill="#141516" id="H-text-right-lateral-cell">right lateral cell</text>
+    <text x="64" y="71" font-family="Arial" font-size="12.5" font-weight="400" text-anchor="middle" fill="#141516" id="H-text-left-lateral-cell">left lateral cell</text>
+  </g>
+  <g id="H-contracted-cell-strip" transform="translate(409 302)">
+    <g id="H-contracted-cell-strip-muscle-rows">
+      <path d="M52 18 L161 18 L111 76 L0 76Z" fill="#d6cde8" stroke="#646875" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M44 29 l110 0 -5 7 -110 0Z" fill="#b0a2cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M29 44 l110 0 -5 7 -110 0Z" fill="#b0a2cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M14 59 l110 0 -5 7 -110 0Z" fill="#b0a2cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M111 76 L161 18 L161 30 L111 88Z" fill="#eceaf8" stroke="#9095a0" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-contracted-cell-strip-right-lateral-cell">
+      <path d="M62 0 L174 0 L159 18 L47 18Z" fill="#f9d08d" stroke="#141516" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M159 18 L174 0 L174 14 L159 32Z" fill="#fffdf5" stroke="#939393" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-contracted-cell-strip-left-lateral-cell">
+      <path d="M14 58 L126 58 L111 76 L0 76Z" fill="#f9d08d" stroke="#141516" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M0 76 L111 76 L111 88 L0 88Z" fill="#f8fbff" stroke="#818687" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-contracted-cell-strip-actin-bundles">
+      <path d="M18 57 Q35 57 39 43 Q40 31 51 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M28 57 Q45 57 49 43 Q50 31 61 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M38 57 Q55 57 59 43 Q60 31 71 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M48 57 Q65 57 69 43 Q70 31 81 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M58 57 Q75 57 79 43 Q80 31 91 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M68 57 Q85 57 89 43 Q90 31 101 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M78 57 Q95 57 99 43 Q100 31 111 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M88 57 Q105 57 109 43 Q110 31 121 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M98 57 Q115 57 119 43 Q120 31 131 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M108 57 Q125 57 129 43 Q130 31 141 19" fill="none" stroke="#dc3343" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <path d="M4 64 Q54 55 120 59" fill="none" stroke="#141516" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="110" y="13" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle" fill="#bd0956" id="H-text-increased-tension">increased tension</text>
+    <text x="57" y="71" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle" fill="#141516" id="H-text-junction-deformed">junction deformed</text>
+  </g>
+  <g id="H-resting-fibre-labels">
+    <text x="99" y="302" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#655c50" id="H-text-muscle">muscle</text>
+    <text x="99" y="314" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#655c50" id="H-text-row-1">row-1</text>
+    <path d="M 119,312 L 136,326" fill="none" stroke="#a48a65" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="69" y="332" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#dc3343" id="H-text-actin">actin</text>
+    <text x="69" y="344" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#dc3343" id="H-text-bundles">bundles</text>
+    <path d="M 97,336 L 136,336" fill="none" stroke="#dc3343" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="64" y="367" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#655c50" id="H-text-muscle-2">muscle</text>
+    <text x="64" y="379" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#655c50" id="H-text-row-2">row-2</text>
+    <path d="M 90,361 L 108,350" fill="none" stroke="#a48a65" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="H-contraction-frequency">
+    <text x="325" y="337" font-family="Arial" font-size="16" font-weight="700" text-anchor="middle" fill="#141516" id="H-text-frequency">frequency</text>
+    <path d="M 284,343 L 362.0,343.0" fill="none" stroke="#141516" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M370,343 l-10.0,-4.5 l-0.0,9.0 Z" fill="#141516" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="325" y="358" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle" fill="#141516" id="H-text-40-s">≈ 40 s</text>
+  </g>
+  <g id="H-contraction-directions">
+    <path d="M 421,346 L 438.6,346.0" fill="none" stroke="#141516" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M445,346 l-8.0,-3.6 l-0.0,7.2 Z" fill="#141516" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 550,346 L 533.4,346.0" fill="none" stroke="#141516" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M527,346 l8.0,3.6 l-0.0,-7.2 Z" fill="#141516" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="588" y="343" font-family="Arial" font-size="14.5" font-weight="700" text-anchor="middle" fill="#64554a" id="H-text-muscle-3">muscle</text>
+    <text x="588" y="356" font-family="Arial" font-size="14.5" font-weight="700" text-anchor="middle" fill="#64554a" id="H-text-row-2-2">row-2</text>
+    <text x="588" y="369" font-family="Arial" font-size="14.5" font-weight="700" text-anchor="middle" fill="#64554a" id="H-text-contracts">contracts</text>
+  </g>
+  <g id="H-baseline-junction" transform="translate(100 0)">
+    <g id="H-baseline-junction-dorsal-epidermis">
+      <path d="M0 495 L127 495 L118 519 Q69 510 46 515 Q20 515 8 526Z" fill="#d8cfef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M11 522 Q49 510 112 520" fill="none" stroke="#37363b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-baseline-junction-lateral-cell">
+      <path d="M5 548 Q51 540 111 544 L123 563 L0 563Z" fill="#ffd39d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M8 545 Q52 532 113 542" fill="none" stroke="#37363b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-baseline-junction-cadherin-rods">
+      <path d="M 26,512 L 21,535" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 51,510 L 46,539" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 79,512 L 75,540" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 10,550 L 16,529" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 31,550 L 37,525" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 55,550 L 60,529" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 82,550 L 89,525" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 91,548 L 97,524" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 99,549 L 105,524" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g id="H-extended-junction" transform="translate(404 0)">
+    <g id="H-extended-junction-dorsal-epidermis">
+      <path d="M0 495 L127 495 L118 519 Q69 510 46 515 Q20 515 8 526Z" fill="#d8cfef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M11 522 Q49 510 112 520" fill="none" stroke="#37363b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-extended-junction-lateral-cell">
+      <path d="M5 548 Q51 540 111 544 L123 563 L0 563Z" fill="#ffd39d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M8 545 Q52 532 113 542" fill="none" stroke="#37363b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-extended-junction-cadherin-rods">
+      <path d="M 16,513 L 15,541" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 26,511 L 25,535" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 30,508 L 30,534" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 35,510 L 34,535" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 57,508 L 54,533" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 78,514 L 74,539" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 91,513 L 88,540" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 104,514 L 99,540" fill="none" stroke="#8c126e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 13,545 L 16,520" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 41,546 L 45,522" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 62,545 L 66,521" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 68,546 L 74,520" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 73,548 L 80,522" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 85,548 L 91,524" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 97,549 L 102,524" fill="none" stroke="#ed8511" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g id="H-cadherin-transport-vesicles">
+    <g id="H-vesicle-1">
+      <path d="M 189,480 L 177,509" fill="none" stroke="#77777b" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2" />
+      <ellipse cx="189" cy="480" rx="12" ry="12" fill="#fff3c5" stroke="#8d9295" stroke-width="0.6" />
+      <path d="M 183,492 L 197,467" fill="none" stroke="#8c126e" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 185,482 L 189,476" fill="none" stroke="#8c126e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="H-vesicle-2">
+      <path d="M 186,579 L 176,549" fill="none" stroke="#77777b" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2" />
+      <ellipse cx="186" cy="579" rx="12" ry="12" fill="#fff3c5" stroke="#8d9295" stroke-width="0.6" />
+      <path d="M 180,591 L 194,566" fill="none" stroke="#ed8511" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 182,581 L 186,575" fill="none" stroke="#ed8511" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g id="H-junction-tissue-labels">
+    <text x="22" y="510" font-family="Arial" font-size="13" font-weight="700" text-anchor="start" fill="#141516" id="H-text-dorsal-epidermis-2">Dorsal epidermis</text>
+    <text x="47" y="560" font-family="Arial" font-size="13" font-weight="700" text-anchor="start" fill="#141516" id="H-text-lateral-cell">Lateral cell</text>
+    <text x="489" y="510" font-family="Arial" font-size="13" font-weight="700" text-anchor="start" fill="#141516" id="H-text-dorsal-epidermis-3">Dorsal epidermis</text>
+    <text x="500" y="560" font-family="Arial" font-size="13" font-weight="700" text-anchor="start" fill="#141516" id="H-text-lateral-cell-2">Lateral cell</text>
+  </g>
+  <g id="H-junction-progression">
+    <text x="318" y="528" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#141414" id="H-text-lateral-dorsal">lateral-dorsal</text>
+    <text x="318" y="543" font-family="Arial" font-size="13" font-weight="400" text-anchor="middle" fill="#141414" id="H-text-cell-junction">cell junction</text>
+    <path d="M 268,565 L 347.0,565.0" fill="none" stroke="#141516" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M355,565 l-10.0,-4.5 l-0.0,9.0 Z" fill="#141516" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="H-vesicle-turnover-label">
+    <text x="83" y="609" font-family="Arial" font-size="20" font-weight="700" text-anchor="start" fill="#ed8511" id="H-text-e-cadherin">E-cadherin</text>
+    <text x="194" y="609" font-family="Arial" font-size="20" font-weight="700" text-anchor="start" fill="#141516" id="H-text-vesicle">vesicle</text>
+    <text x="78" y="632" font-family="Arial" font-size="20" font-weight="700" text-anchor="start" fill="#141516" id="H-text-turnover-stimulated">turnover stimulated</text>
+  </g>
+  <g id="H-junction-accumulation-label">
+    <text x="468" y="597" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#141516" id="H-text-ap-oriented-junctions">AP-oriented junctions</text>
+    <text x="362" y="622" font-family="Arial" font-size="20" font-weight="700" text-anchor="start" fill="#141516" id="H-text-lengthen-as">lengthen as</text>
+    <text x="477" y="622" font-family="Arial" font-size="20" font-weight="700" text-anchor="start" fill="#8c126e" id="H-text-e-cadherin-2">E-cadherin</text>
+    <text x="468" y="646" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#141516" id="H-text-accumulates">accumulates</text>
+  </g>
+  <g id="H-figure-frame">
+    <rect x="0.6" y="0.6" width="662.8" height="662.8" fill="none" stroke="#141516" stroke-width="1" />
+  </g>
+</svg>

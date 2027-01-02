@@ -1,0 +1,470 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="ga-002" width="996" height="996" viewBox="0 0 996 996" version="1.1">
+  <title>Lipid droplet turnover links biochemistry and biophysics</title>
+  <desc>Editable graphical abstract study. Redrawn and grouped by scientific object. Original: Ma et al., Cell Reports (2025), https://doi.org/10.1016/j.celrep.2025.116100. Source and adaptation: https://creativecommons.org/licenses/by-nc/4.0/.</desc>
+  <defs>
+    <radialGradient id="lipid-surface" cx="44%" cy="37%" r="72%">
+      <stop offset="0" stop-color="#fff9f2"/>
+      <stop offset="0.54" stop-color="#fbe1de"/>
+      <stop offset="0.88" stop-color="#ef9b9c"/>
+      <stop offset="1" stop-color="#ec7d80"/>
+    </radialGradient>
+    <linearGradient id="blue-cream-field">
+      <stop offset="0" stop-color="#e2f4fe"/>
+      <stop offset="1" stop-color="#f7ead9"/>
+    </linearGradient>
+    <radialGradient id="pnpla2-body" cx="44%" cy="37%" r="72%">
+      <stop offset="0" stop-color="#8ccbf8"/>
+      <stop offset="0.62" stop-color="#61a6e5"/>
+      <stop offset="1" stop-color="#317fc2"/>
+    </radialGradient>
+    <radialGradient id="glycerol-blue" cx="44%" cy="37%" r="72%">
+      <stop offset="0" stop-color="#e5f5fb"/>
+      <stop offset="0.45" stop-color="#83bddc"/>
+      <stop offset="1" stop-color="#347eac"/>
+    </radialGradient>
+    <radialGradient id="perilipin" cx="44%" cy="37%" r="72%">
+      <stop offset="0" stop-color="#c59adf"/>
+      <stop offset="1" stop-color="#8359ab"/>
+    </radialGradient>
+    <radialGradient id="yellow-ld" cx="44%" cy="37%" r="72%">
+      <stop offset="0" stop-color="#f2b350"/>
+      <stop offset="0.35" stop-color="#edb360"/>
+      <stop offset="0.6" stop-color="#ffebbf"/>
+      <stop offset="1" stop-color="#ffdda2"/>
+    </radialGradient>
+    <radialGradient id="pink-enzyme" cx="44%" cy="37%" r="72%">
+      <stop offset="0" stop-color="#ffe0ef"/>
+      <stop offset="1" stop-color="#c066a5"/>
+    </radialGradient>
+    <clipPath id="upper-bound">
+      <rect x="92" y="23" width="811" height="654" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+    </clipPath>
+    <radialGradient id="abhd" cx="44%" cy="37%" r="72%">
+      <stop offset="0" stop-color="#e1ffff"/>
+      <stop offset="1" stop-color="#80c5d1"/>
+    </radialGradient>
+    <radialGradient id="gzero" cx="44%" cy="37%" r="72%">
+      <stop offset="0" stop-color="#fff6b7"/>
+      <stop offset="1" stop-color="#e6bd5d"/>
+    </radialGradient>
+    <radialGradient id="mgl-paint" cx="44%" cy="37%" r="72%">
+      <stop offset="0" stop-color="#defafe"/>
+      <stop offset="1" stop-color="#78c2df"/>
+    </radialGradient>
+  </defs>
+  <g id="page">
+    <title>page</title>
+    <rect x="0" y="0" width="996" height="996" rx="0" fill="white" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="background">
+    <title>background</title>
+    <rect x="90" y="21" width="815" height="657" rx="0" fill="url(#blue-cream-field)" stroke="none" stroke-width="1"/>
+    <rect x="90" y="679" width="815" height="294" rx="0" fill="#f5f5f5" stroke="none" stroke-width="1"/>
+    <rect x="90" y="22" width="815" height="951" rx="0" fill="none" stroke="#282828" stroke-width="1.6" stroke-dasharray="6 7"/>
+    <path d="M90 679 H905" fill="none" stroke="#202020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+  </g>
+  <g id="orientation-droplet" clip-path="url(#upper-bound)">
+    <title>orientation droplet</title>
+    <ellipse cx="154" cy="73" rx="77" ry="75" fill="url(#yellow-ld)" stroke="none" stroke-width="1"/>
+    <g id="surface-speck-0">
+      <title>surface speck 0</title>
+      <ellipse cx="111" cy="41" rx="3" ry="3" fill="url(#lipid-surface)" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="surface-speck-1">
+      <title>surface speck 1</title>
+      <ellipse cx="214" cy="63" rx="3.5" ry="3.5" fill="url(#lipid-surface)" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="surface-speck-2">
+      <title>surface speck 2</title>
+      <ellipse cx="126" cy="117" rx="4" ry="4" fill="url(#lipid-surface)" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="surface-speck-3">
+      <title>surface speck 3</title>
+      <ellipse cx="152" cy="134" rx="4.5" ry="4.5" fill="url(#lipid-surface)" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="surface-speck-4">
+      <title>surface speck 4</title>
+      <ellipse cx="187" cy="108" rx="5" ry="5" fill="url(#lipid-surface)" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="surface-speck-5">
+      <title>surface speck 5</title>
+      <ellipse cx="215" cy="96" rx="2.5" ry="2.5" fill="url(#lipid-surface)" stroke="none" stroke-width="1"/>
+    </g>
+  </g>
+  <g id="magnification-cone">
+    <title>magnification cone</title>
+    <path d="M182 107 Q272 111 385 65 L271 332 Z" fill="#fff" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".78"/>
+  </g>
+  <g id="lipid-droplet-label">
+    <title>lipid droplet label</title>
+    <text x="250" y="133" fill="#da8e24" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">Lipid droplet</text>
+    <text x="250" y="158" fill="#da8e24" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">(LD)</text>
+  </g>
+  <g id="main-lipid-droplet">
+    <title>main lipid droplet</title>
+    <ellipse cx="495" cy="273" rx="231" ry="231" fill="url(#lipid-surface)" stroke="#e5a0a0" stroke-width="1"/>
+  </g>
+  <g id="surface-area-grid-At">
+    <title>surface area grid At</title>
+    <path d="M510 319 Q680 314 724 263 Q721 448 500 503 Q510 450 510 319 Z" fill="#d4a2af" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".25"/>
+    <path d="M510.0 319.0 Q617.0 311.16 724.0 263.0" fill="none" stroke="#696563" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M508.57142857142856 345.2857142857143 Q613.4776404500785 341.2424176666464 718.3838523287285 316.40502414951544" fill="none" stroke="#696563" stroke-width="2.4142857142857146" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M507.14285714285717 371.57142857142856 Q604.4799417764996 370.94992220577853 701.8170264101419 367.13209738821394" fill="none" stroke="#696563" stroke-width="2.2285714285714286" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M505.7142857142857 397.85714285714283 Q590.4222688935622 399.9264001995963 675.1302520728386 412.63755244609604" fill="none" stroke="#696563" stroke-width="2.0428571428571427" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M504.2857142857143 424.1428571428571 Q571.9737149510353 427.8523949537829 639.6617156163563 450.63955579232714" fill="none" stroke="#696563" stroke-width="1.8571428571428572" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M502.85714285714283 450.42857142857144 Q550.0235502097379 454.4611253900927 597.189957562333 479.2325282965806" fill="none" stroke="#696563" stroke-width="1.6714285714285715" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M501.42857142857144 476.71428571428567 Q525.6366303173929 479.55186356359496 549.8446892062144 496.98269892363766" fill="none" stroke="#696563" stroke-width="1.4857142857142858" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M500.0 503.0 Q500.0 503.0 500.0 503.0" fill="none" stroke="#696563" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M510.0 319.0 Q511.0 411.0 500.0 503.0" fill="none" stroke="#696563" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M552.8 316.76 Q553.8 404.00678195541843 569.2198067399883 491.2535639108369" fill="none" stroke="#696563" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M595.6 310.04 Q596.6 383.6020393249937 631.6638965135139 457.1640786499874" fill="none" stroke="#696563" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M638.4 298.84 Q639.4 351.45423027509673 681.2198067399883 404.06846055019355" fill="none" stroke="#696563" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M681.2 283.15999999999997 Q682.2 310.16203932499366 713.0366596501144 337.1640786499874" fill="none" stroke="#696563" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M724.0 263.0 Q725.0 263.0 724.0 263.0" fill="none" stroke="#696563" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="688" y="435" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="normal" text-anchor="middle">A<tspan dy="6" font-size="15">t</tspan></text>
+  </g>
+  <g id="contacting-lipid-droplet">
+    <title>contacting lipid droplet</title>
+    <ellipse cx="711" cy="134" rx="89" ry="89" fill="url(#lipid-surface)" stroke="#f5c6af" stroke-width="1" opacity=".56"/>
+  </g>
+  <g id="background-lipid-0" transform="translate(505,81) rotate(25) scale(0.34)">
+    <title>background lipid 0</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-1" transform="translate(524,139) rotate(-35) scale(0.34)">
+    <title>background lipid 1</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-2" transform="translate(569,121) rotate(-120) scale(0.34)">
+    <title>background lipid 2</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-3" transform="translate(544,180) rotate(18) scale(0.34)">
+    <title>background lipid 3</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-4" transform="translate(524,219) rotate(-43) scale(0.34)">
+    <title>background lipid 4</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-5" transform="translate(583,207) rotate(-119) scale(0.34)">
+    <title>background lipid 5</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-6" transform="translate(497,274) rotate(-113) scale(0.34)">
+    <title>background lipid 6</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-7" transform="translate(576,270) rotate(-31) scale(0.34)">
+    <title>background lipid 7</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-8" transform="translate(544,299) rotate(-125) scale(0.34)">
+    <title>background lipid 8</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-9" transform="translate(633,230) rotate(-61) scale(0.34)">
+    <title>background lipid 9</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-10" transform="translate(660,268) rotate(-15) scale(0.34)">
+    <title>background lipid 10</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-11" transform="translate(687,81) rotate(170) scale(0.34)">
+    <title>background lipid 11</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-12" transform="translate(754,74) rotate(-27) scale(0.34)">
+    <title>background lipid 12</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-13" transform="translate(725,111) rotate(-75) scale(0.34)">
+    <title>background lipid 13</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-14" transform="translate(775,132) rotate(-110) scale(0.34)">
+    <title>background lipid 14</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="background-lipid-15" transform="translate(741,174) rotate(-160) scale(0.34)">
+    <title>background lipid 15</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="triacylglycerol" transform="translate(350,141) rotate(0) scale(1.18)">
+    <title>triacylglycerol</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="350" y="146" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="middle">TG</text>
+  <g id="abhd5" transform="translate(423,155) rotate(-51) scale(1)">
+    <title>abhd5</title>
+    <ellipse cx="0" cy="0" rx="46" ry="17" fill="url(#abhd)" stroke="none" stroke-width="1"/>
+    <text x="0" y="5.76" fill="#305858" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">ABHD5</text>
+  </g>
+  <g id="pnpla2">
+    <title>pnpla2</title>
+    <path d="M425 164 C434 143 470 129 489 143 Q509 155 493 180 Q486 191 498 210 Q505 228 480 234 C450 241 418 226 425 164 Z" fill="url(#pnpla2-body)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="464" y="190" fill="#1e3855" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">PNPLA2</text>
+  </g>
+  <g id="g0s2" transform="translate(416,234) rotate(0) scale(1)">
+    <title>g0s2</title>
+    <ellipse cx="0" cy="0" rx="30" ry="15" fill="url(#gzero)" stroke="none" stroke-width="1"/>
+    <text x="0" y="6.08" fill="#705a18" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="middle">G0S2</text>
+  </g>
+  <g id="abhd5-to-pnpla2">
+    <title>abhd5 to pnpla2</title>
+    <path d="M456 112 Q479 106 487 132" fill="none" stroke="#6b4f25" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M488.00 137.00 L482.03 129.14 L486.58 130.86 L489.92 127.32 Z" fill="#6b4f25" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="g0s2-inhibition">
+    <title>g0s2 inhibition</title>
+    <path d="M421 260 Q451 268 478 241 M471 238 l11 8" fill="none" stroke="#795527" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="cides-contact">
+    <title>cides contact</title>
+    <g id="cide-proteins" transform="translate(654,156) rotate(-30) scale(1)">
+      <title>cide proteins</title>
+      <ellipse cx="0" cy="0" rx="34" ry="62" fill="url(#pink-enzyme)" stroke="none" stroke-width="1"/>
+      <ellipse cx="-4" cy="-30" rx="7.5" ry="10" fill="#bf6794" stroke="none" stroke-width="1"/>
+      <ellipse cx="12" cy="-22" rx="5.5" ry="7.5" fill="#bd6693" stroke="none" stroke-width="1"/>
+      <ellipse cx="-4" cy="0" rx="7.5" ry="10" fill="#bf6794" stroke="none" stroke-width="1"/>
+      <ellipse cx="12" cy="8" rx="5.5" ry="7.5" fill="#bd6693" stroke="none" stroke-width="1"/>
+      <ellipse cx="-4" cy="30" rx="7.5" ry="10" fill="#bf6794" stroke="none" stroke-width="1"/>
+      <ellipse cx="12" cy="38" rx="5.5" ry="7.5" fill="#bd6693" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="652" y="163" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">CIDEs</text>
+    <g id="clstn3b-top" transform="translate(618,94) rotate(-12) scale(1)">
+      <title>clstn3b top</title>
+      <ellipse cx="0" cy="0" rx="31" ry="13" fill="#bab9ef" stroke="none" stroke-width="1"/>
+      <text x="0" y="4.16" fill="#272738" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle">CLSTN3β</text>
+    </g>
+    <g id="clstn3b-base" transform="translate(691,214) rotate(-20) scale(1)">
+      <title>clstn3b base</title>
+      <ellipse cx="0" cy="0" rx="34" ry="13" fill="#bab9ef" stroke="none" stroke-width="1"/>
+      <text x="0" y="4.16" fill="#272738" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle">CLSTN3β</text>
+    </g>
+    <g id="cide-lipid-transfer-0">
+      <title>cide lipid transfer 0</title>
+      <path d="M627 151 l-33 17" fill="none" stroke="#6b6a68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M588.00 172.00 L596.01 160.20 L595.75 167.23 L602.14 170.17 Z" fill="#6b6a68" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="cide-lipid-transfer-1">
+      <title>cide lipid transfer 1</title>
+      <path d="M644 174 l-33 17" fill="none" stroke="#6b6a68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M605.00 195.00 L613.01 183.20 L612.75 190.23 L619.14 193.17 Z" fill="#6b6a68" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="cide-lipid-transfer-2">
+      <title>cide lipid transfer 2</title>
+      <path d="M657 197 l-33 17" fill="none" stroke="#6b6a68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M618.00 218.00 L626.01 206.20 L625.75 213.23 L632.14 216.17 Z" fill="#6b6a68" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M593 115 q-1 22 15 34" fill="none" stroke="#80582d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M644 211 q1 20 19 28" fill="none" stroke="#80582d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="hydrolysis-product-1" transform="translate(324,280) rotate(-25) scale(0.83)">
+    <title>hydrolysis product 1</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M-2.5 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M2.5 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="hydrolysis-product-2" transform="translate(362,404) rotate(-25) scale(0.87)">
+    <title>hydrolysis product 2</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+    <path d="M0.0 13 c1 10 -12 17 -4 28" fill="none" stroke="#74a5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="hydrolysis-product-3" transform="translate(366,503) rotate(-25) scale(0.87)">
+    <title>hydrolysis product 3</title>
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="url(#glycerol-blue)" stroke="none" stroke-width="1"/>
+  </g>
+  <g id="released-fatty-acid-1">
+    <title>released fatty acid 1</title>
+    <path d="M230 264 q9 -2 11 12 q2 8 9 9" fill="none" stroke="#74a5d8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="released-fatty-acid-2">
+    <title>released fatty acid 2</title>
+    <path d="M255 385 q5 9 -6 17 q-7 5 -7 15" fill="none" stroke="#74a5d8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="released-fatty-acid-3">
+    <title>released fatty acid 3</title>
+    <path d="M301 473 q5 9 -6 17 q-7 5 -7 15" fill="none" stroke="#74a5d8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="lipolysis-release-0">
+    <title>lipolysis release 0</title>
+    <path d="M329 186 C283 202 322 251 265 268" fill="none" stroke="#79562c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M262.00 269.00 L269.46 262.53 L268.03 267.19 L271.78 270.29 Z" fill="#79562c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="lipolysis-next-0">
+    <title>lipolysis next 0</title>
+    <path d="M304 227 Q300 251 314 264" fill="none" stroke="#79562c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M317.00 267.00 L307.30 265.16 L311.84 263.39 L311.95 258.52 Z" fill="#79562c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="lipolysis-release-1">
+    <title>lipolysis release 1</title>
+    <path d="M313 299 C267 315 325 378 268 395" fill="none" stroke="#79562c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M265.00 396.00 L272.46 389.53 L271.03 394.19 L274.78 397.29 Z" fill="#79562c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="lipolysis-next-1">
+    <title>lipolysis next 1</title>
+    <path d="M288 340 Q284 364 342 391" fill="none" stroke="#79562c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M345.00 394.00 L335.30 392.16 L339.84 390.39 L339.95 385.52 Z" fill="#79562c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="lipolysis-release-2">
+    <title>lipolysis release 2</title>
+    <path d="M357 419 C311 435 370 469 313 486" fill="none" stroke="#79562c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M310.00 487.00 L317.46 480.53 L316.03 485.19 L319.78 488.29 Z" fill="#79562c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="lipolysis-next-2">
+    <title>lipolysis next 2</title>
+    <path d="M332 460 Q328 484 356 485" fill="none" stroke="#79562c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M359.00 488.00 L349.30 486.16 L353.84 484.39 L353.95 479.52 Z" fill="#79562c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="plin1" transform="translate(420,365) rotate(-9) scale(1)">
+    <title>plin1</title>
+    <ellipse cx="0" cy="0" rx="28" ry="50" fill="url(#perilipin)" stroke="none" stroke-width="1"/>
+    <text x="0" y="6.4" fill="#48337e" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">PLIN1</text>
+  </g>
+  <g id="hsl" transform="translate(475,355) rotate(-3) scale(1)">
+    <title>hsl</title>
+    <ellipse cx="0" cy="0" rx="19" ry="31" fill="url(#pink-enzyme)" stroke="none" stroke-width="1"/>
+    <text x="0" y="6.08" fill="#9e326d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="middle">HSL</text>
+  </g>
+  <g id="phosphate-0">
+    <title>phosphate 0</title>
+    <ellipse cx="414" cy="310" rx="10" ry="10" fill="#9d8bc2" stroke="none" stroke-width="1"/>
+    <text x="414" y="315" fill="#243572" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">P</text>
+  </g>
+  <g id="phosphate-1">
+    <title>phosphate 1</title>
+    <ellipse cx="484" cy="321" rx="10" ry="10" fill="#9d8bc2" stroke="none" stroke-width="1"/>
+    <text x="484" y="326" fill="#243572" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">P</text>
+  </g>
+  <g id="mgl" transform="translate(415,460) rotate(0) scale(1)">
+    <title>mgl</title>
+    <ellipse cx="0" cy="0" rx="27" ry="21" fill="url(#mgl-paint)" stroke="none" stroke-width="1"/>
+    <text x="0" y="6.08" fill="#295878" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="middle">MGL</text>
+  </g>
+  <g id="degradation-label">
+    <title>degradation label</title>
+    <g id="degradation-arrow">
+      <title>degradation arrow</title>
+      <path d="M484 510 V533" fill="none" stroke="#835823" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M484.00 540.00 L479.05 529.00 L484.00 532.30 L488.95 529.00 Z" fill="#835823" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="573" y="532" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="normal" text-anchor="middle">Degradation</text>
+  </g>
+  <g id="degraded-droplet">
+    <title>degraded droplet</title>
+    <ellipse cx="481" cy="603" rx="57" ry="57" fill="url(#lipid-surface)" stroke="#edaaa4" stroke-width="1"/>
+    <path d="M475.0 546.0 Q530.0 547.0 535.0 592.0" fill="none" stroke="#828080" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M475.5 557.0 Q526.25 557.75 535.75 593.5" fill="none" stroke="#828080" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M476.0 568.0 Q522.5 568.5 536.5 595.0" fill="none" stroke="#828080" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M476.5 579.0 Q518.75 579.25 537.25 596.5" fill="none" stroke="#828080" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M477.0 590.0 Q515.0 590.0 538.0 598.0" fill="none" stroke="#828080" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M474.0 546.0 Q479.0 568.0 477.0 590.0" fill="none" stroke="#828080" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M488.0 547.3333333333334 Q496.0 569.3333333333334 496.3333333333333 591.1111111111111" fill="none" stroke="#828080" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M502.0 551.3333333333334 Q513.0 570.6666666666666 515.6666666666666 594.4444444444445" fill="none" stroke="#828080" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M516.0 558.0 Q530.0 572.0 535.0 600.0" fill="none" stroke="#828080" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="548" y="581" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="normal" text-anchor="middle">A<tspan dy="6" font-size="15">t+1</tspan></text>
+  </g>
+  <text x="216" y="659" fill="#121212" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" text-anchor="middle">Biochemistry</text>
+  <text x="795" y="659" fill="#121212" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" text-anchor="middle">Biophysics</text>
+  <g id="lipolytic-flux-graph">
+    <title>lipolytic flux graph</title>
+    <text x="288" y="732" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="normal" text-anchor="middle">Lipolytic flux (Φ)</text>
+    <text x="606" y="954" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="normal" text-anchor="middle">LD surface area (A)</text>
+    <g id="area-axis">
+      <title>area axis</title>
+      <path d="M337 921 H535" fill="none" stroke="#111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M544.00 921.00 L526.00 929.10 L531.40 921.00 L526.00 912.90 Z" fill="#111" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="flux-axis">
+      <title>flux axis</title>
+      <path d="M337 921 V763" fill="none" stroke="#111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M337.00 750.00 L345.55 769.00 L337.00 763.30 L328.45 769.00 Z" fill="#111" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M338 920 Q408 850 433 835 Q472 816 498 835" fill="none" stroke="#183b7c" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M339 919 L482 787" fill="none" stroke="#dd650c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+    <path d="M337 903 H355 V921" fill="none" stroke="#80a4d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+    <text x="358" y="944" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="normal" text-anchor="middle">A<tspan dy="6" font-size="15">t+1</tspan></text>
+    <text x="304" y="904" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="normal" text-anchor="middle">Φ<tspan dy="6" font-size="15">t+1</tspan></text>
+    <path d="M337 866 H399 V921" fill="none" stroke="#80a4d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+    <text x="402" y="944" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="normal" text-anchor="middle">A<tspan dy="6" font-size="15">t</tspan></text>
+    <text x="304" y="867" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="normal" text-anchor="middle">Φ<tspan dy="6" font-size="15">t</tspan></text>
+    <ellipse cx="384" cy="855" rx="5" ry="5" fill="url(#lipid-surface)" stroke="none" stroke-width="1"/>
+    <ellipse cx="443" cy="797" rx="11" ry="11" fill="url(#lipid-surface)" stroke="none" stroke-width="1"/>
+    <g id="shrinking-droplet">
+      <title>shrinking droplet</title>
+      <path d="M429 810 L399 838" fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M393.00 844.00 L397.13 831.51 L398.68 837.81 L405.09 838.80 Z" fill="#222" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="457" y="774" fill="#d7640b" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="normal" text-anchor="middle">Φ(A) = κ × A</text>
+    <text x="680" y="773" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="normal" text-anchor="middle">Lipolytic efficiency κ</text>
+    <text x="678" y="876" fill="#101013" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="normal" text-anchor="middle">Lipase activity</text>
+    <g id="efficiency-activity-link">
+      <title>efficiency activity link</title>
+      <g id="efficiency-versus-activity-up">
+        <title>efficiency versus activity up</title>
+        <path d="M676 840 V805" fill="none" stroke="#79562c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M676.00 798.00 L680.05 807.00 L676.00 804.30 L671.95 807.00 Z" fill="#79562c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="efficiency-versus-activity-down">
+        <title>efficiency versus activity down</title>
+        <path d="M676 808 V839" fill="none" stroke="#79562c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M676.00 846.00 L671.95 837.00 L676.00 839.70 L680.05 837.00 Z" fill="#79562c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+<metadata id="biofigure-source-credit">{"source_title": "Dissection of surface area-dependent lipolysis at a single organelle level", "original_creators": "Chengxin Ma, Yan Liang, Xinmeng Che, Yuqi Li, Jin Wu, Li Xu, Hongyuan Yang, Tong-Jin Zhao, Feng-Jung Chen, Peng Li", "source_journal": "Cell Reports", "source_year": 2025, "source_doi": "https://doi.org/10.1016/j.celrep.2025.116100", "source_image": "https://ars.els-cdn.com/content/image/1-s2.0-S221112472500871X-fx1_lrg.jpg", "source_file_sha256": "2f53dc64ae25b874a71e82820df2cd003b8acdb3fbb932ba30cfeec5d486bb0d", "adaptation": "BioFigure. Scientific subjects, annotations and relationships rebuilt as editable groups for figure study. Quantitative and structural limitations are described in the case review.", "reuse": "https://creativecommons.org/licenses/by-nc/4.0/"}</metadata>
+</svg>

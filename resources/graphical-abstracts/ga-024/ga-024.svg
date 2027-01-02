@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="ga-024" width="996" height="996" viewBox="0 0 996 996" version="1.1">
+  <title>Lipid synthesis and SREBP-1c trafficking</title>
+  <desc>Editable graphical abstract study. Redrawn and grouped by scientific object. Original: Rong et al., Cell Metabolism (2024), https://doi.org/10.1016/j.cmet.2024.01.011. Source and adaptation: https://creativecommons.org/licenses/by-nc/4.0/.</desc>
+  <defs>
+    <linearGradient id="liver-tone" x1="9%" y1="80%" x2="75%" y2="10%">
+      <stop offset="0" stop-color="#cc9887"/>
+      <stop offset="0.58" stop-color="#e9cbbf"/>
+      <stop offset="1" stop-color="#fffdfb"/>
+    </linearGradient>
+  </defs>
+  <g id="figure-frame">
+    <title>figure frame</title>
+    <rect x="0" y="0" width="996" height="996" rx="0" fill="white" stroke="none" stroke-width="1"/>
+    <rect x="15" y="18" width="968" height="968" rx="0" fill="white" stroke="#202023" stroke-width="2"/>
+  </g>
+  <g id="liver">
+    <title>Liver outline</title>
+    <path d="M 143 190 C 278 186 355 170 507 181 C 688 193 879 206 942 248 C 998 285 966 372 918 442 C 858 526 768 600 677 608 C 514 623 406 689 287 769 C 208 822 151 867 103 808 C 58 753 40 689 36 607 C 21 425 16 297 66 230 C 86 202 109 190 143 190 Z" fill="url(#liver-tone)" stroke="#211d1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="trafficking-inset-frame">
+    <title>trafficking inset frame</title>
+    <rect x="235" y="210" width="520" height="381" rx="54" fill="white" stroke="#a656bf" stroke-width="0.9"/>
+  </g>
+  <g id="label-pe">
+    <title>label pe</title>
+    <text x="146" y="325" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" text-anchor="middle">PE</text>
+  </g>
+  <g id="label-dag">
+    <title>label dag</title>
+    <text x="146" y="438" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" text-anchor="middle">DAG</text>
+  </g>
+  <g id="label-tg">
+    <title>label tg</title>
+    <text x="146" y="538" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" text-anchor="middle">TG</text>
+  </g>
+  <g id="pe-molecule">
+    <title>pe molecule</title>
+    <ellipse cx="171" cy="308" rx="5.7" ry="5.7" fill="#e51d29" stroke="none" stroke-width="1"/>
+    <path d="M168 312 Q169 322 168 330 M173 312 Q175 329 184 329" fill="none" stroke="#e51d29" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="dag-to-pe">
+    <title>dag to pe</title>
+    <path d="M144 409 L144 348" fill="none" stroke="#211f21" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M144.00 338.00 L151.20 354.00 L144.00 349.20 L136.80 354.00 Z" fill="#211f21" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="dag-to-tg">
+    <title>dag to tg</title>
+    <path d="M144 449 L144 502" fill="none" stroke="#211f21" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M144.00 509.00 L138.60 497.00 L144.00 500.60 L149.40 497.00 Z" fill="#211f21" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="tg-to-droplets">
+    <title>tg to droplets</title>
+    <path d="M144 554 L144 607" fill="none" stroke="#009e4c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M144.00 614.00 L138.15 601.00 L144.00 604.90 L149.85 601.00 Z" fill="#009e4c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="pe-to-er">
+    <title>pe to er</title>
+    <path d="M188 312 L243 312" fill="none" stroke="#009e4c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M251.00 312.00 L237.00 318.30 L241.20 312.00 L237.00 305.70 Z" fill="#009e4c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="pe-increase">
+    <title>pe increase</title>
+    <ellipse cx="215" cy="336" rx="14.5" ry="14.5" fill="none" stroke="#211f21" stroke-width="1"/>
+    <text x="215" y="345" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" text-anchor="middle">+</text>
+  </g>
+  <g id="pe-synthesis-increase">
+    <title>pe synthesis increase</title>
+    <ellipse cx="117" cy="380" rx="14.5" ry="14.5" fill="none" stroke="#211f21" stroke-width="1"/>
+    <text x="117" y="389" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" text-anchor="middle">+</text>
+  </g>
+  <g id="tg-synthesis-decrease">
+    <title>tg synthesis decrease</title>
+    <ellipse cx="117" cy="473" rx="14.5" ry="14.5" fill="none" stroke="#211f21" stroke-width="1"/>
+    <text x="117" y="482" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" text-anchor="middle">−</text>
+  </g>
+  <g id="lipid-droplet-decrease">
+    <title>lipid droplet decrease</title>
+    <ellipse cx="118" cy="579" rx="14.5" ry="14.5" fill="none" stroke="#211f21" stroke-width="1"/>
+    <text x="118" y="588" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" text-anchor="middle">−</text>
+  </g>
+  <g id="dgat2-inactivation">
+    <title>dgat2 inactivation</title>
+    <text x="190" y="484" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">DGAT2</text>
+    <g id="dgat2-cross">
+      <title>dgat2 cross</title>
+      <path d="M174 459 l30 36 m0 -36 l-30 36" fill="none" stroke="#e51d29" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="hepatic-lipid-droplets">
+    <title>hepatic lipid droplets</title>
+    <g id="lipid-droplet-1">
+      <title>lipid droplet 1</title>
+      <ellipse cx="96" cy="637" rx="16.5" ry="16.5" fill="#ffe11f" stroke="#f0ac28" stroke-width="1.5"/>
+    </g>
+    <g id="lipid-droplet-2">
+      <title>lipid droplet 2</title>
+      <ellipse cx="154" cy="652" rx="16.5" ry="16.5" fill="#ffe11f" stroke="#f0ac28" stroke-width="1.5"/>
+    </g>
+    <g id="lipid-droplet-3">
+      <title>lipid droplet 3</title>
+      <ellipse cx="224" cy="652" rx="16.5" ry="16.5" fill="#ffe11f" stroke="#f0ac28" stroke-width="1.5"/>
+    </g>
+    <g id="lipid-droplet-4">
+      <title>lipid droplet 4</title>
+      <ellipse cx="142" cy="714" rx="16.5" ry="16.5" fill="#ffe11f" stroke="#f0ac28" stroke-width="1.5"/>
+    </g>
+    <g id="lipid-droplet-5">
+      <title>lipid droplet 5</title>
+      <ellipse cx="205" cy="710" rx="16.5" ry="16.5" fill="#ffe11f" stroke="#f0ac28" stroke-width="1.5"/>
+    </g>
+    <text x="180" y="762" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">Lipid droplets</text>
+  </g>
+  <g id="endoplasmic-reticulum-bilayer">
+    <title>endoplasmic reticulum bilayer</title>
+    <rect x="266" y="297" width="301" height="28" rx="0" fill="#d7f0fe" stroke="none" stroke-width="1"/>
+    <g id="er-phospholipid-pair-01">
+      <title>er phospholipid pair 01</title>
+      <ellipse cx="269.0" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M268.0 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="269.0" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M268.0 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-02">
+      <title>er phospholipid pair 02</title>
+      <ellipse cx="277.8" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M276.8 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="277.8" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M276.8 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-03">
+      <title>er phospholipid pair 03</title>
+      <ellipse cx="286.6" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M285.6 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="286.6" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M285.6 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-04">
+      <title>er phospholipid pair 04</title>
+      <ellipse cx="295.4" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M294.4 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="295.4" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M294.4 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-05">
+      <title>er phospholipid pair 05</title>
+      <ellipse cx="304.2" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M303.2 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="304.2" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M303.2 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-06">
+      <title>er phospholipid pair 06</title>
+      <ellipse cx="313.0" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M312.0 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="313.0" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M312.0 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-07">
+      <title>er phospholipid pair 07</title>
+      <ellipse cx="321.8" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M320.8 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="321.8" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M320.8 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-08">
+      <title>er phospholipid pair 08</title>
+      <ellipse cx="330.6" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M329.6 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="330.6" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M329.6 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-09">
+      <title>er phospholipid pair 09</title>
+      <ellipse cx="339.4" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M338.4 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="339.4" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M338.4 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-10">
+      <title>er phospholipid pair 10</title>
+      <ellipse cx="348.2" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M347.2 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="348.2" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M347.2 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-11">
+      <title>er phospholipid pair 11</title>
+      <ellipse cx="357.0" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M356.0 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="357.0" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M356.0 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-12">
+      <title>er phospholipid pair 12</title>
+      <ellipse cx="365.8" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M364.8 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="365.8" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M364.8 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-13">
+      <title>er phospholipid pair 13</title>
+      <ellipse cx="374.6" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M373.6 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="374.6" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M373.6 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-14">
+      <title>er phospholipid pair 14</title>
+      <ellipse cx="383.4" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M382.4 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="383.4" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M382.4 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-15">
+      <title>er phospholipid pair 15</title>
+      <ellipse cx="392.20000000000005" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M391.20000000000005 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="392.20000000000005" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M391.20000000000005 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-16">
+      <title>er phospholipid pair 16</title>
+      <ellipse cx="401.0" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M400.0 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="401.0" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M400.0 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-17">
+      <title>er phospholipid pair 17</title>
+      <ellipse cx="409.8" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M408.8 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="409.8" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M408.8 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-18">
+      <title>er phospholipid pair 18</title>
+      <ellipse cx="418.6" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M417.6 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="418.6" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M417.6 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-19">
+      <title>er phospholipid pair 19</title>
+      <ellipse cx="427.4" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M426.4 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="427.4" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M426.4 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-20">
+      <title>er phospholipid pair 20</title>
+      <ellipse cx="436.20000000000005" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M435.20000000000005 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="436.20000000000005" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M435.20000000000005 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-21">
+      <title>er phospholipid pair 21</title>
+      <ellipse cx="445.0" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M444.0 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="445.0" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M444.0 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-22">
+      <title>er phospholipid pair 22</title>
+      <ellipse cx="453.8" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M452.8 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="453.8" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M452.8 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-23">
+      <title>er phospholipid pair 23</title>
+      <ellipse cx="462.6" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M461.6 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="462.6" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M461.6 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-24">
+      <title>er phospholipid pair 24</title>
+      <ellipse cx="471.4" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M470.4 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="471.4" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M470.4 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-25">
+      <title>er phospholipid pair 25</title>
+      <ellipse cx="480.20000000000005" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M479.20000000000005 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="480.20000000000005" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M479.20000000000005 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-26">
+      <title>er phospholipid pair 26</title>
+      <ellipse cx="489.0" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M488.0 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="489.0" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M488.0 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-27">
+      <title>er phospholipid pair 27</title>
+      <ellipse cx="497.8" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M496.8 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="497.8" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M496.8 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-28">
+      <title>er phospholipid pair 28</title>
+      <ellipse cx="506.6" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M505.6 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="506.6" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M505.6 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-29">
+      <title>er phospholipid pair 29</title>
+      <ellipse cx="515.4000000000001" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M514.4000000000001 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="515.4000000000001" cy="326" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M514.4000000000001 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="er-phospholipid-pair-30">
+      <title>er phospholipid pair 30</title>
+      <ellipse cx="524.2" cy="299" rx="2.8" ry="3.1" fill="#a18ca6" stroke="none" stroke-width="1"/>
+      <path d="M523.2 302 q-1 4 1 8 m1 -8 q2 4 2 9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="524.2" cy="326" rx="2.8" ry="3.1" fill="#e51d29" stroke="none" stroke-width="1"/>
+      <path d="M523.2 323 q-1 -4 1 -8 m1 8 q2 -4 2 -9" fill="none" stroke="#699cbd" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="547" y="322" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">ER</text>
+    <text x="306" y="349" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle">PE</text>
+  </g>
+  <g id="er-scap-srebp">
+    <title>er scap srebp</title>
+    <g id="er-scap-srebp-scap">
+      <title>er scap srebp scap</title>
+      <ellipse cx="395" cy="265" rx="17" ry="17" fill="#23a9df" stroke="none" stroke-width="1"/>
+      <path d="M395 281 c12 14 16 56 7 55 c-11 0 0-41 -10-42 c-9-1 0 41-10 42 c-11 0 0-42 -11-42 c-10 0 0 43-10 43 c-10 0 0-42-10-42 c-10 0 0 42-10 42 c-9 0-8-35-11-50" fill="none" stroke="#23a9df" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="366" y="243" fill="#23a9df" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" text-anchor="middle">SCAP</text>
+    </g>
+    <g id="er-scap-srebp-srebp">
+      <title>er scap srebp srebp</title>
+      <ellipse cx="429" cy="265" rx="17" ry="17" fill="#52b848" stroke="none" stroke-width="1"/>
+      <ellipse cx="479" cy="265" rx="17" ry="17" fill="#52b848" stroke="none" stroke-width="1"/>
+      <path d="M433 280 C444 303 438 342 451 342 S454 308 469 280" fill="none" stroke="#52b848" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="466" y="243" fill="#28a83f" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" text-anchor="middle">SREBP-1c</text>
+    </g>
+  </g>
+  <g id="er-golgi-regulation">
+    <title>er golgi regulation</title>
+    <path d="M306 354 Q313 398 385 401 M385 378 L385 417" fill="none" stroke="#211f21" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="er-to-golgi">
+      <title>er to golgi</title>
+      <path d="M416 343 Q393 420 445 466" fill="none" stroke="#211f21" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M452.00 470.00 L438.53 465.33 L445.38 463.75 L446.57 456.82 Z" fill="#211f21" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="inhibited-transport">
+      <title>inhibited transport</title>
+      <path d="M395 378 l30 36 m0 -36 l-30 36" fill="none" stroke="#e51d29" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="golgi-membrane">
+    <title>golgi membrane</title>
+    <rect x="266" y="526" width="434" height="24" rx="0" fill="#ccecff" stroke="none" stroke-width="1"/>
+    <text x="538" y="546" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">Golgi</text>
+  </g>
+  <g id="golgi-scap-srebp">
+    <title>golgi scap srebp</title>
+    <g id="golgi-scap-srebp-scap">
+      <title>golgi scap srebp scap</title>
+      <ellipse cx="395" cy="487" rx="17" ry="17" fill="#23a9df" stroke="none" stroke-width="1"/>
+      <path d="M395 503 c12 14 16 56 7 55 c-11 0 0-41 -10-42 c-9-1 0 41-10 42 c-11 0 0-42 -11-42 c-10 0 0 43-10 43 c-10 0 0-42-10-42 c-10 0 0 42-10 42 c-9 0-8-35-11-50" fill="none" stroke="#23a9df" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="golgi-scap-srebp-srebp">
+      <title>golgi scap srebp srebp</title>
+      <ellipse cx="429" cy="487" rx="17" ry="17" fill="#52b848" stroke="none" stroke-width="1"/>
+      <ellipse cx="479" cy="487" rx="17" ry="17" fill="#52b848" stroke="none" stroke-width="1"/>
+      <path d="M433 502 C444 525 438 564 451 564 S454 530 469 502" fill="none" stroke="#52b848" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="s1p-protease">
+    <title>s1p protease</title>
+    <path d="M419 519 Q425 529 421 549 Q440 568 433 576 Q411 587 391 576 Q375 565 388 559 Q414 551 420 551" fill="none" stroke="#e578a9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="409" cy="567" rx="25" ry="13" fill="#ea86b5" stroke="none" stroke-width="1"/>
+    <text x="410" y="574" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" text-anchor="middle">S1P</text>
+  </g>
+  <g id="s1p-cleavage">
+    <title>s1p cleavage</title>
+    <path d="M428 580 Q442 588 445 573" fill="none" stroke="#211f21" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M445.00 569.00 L447.06 577.53 L443.97 574.50 L439.99 576.20 Z" fill="#211f21" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="golgi-processing">
+    <title>golgi processing</title>
+    <path d="M506 490 Q548 505 590 487" fill="none" stroke="#211f21" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M596.00 483.00 L587.24 495.61 L587.60 488.04 L580.75 484.80 Z" fill="#211f21" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="cleaved-srebp">
+    <title>cleaved srebp</title>
+    <ellipse cx="616" cy="488" rx="17" ry="17" fill="#52b848" stroke="none" stroke-width="1"/>
+    <path d="M608 503 Q596 515 597 539 T590 571" fill="none" stroke="#52b848" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="s2p-protease">
+    <title>s2p protease</title>
+    <path d="M626 517 C634 535 622 558 634 559 C649 560 632 519 646 518 S650 558 660 559 S665 526 672 515" fill="none" stroke="#75229b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="650" y="576" fill="#75229b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">S2P</text>
+  </g>
+  <g id="s2p-cleavage">
+    <title>s2p cleavage</title>
+    <path d="M622 523 Q612 510 602 524" fill="none" stroke="#211f21" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M601.00 530.00 L599.45 521.37 L602.36 524.57 L606.43 523.11 Z" fill="#211f21" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="nuclear-import">
+    <title>nuclear import</title>
+    <path d="M628 466 Q672 417 659 357" fill="none" stroke="#211f21" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M657.00 350.00 L665.92 362.49 L658.92 359.61 L653.57 364.96 Z" fill="#211f21" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="nucleus">
+    <title>nucleus</title>
+    <ellipse cx="657" cy="299" rx="66.5" ry="46" fill="white" stroke="#211f21" stroke-width="1.5"/>
+    <text x="658" y="246" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">Nucleus</text>
+    <g id="sterol-response-element">
+      <title>sterol response element</title>
+      <text x="633" y="287" fill="#211f21" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">SRE</text>
+      <path d="M612 295 q5 -7 10 0 q-5 7 -10 0 Z" fill="none" stroke="#211f21" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M622 295 q5 -7 10 0 q-5 7 -10 0 Z" fill="none" stroke="#211f21" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M632 295 q5 -7 10 0 q-5 7 -10 0 Z" fill="none" stroke="#211f21" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M642 295 q5 -7 10 0 q-5 7 -10 0 Z" fill="none" stroke="#211f21" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M652 295 q5 -7 10 0 q-5 7 -10 0 Z" fill="none" stroke="#211f21" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M662 295 q5 -7 10 0 q-5 7 -10 0 Z" fill="none" stroke="#211f21" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M672 295 q5 -7 10 0 q-5 7 -10 0 Z" fill="none" stroke="#211f21" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M682 295 q5 -7 10 0 q-5 7 -10 0 Z" fill="none" stroke="#211f21" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M692 295 q5 -7 10 0 q-5 7 -10 0 Z" fill="none" stroke="#211f21" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="sre-transcription">
+        <title>sre transcription</title>
+        <path d="M659 286 L659 275 H700" fill="none" stroke="#211f21" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M707.00 275.00 L695.00 280.40 L698.60 275.00 L695.00 269.60 Z" fill="#211f21" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="nuclear-srebp">
+      <title>nuclear srebp</title>
+      <ellipse cx="635" cy="318" rx="17" ry="17" fill="#52b848" stroke="none" stroke-width="1"/>
+      <path d="M651 320 q11 1 17 -4 m-3 -4 l6 7" fill="none" stroke="#52b848" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+<metadata id="biofigure-source-credit">{"source_title": "DGAT2 inhibition blocks SREBP-1 cleavage and improves hepatic steatosis by increasing phosphatidylethanolamine in the ER", "original_creators": "Shunxing Rong, Mingfeng Xia, Goncalo Vale, Simeng Wang, Chai-Wan Kim, Shili Li, Jeffrey G. McDonald, Arun Radhakrishnan, Jay D. Horton", "source_journal": "Cell Metabolism", "source_year": 2024, "source_doi": "https://doi.org/10.1016/j.cmet.2024.01.011", "source_image": "https://ars.els-cdn.com/content/image/1-s2.0-S1550413124000111-fx1_lrg.jpg", "source_file_sha256": "1ba76567dc58abd2111db9f69ecbdd770390adcb6d383a3623ba7e2d8df7e751", "adaptation": "BioFigure. Scientific subjects, annotations and relationships rebuilt as editable groups for figure study. Quantitative and structural limitations are described in the case review.", "reuse": "https://creativecommons.org/licenses/by-nc/4.0/"}</metadata>
+</svg>

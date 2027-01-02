@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 636" width="640" height="636" font-family="Arial, Helvetica, sans-serif">
+  <title>Pharmacologic glycoengineering of Fcγ receptor IIIa enhances force-resistant IgG-FcγR interactions and anti-tumor antibody efficacy</title>
+  <desc>Object-level vector reconstruction for review. Source: https://doi.org/10.1016/j.immuni.2026.03.028.</desc>
+  <rect x="0" y="0" width="640" height="636" fill="white" stroke-width="1" />
+  <g id="G-flow-field">
+    <g id="G-flow-stream-1">
+      <path d="M134 7 C14 82 120 51 32 178" fill="none" stroke="#f8ecf2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M16,196 l40.057996987824794,-20.91307909714445 l-30.11971158597481,-23.169008912288312 Z" fill="#f8ecf2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-flow-stream-2">
+      <path d="M211 6 C91 81 127 192 39 319" fill="none" stroke="#f8ecf2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M23,337 l40.057996987824794,-20.91307909714445 l-30.11971158597481,-23.169008912288312 Z" fill="#f8ecf2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-flow-stream-3">
+      <path d="M274 7 C154 82 118 280 30 407" fill="none" stroke="#f8ecf2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M14,425 l40.057996987824794,-20.91307909714445 l-30.11971158597481,-23.169008912288312 Z" fill="#f8ecf2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-flow-stream-4">
+      <path d="M386 4 C266 79 141 469 53 596" fill="none" stroke="#f8ecf2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M37,614 l40.057996987824794,-20.91307909714445 l-30.11971158597481,-23.169008912288312 Z" fill="#f8ecf2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-flow-stream-5">
+      <path d="M457 6 C337 81 253 460 165 587" fill="none" stroke="#f8ecf2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M149,605 l40.057996987824794,-20.91307909714445 l-30.11971158597481,-23.169008912288312 Z" fill="#f8ecf2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-flow-stream-6">
+      <path d="M554 7 C434 82 437 451 349 578" fill="none" stroke="#f8ecf2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M333,596 l40.057996987824794,-20.91307909714445 l-30.11971158597481,-23.169008912288312 Z" fill="#f8ecf2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-flow-stream-7">
+      <path d="M627 6 C507 81 525 438 437 565" fill="none" stroke="#f8ecf2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M421,583 l40.057996987824794,-20.91307909714445 l-30.11971158597481,-23.169008912288312 Z" fill="#f8ecf2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-flow-stream-8">
+      <path d="M635 76 C515 151 624 458 536 585" fill="none" stroke="#f8ecf2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M520,603 l40.057996987824794,-20.91307909714445 l-30.11971158597481,-23.169008912288312 Z" fill="#f8ecf2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g id="G-cell-target">
+    <g id="G-cell-target-outline">
+      <path d="M163 130 Q170 128 177 136 Q181 131 185 133 Q189 128 194 125 Q201 116 210 128 Q220 130 226 125 Q232 115 237 119 Q242 126 241 136 Q248 143 255 145 Q270 145 274 155 Q278 163 284 162 Q291 157 292 161 Q289 170 283 173 Q282 180 285 187 L280 195 Q289 203 288 214 Q287 221 296 220 Q297 225 291 230 Q289 235 292 240 Q291 247 281 247 Q276 252 277 259 Q280 265 273 268 Q264 267 258 275 Q251 277 253 284 Q255 291 248 291 Q238 286 233 288 Q228 296 221 295 Q212 287 203 289 Q191 296 183 285 Q176 282 173 287 Q164 296 159 286 Q157 281 150 280 Q143 280 138 274 Q130 272 130 263 Q135 257 130 252 Q123 248 123 240 Q121 235 113 235 Q107 232 110 228 Q119 226 117 216 Q113 207 118 199 Q117 187 121 180 Q117 175 119 169 Q122 160 131 161 Q134 156 135 150 Q136 143 144 148 Q152 153 155 147 Q153 138 158 134Z" fill="#ebebea" stroke="#8b8b89" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M183 172 Q196 152 209 158 Q215 165 223 162 Q236 161 242 174 Q244 184 248 190 Q254 201 246 209 Q244 221 231 229 Q220 232 211 230 Q202 237 193 229 Q178 228 179 214 Q175 203 178 194 Q177 183 183 172Z" fill="#c6c6c5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-target-cell-vesicles">
+      <ellipse cx="160.91360162286347" cy="159.32304015961077" rx="1.2200234546952955" ry="1.2200234546952955" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="215.0293322178381" cy="281.147066678397" rx="1.5413595899383292" ry="1.5413595899383292" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="252.92764309864543" cy="167.38128458814307" rx="1.3375374557482163" ry="1.3375374557482163" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="268.69201404512285" cy="219.2176284433329" rx="1.40428423048269" ry="1.40428423048269" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="268.5637445953905" cy="217.83289384457964" rx="1.5199075502236186" ry="1.5199075502236186" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="136.77697737415542" cy="188.70079978019982" rx="1.4714125471007269" ry="1.4714125471007269" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="225.28274296332918" cy="149.53316562914011" rx="1.6446554014662462" ry="1.6446554014662462" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="179.52729868153799" cy="142.6844933259174" rx="1.1243835998494252" ry="1.1243835998494252" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="269.613178261792" cy="188.98615411004454" rx="1.0741966747041183" ry="1.0741966747041183" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="267.5919779482437" cy="251.11411174625675" rx="1.4829808250935128" ry="1.4829808250935128" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="229.27589820534243" cy="136.69997231999184" rx="1.4289824731637606" ry="1.4289824731637606" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="271.9242010908515" cy="195.46799737663179" rx="1.4416325050185816" ry="1.4416325050185816" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="238.1341933418813" cy="142.87195231169784" rx="1.689365520248622" ry="1.689365520248622" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="133.77126948191707" cy="172.1441288883386" rx="1.0366595069245297" ry="1.0366595069245297" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="211.58307459815205" cy="273.3033925662026" rx="1.063833581538902" ry="1.063833581538902" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="209.08263860001577" cy="270.0958528675655" rx="1.2223788824880737" ry="1.2223788824880737" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="155.49221381184242" cy="155.54194736387802" rx="1.2961447736935061" ry="1.2961447736935061" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="219.3166789527523" cy="271.39191028983413" rx="1.7493236701699952" ry="1.7493236701699952" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="156.96697134638345" cy="148.59075814707523" rx="1.1369109185584776" ry="1.1369109185584776" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="193.26130188547023" cy="142.9352671081702" rx="1.3035643534061183" ry="1.3035643534061183" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="277.76594559451235" cy="202.170017814672" rx="1.445559795019717" ry="1.445559795019717" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="170.12742939112837" cy="136.2459535536159" rx="1.620799929236996" ry="1.620799929236996" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="210.44209885674084" cy="268.6550748034523" rx="1.2523624384472656" ry="1.2523624384472656" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="194.4656061257923" cy="272.092459207044" rx="1.7543277714680436" ry="1.7543277714680436" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="251.71665281477473" cy="159.74160526836997" rx="1.5243509322359041" ry="1.5243509322359041" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="137.66054842884984" cy="254.86706735193334" rx="1.367081482069919" ry="1.367081482069919" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="195.61304696840006" cy="272.8687353333819" rx="1.4490945073305206" ry="1.4490945073305206" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="196.01235167770201" cy="279.17124750175356" rx="1.7182583068819817" ry="1.7182583068819817" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="147.22555215516218" cy="245.78968703812535" rx="1.7980300851960882" ry="1.7980300851960882" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="136.67990646104778" cy="203.2146068525125" rx="1.0376931003397876" ry="1.0376931003397876" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="260.4267502435428" cy="253.53193138523957" rx="1.6336634914903714" ry="1.6336634914903714" fill="#c3c4c3" stroke-width="1" />
+      <ellipse cx="144.69625235410098" cy="236.49228249745238" rx="1.3052954292052295" ry="1.3052954292052295" fill="#c3c4c3" stroke-width="1" />
+    </g>
+    <g id="G-target-cell-label">
+      <text x="216" y="196" font-family="Arial" font-size="20" font-weight="400" text-anchor="middle" fill="#141414" id="G-text-target">Target</text>
+      <text x="216" y="216" font-family="Arial" font-size="20" font-weight="400" text-anchor="middle" fill="#141414" id="G-text-cell">cell</text>
+    </g>
+  </g>
+  <g id="G-effector-cell">
+    <g id="G-effector-cell-membrane">
+      <ellipse cx="515" cy="191" rx="108" ry="110" fill="#edf5fb" stroke="#759bd0" stroke-width="1.5" />
+    </g>
+    <g id="G-effector-cell-nucleus">
+      <ellipse cx="523" cy="203" rx="69.12" ry="61.60000000000001" fill="#d3e3f3" stroke-width="1" transform="rotate(-36 523 203)" />
+    </g>
+    <g id="G-effector-cell-granules">
+      <ellipse cx="442.64" cy="169.0" rx="5.6" ry="5.6" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="443.72" cy="203.1" rx="4.9" ry="4.9" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="453.44" cy="138.2" rx="5" ry="5" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="485.84" cy="134.9" rx="5" ry="5" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="482.6" cy="108.5" rx="6" ry="6" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="469.64" cy="163.5" rx="4.5" ry="4.5" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="513.92" cy="114.0" rx="6.8" ry="6.8" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="534.44" cy="101.89999999999999" rx="4.8" ry="4.8" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="532.28" cy="130.5" rx="5.1" ry="5.1" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="575.48" cy="134.9" rx="6.8" ry="6.8" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="559.28" cy="108.5" rx="4.4" ry="4.4" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="591.68" cy="228.4" rx="3.6" ry="3.6" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="588.44" cy="253.7" rx="4.1" ry="4.1" fill="#d0e3f4" stroke-width="1" />
+      <ellipse cx="492.32" cy="280.1" rx="4.8" ry="4.8" fill="#d0e3f4" stroke-width="1" />
+    </g>
+  </g>
+  <g id="G-glycoengineered-effector-cell">
+    <g id="G-glycoengineered-effector-cell-membrane">
+      <ellipse cx="333" cy="472" rx="108" ry="110" fill="#f5d0ce" stroke="#d36569" stroke-width="1.5" />
+    </g>
+    <g id="G-glycoengineered-effector-cell-nucleus">
+      <ellipse cx="341" cy="484" rx="69.12" ry="61.60000000000001" fill="#eaaeb0" stroke-width="1" transform="rotate(-36 341 484)" />
+    </g>
+    <g id="G-glycoengineered-effector-cell-granules">
+      <ellipse cx="260.64" cy="450.0" rx="5.6" ry="5.6" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="261.72" cy="484.1" rx="4.9" ry="4.9" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="271.44" cy="419.2" rx="5" ry="5" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="303.84" cy="415.9" rx="5" ry="5" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="300.6" cy="389.5" rx="6" ry="6" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="287.64" cy="444.5" rx="4.5" ry="4.5" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="331.92" cy="395.0" rx="6.8" ry="6.8" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="352.44" cy="382.9" rx="4.8" ry="4.8" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="350.28" cy="411.5" rx="5.1" ry="5.1" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="393.48" cy="415.9" rx="6.8" ry="6.8" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="377.28" cy="389.5" rx="4.4" ry="4.4" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="409.68" cy="509.4" rx="3.6" ry="3.6" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="406.44" cy="534.7" rx="4.1" ry="4.1" fill="#e9afb0" stroke-width="1" />
+      <ellipse cx="310.32" cy="561.1" rx="4.8" ry="4.8" fill="#e9afb0" stroke-width="1" />
+    </g>
+  </g>
+  <g id="G-wild-type-receptor-1" transform="translate(448 104) rotate(-48)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#0e2458" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-wild-type-receptor-2" transform="translate(556 105) rotate(13)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#0e2458" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-wild-type-receptor-3" transform="translate(578 234) rotate(127)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#0e2458" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-wild-type-receptor-4" transform="translate(547 284) rotate(168)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#0e2458" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-wild-type-receptor-5" transform="translate(453 270) rotate(-140)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#0e2458" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-wild-type-receptor-6" transform="translate(414 184) rotate(-95)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#0e2458" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-ge-receptor-1" transform="translate(292 390) rotate(-22)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#532332" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-ge-receptor-2" transform="translate(398 402) rotate(27)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#532332" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-ge-receptor-3" transform="translate(424 478) rotate(84)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#532332" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-ge-receptor-4" transform="translate(413 531) rotate(112)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#532332" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-ge-receptor-5" transform="translate(283 554) rotate(-157)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#532332" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-ge-receptor-6" transform="translate(241 515) rotate(-109)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#532332" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-ge-receptor-7" transform="translate(239 442) rotate(-73)">
+    <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#532332" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-target-antigen-1" transform="translate(122 188) rotate(-66)">
+    <path d="M 0,0 L 0,-13" fill="none" stroke="#454747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-6" y="-20" width="13" height="16" fill="#838b8d" stroke="#474a4a" stroke-width="1" rx="2" />
+  </g>
+  <g id="G-target-antigen-2" transform="translate(153 150) rotate(-43)">
+    <path d="M 0,0 L 0,-13" fill="none" stroke="#454747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-6" y="-20" width="13" height="16" fill="#838b8d" stroke="#474a4a" stroke-width="1" rx="2" />
+  </g>
+  <g id="G-target-antigen-3" transform="translate(216 130) rotate(22)">
+    <path d="M 0,0 L 0,-13" fill="none" stroke="#454747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-6" y="-20" width="13" height="16" fill="#838b8d" stroke="#474a4a" stroke-width="1" rx="2" />
+  </g>
+  <g id="G-target-antigen-4" transform="translate(276 189) rotate(88)">
+    <path d="M 0,0 L 0,-13" fill="none" stroke="#454747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-6" y="-20" width="13" height="16" fill="#838b8d" stroke="#474a4a" stroke-width="1" rx="2" />
+  </g>
+  <g id="G-target-antigen-5" transform="translate(279 219) rotate(78)">
+    <path d="M 0,0 L 0,-13" fill="none" stroke="#454747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-6" y="-20" width="13" height="16" fill="#838b8d" stroke="#474a4a" stroke-width="1" rx="2" />
+  </g>
+  <g id="G-target-antigen-6" transform="translate(246 281) rotate(143)">
+    <path d="M 0,0 L 0,-13" fill="none" stroke="#454747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-6" y="-20" width="13" height="16" fill="#838b8d" stroke="#474a4a" stroke-width="1" rx="2" />
+  </g>
+  <g id="G-target-antigen-7" transform="translate(225 286) rotate(166)">
+    <path d="M 0,0 L 0,-13" fill="none" stroke="#454747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-6" y="-20" width="13" height="16" fill="#838b8d" stroke="#474a4a" stroke-width="1" rx="2" />
+  </g>
+  <g id="G-target-antigen-8" transform="translate(180 283) rotate(-155)">
+    <path d="M 0,0 L 0,-13" fill="none" stroke="#454747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-6" y="-20" width="13" height="16" fill="#838b8d" stroke="#474a4a" stroke-width="1" rx="2" />
+  </g>
+  <g id="G-target-antigen-9" transform="translate(138 258) rotate(-138)">
+    <path d="M 0,0 L 0,-13" fill="none" stroke="#454747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-6" y="-20" width="13" height="16" fill="#838b8d" stroke="#474a4a" stroke-width="1" rx="2" />
+  </g>
+  <g id="G-therapeutic-antibody-1" transform="translate(99 163) rotate(132)">
+    <path d="M-3 25 L-3 6 Q-3 1 -8 -4 L-16 -12 M3 25 L3 6 Q3 1 8 -4 L16 -12 M-8 -1 L-19 -11 M8 -1 L19 -11" fill="none" stroke="#ec7902" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-therapeutic-antibody-2" transform="translate(106 277) rotate(46)">
+    <path d="M-3 25 L-3 6 Q-3 1 -8 -4 L-16 -12 M3 25 L3 6 Q3 1 8 -4 L16 -12 M-8 -1 L-19 -11 M8 -1 L19 -11" fill="none" stroke="#ec7902" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-therapeutic-antibody-3" transform="translate(314 193) rotate(-84)">
+    <path d="M-3 25 L-3 6 Q-3 1 -8 -4 L-16 -12 M3 25 L3 6 Q3 1 8 -4 L16 -12 M-8 -1 L-19 -11 M8 -1 L19 -11" fill="none" stroke="#ec7902" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-therapeutic-antibody-4" transform="translate(258 319) rotate(-27)">
+    <path d="M-3 25 L-3 6 Q-3 1 -8 -4 L-16 -12 M3 25 L3 6 Q3 1 8 -4 L16 -12 M-8 -1 L-19 -11 M8 -1 L19 -11" fill="none" stroke="#ec7902" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-broken-binding-glyph">
+    <path d="M316 155 L325 152 L337 163 L332 165 L342 177 L323 169 L329 165Z" fill="#10569a" stroke="#142a68" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M376 155 L366 152 L353 163 L358 165 L346 180 L368 169 L363 165Z" fill="#10569a" stroke="#142a68" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-locked-binding-glyph">
+    <path d="M283 313 L283 309 Q283 297 292 297 Q301 297 301 309 L301 313 L297 313 L297 308 Q297 301 292 301 Q287 301 287 308 L287 313Z" fill="#80070e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="281" y="310" width="22" height="17" fill="#921318" stroke-width="1" rx="2" />
+    <ellipse cx="292" cy="316.5" rx="2.1" ry="2.1" fill="white" stroke-width="1" />
+    <path d="M291 318 L293 318 L294 322 L290 322Z" fill="white" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-glycan-comparison">
+    <path d="M 35,561 L 35.0,518.2" fill="none" stroke="#931d22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M35,507 l-9.0,14.0 l18.0,0.0 Z" fill="#931d22" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="G-glycan-receptor-0" transform="translate(85 584) rotate(0)">
+      <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#532332" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#b66577" stroke="#532332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-glycan-receptor-1" transform="translate(165 584) rotate(0)">
+      <path d="M0 0 Q-1 -16 0 -34" fill="none" stroke="#0e2458" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M0 -34 Q-2 -37 -9 -39 Q-17 -46 -14 -53 Q-11 -58 -5 -52 Q1 -45 0 -36Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M0 -34 Q4 -35 9 -38 Q18 -42 16 -49 Q14 -57 8 -51 Q0 -46 0 -34Z" fill="#5f84bb" stroke="#0e2458" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="G-glycan-immature">
+      <path d="M 70,530 L 70,499" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 70,499 L 58,485" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 70,499 L 82,485" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 58,485 L 58,472" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 82,485 L 92,471" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 82,485 L 70,471" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="66.8" y="517.8" width="6.4" height="6.4" fill="#497cb4" stroke="#142a68" stroke-width="0.7" />
+      <rect x="66.8" y="506.8" width="6.4" height="6.4" fill="#497cb4" stroke="#142a68" stroke-width="0.7" />
+      <ellipse cx="70" cy="498" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <ellipse cx="58" cy="485" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <ellipse cx="82" cy="485" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <rect x="54.8" y="467.8" width="6.4" height="6.4" fill="#497cb4" stroke="#142a68" stroke-width="0.7" />
+      <ellipse cx="70" cy="471" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <ellipse cx="92" cy="471" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+    </g>
+    <g id="G-glycan-complex">
+      <path d="M 151,530 L 151,499" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 151,499 L 139,485" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 151,499 L 163,485" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 139,485 L 139,472" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 163,485 L 173,471" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 163,485 L 151,471" fill="none" stroke="#343433" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="147.8" y="517.8" width="6.4" height="6.4" fill="#497cb4" stroke="#142a68" stroke-width="0.7" />
+      <rect x="147.8" y="506.8" width="6.4" height="6.4" fill="#497cb4" stroke="#142a68" stroke-width="0.7" />
+      <ellipse cx="151" cy="498" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <ellipse cx="139" cy="485" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <ellipse cx="163" cy="485" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <path d="M 139,486 L 134,475" fill="none" stroke="#343433" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 134,475 L 134,454" fill="none" stroke="#343433" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="130.8" y="472.8" width="6.4" height="6.4" fill="#497cb4" stroke="#142a68" stroke-width="0.7" />
+      <ellipse cx="134" cy="465" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <path d="M134 448.8 l4.3 4.2 -4.3 4.2 -4.2 -4.2 Z" fill="#c99ace" stroke="#825d80" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 139,486 L 144,475" fill="none" stroke="#343433" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 144,475 L 144,454" fill="none" stroke="#343433" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="140.8" y="472.8" width="6.4" height="6.4" fill="#497cb4" stroke="#142a68" stroke-width="0.7" />
+      <ellipse cx="144" cy="465" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <path d="M144 448.8 l4.3 4.2 -4.3 4.2 -4.2 -4.2 Z" fill="#c99ace" stroke="#825d80" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 163,486 L 158,475" fill="none" stroke="#343433" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 158,475 L 158,454" fill="none" stroke="#343433" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="154.8" y="472.8" width="6.4" height="6.4" fill="#497cb4" stroke="#142a68" stroke-width="0.7" />
+      <ellipse cx="158" cy="465" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <path d="M158 448.8 l4.3 4.2 -4.3 4.2 -4.2 -4.2 Z" fill="#c99ace" stroke="#825d80" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 163,486 L 168,475" fill="none" stroke="#343433" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 168,475 L 168,454" fill="none" stroke="#343433" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="164.8" y="472.8" width="6.4" height="6.4" fill="#497cb4" stroke="#142a68" stroke-width="0.7" />
+      <ellipse cx="168" cy="465" rx="3.4" ry="3.4" fill="#76c34c" stroke="#50794a" stroke-width="0.8" />
+      <path d="M168 448.8 l4.3 4.2 -4.3 4.2 -4.2 -4.2 Z" fill="#c99ace" stroke="#825d80" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M158 522 l8 -4 0 8 Z" fill="#b73640" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <path d="M98 527 L119 527 M120 518 L120 537" fill="none" stroke="#101010" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="G-efficacy-highlight">
+    <ellipse cx="548" cy="414" rx="82" ry="64" fill="#ffffff" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="80" ry="62" fill="#fffefe" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="78" ry="60" fill="#fffcfd" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="76" ry="58" fill="#fffbfd" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="74" ry="56" fill="#fffafc" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="72" ry="54" fill="#fff8fb" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="70" ry="52" fill="#fff7fa" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="68" ry="50" fill="#fff6f9" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="66" ry="48" fill="#fff4f9" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="64" ry="46" fill="#fff3f8" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="62" ry="44" fill="#fff2f7" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="60" ry="42" fill="#fff0f6" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="58" ry="40" fill="#ffeff5" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="56" ry="38" fill="#ffeef5" stroke-width="1" />
+    <ellipse cx="548" cy="414" rx="54" ry="36" fill="#ffecf4" stroke-width="1" />
+  </g>
+  <g id="G-molecular-labels">
+    <text x="92" y="93" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle" fill="#ec7902" id="G-text-therapeutic">Therapeutic</text>
+    <text x="92" y="112" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle" fill="#ec7902" id="G-text-depleting-mab">depleting mAb</text>
+    <text x="267" y="104" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#c73387" transform="rotate(-49 267 104)" id="G-text-vascular-flow">Vascular flow</text>
+    <text x="356" y="97" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#c73387" transform="rotate(-49 356 97)" id="G-text-drag-force">Drag force</text>
+    <path d="M 339,57 L 351.912479898177,65.15525046200653" fill="none" stroke="#c73387" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M358,69 l-5.4467285121574145,-8.230166979767269 l-4.325343230242652,6.848460114550866 Z" fill="#c73387" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="460" y="65" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#142a68" id="G-text-fc-riiia">FcγRIIIa</text>
+    <text x="350" y="126" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle" fill="#1269aa" id="G-text-breaks">Breaks</text>
+    <text x="350" y="144" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle" fill="#1269aa" id="G-text-under-force">under force</text>
+    <text x="308" y="245" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#ec7902" id="G-text-fc">Fc</text>
+    <text x="340" y="245" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#142a68" id="G-text-fc-r">– FcγR</text>
+    <text x="197" y="334" font-family="Arial" font-size="18" font-weight="700" text-anchor="start" fill="#ec7902" transform="rotate(-15 197 334)" id="G-text-fc-2">Fc</text>
+    <text x="210" y="351" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#142a68" transform="rotate(-16 210 351)" id="G-text-">/</text>
+    <text x="198" y="379" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#ae202e" transform="rotate(-16 198 379)" id="G-text-fc-r-2">FcγR</text>
+    <text x="520" y="210" font-family="Arial" font-size="20" font-weight="400" text-anchor="middle" fill="#1269aa" id="G-text-effector">Effector</text>
+    <text x="520" y="230" font-family="Arial" font-size="20" font-weight="400" text-anchor="middle" fill="#1269aa" id="G-text-cell-2">cell</text>
+    <text x="308" y="309" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#ae1220" id="G-text-2-holds">2. Holds</text>
+    <text x="308" y="327" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#ae1220" id="G-text-under-force-2">under force</text>
+    <text x="103" y="405" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#ac1522" id="G-text-1-transiently-block">1. Transiently block</text>
+    <text x="103" y="424" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#ac1522" id="G-text-maturation">maturation</text>
+    <text x="103" y="443" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#ac1522" id="G-text-of-n-glycans">of N-glycans</text>
+    <text x="551" y="397" font-family="Arial" font-size="21" font-weight="700" text-anchor="middle" fill="#b51e2a" id="G-text-3-mab-efficacy">3. mAb efficacy</text>
+    <text x="551" y="418" font-family="Arial" font-size="21" font-weight="700" text-anchor="middle" fill="#b51e2a" id="G-text-extended">extended</text>
+    <text x="551" y="439" font-family="Arial" font-size="21" font-weight="700" text-anchor="middle" fill="#b51e2a" id="G-text-under-flow">under flow</text>
+    <text x="334" y="475" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#a82527" id="G-text-glycoengineered">Glycoengineered</text>
+    <text x="334" y="496" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#a82527" id="G-text-ge-effector-cell">(GE) effector cell</text>
+    <text x="303" y="607" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#b7212b" id="G-text-ge-fc-riiia">GE FcγRIIIa</text>
+  </g>
+  <g id="G-figure-frame">
+    <rect x="5" y="4" width="630" height="628" fill="none" stroke="#161616" stroke-width="2" />
+  </g>
+</svg>

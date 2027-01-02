@@ -1,0 +1,14 @@
+GA-079 · Cell II · 09/10
+
+Valentin Flury, Nazaret Reverón-Gómez, Nicolas Alcaraz, Kathleen R. Stewart-Morgan, Alice Wenger, Robert J. Klose, Anja Groth. [Graphical abstract · Recycling of modified H2A-H2B provides short-term memory of chromatin states](https://doi.org/10.1016/j.cell.2023.01.007). Cell 186(5), 1050–1065.e19 (2023). © 2023 The Author(s). Published by Elsevier Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 按原图重建矢量形状、文本和对象编组。
+Publisher page: https://www.sciencedirect.com/science/article/pii/S0092867423000077
+Original graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S0092867423000077-fx1_lrg.jpg
+Source and adaptation license: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+BioFigure reconstructed the illustration, text and object groups as editable vector artwork in SVG and PowerPoint. The reference JPEG is unchanged. The adaptation is for study and reuse. No author or publisher endorsement is implied.
+
+图解  DNA 复制时，亲代组蛋白 H2A-H2B 可被回收并分配到两条子链。部分组蛋白标记很快恢复，帮助保留短期的染色质状态信息。
+绘图方法  上方三幅峰图从左到右表示复制前、新生和成熟状态。下方沿复制叉展示组蛋白的去向，再以右下角的局部放大解释标记间的联系。
+解读边界  统一复制前后时间轴与组蛋白色码。保留未决步骤的问号，不补造机制。核小体为分层矢量绘制。旗标、问号和标记颜色按原图保留。峰形不提供可读回的测序信号。
+
+10-slide editable PowerPoint / 十图可编辑合辑
+https://woyekun-cell.github.io/BioFigure/resources/graphical-abstracts/Cell-II-01-10.pptx

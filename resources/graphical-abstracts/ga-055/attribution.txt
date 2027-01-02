@@ -1,0 +1,6 @@
+E · Endothelial-zippering proceeds by sensing heartbeat-driven force through cadherin-6 during heart-vessel connection in zebrafish
+Moe Fukumoto, Haruko Watanabe-Takano, Hajime Fukui, Ayano Chiba, Keisuke Sako, Hiroyuki Nakajima, Naoki Mochizuki (2025). Developmental Cell.
+Article: https://doi.org/10.1016/j.devcel.2025.10.011
+Published graphical abstract: https://ars.els-cdn.com/content/image/1-s2.0-S1534580725006628-fx1_lrg.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Graphical abstract reconstructed as editable groups and text.
