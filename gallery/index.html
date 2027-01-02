@@ -86,7 +86,28 @@
     function renderCategories(){const wrap=$('categories');wrap.replaceChildren();const cats=[{id:'all',label:{zh:T.zh.all,en:T.en.all}},...data.categories];for(const c of cats){const count=c.id==='all'?figures.length:figures.filter(f=>f.categories.includes(c.id)).length;const b=item('button','');b.type='button';b.setAttribute('aria-pressed',String(state.category===c.id));b.append(item('span','',c.label[state.lang]),item('small','',String(count)));b.onclick=()=>{state.category=c.id;state.page=1;render()};wrap.append(b)}}
     function filtered(){const q=state.query.toLocaleLowerCase();return figures.filter(f=>(state.category==='all'||f.categories.includes(state.category))&&(!q||[f.title.zh,f.title.en,...f.packages,...f.categories.map(label)].join(' ').toLocaleLowerCase().includes(q)))}
     function render(){const t=T[state.lang];document.documentElement.lang=state.lang==='zh'?'zh-CN':'en';document.title=`BioFigure · ${t.title}`;$('page-title').textContent=t.title;$('subtitle').textContent=t.subtitle;$('total').textContent=`${figures.length} ${t.results}`;$('category-heading').textContent=t.categories;$('search').placeholder=t.search;$('search').setAttribute('aria-label',t.search);$('intro-heading').textContent=t.intro;$('files-heading').textContent=t.files;$('close').setAttribute('aria-label',t.close);$('zh').setAttribute('aria-pressed',String(state.lang==='zh'));$('en').setAttribute('aria-pressed',String(state.lang==='en'));renderCategories();const matches=filtered();$('result-count').textContent=`${matches.length} ${t.results}`;const pages=Math.max(1,Math.ceil(matches.length/24));state.page=Math.min(state.page,pages);const grid=$('grid');grid.replaceChildren();if(!matches.length)grid.append(item('div','empty',t.empty));for(const f of matches.slice((state.page-1)*24,state.page*24)){const b=item('button','card');b.type='button';b.setAttribute('aria-label',f.title[state.lang]);const picture=item('div','thumb'),im=item('img');im.src=f.image;im.alt=f.title[state.lang];im.loading='lazy';picture.append(im);const body=item('div','card-content');body.append(item('div','eyebrow',label(f.category)),item('h3','',f.title[state.lang]));b.append(picture,body);b.onclick=()=>openFigure(f);grid.append(b)}const pager=$('pager');pager.replaceChildren();if(pages>1){const prev=item('button','',t.previous),next=item('button','',t.next);prev.disabled=state.page===1;next.disabled=state.page===pages;prev.onclick=()=>{state.page--;render();scrollTo({top:0,behavior:'smooth'})};next.onclick=()=>{state.page++;render();scrollTo({top:0,behavior:'smooth'})};pager.append(prev,item('span','',`${state.page} / ${pages}`),next)}}
-    function openFigure(f){$('detail-category').textContent=label(f.category);$('detail-title').textContent=f.title[state.lang];$('detail-intro').textContent=f.intro[state.lang];$('detail-image').src=f.image;$('detail-image').alt=f.title[state.lang];const files=$('files');files.replaceChildren();for(const x of f.files){const a=item('a');a.href=x.path;a.download=x.name;a.append(item('span','',`${T[state.lang][x.kind]} · ${x.name}`),item('span','',size(x.bytes)));files.append(a)}if(!$('detail').open)$('detail').showModal();history.replaceState(null,'',`#${f.id}`)}
+    function bindFile(link, file) {
+      if (!file.sha256 || !window.crypto?.subtle) return;
+      link.onclick = async event => {
+        if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        try {
+          const response = await fetch(file.path, {credentials:'omit',referrerPolicy:'no-referrer'});
+          if (!response.ok) throw Error('HTTP ' + response.status);
+          const bytes = await response.arrayBuffer();
+          const sha = new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+          if (Array.from(sha,b=>b.toString(16).padStart(2,'0')).join('') !== file.sha256) throw Error('SHA-256 mismatch');
+          const a = document.createElement('a');
+          const url = URL.createObjectURL(new Blob([bytes],{type:'application/octet-stream'}));
+          a.href = url; a.download = file.name;
+          document.body.append(a); a.click(); a.remove();
+          setTimeout(()=>URL.revokeObjectURL(url),60000);
+        } catch (error) {
+          alert((state.lang==='zh'?'下载或校验失败，请重试。':'Download or verification failed. Please retry. ') + error.message);
+        }
+      };
+    }
+    function openFigure(f){$('detail-category').textContent=label(f.category);$('detail-title').textContent=f.title[state.lang];$('detail-intro').textContent=f.intro[state.lang];$('detail-image').src=f.image;$('detail-image').alt=f.title[state.lang];const files=$('files');files.replaceChildren();for(const x of f.files){const a=item('a');a.href=x.path;a.download=x.name;bindFile(a,x);a.append(item('span','',`${T[state.lang][x.kind]} · ${x.name}`),item('span','',size(x.bytes)));files.append(a)}if(!$('detail').open)$('detail').showModal();history.replaceState(null,'',`#${f.id}`)}
     $('detail').addEventListener('close',()=>{history.replaceState(null,'',location.pathname+location.search);$('detail-image').removeAttribute('src')});$('close').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};$('search').oninput=e=>{state.query=e.target.value.trim();state.page=1;render()};$('zh').onclick=()=>{state.lang='zh';render();if($('detail').open)openFigure(figures.find(f=>`#${f.id}`===location.hash))};$('en').onclick=()=>{state.lang='en';render();if($('detail').open)openFigure(figures.find(f=>`#${f.id}`===location.hash))};
     fetch('gallery.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{data=d;figures=d.figures;render();const id=location.hash.slice(1),found=figures.find(f=>f.id===id);if(found)openFigure(found)}).catch(()=>{$('grid').replaceChildren(item('div','empty','图库加载失败 / Gallery unavailable'))});
   </script>
