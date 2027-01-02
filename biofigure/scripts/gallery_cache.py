@@ -53,6 +53,7 @@ def preview_hash_prefix(relative):
     return match[1] if match else None
 
 
+MAX_ATTACHED_PREVIEWS = 12
 SYNC_INTERVAL = 300
 MAX_FILE_BYTES = 64 * 1024 * 1024
 UI_FILES = (
@@ -561,47 +562,33 @@ class OnlineGallery:
                     return target
         raise OSError("The gallery changed while the file was downloading. Retry the request.")
 
-    def download_all(self, *, progress=None):
-        """Cache each unique card asset. Reuse successful files when resuming."""
-        from concurrent.futures import ThreadPoolExecutor
-        with self._snapshot_lock():
-            self._adopt_published()
-            revision = self.revision
-            files = sorted(self.allowed.difference({"index.html", "gallery.json", *UI_FILES}))
-            if not self.rows or not revision:
-                raise ValueError("No gallery to download")
-        def fetch(name):
-            try:
-                self.ensure(name)
-            except (OSError, ValueError, HTTPException) as error:
-                if isinstance(error, HTTPError):
-                    error.close()
-                return {"path": name, "error": str(error)}
-        failures = []
-        with ThreadPoolExecutor(max_workers=4) as pool:
-            for count, error in enumerate(pool.map(fetch, files), 1):
-                if error:
-                    failures.append(error)
-                if progress and (count % 100 == 0 or count == len(files)):
-                    progress(count, len(files), len(failures))
-        with self._snapshot_lock():
-            self._adopt_published()
-            if revision != self.revision:
-                raise ValueError("The catalogue changed during download. Run --download-all again to resume.")
-        return {"status": "incomplete" if failures else "cached", "cards": len(self.rows),
-                "assets": len(files), "available": len(files) - len(failures), "failed": failures}
-
-    def ensure_figures(self, ids):
+    def ensure_figures(self, ids, *, target=None):
+        """Collect the drawing target or the attached references, keeping other selections visual."""
         if not isinstance(ids, list) or any(not isinstance(key, str) or key not in self.rows for key in ids):
             raise ValueError("Choose references from the current atlas")
-        for key in dict.fromkeys(ids):
+        if target is not None and target not in ids:
+            raise ValueError("Choose which selected figure to modify")
+        keys = list(dict.fromkeys(ids))
+        materials = {target} if target is not None else set(keys[:MAX_ATTACHED_PREVIEWS])
+        for key in keys:
             row = self.rows[key]
-            for field in ("image", "thumbnail", "pdf"):
+            fields = ("image", "thumbnail", "pdf") if key in materials else ("image", "thumbnail")
+            for field in fields:
                 if value := row.get(field):
                     if urlsplit(value).scheme not in ("https", "http"):
                         self.ensure(value)
-            for resources in row.get("resources", {}).values():
-                for resource in resources:
-                    parsed = urlsplit(resource["url"])
-                    if parsed.scheme not in ("https", "http"):
-                        self.ensure(resource["url"])
+            fetch = key in materials
+            try:
+                for role, resources in row.get("resources", {}).items():
+                    if not fetch and role not in ("code", "data"):
+                        continue
+                    for resource in resources:
+                        if urlsplit(resource["url"]).scheme not in ("https", "http"):
+                            self.ensure(resource["url"], download=fetch)
+            except FileNotFoundError:
+                if fetch:
+                    raise
+            else:
+                # A previous job may already have the complete verified input set.
+                materials.add(key)
+        return materials

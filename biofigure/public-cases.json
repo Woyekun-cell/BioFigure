@@ -36,7 +36,7 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "5ae244657931f99b69317e93273ed945c3ed7ec988ed6a7f5ea75dfd9761fbef",
+      "sha256": "134c03e39d79bfb4e09c8215eea9c34a3b5efba942b653ed22fe6d32e2f54d1d",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -127,7 +127,7 @@
     },
     {
       "path": "atlas/figure-reference-catalog.json",
-      "sha256": "dd39fa0f423beb17e2f9257057d3382be9ee9451e00ca8eaa9d561bcdec91d38",
+      "sha256": "019ab210904f2074ddb46d4784cedf59a83752ef013bb80655bae9210d6e3415",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -981,7 +981,7 @@
     },
     {
       "path": "bin/biofigure",
-      "sha256": "1d2a3eb4beea7c7f69b7422d404f3eeff7d483452312c79ea02cb1fd92daaa17",
+      "sha256": "297130894533a546e45cbfb4536d920aca6f8327ddbbad4137169a67d50dfc9b",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -1989,7 +1989,7 @@
     },
     {
       "path": "references/personal-gallery.md",
-      "sha256": "97f2cc7e142690c0903927306fc1ee0746d0b3de3d014c87e0f576393fa107c8",
+      "sha256": "9d82a766e827a6f83c59b715a6a21072f8072abac76cee094c9b19075936de25",
       "role": "config",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2724,14 +2724,14 @@
     },
     {
       "path": "scripts/find_figure_reference.py",
-      "sha256": "e7c5e5b070c87e375351d6003f47760ef44dbb19aaeacec33f4e7fd9a5971913",
+      "sha256": "f0994f33cb51e6c320f4d14564891e76e934c15642d1bb5643478714d78d6078",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
     },
     {
       "path": "scripts/gallery_cache.py",
-      "sha256": "e362d7f7d367adfbbbfc99436a1bb3f5647dd0cd6e2c3746c31fd57ebc9211b1",
+      "sha256": "bbfb84330cbce93d3c713742c39d13338e8be79e3121f84331cb91aaf19eeac3",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2787,7 +2787,7 @@
     },
     {
       "path": "scripts/gallery_render.py",
-      "sha256": "a1758b522da9ea299a3662a099c2d31c167274995b576666c99766fbde8b1a2b",
+      "sha256": "3ee3e368378aced844cca64e543a446c20786fb7c99c5a54672b926831184e2e",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2801,7 +2801,7 @@
     },
     {
       "path": "scripts/gallery_sync.py",
-      "sha256": "2734076c87f6df97781e5619f80382e4a8d28356580a4c6c7097e9e957d766df",
+      "sha256": "1e6700cd6882232a4f3eca6c368fbcfdbcb8c92851849b7efde6e877fc86d303",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2815,7 +2815,7 @@
     },
     {
       "path": "scripts/gallery_web.py",
-      "sha256": "626ca6c75a78e6b0851e65719ef33030081cbbe8e064fb24959169c1d6b81676",
+      "sha256": "78421bb9ca43561caaa01e00b27840518d0f2831ee155739c19335526f5f1f2d",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -2934,14 +2934,14 @@
     },
     {
       "path": "scripts/personal_references.py",
-      "sha256": "45a6bf8fffdd9bac965dfddacefb84fbd513c194d990df184910aceb4db80a26",
+      "sha256": "b5efa13f31d3998b394745de0c70d982ca72d3bb76b552678914dae1e79ce5eb",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
     },
     {
       "path": "scripts/personal_style.py",
-      "sha256": "9354ed7a0a38c725cbdaf64227429bd98c94c8518eac8e0cc60e6dfc17259309",
+      "sha256": "f8f3708abeb3f30bae75072c5f27b90dc879c82bcc4f8ffa7ed164a07921518d",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"
@@ -3018,7 +3018,7 @@
     },
     {
       "path": "scripts/replay_gallery_reference.py",
-      "sha256": "2414d6f0bba4c4b2b16a57d783f51076f7e544b7768af3028c5fd50f9f40715a",
+      "sha256": "050a23600c031c5b9bf32c1587f4a96fbacd3d3ffb17ba4a5e4a0e2c3a0fa3af",
       "role": "code",
       "license": "MIT",
       "origin": "BioFigure-owned runtime, method metadata or documentation; external materials are links, not relicensed copies"

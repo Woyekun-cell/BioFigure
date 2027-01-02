@@ -226,6 +226,7 @@ def main():
             return 2
         card = cards[0]
         from gallery_handoff import handoff_fields, stage_reference
+        from personal_style import remember_card
         fields = handoff_fields(result)
         for error in card.get('resource_errors', []):
             print(error, file=sys.stderr)
@@ -233,6 +234,8 @@ def main():
         if status not in ('paired', 'embedded'):
             print(json.dumps(fields, ensure_ascii=False, indent=2))
             if status == 'editable' and not args.reuse_dir:
+                if args.gallery_dir is None:
+                    remember_card(card['gallery_id'], status)
                 return 0
             print(f'Gallery material status: {status}. Script/data reuse requires paired local inputs or embedded data.', file=sys.stderr)
             return 2
@@ -246,6 +249,8 @@ def main():
                 preview['preview_origin'] = card['preview_origin']
             print(json.dumps(preview, ensure_ascii=False), file=sys.stderr)
         print(json.dumps(fields, ensure_ascii=False, indent=2))
+        if args.gallery_dir is None:
+            remember_card(card['gallery_id'], 'export' if args.reuse_dir else 'handoff')
     else:
         print(format_gallery_cards(result) if args.cards and not args.inventory else json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if args.list_types or result['results'] else 1

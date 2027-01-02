@@ -286,8 +286,13 @@ class GalleryReferenceCardsTests(unittest.TestCase):
                "--offline", "--handoff", "--reuse-dir", "copy"]
         def run():
             return subprocess.run(cmd, cwd=self.base, text=True, capture_output=True)
+        from personal_style import recent_cards
+        self.assertEqual(recent_cards(self.profile), [])
         first = run()
         self.assertEqual(first.returncode, 0, first.stderr)
+        saved = recent_cards(self.profile)
+        self.assertEqual([(row["gallery_id"],row["stage"]) for row in saved], [("picked","export")])
+        self.assertFalse(self.profile.exists())
         self.assertEqual(json.loads(first.stdout)["gallery_reference_id"], "picked")
         self.assertEqual(json.loads(first.stdout)["gallery_handoff"]["status"], "paired")
         self.assertNotIn("unused-paper", first.stdout + first.stderr)
@@ -299,6 +304,7 @@ class GalleryReferenceCardsTests(unittest.TestCase):
         cmd[-1] = "partial"
         self.assertNotEqual(run().returncode, 0)
         self.assertFalse((self.base / "partial").exists())
+        self.assertEqual(recent_cards(self.profile), saved)
 
     def test_handoff_distinguishes_editable_artwork_external_inputs_and_preview(self):
         import hashlib

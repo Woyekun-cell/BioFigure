@@ -148,6 +148,39 @@ def snapshot(family, path=None, *, task=None):
         db.close()
 
 
+def recent_path(profile):
+    # Usage changes must not invalidate the cached ranking or change the preference store.
+    return profile.with_name(profile.name + ".recent.sqlite")
+
+
+def remember_card(key, stage, profile=None):
+    """A use is neither a favorite nor an endorsement. Store no paths or project content."""
+    if not key or key.startswith("image-"):
+        return
+    try:
+        profile = recent_path(profile or default_path())
+        profile.parent.mkdir(parents=True, exist_ok=True)
+        with closing(sqlite3.connect(profile, timeout=0.2)) as db, db:
+            db.execute("""CREATE TABLE IF NOT EXISTS recent_cards (
+                    gallery_id TEXT UNIQUE NOT NULL, stage TEXT NOT NULL,
+                    last_used TEXT DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')))""")
+            db.execute("INSERT OR REPLACE INTO recent_cards(gallery_id,stage) VALUES (?,?)", (key,stage))
+            db.execute("DELETE FROM recent_cards WHERE rowid NOT IN (SELECT rowid FROM recent_cards ORDER BY rowid DESC LIMIT 100)")
+    except (sqlite3.Error, OSError) as exc:
+        print(f"Could not update recent cards: {exc}", file=sys.stderr)
+
+
+def recent_cards(profile):
+    profile = recent_path(profile)
+    if not profile.is_file():
+        return []
+    with closing(sqlite3.connect(profile.resolve().as_uri() + "?mode=ro",uri=True)) as db:
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE name='recent_cards'").fetchone():
+            return []
+        db.row_factory = sqlite3.Row
+        return [dict(row) for row in db.execute("SELECT gallery_id,stage,last_used FROM recent_cards ORDER BY rowid DESC LIMIT 100")]
+
+
 def list_references(path):
     if not path.is_file():
         return []
@@ -255,13 +288,20 @@ def gallery_changes(path, after):
                 "more": len(rows) > 200}
 
 
-def revise(db, instruction, keys):
+def reference_metadata(db, key):
+    if key.startswith("image-"):
+        return None
     from personal_references import public_reference
+    filename = db.execute("PRAGMA database_list").fetchone()[2]
+    return public_reference(key, profile=Path(filename) if filename else None, metadata_only=True)
+
+
+def revise(db, instruction, keys):
     if not instruction.strip() or len(instruction) > 4000:
         raise ValueError("Supply a design revision of up to 4,000 characters")
     references = []
     for key in dict.fromkeys(keys):
-        public = public_reference(key)
+        public = reference_metadata(db, key)
         stored = db.execute("SELECT title,family FROM figures WHERE id=?", (key,)).fetchone()
         if not public and not stored:
             raise ValueError("Unknown reference ID")
@@ -271,8 +311,7 @@ def revise(db, instruction, keys):
 
 
 def mark(db, key, enabled, tags=()):
-    from personal_references import public_reference
-    public = public_reference(key) if not key.startswith("image-") else None
+    public = reference_metadata(db, key)
     with db:
         db.execute("BEGIN IMMEDIATE")
         stored = db.execute("SELECT title,family,starred FROM figures WHERE id=?", (key,)).fetchone()
@@ -294,8 +333,7 @@ def mark(db, key, enabled, tags=()):
 
 def reject(db, key, reason=""):
     """Record an explicit refusal so the reference stops being offered."""
-    from personal_references import public_reference
-    public = public_reference(key) if not key.startswith("image-") else None
+    public = reference_metadata(db, key)
     with db:
         db.execute("BEGIN IMMEDIATE")
         stored = db.execute("SELECT title,family FROM figures WHERE id=?", (key,)).fetchone()
@@ -327,6 +365,7 @@ def main():
     p.add_argument("--gallery",type=Path,default=default_path())
     sub = p.add_subparsers(dest="cmd",required=True)
     sub.add_parser("list")
+    sub.add_parser("recent", help="Show recently used card IDs, most recent first")
     changes = sub.add_parser("changes", help="read personal-gallery changes after an event cursor")
     changes.add_argument("--after", type=int, default=0)
     revision = sub.add_parser("revise", help="record an explicit design revision for review")
@@ -359,6 +398,9 @@ def main():
     rej.add_argument("id")
     rej.add_argument("--reason", default="")
     args = p.parse_args()
+    if args.cmd == "recent":
+        print(json.dumps(recent_cards(args.gallery), ensure_ascii=False))
+        return
     if args.cmd == "list":
         print(json.dumps(list_references(args.gallery),ensure_ascii=False))
         return

@@ -105,5 +105,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     try:
         print(json.dumps(replay(args.case_id, args.output.resolve()), ensure_ascii=False))
+        from personal_style import remember_card
+        remember_card(args.case_id, "replay")
     except (OSError, ValueError, subprocess.CalledProcessError) as exc:
         parser.exit(2, f"replay blocked: {exc}\n")

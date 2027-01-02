@@ -299,7 +299,7 @@ class OnlineGalleryTests(unittest.TestCase):
             self.assertEqual(handoff_fields(gallery_cards("", case_id="a")), fields)
             self.assertFalse(self.calls)
 
-    def test_explicit_download_all_is_separate_from_index_only(self):
+    def test_index_refresh_only_fetches_metadata_and_ui(self):
         from contextlib import redirect_stdout, redirect_stderr
         from io import StringIO
         import gallery_sync
@@ -311,29 +311,18 @@ class OnlineGalleryTests(unittest.TestCase):
         with patch.dict(os.environ, BIOFIGURE_PERSONAL_DB=str(self.root / "empty.sqlite")):
             self.assertEqual(run("--index-only")["status"], "indexed")
             self.assertFalse(any(k.startswith(("assets/", "resources/")) for k in self.calls))
-            self.assertEqual(run("--download-all")["available"], 5)
-            self.calls.clear()
-            self.assertEqual(run("--download-all")["available"], 5)
-            self.assertCountEqual(self.calls, ["gallery.json", "index.html"])
 
-    def test_offline_bundle_resumes_only_missing_files(self):
-        self.gallery.prepare()
-        self.calls.clear()
-        payload = self.payloads.pop("assets/a.pdf")
-        partial = self.gallery.download_all()
-        self.assertEqual(partial["status"], "incomplete")
-        self.assertEqual([e["path"] for e in partial["failed"]], ["assets/a.pdf"])
-        self.payloads["assets/a.pdf"] = payload
-        self.calls.clear()
-        restored = gallery_cache.OnlineGallery(self.gallery.cache)
-        restored.load()
-        ready = restored.download_all()
-        self.assertEqual(ready["status"], "cached")
-        self.assertEqual(ready["available"], 5)
-        self.assertEqual(self.calls, ["assets/a.pdf"])
-        self.calls.clear()
-        self.assertEqual(restored.download_all(), ready)
+    def test_unrecognized_sync_request_never_contacts_the_gallery(self):
+        from contextlib import redirect_stderr
+        from io import StringIO
+        import gallery_sync
+        with patch.object(sys, "argv", ["gallery-sync", "--download-all"]), redirect_stderr(StringIO()), \
+                patch.object(gallery_sync, "default_path", return_value=self.root / "unopened.sqlite"), \
+                self.assertRaises(SystemExit) as error:
+            gallery_sync.main()
+        self.assertEqual(error.exception.code, 2)
         self.assertEqual(self.calls, [])
+        self.assertFalse(hasattr(self.gallery, "download_all"))
 
     def test_managed_profile_and_offline_flag_skip_automatic_network(self):
         from gallery_web import open_gallery
@@ -367,21 +356,37 @@ class OnlineGalleryTests(unittest.TestCase):
         self.assertEqual(restored.revision, previous)
         self.assertIn("resources/a/data/table.csv", restored.allowed)
 
-    def test_every_selected_id_is_downloaded_even_when_there_are_more_than_twelve(self):
+    def test_many_reference_images_do_not_prefetch_all_source_materials(self):
         for number in range(13):
             ident = f"figure-{number}"
             row = {"id": ident, "image": f"assets/{ident}.webp", "thumbnail": f"assets/{ident}-preview.webp"}
+            row["resources"] = {"code": [{"url": f"resources/{ident}/plot.R"}]}
+            self.payloads[f"resources/{ident}/plot.R"] = b"plot(1)"
             self.catalog["figures"].append(row)
             self.payloads[row["image"]] = b"full"
             self.payloads[row["thumbnail"]] = b"preview"
         self.update_metadata()
         self.gallery.prepare()
         ids = [row["id"] for row in self.catalog["figures"]]
-        self.gallery.ensure_figures(ids)
-        self.assertEqual(len(self.gallery.rows), 14)
+        self.calls.clear()
+        self.gallery.ensure_figures(ids + ids)
         for row in self.catalog["figures"]:
             self.assertTrue((self.gallery.cache / row["image"]).is_file())
             self.assertTrue((self.gallery.cache / row["thumbnail"]).is_file())
+        self.assertIn("resources/figure-10/plot.R", self.calls)
+        self.assertNotIn("resources/figure-11/plot.R", self.calls)
+        self.assertNotIn("resources/figure-12/plot.R", self.calls)
+        self.calls.clear()
+        available = self.gallery.ensure_figures(ids, target="figure-12")
+        self.assertEqual(self.calls, ["resources/figure-12/plot.R"])
+        self.assertIn("figure-10", available)
+        self.assertIn("figure-12", available)
+        self.assertNotIn("figure-11", available)
+        self.calls.clear()
+        self.assertEqual(self.gallery.ensure_figures(ids, target="figure-12"), available)
+        self.assertFalse(self.calls)
+        with self.assertRaises(ValueError):
+            self.gallery.ensure_figures(ids, target="missing")
 
     def test_invalid_paths_unknown_paths_and_symlink_escape_never_download(self):
         self.gallery.prepare()

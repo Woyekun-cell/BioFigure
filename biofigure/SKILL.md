@@ -32,7 +32,7 @@ metadata:
 
 用 `biofigure agent plan --input 表.csv --request "科研问题、实验设计、审美要求"` 核字段、单位、尺度与分组。指定原图、复现或续改直接核对来源与输入。
 
-1. `biofigure find --cards --input 表.tsv --query "问题与图层"` 可重复传 `--query`。首次自动同步索引，按需下载，离线用 `--offline`，仅按要求运行 `biofigure gallery-sync --download-all`。按[参考规则](references/workflow.md#参考硬门)核图，最多三张，标首推与模拟例。
+1. `biofigure find --cards --input 表.tsv --query "问题与图层"` 可重复传 `--query`。完整部署优先读本机。只装 Skill 时先查索引，选定后按图卡取件，离线用 `--offline`。按[参考规则](references/workflow.md#参考硬门)核图，最多三张，标首推与模拟例。
 2. 用 `biofigure find --cards --case-id ID --handoff --reuse-dir work/reference` 核图、脚本和表，按[图库参考交接](references/workflow.md#图库参考交接)复跑副本，JSON 合入 prepare。
 3. 另找方法用 `biofigure find --query "图型与问题"`。按[数据画像](references/selection.md)核映射。
 
@@ -54,4 +54,4 @@ metadata:
 
 ## 反馈与复用
 
-终稿与参考并排复核。按[反馈学习 agent](agents/feedback-learning.md)限定 Benchmark 和迁移范围。每次出图留本机配色候选，明确喜欢或否决才计票。按要求收藏。非 global 包带 `figure_family`，task 仅当次。明确接受后用 `biofigure feedback accept --id --quote --source --artifact` 记录原话及哈希供 `publish` 引用。否决做法用 `constraint: "avoid"` 保留原话，否决参考用 `biofigure gallery reject <ID>` 排除。核验与用户验收分记。
+问到上次用过的图，先用 `biofigure gallery recent` 查图卡 ID。使用记录不计入偏好。终稿与参考并排复核。按[反馈学习 agent](agents/feedback-learning.md)限定 Benchmark 和迁移范围。每次出图留本机配色候选，明确喜欢或否决才计票。按要求收藏。非 global 包带 `figure_family`，task 仅当次。明确接受后用 `biofigure feedback accept --id --quote --source --artifact` 记录原话及哈希供 `publish` 引用。否决做法用 `constraint: "avoid"` 保留原话，否决参考用 `biofigure gallery reject <ID>` 排除。核验与用户验收分记。

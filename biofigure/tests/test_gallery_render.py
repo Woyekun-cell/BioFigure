@@ -81,6 +81,19 @@ class RenderJobTests(unittest.TestCase):
             key.encode("utf-8")
             value.encode("utf-8")
 
+    def test_successful_render_records_only_the_target_and_preserves_preferences(self):
+        from personal_style import recent_cards
+        self.jobs.profile = self.folder / "profile.sqlite"
+        self.rows["second"] = dict(self.rows["figure"], id="second")
+        self.body.update(ids=["figure","second"], target_id="second")
+        self.assertEqual(self.start_with()["status"], "completed")
+        saved = recent_cards(self.jobs.profile)
+        self.assertEqual([(r["gallery_id"],r["stage"]) for r in saved], [("second","render")])
+        self.assertFalse(self.jobs.profile.exists())
+        self.body["target_id"] = "figure"
+        self.assertEqual(self.start_with(RuntimeError("interrupted"))["status"], "failed")
+        self.assertEqual(recent_cards(self.jobs.profile), saved)
+
     def test_completed_artifacts_are_downloadable_and_survive_restart(self):
         state = self.start_with()
         self.assertEqual(state["status"], "completed", state)

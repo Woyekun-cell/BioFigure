@@ -7,7 +7,7 @@ import os
 from pathlib import Path
 import sqlite3
 
-from personal_style import TIME_EXAMPLE, snapshot
+from personal_style import TIME_EXAMPLE, default_path, snapshot
 
 SKILL_ROOT = Path(__file__).resolve().parents[1]
 GALLERY_FAMILY = {
@@ -28,14 +28,24 @@ def public_catalog(directory):
     return {item["id"]: item for item in entries}, bindings
 
 
-def public_reference(key):
-    directory = Path(os.environ.get("BIOFIGURE_GALLERY_DIR") or SKILL_ROOT.parent / "public-gallery/dist")
+def public_reference(key, *, profile=None, metadata_only=False):
+    profile = (profile or default_path()).expanduser().resolve()
+    cache = profile.parent / "gallery" / profile.stem
+    directory = Path(os.environ.get("BIOFIGURE_GALLERY_DIR") or
+                     (cache if (cache / "gallery.json").is_file() else SKILL_ROOT.parent / "public-gallery/dist"))
     entries, bindings = public_catalog(directory)
     item = entries.get(key)
     if item is None:
         return None
     image = directory / item["image"]
-    if not image.is_file():
+    if not image.is_file() and item.get("thumbnail"):
+        image = directory / item["thumbnail"]
+    meta = dict(id=key, title=item["title"]["zh"], family=GALLERY_FAMILY.get(item.get("category"), item.get("category")),
+                source="https://woyekun-cell.github.io/BioFigure/?figure=" + key,
+                image=str(image.resolve()) if image.is_file() else "")
+    if metadata_only:
+        return meta
+    if not meta["image"]:
         raise FileNotFoundError(image)
     code = []
     urls = []
@@ -46,12 +56,18 @@ def public_reference(key):
     for asset in item.get("resources", {}).get("code", []):
         url = asset["url"]
         if url.startswith("https://"):
+            from gallery_cache import linked_resource
             urls.append(url)
-        elif (directory / url).is_file():
-            code.append(str((directory / url).resolve()))
-    return dict(id=key, title=item["title"]["zh"], image=str(image.resolve()), family=GALLERY_FAMILY.get(item.get("category"), item.get("category")),
-                source="https://woyekun-cell.github.io/BioFigure/?figure=" + key,
-                code=list(dict.fromkeys(code)), code_urls=urls)
+            relative = linked_resource(url)
+            if not relative or not asset.get("sha256"):
+                continue
+        else:
+            relative = url
+        path = (directory / relative).resolve()
+        if path.is_relative_to(directory.resolve()) and path.is_file():
+            if not asset.get("sha256") or hashlib.sha256(path.read_bytes()).hexdigest() == asset["sha256"]:
+                code.append(str(path))
+    return dict(meta, code=list(dict.fromkeys(code)), code_urls=urls)
 
 
 def selected_references(keys, profile):
@@ -74,14 +90,14 @@ def selected_references(keys, profile):
     for key in dict.fromkeys(keys):
         file = Path(key).expanduser()
         if key in stored:
-            entry = public_reference(key) if not key.startswith("image-") else None
+            entry = public_reference(key, profile=profile) if not key.startswith("image-") else None
             card = stored[key]
             if entry:
-                card.update(code=entry["code"], code_urls=entry["code_urls"], family=entry["family"], source=entry["source"])
+                card.update(image=entry["image"], code=entry["code"], code_urls=entry["code_urls"], family=entry["family"], source=entry["source"])
             result.append(card)
         elif file.is_file():
             result.append(dict(id=key,title=file.name,image=str(file.resolve())))
-        elif entry := public_reference(key):
+        elif entry := public_reference(key, profile=profile):
             result.append(entry)
         else:
             from find_figure_reference import load_catalog, _locations

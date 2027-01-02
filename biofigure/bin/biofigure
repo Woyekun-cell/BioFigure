@@ -24,7 +24,7 @@ COMMANDS = {
     "check": ("validate_checkpoints.py", "Validate a figure checkpoint ledger"),
     "check-objects": ("check_editable_groups.py", "Check SVG and native PPTX object groups against the planned parts list"),
     "gallery": ("personal_style.py", "Manage personal references, briefs and scoped visual preferences"),
-    "gallery-sync": ("gallery_sync.py", "Refresh the index, download all card files on request, or verify an installed release"),
+    "gallery-sync": ("gallery_sync.py", "Refresh the gallery index or verify an installed release"),
     "gallery-web": ("gallery_web.py", "Serve the local gallery with private favorites and model connections"),
     "feedback": ("feedback_learning.py", "Read or process the feedback-learning queue"),
     "preview-time": ("preview_time_response.py", "Render a two-condition time-response preview"),

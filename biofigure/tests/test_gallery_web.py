@@ -141,7 +141,7 @@ class LocalGalleryWebTests(unittest.TestCase):
         handler.send_error=lambda status:handler.responses.append((status,{}))
         return handler
 
-    def test_first_star_materializes_image_before_cli(self):
+    def test_stars_use_catalog_metadata_without_downloading_images(self):
         handler=self.handler()
         calls=[]
         handler.server.online=SimpleNamespace(ensure=lambda path:calls.append(("cache",path)))
@@ -150,8 +150,37 @@ class LocalGalleryWebTests(unittest.TestCase):
             return [{"id":"chosen","starred":True}] if args[0]=="list" else None
         with patch.object(gallery_web,"gallery",cli):
             handler.do_POST()
-        self.assertEqual(calls,[("cache","assets/chosen.webp"),("cli","star"),("cli","list")])
+        self.assertEqual(calls,[("cli","star"),("cli","list")])
         self.assertEqual(handler.responses,[(200,{"stars":["chosen"]})])
+
+    def test_render_requires_a_valid_target_before_fetching_and_keeps_all_references(self):
+        handler = self.handler()
+        handler.path = gallery_web.API + "render"
+        server = handler.server
+        server.host_lock = threading.RLock()
+        server.rows = {key: {"id": key, "resources": {"data": [{"url": key+".csv"}]}}
+                       for key in ("a","b","c")}
+        with tempfile.TemporaryDirectory() as tmp:
+            server.curation = Path(tmp) / "unused.sqlite"
+            with patch.object(gallery_web, "RenderJobs") as jobs, patch("gallery_cache.OnlineGallery") as online:
+                server.renderer = jobs.return_value
+                server.online = online.return_value
+                server.online.ensure_figures.return_value = {"b","c"}
+                def send(target):
+                    data = json.dumps({"ids":list(server.rows), "target_id":target, "instruction":"redraw"}).encode()
+                    handler.headers.replace_header("Content-Length", str(len(data)))
+                    handler.rfile = io.BytesIO(data)
+                    handler.do_POST()
+                send("invalid")
+                server.online.ensure_figures.assert_not_called()
+                server.renderer.start.assert_not_called()
+                send("c")
+                server.online.ensure_figures.assert_called_once_with(["a","b","c"], target="c")
+                rows = server.renderer.start.call_args.args[1]
+                self.assertEqual(list(rows), ["a","b","c"])
+                self.assertEqual(rows["a"]["resources"], {})
+                self.assertTrue(server.rows["a"]["resources"])
+                self.assertTrue(rows["b"]["resources"] and rows["c"]["resources"])
 
     def test_foreign_origin_cannot_write_personal_profile(self):
         handler=self.handler("https://woyekun-cell.github.io")

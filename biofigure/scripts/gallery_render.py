@@ -91,6 +91,7 @@ class RenderJobs:
         self.lock = threading.Lock()
         self.state_lock = threading.RLock()
         self.active = None
+        self.profile = None
 
     def _source_path(self, relative):
         if not isinstance(relative, str):
@@ -251,6 +252,9 @@ class RenderJobs:
                 state["message"] = self._message(state["message"], context)
                 try:
                     _write(folder / "job.json", state)
+                    if self.profile is not None and state["status"] == "completed":
+                        from personal_style import remember_card
+                        remember_card(state["target_id"], "render", self.profile)
                 finally:
                     self.active = None
                     self.lock.release()

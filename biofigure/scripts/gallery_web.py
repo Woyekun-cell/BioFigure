@@ -19,6 +19,7 @@ from urllib.parse import unquote, urlsplit
 import webbrowser
 
 from personal_style import default_path
+from gallery_cache import MAX_ATTACHED_PREVIEWS
 from gallery_sources import curation_state, read_curation
 from gallery_render import RenderJobs
 from agent_host import AgentHost, HOSTS, available_hosts
@@ -27,7 +28,6 @@ CLI = Path(__file__).resolve().parents[1] / "bin/biofigure"
 PREFIX = "/BioFigure/"
 WEB = CLI.parents[1] / "web"
 API = PREFIX + "api/"
-MAX_ATTACHED_PREVIEWS = 12
 MAX_IMPORT_BYTES = 20 * 1024 * 1024
 ACTION_KINDS = ["add_reference", "remove_reference", "star", "unstar", "revision"]
 API_DEFAULTS = {"openai":"https://api.openai.com/v1", "anthropic":"https://api.anthropic.com/v1",
@@ -91,9 +91,11 @@ def current_catalog(server):
     return catalog
 
 
-def materialize(server, ids):
-    if server.online:
-        server.online.ensure_figures([key for key in ids if not server.rows[key].get("personal")])
+def materialize(server, ids, *, target=None):
+    if not server.online:
+        return set(ids)
+    public = [key for key in ids if not server.rows[key].get("personal")]
+    return server.online.ensure_figures(public, target=target)
 
 
 def sync_gallery(server, *, automatic=False, timeout=30):
@@ -170,7 +172,7 @@ def question(server, body):
             server.ask_lock.release()
             raise
     try:
-        materialize(server, ids)
+        material_ids = materialize(server, ids)
         families = {server.rows[key]["category"] for key in ids}
         family = next(iter(families)) if len(families) == 1 else "gallery"
         context = gallery(server, "brief", "--family", family, "--", prompt, *ids)
@@ -217,7 +219,7 @@ def question(server, body):
             folder = Path(tmp)
             materials = []
             for card in context["selected"]:
-                resources = server.rows[card["id"]].get("resources", {})
+                resources = server.rows[card["id"]].get("resources", {}) if card["id"] in material_ids else {}
                 card["materials"] = {}
                 for kind in ("code", "data"):
                     paths = [server.renderer._source_path(item["url"]) for item in resources.get(kind, [])]
@@ -525,12 +527,16 @@ class GalleryHandler(SimpleHTTPRequestHandler):
                     if set(ids).intersection(read_curation(self.server.curation)["hidden"]):
                         raise ValueError("A selected figure has been removed")
                     target = body.get("target_id") or (ids[0] if len(ids) == 1 else None)
-                    if target in ids and self.server.rows[target].get("personal"):
+                    if target not in ids or len(ids) > 40:
+                        raise ValueError("Choose which selected figure to modify")
+                    if self.server.rows[target].get("personal"):
                         raise ValueError("Personal images can be used as references. Choose a figure with plotting code and data to redraw.")
-                    materialize(self.server, ids)
+                    material_ids = materialize(self.server, ids, target=target)
                     from gallery_personal import safe_personal_image
                     rows = {key: ({**self.server.rows[key], "_private_image": safe_personal_image(self.server.profile, key)}
                                   if self.server.rows[key].get("personal") else self.server.rows[key]) for key in ids}
+                    for key in set(ids) - material_ids:
+                        rows[key] = {**rows[key], "resources": {}}
                     result = self.server.renderer.start({**body,"ids":ids},rows)
             elif path == API + "curation":
                 result = update_curation(self.server, body)
@@ -541,8 +547,6 @@ class GalleryHandler(SimpleHTTPRequestHandler):
                 enabled = body.get("starred")
                 if type(enabled) is not bool:
                     raise ValueError("Expected a star state")
-                if self.server.online and not self.server.rows[key].get("personal"):
-                    self.server.online.ensure(self.server.rows[key]["image"])
                 gallery(self.server, "star" if enabled else "unstar", key)
                 result = {"stars": self.starred()}
             elif path == API + "revision":
@@ -647,6 +651,7 @@ def main():
         server.host_lock = threading.RLock()
         outputs = args.outputs or profile.parent/"drawings"/profile.stem
         server.renderer = RenderJobs(site,outputs.expanduser().resolve(),server.host_cli,server.model,host_name=server.host_name)
+        server.renderer.profile = profile
         if name == "api" and server.host_cli:
             server.renderer.agent = current_agent(server)
         server.ask_lock = threading.Lock()

@@ -16,6 +16,7 @@
 | 意图 | 调用 |
 |---|---|
 | 导入参考并标记喜欢的部分 | `biofigure gallery import "参考图.png" --star --tag "图例在底部"`，返回可复用的图卡 ID |
+| 找回用过的图 | `biofigure gallery recent` 读取本档案最近 100 个图卡 ID、使用阶段和时间。交接、导出、重绘或复跑成功后更新。仅看候选图不更新，使用记录与收藏、偏好分开 |
 | 查看、点星、取消星标 | `biofigure gallery list`、`biofigure gallery star 图卡ID --tag "留白"`、`biofigure gallery unstar 图卡ID` |
 | 用几张参考重新设计 | `biofigure gallery brief --family time-series "保留趋势，突出原始点" "参考甲.png" "参考乙.png"`；支持任意数量的临时图片路径、个人图卡 ID、方法 ID，完整仓库也能读已构建的公开图库 ID |
 | 让 Agent 自己找参考 | `biofigure gallery brief --family time-series "比较两组随时间的变化"`。返回少量匹配候选、已学设置与星标，宿主读取选中的材料、设计并验证 |
@@ -38,7 +39,7 @@
 - 新安装可执行 `biofigure gallery-sync --index-only` 预取目录。只复制了 Skill 文件夹时，首次查图或打开本机图库会自动初始化。索引和界面文件保存在档案旁的 `gallery/<档案名>/`，与 Skill 的代码目录分开。
 - 一般使用时，桌面图库和 `find --cards` 共用同一档案的检查时间，五分钟内复用同一索引。检查失败时保留原目录，一分钟后可重试。首次使用要能连到官网。强制刷新用 `--refresh`。指定 `--gallery-dir` 或 `--site` 只读指定目录。
 - `biofigure find --cards --inventory` 只查清单。关键词留在本机。查图时获取候选缩略图，按 ID 选中后才取该图的绘图文件。固定到项目提交的外部资源按登记的 SHA-256 校验并缓存，保留图卡与文件的对应关系。个人图片、隐藏、星标和偏好不上传。
-- `biofigure gallery-sync --download-all` 缓存当前官方图卡登记的站内预览、图件、脚本、示例数据、可编辑源文件及已绑定的项目资源。第三方链接、未发布案例、独立在线编辑器及渲染依赖不随图卡下载。中断后重跑会复用已完成的文件。命令报告失败路径，未全部成功时返回非零退出码。将来新增的图卡仍按需缓存。
+- 完整部署优先使用本机已核验的图、脚本和输入。只装 Skill 时，已核验的单图材料可重复使用。缺件需访问对应的在线来源，无法取回时保留已找到的材料并报告缺件。
 - `biofigure find --cards --offline` 与 `biofigure gallery-web --offline` 仅用本机文件。设 `BIOFIGURE_OFFLINE=1` 可停止默认的图库联网检查。维护者用发布回执安装的完整图库默认只读本机，继续用原发布流程更新。新命令不会将它切换成按需缓存。
 
 ## 网页图库与反馈调度
@@ -51,7 +52,7 @@ Windows 双击仓库根目录下的 `Open BioFigure.cmd`。macOS 可双击 `Open
 
 网页可选已登录的 Codex、Claude Code、Google Antigravity、Gemini CLI、OpenCode、CodeBuddy CLI，或填写 API Key。本机 CLI 可沿用各自登录和默认模型。个人 Google 账号选 Antigravity（`agy`），Gemini API 则使用 Google 发放的 API Key。兼容 API 可自定义服务地址与模型。优先使用 PATH 中的 CodeBuddy CLI，也支持含完整 CLI 的 WorkBuddy 应用包。连接配置随个人档案保存，Key 存在本机 `personal-host.json`，权限为 `0600`。协议和地址未变时，留空可保留 Key。更换地址需重填 Key。
 
-每次提问保留所选图 ID 和来源，最多附 12 张缩略图。选择修改方案并点击执行后，所选服务使用原脚本和绘图输入重绘，返回 PNG、PDF、可编辑脚本和本次检查文件。多图时指定要修改的主图。可基于上次结果继续修改，刷新页面后恢复任务。原始材料缺失或运行失败时显示具体原因。结果是待审预览，科研与视觉验收按当前成图进行。
+每次提问保留所选图 ID 和来源，最多附 12 张缩略图。按需联网时，只取前 12 张官方参考的配套材料。重绘时取目标图的配套材料，其余图供视觉参考。选择修改方案并点击执行后，所选服务使用原脚本和绘图输入重绘，返回 PNG、PDF、可编辑脚本和本次检查文件。多图时指定要修改的主图。可基于上次结果继续修改，刷新页面后恢复任务。原始材料缺失或运行失败时显示具体原因。结果是待审预览，科研与视觉验收按当前成图进行。
 
 Windows 的本机 CLI 连接使用 PATH 中的原生 `.exe`。API 问答只开放读取所选材料的工具；API 重绘仅写本次任务目录，脚本通过 macOS `sandbox-exec` 或 Linux `bwrap` 运行，禁网络并限制文件访问。Windows 的 API 模式可问答，API 重绘需要上述沙箱环境。API 模型需支持对应协议的图像与工具调用；服务端拒绝或能力缺失会显示错误，不切换模型。
 
